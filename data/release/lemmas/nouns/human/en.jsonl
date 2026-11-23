@@ -22,7 +22,7 @@
 {"guid": "N01_086", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
 {"guid": "N01_087", "variants": [{"kind": "spelling", "key": "King", "forms": [{"grammatical_form": "noun/en_singular", "text": "King", "is_base_form": true}]}]}
 {"guid": "N01_088", "variants": [{"kind": "spelling", "key": "Prince", "forms": [{"grammatical_form": "noun/en_singular", "text": "Prince", "is_base_form": true}]}]}
-{"guid": "N01_089", "forms": [{"grammatical_form": "noun/en_singular", "text": "chief", "is_base_form": true}, {"grammatical_form": "noun/en_plural", "text": "chiefs", "is_base_form": false}], "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N01_089", "forms": [{"grammatical_form": "noun/en_singular", "text": "chief", "is_base_form": true}, {"grammatical_form": "noun/en_plural", "text": "chiefs", "is_base_form": false}], "variants": [{"kind": "spelling", "key": "Chief", "forms": [{"grammatical_form": "noun/en_singular", "text": "Chief", "is_base_form": true}]}], "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
 {"guid": "N01_090", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
 {"guid": "N01_091", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
 {"guid": "N01_092", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
@@ -90,6 +90,7 @@
 {"guid": "N01_158", "forms": [{"grammatical_form": "noun/en_singular", "text": "authoritarian", "is_base_form": true, "ipa": "/əˌθɔrəˈtɛriən/", "phonetic": "uh-THOR-uh-TAIR-ee-un"}]}
 {"guid": "N01_159", "forms": [{"grammatical_form": "noun/en_singular", "text": "humanitarian", "is_base_form": true, "ipa": "/hjuˌmænəˈtɛriən/", "phonetic": "hyoo-man-uh-TAIR-ee-un"}]}
 {"guid": "N01_160", "forms": [{"grammatical_form": "noun/en_singular", "text": "libertarian", "is_base_form": true, "ipa": "/ˌlɪbərˈtɛriən/", "phonetic": "lib-er-TAIR-ee-un"}]}
+{"guid": "N01_162", "variants": [{"kind": "spelling", "key": "Rabbi", "forms": [{"grammatical_form": "noun/en_singular", "text": "Rabbi", "is_base_form": true}]}]}
 {"guid": "N01_163", "forms": [{"grammatical_form": "noun/en_singular", "text": "classmate", "is_base_form": true, "ipa": "/ˈklæsˌmeɪt/", "phonetic": "KLASS-mayt"}], "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
 {"guid": "N01_164", "forms": [{"grammatical_form": "noun/en_singular", "text": "pirate", "is_base_form": true, "ipa": "/ˈpaɪrət/", "phonetic": "PIE-rut"}], "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
 {"guid": "N01_165", "forms": [{"grammatical_form": "noun/en_singular", "text": "furry", "is_base_form": true, "ipa": "/ˈfɝi/", "phonetic": "FUR-ee"}], "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
@@ -98,7 +99,7 @@
 {"guid": "N01_168", "forms": [{"grammatical_form": "noun/en_singular", "text": "passenger", "is_base_form": true, "ipa": "/ˈpæsəndʒɚ/", "phonetic": "PASS-en-jer"}], "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
 {"guid": "N01_169", "forms": [{"grammatical_form": "noun/en_singular", "text": "passenger", "is_base_form": true, "ipa": "/ˈpæsəndʒɚ/", "phonetic": "PASS-en-jer"}], "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
 {"guid": "N01_170", "forms": [{"grammatical_form": "noun/en_singular", "text": "astronaut", "is_base_form": true, "ipa": "/ˈæstrəˌnɔt/", "phonetic": "AS-truh-nawt"}], "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
-{"guid": "N01_171", "forms": [{"grammatical_form": "noun/en_singular", "text": "queen", "is_base_form": true, "ipa": "/kwiːn/", "phonetic": "KWEEN"}]}
+{"guid": "N01_171", "forms": [{"grammatical_form": "noun/en_singular", "text": "queen", "is_base_form": true, "ipa": "/kwiːn/", "phonetic": "KWEEN"}], "variants": [{"kind": "spelling", "key": "Queen", "forms": [{"grammatical_form": "noun/en_singular", "text": "Queen", "is_base_form": true}]}]}
 {"guid": "N01_172", "forms": [{"grammatical_form": "noun/en_singular", "text": "spectator", "is_base_form": true, "ipa": "/ˈspɛkˌteɪtər/", "phonetic": "SPEK-tay-ter"}], "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
 {"guid": "N01_181", "variants": [{"kind": "equivalent", "key": "prey", "forms": [{"grammatical_form": "noun/en_singular", "text": "prey", "is_base_form": true}]}]}
 {"guid": "N01_187", "forms": [{"grammatical_form": "noun/en_singular", "text": "good sport", "is_base_form": true}]}
@@ -138,7 +139,7 @@
 {"guid": "N01_252", "forms": [{"grammatical_form": "noun/en_singular", "text": "Mormon", "is_base_form": true, "ipa": "/ˈmɔrmən/", "phonetic": "MOR-mun"}]}
 {"guid": "N01_253", "forms": [{"grammatical_form": "noun/en_singular", "text": "Methodist", "is_base_form": true, "ipa": "/ˈmɛθədɪst/", "phonetic": "METH-uh-dist"}]}
 {"guid": "N01_254", "forms": [{"grammatical_form": "noun/en_singular", "text": "Evangelical", "is_base_form": true, "ipa": "/ˌiːvænˈdʒɛlɪkəl/", "phonetic": "ee-van-JEL-ih-kuhl"}]}
-{"guid": "N01_255", "forms": [{"grammatical_form": "noun/en_singular", "text": "saint", "is_base_form": true, "ipa": "/seɪnt/", "phonetic": "SAYNT"}], "variants": [{"kind": "abbreviation", "key": "St", "forms": [{"grammatical_form": "noun/en_singular", "text": "St", "is_base_form": true}]}]}
+{"guid": "N01_255", "forms": [{"grammatical_form": "noun/en_singular", "text": "saint", "is_base_form": true, "ipa": "/seɪnt/", "phonetic": "SAYNT"}], "variants": [{"kind": "abbreviation", "key": "St", "forms": [{"grammatical_form": "noun/en_singular", "text": "St", "is_base_form": true}]}, {"kind": "spelling", "key": "Saint", "forms": [{"grammatical_form": "noun/en_singular", "text": "Saint", "is_base_form": true}]}]}
 {"guid": "N01_256", "forms": [{"grammatical_form": "noun/en_singular", "text": "patient", "is_base_form": true, "ipa": "/ˈpeɪʃənt/", "phonetic": "PAY-shunt"}]}
 {"guid": "N01_257", "forms": [{"grammatical_form": "noun/en_singular", "text": "landlord", "is_base_form": true, "ipa": "/ˈlændˌlɔrd/", "phonetic": "LAND-lord"}]}
 {"guid": "N01_258", "forms": [{"grammatical_form": "noun/en_singular", "text": "tenant", "is_base_form": true, "ipa": "/ˈtɛnənt/", "phonetic": "TEN-uhnt"}]}
@@ -318,7 +319,7 @@
 {"guid": "N01_432", "forms": [{"grammatical_form": "noun/en_singular", "text": "mystic", "is_base_form": true, "ipa": "/ˈmɪstɪk/", "phonetic": "MIS-tik"}]}
 {"guid": "N01_433", "forms": [{"grammatical_form": "noun/en_singular", "text": "nigger", "is_base_form": true, "ipa": "/ˈnɪɡɚ/", "phonetic": "NIG-er"}]}
 {"guid": "N01_434", "forms": [{"grammatical_form": "noun/en_singular", "text": "nigger", "is_base_form": true, "ipa": "/ˈnɪɡɚ/", "phonetic": "NIG-er"}]}
-{"guid": "N01_435", "forms": [{"grammatical_form": "noun/en_singular", "text": "pope", "is_base_form": true, "ipa": "/poʊp/", "phonetic": "POHP"}]}
+{"guid": "N01_435", "forms": [{"grammatical_form": "noun/en_singular", "text": "pope", "is_base_form": true, "ipa": "/poʊp/", "phonetic": "POHP"}], "variants": [{"kind": "spelling", "key": "Pope", "forms": [{"grammatical_form": "noun/en_singular", "text": "Pope", "is_base_form": true}]}]}
 {"guid": "N01_436", "forms": [{"grammatical_form": "noun/en_singular", "text": "virgin", "is_base_form": true, "ipa": "/ˈvɝːdʒɪn/", "phonetic": "VER-jin"}]}
 {"guid": "N01_437", "forms": [{"grammatical_form": "noun/en_singular", "text": "virgin", "is_base_form": true, "ipa": "/ˈvɝːdʒɪn/", "phonetic": "VER-jin"}]}
 {"guid": "N01_438", "forms": [{"grammatical_form": "noun/en_singular", "text": "ascetic", "is_base_form": true, "ipa": "/əˈsɛtɪk/", "phonetic": "uh-SET-ik"}]}
@@ -352,3 +353,17 @@
 {"guid": "N01_466", "forms": [{"grammatical_form": "noun/en_singular", "text": "interpreter", "is_base_form": true, "ipa": "/ɪnˈtɝːprɪtɚ/", "phonetic": "in-TUR-pruh-ter"}]}
 {"guid": "N01_467", "forms": [{"grammatical_form": "noun/en_singular", "text": "brunette", "is_base_form": true, "ipa": "/bruˈnɛt/", "phonetic": "broo-NET"}]}
 {"guid": "N01_468", "forms": [{"grammatical_form": "noun/en_singular", "text": "redhead", "is_base_form": true, "ipa": "/ˈrɛdˌhɛd/", "phonetic": "RED-hed"}]}
+{"guid": "N01_469", "forms": [{"grammatical_form": "noun/en_singular", "text": "nun", "is_base_form": true, "ipa": "/nʌn/", "phonetic": "NUN"}]}
+{"guid": "N01_470", "forms": [{"grammatical_form": "noun/en_singular", "text": "friar", "is_base_form": true, "ipa": "/ˈfraɪər/", "phonetic": "FRY-er"}], "variants": [{"kind": "spelling", "key": "Friar", "forms": [{"grammatical_form": "noun/en_singular", "text": "Friar", "is_base_form": true}]}]}
+{"guid": "N01_471", "forms": [{"grammatical_form": "noun/en_singular", "text": "ayatollah", "is_base_form": true, "ipa": "/ˌaɪəˈtoʊlə/", "phonetic": "eye-uh-TOH-luh"}], "variants": [{"kind": "spelling", "key": "Ayatollah", "forms": [{"grammatical_form": "noun/en_singular", "text": "Ayatollah", "is_base_form": true}]}]}
+{"guid": "N01_472", "forms": [{"grammatical_form": "noun/en_singular", "text": "lama", "is_base_form": true, "ipa": "/ˈlɑmə/", "phonetic": "LAH-muh"}], "variants": [{"kind": "spelling", "key": "Lama", "forms": [{"grammatical_form": "noun/en_singular", "text": "Lama", "is_base_form": true}]}]}
+{"guid": "N01_473", "forms": [{"grammatical_form": "noun/en_singular", "text": "guru", "is_base_form": true, "ipa": "/ˈɡʊruː/", "phonetic": "GOO-roo"}]}
+{"guid": "N01_474", "forms": [{"grammatical_form": "noun/en_singular", "text": "addict", "is_base_form": true, "ipa": "/ˈædɪkt/", "phonetic": "AD-ikt"}]}
+{"guid": "N01_475", "forms": [{"grammatical_form": "noun/en_singular", "text": "drug dealer", "is_base_form": true, "ipa": "/ˈdrʌɡ ˌdiːlər/", "phonetic": "DRUG DEE-ler"}]}
+{"guid": "N01_476", "forms": [{"grammatical_form": "noun/en_singular", "text": "dealer", "is_base_form": true, "ipa": "/ˈdiːlər/", "phonetic": "DEE-ler"}]}
+{"guid": "N01_477", "forms": [{"grammatical_form": "noun/en_singular", "text": "smuggler", "is_base_form": true, "ipa": "/ˈsmʌɡlər/", "phonetic": "SMUG-ler"}]}
+{"guid": "N01_478", "forms": [{"grammatical_form": "noun/en_singular", "text": "junkie", "is_base_form": true, "ipa": "/ˈdʒʌŋki/", "phonetic": "JUNG-kee"}]}
+{"guid": "N01_479", "forms": [{"grammatical_form": "noun/en_singular", "text": "pusher", "is_base_form": true, "ipa": "/ˈpʊʃər/", "phonetic": "POO-sher"}]}
+{"guid": "N01_480", "forms": [{"grammatical_form": "noun/en_singular", "text": "kingpin", "is_base_form": true, "ipa": "/ˈkɪŋˌpɪn/", "phonetic": "KING-pin"}]}
+{"guid": "N01_481", "forms": [{"grammatical_form": "noun/en_singular", "text": "drug lord", "is_base_form": true, "ipa": "/ˈdrʌɡ ˌlɔrd/", "phonetic": "DRUG lord"}]}
+{"guid": "N01_482", "forms": [{"grammatical_form": "noun/en_singular", "text": "trafficker", "is_base_form": true, "ipa": "/ˈtræfɪkər/", "phonetic": "TRAF-ik-er"}]}

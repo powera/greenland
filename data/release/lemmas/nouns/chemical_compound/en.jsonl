@@ -176,3 +176,5 @@
 {"guid": "N15_191", "forms": [{"grammatical_form": "noun/en_singular", "text": "neurotransmitter", "is_base_form": true, "ipa": "/ˌnʊroʊtrænzˈmɪtər/", "phonetic": "NOOR-oh-trans-MIT-er"}]}
 {"guid": "N15_192", "forms": [{"grammatical_form": "noun/en_singular", "text": "polymer", "is_base_form": true, "ipa": "/ˈpɑːləmɚ/", "phonetic": "PAH-luh-mer"}]}
 {"guid": "N15_193", "forms": [{"grammatical_form": "noun/en_singular", "text": "alcohol", "is_base_form": true, "ipa": "/ˈæl.kəˌhɔl/", "phonetic": "AL-kuh-hawl"}]}
+{"guid": "N15_194", "forms": [{"grammatical_form": "noun/en_singular", "text": "crack", "is_base_form": true, "ipa": "/kræk/", "phonetic": "KRAK"}]}
+{"guid": "N15_195", "forms": [{"grammatical_form": "noun/en_singular", "text": "psilocybin", "is_base_form": true, "ipa": "/ˌsaɪləˈsaɪbɪn/", "phonetic": "SY-luh-SY-bin"}]}

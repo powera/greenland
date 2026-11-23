@@ -399,3 +399,5 @@
 {"guid": "N54_445", "forms": [{"grammatical_form": "noun/en_singular", "text": "vice", "is_base_form": true, "ipa": "/vaɪs/", "phonetic": "VYS"}]}
 {"guid": "N54_446", "forms": [{"grammatical_form": "noun/en_singular", "text": "contraction", "is_base_form": true, "ipa": "/kənˈtrækʃən/", "phonetic": "kun-TRAK-shun"}]}
 {"guid": "N54_447", "forms": [{"grammatical_form": "noun/en_singular", "text": "imperative", "is_base_form": true, "ipa": "/ɪmˈpɛrətɪv/", "phonetic": "im-PER-uh-tiv"}]}
+{"guid": "N54_448", "forms": [{"grammatical_form": "noun/en_singular", "text": "intoxication", "is_base_form": true, "ipa": "/ɪnˌtɑːk.sɪˈkeɪ.ʃən/", "phonetic": "in-tok-si-KAY-shun"}]}
+{"guid": "N54_449", "forms": [{"grammatical_form": "noun/en_singular", "text": "substance abuse", "is_base_form": true, "ipa": "/ˈsʌbstəns əˈbjuːs/", "phonetic": "SUB-stuhns uh-BYOOS"}]}

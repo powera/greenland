@@ -532,3 +532,6 @@
 {"guid": "V01_534", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "shed", "is_base_form": true, "ipa": "/ʃɛd/", "phonetic": "SHED"}]}
 {"guid": "V01_535", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "strip", "is_base_form": true, "ipa": "/strɪp/", "phonetic": "STRIP"}]}
 {"guid": "V01_536", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "strip", "is_base_form": true, "ipa": "/strɪp/", "phonetic": "STRIP"}]}
+{"guid": "V01_537", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "overdose", "is_base_form": true, "ipa": "/ˌoʊvərˈdoʊs/", "phonetic": "OH-ver-dose"}]}
+{"guid": "V01_538", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "snort", "is_base_form": true, "ipa": "/snɔrt/", "phonetic": "SNORT"}]}
+{"guid": "V01_539", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "shoot up", "is_base_form": true, "ipa": "/ʃuːt ʌp/", "phonetic": "SHOOT-UP"}]}

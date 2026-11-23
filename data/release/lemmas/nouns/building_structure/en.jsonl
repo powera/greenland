@@ -159,3 +159,4 @@
 {"guid": "N07_195", "forms": [{"grammatical_form": "noun/en_singular", "text": "academy", "is_base_form": true, "ipa": "/əˈkædəmi/", "phonetic": "uh-KA-duh-mee"}], "variants": [{"kind": "spelling", "key": "Academy", "forms": [{"grammatical_form": "noun/en_singular", "text": "Academy", "is_base_form": true}]}]}
 {"guid": "N07_196", "forms": [{"grammatical_form": "noun/en_singular", "text": "center", "is_base_form": true, "ipa": "/ˈsɛntər/", "phonetic": "SEN-ter"}], "variants": [{"kind": "spelling", "key": "Center", "forms": [{"grammatical_form": "noun/en_singular", "text": "Center", "is_base_form": true}]}]}
 {"guid": "N07_197", "forms": [{"grammatical_form": "noun/en_singular", "text": "shed", "is_base_form": true, "ipa": "/ʃɛd/", "phonetic": "SHED"}]}
+{"guid": "N07_198", "forms": [{"grammatical_form": "noun/en_singular", "text": "rehab", "is_base_form": true, "ipa": "/ˈriːhæb/", "phonetic": "REE-hab"}]}

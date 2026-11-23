@@ -9,7 +9,7 @@
 {"guid": "N46_009", "forms": [{"grammatical_form": "noun/en_singular", "text": "Chicago", "is_base_form": true, "ipa": "/tʃɪˈkɑːɡoʊ/", "phonetic": "CHEE-kah-go"}]}
 {"guid": "N46_010", "forms": [{"grammatical_form": "noun/en_singular", "text": "Los Angeles", "is_base_form": true, "ipa": "/ˈloʊs æŋˈdʒɛləs/", "phonetic": "LOH-s ANG-jeh-luhs"}]}
 {"guid": "N46_011", "forms": [{"grammatical_form": "noun/en_singular", "text": "Tokyo", "is_base_form": true, "ipa": "/toʊˈki.oʊ/", "phonetic": "TOH-kee-oh"}]}
-{"guid": "N46_012", "forms": [{"grammatical_form": "noun/en_singular", "text": "Beijing", "is_base_form": true, "ipa": "/pɛi.dʒiŋ/", "phonetic": "PEE-jing"}]}
+{"guid": "N46_012", "forms": [{"grammatical_form": "noun/en_singular", "text": "Beijing", "is_base_form": true, "ipa": "/pɛi.dʒiŋ/", "phonetic": "PEE-jing"}], "variants": [{"kind": "equivalent", "key": "Peking", "forms": [{"grammatical_form": "noun/en_singular", "text": "Peking", "is_base_form": true}]}]}
 {"guid": "N46_013", "forms": [{"grammatical_form": "noun/en_singular", "text": "Stockholm", "is_base_form": true, "ipa": "/ˈstɒk.həlm/", "phonetic": "STOCK-huhm"}]}
 {"guid": "N46_014", "forms": [{"grammatical_form": "noun/en_singular", "text": "Oslo", "is_base_form": true, "ipa": "/ˈoʊsloʊ/ and /ˈɑːzloʊ/", "phonetic": "OZ-sloh or OW-sloh"}]}
 {"guid": "N46_015", "forms": [{"grammatical_form": "noun/en_singular", "text": "Helsinki", "is_base_form": true, "ipa": "[ˈhɛlˌsɪŋki, ˈhɛlˈsɪŋki]", "phonetic": "HEL-sing-ki (HEL-sing-ky)"}]}
@@ -31,7 +31,7 @@
 {"guid": "N46_032", "forms": [{"grammatical_form": "noun/en_singular", "text": "Brussels", "is_base_form": true}]}
 {"guid": "N46_033", "forms": [{"grammatical_form": "noun/en_singular", "text": "Barcelona", "is_base_form": true}]}
 {"guid": "N46_034", "forms": [{"grammatical_form": "noun/en_singular", "text": "Shanghai", "is_base_form": true}]}
-{"guid": "N46_035", "forms": [{"grammatical_form": "noun/en_singular", "text": "Mumbai", "is_base_form": true}]}
+{"guid": "N46_035", "forms": [{"grammatical_form": "noun/en_singular", "text": "Mumbai", "is_base_form": true}], "variants": [{"kind": "equivalent", "key": "Bombay", "forms": [{"grammatical_form": "noun/en_singular", "text": "Bombay", "is_base_form": true}]}]}
 {"guid": "N46_036", "forms": [{"grammatical_form": "noun/en_singular", "text": "Singapore", "is_base_form": true}]}
 {"guid": "N46_037", "forms": [{"grammatical_form": "noun/en_singular", "text": "Hong Kong", "is_base_form": true}]}
 {"guid": "N46_038", "forms": [{"grammatical_form": "noun/en_singular", "text": "Taipei", "is_base_form": true}]}
@@ -44,3 +44,114 @@
 {"guid": "N46_045", "forms": [{"grammatical_form": "noun/en_singular", "text": "metropolis", "is_base_form": true, "ipa": "/məˈtrɑːpəlɪs/", "phonetic": "muh-TROP-uh-lis"}]}
 {"guid": "N46_046", "forms": [{"grammatical_form": "noun/en_singular", "text": "borough", "is_base_form": true, "ipa": "/ˈbɝoʊ/", "phonetic": "BUR-oh"}]}
 {"guid": "N46_047", "forms": [{"grammatical_form": "noun/en_singular", "text": "borough", "is_base_form": true, "ipa": "/ˈbɝoʊ/", "phonetic": "BUR-oh"}]}
+{"guid": "N46_049", "forms": [{"grammatical_form": "noun/en_singular", "text": "Jerusalem", "is_base_form": true, "ipa": "/dʒəˈruːsələm/", "phonetic": "juh-ROO-suh-lum"}]}
+{"guid": "N46_050", "forms": [{"grammatical_form": "noun/en_singular", "text": "Mecca", "is_base_form": true, "ipa": "/ˈmɛkə/", "phonetic": "MEK-uh"}]}
+{"guid": "N46_051", "forms": [{"grammatical_form": "noun/en_singular", "text": "Delhi", "is_base_form": true, "ipa": "/ˈdɛli/", "phonetic": "DEL-ee"}]}
+{"guid": "N46_052", "forms": [{"grammatical_form": "noun/en_singular", "text": "Kolkata", "is_base_form": true, "ipa": "/kɔlˈkɑtə/", "phonetic": "kuhl-KAH-tuh"}], "variants": [{"kind": "equivalent", "key": "Calcutta", "forms": [{"grammatical_form": "noun/en_singular", "text": "Calcutta", "is_base_form": true}]}]}
+{"guid": "N46_053", "forms": [{"grammatical_form": "noun/en_singular", "text": "Bangalore", "is_base_form": true, "ipa": "/ˈbæŋɡəlɔr/", "phonetic": "BAN-guh-lor"}]}
+{"guid": "N46_054", "forms": [{"grammatical_form": "noun/en_singular", "text": "Karachi", "is_base_form": true, "ipa": "/kəˈrɑːtʃi/", "phonetic": "kuh-RAH-chee"}]}
+{"guid": "N46_055", "forms": [{"grammatical_form": "noun/en_singular", "text": "Tehran", "is_base_form": true, "ipa": "/tɛˈræn/", "phonetic": "teh-RAN"}]}
+{"guid": "N46_056", "forms": [{"grammatical_form": "noun/en_singular", "text": "Baghdad", "is_base_form": true, "ipa": "/ˈbæɡˌdæd/", "phonetic": "bag-DAD"}]}
+{"guid": "N46_057", "forms": [{"grammatical_form": "noun/en_singular", "text": "Damascus", "is_base_form": true, "ipa": "/dəˈmæskəs/", "phonetic": "duh-MAS-kuhs"}]}
+{"guid": "N46_058", "forms": [{"grammatical_form": "noun/en_singular", "text": "Beirut", "is_base_form": true, "ipa": "/beɪˈruːt/", "phonetic": "bay-ROOT"}]}
+{"guid": "N46_059", "forms": [{"grammatical_form": "noun/en_singular", "text": "Riyadh", "is_base_form": true, "ipa": "/riˈjɑːd/", "phonetic": "ree-YAHD"}]}
+{"guid": "N46_060", "forms": [{"grammatical_form": "noun/en_singular", "text": "Tel Aviv", "is_base_form": true, "ipa": "/ˌtɛl ɑːˈviːv/", "phonetic": "tel-uh-VEEV"}]}
+{"guid": "N46_061", "forms": [{"grammatical_form": "noun/en_singular", "text": "Ankara", "is_base_form": true, "ipa": "/ˈæŋkərə/", "phonetic": "ANG-kuh-ruh"}]}
+{"guid": "N46_062", "forms": [{"grammatical_form": "noun/en_singular", "text": "Hanoi", "is_base_form": true, "ipa": "/hɑːˈnɔɪ/", "phonetic": "huh-NOY"}]}
+{"guid": "N46_063", "forms": [{"grammatical_form": "noun/en_singular", "text": "Ho Chi Minh City", "is_base_form": true, "ipa": "/ˌhoʊ tʃiː mɪn ˈsɪti/", "phonetic": "hoh-chee-min-SIT-ee"}], "variants": [{"kind": "equivalent", "key": "Saigon", "forms": [{"grammatical_form": "noun/en_singular", "text": "Saigon", "is_base_form": true}]}]}
+{"guid": "N46_064", "forms": [{"grammatical_form": "noun/en_singular", "text": "Kuala Lumpur", "is_base_form": true, "ipa": "/ˌkwɑːlə ˈlʊmpʊr/", "phonetic": "KWAH-luh LOOM-poor"}]}
+{"guid": "N46_065", "forms": [{"grammatical_form": "noun/en_singular", "text": "Manila", "is_base_form": true, "ipa": "/məˈnɪlə/", "phonetic": "muh-NIL-uh"}]}
+{"guid": "N46_066", "forms": [{"grammatical_form": "noun/en_singular", "text": "Osaka", "is_base_form": true, "ipa": "/oʊˈsɑkə/", "phonetic": "oh-SAH-kuh"}]}
+{"guid": "N46_067", "forms": [{"grammatical_form": "noun/en_singular", "text": "Kyoto", "is_base_form": true, "ipa": "/ˈkjoʊtoʊ/", "phonetic": "kee-OH-toh"}]}
+{"guid": "N46_068", "forms": [{"grammatical_form": "noun/en_singular", "text": "Guangzhou", "is_base_form": true, "ipa": "/ˈɡwɑŋˈdʒoʊ/", "phonetic": "gwahng-JOH"}]}
+{"guid": "N46_069", "forms": [{"grammatical_form": "noun/en_singular", "text": "Shenzhen", "is_base_form": true, "ipa": "/ˌʃɛnˈdʒɛn/", "phonetic": "shun-JEN"}]}
+{"guid": "N46_070", "forms": [{"grammatical_form": "noun/en_singular", "text": "Casablanca", "is_base_form": true, "ipa": "/ˌkæsəˈblæŋkə/", "phonetic": "kas-uh-BLAN-kuh"}]}
+{"guid": "N46_071", "forms": [{"grammatical_form": "noun/en_singular", "text": "Johannesburg", "is_base_form": true, "ipa": "/dʒoʊˈhænɪsbɜːrɡ/", "phonetic": "joh-HAN-iss-burg"}]}
+{"guid": "N46_072", "forms": [{"grammatical_form": "noun/en_singular", "text": "Rio de Janeiro", "is_base_form": true, "ipa": "/ˈriːoʊ də ˌʒænəˈroʊ/", "phonetic": "REE-oh duh zhuh-NEER-oh"}]}
+{"guid": "N46_073", "forms": [{"grammatical_form": "noun/en_singular", "text": "Buenos Aires", "is_base_form": true, "ipa": "/ˌbweɪnəs ˈaɪrɪs/", "phonetic": "BWAY-nus EYE-riz"}]}
+{"guid": "N46_074", "forms": [{"grammatical_form": "noun/en_singular", "text": "Lima", "is_base_form": true, "ipa": "/ˈliːmə/", "phonetic": "LEE-muh"}]}
+{"guid": "N46_075", "forms": [{"grammatical_form": "noun/en_singular", "text": "Bogotá", "is_base_form": true, "ipa": "/ˌboʊɡəˈtɑː/", "phonetic": "BOH-guh-TAH"}]}
+{"guid": "N46_076", "forms": [{"grammatical_form": "noun/en_singular", "text": "Santiago", "is_base_form": true, "ipa": "/ˌsɑːntiˈɑːɡoʊ/", "phonetic": "san-tee-AH-go"}]}
+{"guid": "N46_077", "forms": [{"grammatical_form": "noun/en_singular", "text": "Havana", "is_base_form": true, "ipa": "/həˈvænə/", "phonetic": "huh-VA-nuh"}]}
+{"guid": "N46_078", "forms": [{"grammatical_form": "noun/en_singular", "text": "Vilnius", "is_base_form": true, "ipa": "/ˈvɪlniəs/", "phonetic": "VIL-nee-us"}]}
+{"guid": "N46_079", "forms": [{"grammatical_form": "noun/en_singular", "text": "Kaunas", "is_base_form": true, "ipa": "/ˈkaʊnəs/", "phonetic": "KOW-nuhs"}]}
+{"guid": "N46_080", "forms": [{"grammatical_form": "noun/en_singular", "text": "Riga", "is_base_form": true, "ipa": "/ˈriːɡə/", "phonetic": "REE-guh"}]}
+{"guid": "N46_081", "forms": [{"grammatical_form": "noun/en_singular", "text": "Tallinn", "is_base_form": true, "ipa": "/ˈtælɪn/", "phonetic": "TAL-in"}]}
+{"guid": "N46_082", "forms": [{"grammatical_form": "noun/en_singular", "text": "Kyiv", "is_base_form": true, "ipa": "/ˈkiːɪv/", "phonetic": "KEE-yiv"}]}
+{"guid": "N46_083", "forms": [{"grammatical_form": "noun/en_singular", "text": "Budapest", "is_base_form": true, "ipa": "/ˈbuːdəpɛst/", "phonetic": "BOO-duh-pest"}]}
+{"guid": "N46_084", "forms": [{"grammatical_form": "noun/en_singular", "text": "Bucharest", "is_base_form": true, "ipa": "/ˈbjuːkərest/", "phonetic": "BYOO-kuh-rest"}]}
+{"guid": "N46_085", "forms": [{"grammatical_form": "noun/en_singular", "text": "Kraków", "is_base_form": true, "ipa": "/ˈkrɑːkuːf/", "phonetic": "KRAH-koov"}]}
+{"guid": "N46_086", "forms": [{"grammatical_form": "noun/en_singular", "text": "St. Petersburg", "is_base_form": true, "ipa": "/seɪnt ˈpiːtərzˌbɜrɡ/", "phonetic": "saynt PEET-erz-burg"}]}
+{"guid": "N46_087", "forms": [{"grammatical_form": "noun/en_singular", "text": "Munich", "is_base_form": true, "ipa": "/ˈmjuːnɪk/", "phonetic": "MYOO-nik"}]}
+{"guid": "N46_088", "forms": [{"grammatical_form": "noun/en_singular", "text": "Frankfurt", "is_base_form": true, "ipa": "/ˈfræŋkˌfɝt/", "phonetic": "FRANK-furt"}]}
+{"guid": "N46_089", "forms": [{"grammatical_form": "noun/en_singular", "text": "Hamburg", "is_base_form": true, "ipa": "/ˈhæmˌbɝɡ/", "phonetic": "HAM-burg"}]}
+{"guid": "N46_090", "forms": [{"grammatical_form": "noun/en_singular", "text": "Zurich", "is_base_form": true, "ipa": "/ˈzʊrɪk/", "phonetic": "ZOOR-ik"}]}
+{"guid": "N46_091", "forms": [{"grammatical_form": "noun/en_singular", "text": "Geneva", "is_base_form": true, "ipa": "/dʒəˈniːvə/", "phonetic": "juh-NEE-vuh"}]}
+{"guid": "N46_092", "forms": [{"grammatical_form": "noun/en_singular", "text": "Milan", "is_base_form": true, "ipa": "/mɪˈlæn/", "phonetic": "muh-LAN"}]}
+{"guid": "N46_093", "forms": [{"grammatical_form": "noun/en_singular", "text": "Venice", "is_base_form": true, "ipa": "/ˈvɛnɪs/", "phonetic": "VEN-iss"}]}
+{"guid": "N46_094", "forms": [{"grammatical_form": "noun/en_singular", "text": "Florence", "is_base_form": true, "ipa": "/ˈflɔr.əns/", "phonetic": "FLOR-uhns"}]}
+{"guid": "N46_095", "forms": [{"grammatical_form": "noun/en_singular", "text": "Naples", "is_base_form": true, "ipa": "/ˈneɪpəlz/", "phonetic": "NAY-puhlz"}]}
+{"guid": "N46_096", "forms": [{"grammatical_form": "noun/en_singular", "text": "Marseille", "is_base_form": true, "ipa": "/mɑrˈseɪ/", "phonetic": "mar-SAY"}]}
+{"guid": "N46_097", "forms": [{"grammatical_form": "noun/en_singular", "text": "Lyon", "is_base_form": true, "ipa": "/liˈɑn/", "phonetic": "lee-ON"}]}
+{"guid": "N46_098", "forms": [{"grammatical_form": "noun/en_singular", "text": "Edinburgh", "is_base_form": true, "ipa": "/ˈɛdɪnbərə/", "phonetic": "ED-in-bur-uh"}]}
+{"guid": "N46_099", "forms": [{"grammatical_form": "noun/en_singular", "text": "Manchester", "is_base_form": true, "ipa": "/ˈmæntʃɛstər/", "phonetic": "MAN-ches-ter"}]}
+{"guid": "N46_100", "forms": [{"grammatical_form": "noun/en_singular", "text": "Liverpool", "is_base_form": true, "ipa": "/ˈlɪvərˌpuːl/", "phonetic": "LIV-er-pool"}]}
+{"guid": "N46_101", "forms": [{"grammatical_form": "noun/en_singular", "text": "Birmingham", "is_base_form": true, "ipa": "/ˈbɝːmɪŋəm/", "phonetic": "BUR-ming-um"}]}
+{"guid": "N46_102", "forms": [{"grammatical_form": "noun/en_singular", "text": "Oxford", "is_base_form": true, "ipa": "/ˈɑksfərd/", "phonetic": "OKS-fuhrd"}]}
+{"guid": "N46_103", "forms": [{"grammatical_form": "noun/en_singular", "text": "Cambridge", "is_base_form": true, "ipa": "/ˈkeɪm.brɪdʒ/", "phonetic": "KAYM-brij"}]}
+{"guid": "N46_104", "forms": [{"grammatical_form": "noun/en_singular", "text": "Washington", "is_base_form": true, "ipa": "/ˈwɑːʃɪŋtən/", "phonetic": "WAH-shing-tuhn"}]}
+{"guid": "N46_105", "forms": [{"grammatical_form": "noun/en_singular", "text": "Boston", "is_base_form": true, "ipa": "/ˈbɔːstən/", "phonetic": "BAW-stuhn"}]}
+{"guid": "N46_106", "forms": [{"grammatical_form": "noun/en_singular", "text": "Philadelphia", "is_base_form": true, "ipa": "/ˌfɪləˈdɛlfiə/", "phonetic": "fil-uh-DEL-fee-uh"}]}
+{"guid": "N46_107", "forms": [{"grammatical_form": "noun/en_singular", "text": "San Francisco", "is_base_form": true, "ipa": "/ˌsæn frænˈsɪskoʊ/", "phonetic": "san fran-SIS-koh"}]}
+{"guid": "N46_108", "forms": [{"grammatical_form": "noun/en_singular", "text": "Seattle", "is_base_form": true, "ipa": "/siˈætəl/", "phonetic": "see-AT-ul"}]}
+{"guid": "N46_109", "forms": [{"grammatical_form": "noun/en_singular", "text": "Atlanta", "is_base_form": true, "ipa": "/ætˈlæntə/", "phonetic": "at-LAN-tuh"}]}
+{"guid": "N46_110", "forms": [{"grammatical_form": "noun/en_singular", "text": "Baltimore", "is_base_form": true, "ipa": "/ˈbɔltɪˌmɔr/", "phonetic": "BAWL-tuh-MOR"}]}
+{"guid": "N46_111", "forms": [{"grammatical_form": "noun/en_singular", "text": "Cleveland", "is_base_form": true, "ipa": "/ˈkliːvlənd/", "phonetic": "KLEEV-lund"}]}
+{"guid": "N46_112", "forms": [{"grammatical_form": "noun/en_singular", "text": "Detroit", "is_base_form": true, "ipa": "/dɪˈtrɔɪt/", "phonetic": "duh-TROYT"}]}
+{"guid": "N46_113", "forms": [{"grammatical_form": "noun/en_singular", "text": "Dallas", "is_base_form": true, "ipa": "/ˈdæləs/", "phonetic": "DAL-uhs"}]}
+{"guid": "N46_114", "forms": [{"grammatical_form": "noun/en_singular", "text": "Houston", "is_base_form": true, "ipa": "/ˈhjuːstən/", "phonetic": "HYOO-stuhn"}]}
+{"guid": "N46_115", "forms": [{"grammatical_form": "noun/en_singular", "text": "Miami", "is_base_form": true, "ipa": "/maɪˈæmi/", "phonetic": "my-AM-ee"}]}
+{"guid": "N46_116", "forms": [{"grammatical_form": "noun/en_singular", "text": "Denver", "is_base_form": true, "ipa": "/ˈdɛnvər/", "phonetic": "DEN-ver"}]}
+{"guid": "N46_117", "forms": [{"grammatical_form": "noun/en_singular", "text": "Pittsburgh", "is_base_form": true, "ipa": "/ˈpɪtsˌbɝːɡ/", "phonetic": "PITS-burg"}]}
+{"guid": "N46_118", "forms": [{"grammatical_form": "noun/en_singular", "text": "Portland", "is_base_form": true, "ipa": "/ˈpɔrtlənd/", "phonetic": "PORT-luhnd"}]}
+{"guid": "N46_119", "forms": [{"grammatical_form": "noun/en_singular", "text": "Las Vegas", "is_base_form": true, "ipa": "/lɑːs ˈveɪɡəs/", "phonetic": "luhs VAY-guhs"}]}
+{"guid": "N46_120", "forms": [{"grammatical_form": "noun/en_singular", "text": "New Orleans", "is_base_form": true, "ipa": "/nuː ˈɔːrliənz/", "phonetic": "new OR-leenz"}]}
+{"guid": "N46_121", "forms": [{"grammatical_form": "noun/en_singular", "text": "San Diego", "is_base_form": true, "ipa": "/sæn diˈeɪɡoʊ/", "phonetic": "san dee-AY-go"}]}
+{"guid": "N46_122", "forms": [{"grammatical_form": "noun/en_singular", "text": "Phoenix", "is_base_form": true, "ipa": "/ˈfiːnɪks/", "phonetic": "FEE-niks"}]}
+{"guid": "N46_123", "forms": [{"grammatical_form": "noun/en_singular", "text": "Minneapolis", "is_base_form": true, "ipa": "/ˌmɪniˈæpəlɪs/", "phonetic": "min-ee-AP-uh-lis"}]}
+{"guid": "N46_124", "forms": [{"grammatical_form": "noun/en_singular", "text": "St. Louis", "is_base_form": true, "ipa": "/ˌseɪnt ˈluːɪs/", "phonetic": "saynt LOO-is"}]}
+{"guid": "N46_125", "forms": [{"grammatical_form": "noun/en_singular", "text": "Nashville", "is_base_form": true, "ipa": "/ˈnæʃvɪl/", "phonetic": "NASH-vil"}]}
+{"guid": "N46_126", "forms": [{"grammatical_form": "noun/en_singular", "text": "Honolulu", "is_base_form": true, "ipa": "/ˌhɑnəˈluːluː/", "phonetic": "hah-nuh-LOO-loo"}]}
+{"guid": "N46_127", "forms": [{"grammatical_form": "noun/en_singular", "text": "Austin", "is_base_form": true, "ipa": "/ˈɔːstɪn/", "phonetic": "AW-stin"}]}
+{"guid": "N46_128", "forms": [{"grammatical_form": "noun/en_singular", "text": "Salt Lake City", "is_base_form": true, "ipa": "/ˌsɔlt ˌleɪk ˈsɪti/", "phonetic": "SAWLT-layk-SIT-ee"}]}
+{"guid": "N46_129", "forms": [{"grammatical_form": "noun/en_singular", "text": "Orlando", "is_base_form": true, "ipa": "/ɔrˈlændoʊ/", "phonetic": "or-LAN-doh"}]}
+{"guid": "N46_130", "forms": [{"grammatical_form": "noun/en_singular", "text": "Kansas City", "is_base_form": true, "ipa": "/ˈkænzəs ˈsɪti/", "phonetic": "KAN-zuhs SI-tee"}]}
+{"guid": "N46_131", "forms": [{"grammatical_form": "noun/en_singular", "text": "Hollywood", "is_base_form": true, "ipa": "/ˈhɑːliˌwʊd/", "phonetic": "HAH-lee-wood"}]}
+{"guid": "N46_132", "forms": [{"grammatical_form": "noun/en_singular", "text": "Brooklyn", "is_base_form": true, "ipa": "/ˈbrʊklɪn/", "phonetic": "BROOK-lin"}]}
+{"guid": "N46_133", "forms": [{"grammatical_form": "noun/en_singular", "text": "Manhattan", "is_base_form": true, "ipa": "/mænˈhætən/", "phonetic": "man-HAT-uhn"}]}
+{"guid": "N46_134", "forms": [{"grammatical_form": "noun/en_singular", "text": "Montreal", "is_base_form": true, "ipa": "/ˌmʌntriˈɔl/", "phonetic": "MUHN-tree-AWL"}]}
+{"guid": "N46_135", "forms": [{"grammatical_form": "noun/en_singular", "text": "Vancouver", "is_base_form": true, "ipa": "/vænˈkuːvər/", "phonetic": "van-KOO-ver"}]}
+{"guid": "N46_136", "forms": [{"grammatical_form": "noun/en_singular", "text": "Ottawa", "is_base_form": true, "ipa": "/ˈɑːtəwə/", "phonetic": "OT-uh-wuh"}]}
+{"guid": "N46_137", "forms": [{"grammatical_form": "noun/en_singular", "text": "Quebec City", "is_base_form": true, "ipa": "/kwɪˈbɛk ˈsɪti/", "phonetic": "kwuh-BEK SI-tee"}]}
+{"guid": "N46_138", "forms": [{"grammatical_form": "noun/en_singular", "text": "Calgary", "is_base_form": true, "ipa": "/ˈkælɡəri/", "phonetic": "KAL-guh-ree"}]}
+{"guid": "N46_139", "forms": [{"grammatical_form": "noun/en_singular", "text": "Guadalajara", "is_base_form": true, "ipa": "/ˌɡwɑːdəˈlɑːhərə/", "phonetic": "gwah-duh-luh-HAH-ruh"}]}
+{"guid": "N46_140", "forms": [{"grammatical_form": "noun/en_singular", "text": "Monterrey", "is_base_form": true, "ipa": "/ˌmɑntəˈreɪ/", "phonetic": "mon-tuh-RAY"}]}
+{"guid": "N46_141", "forms": [{"grammatical_form": "noun/en_singular", "text": "Babylon", "is_base_form": true, "ipa": "/ˈbæbəlɑn/", "phonetic": "BAB-uh-lon"}]}
+{"guid": "N46_142", "forms": [{"grammatical_form": "noun/en_singular", "text": "Constantinople", "is_base_form": true, "ipa": "/ˌkɑːnstæntɪˈnoʊpəl/", "phonetic": "kon-stan-tuh-NO-puhl"}]}
+{"guid": "N46_143", "forms": [{"grammatical_form": "noun/en_singular", "text": "Byzantium", "is_base_form": true, "ipa": "/bɪˈzæn.ti.əm/", "phonetic": "bih-ZAN-tee-um"}]}
+{"guid": "N46_144", "forms": [{"grammatical_form": "noun/en_singular", "text": "Troy", "is_base_form": true, "ipa": "/trɔɪ/", "phonetic": "TROY"}]}
+{"guid": "N46_145", "forms": [{"grammatical_form": "noun/en_singular", "text": "Carthage", "is_base_form": true, "ipa": "/ˈkɑrθɪdʒ/", "phonetic": "KAR-thij"}]}
+{"guid": "N46_146", "forms": [{"grammatical_form": "noun/en_singular", "text": "Sparta", "is_base_form": true, "ipa": "/ˈspɑrtə/", "phonetic": "SPAR-tuh"}]}
+{"guid": "N46_147", "forms": [{"grammatical_form": "noun/en_singular", "text": "Alexandria", "is_base_form": true, "ipa": "/ˌælɪɡˈzændriə/", "phonetic": "al-ig-ZAN-dree-uh"}]}
+{"guid": "N46_148", "forms": [{"grammatical_form": "noun/en_singular", "text": "Pompeii", "is_base_form": true, "ipa": "/pɑmˈpeɪ/", "phonetic": "pom-PAY"}]}
+{"guid": "N46_149", "forms": [{"grammatical_form": "noun/en_singular", "text": "Nineveh", "is_base_form": true, "ipa": "/ˈnɪnəvə/", "phonetic": "NIN-uh-vuh"}]}
+{"guid": "N46_150", "forms": [{"grammatical_form": "noun/en_singular", "text": "Thebes", "is_base_form": true, "ipa": "/θiːbz/", "phonetic": "THEEBZ"}]}
+{"guid": "N46_151", "forms": [{"grammatical_form": "noun/en_singular", "text": "Persepolis", "is_base_form": true, "ipa": "/pərˈsɛpəlɪs/", "phonetic": "per-SEP-uh-lis"}]}
+{"guid": "N46_152", "forms": [{"grammatical_form": "noun/en_singular", "text": "Jericho", "is_base_form": true, "ipa": "/ˈdʒɛrɪkoʊ/", "phonetic": "JER-i-koh"}]}
+{"guid": "N46_153", "forms": [{"grammatical_form": "noun/en_singular", "text": "Bethlehem", "is_base_form": true, "ipa": "/ˈbɛθləhɛm/", "phonetic": "BETH-luh-hem"}]}
+{"guid": "N46_154", "forms": [{"grammatical_form": "noun/en_singular", "text": "Nazareth", "is_base_form": true, "ipa": "/ˈnæzərəθ/", "phonetic": "NAZ-uh-reth"}]}
+{"guid": "N46_155", "forms": [{"grammatical_form": "noun/en_singular", "text": "Medina", "is_base_form": true, "ipa": "/məˈdiːnə/", "phonetic": "muh-DEE-nuh"}]}
+{"guid": "N46_156", "forms": [{"grammatical_form": "noun/en_singular", "text": "Timbuktu", "is_base_form": true, "ipa": "/ˌtɪmbʌkˈtu/", "phonetic": "tim-buk-TOO"}]}
+{"guid": "N46_157", "forms": [{"grammatical_form": "noun/en_singular", "text": "Samarkand", "is_base_form": true, "ipa": "/ˈsɑmərˌkænd/", "phonetic": "SAM-er-kand"}]}
+{"guid": "N46_158", "forms": [{"grammatical_form": "noun/en_singular", "text": "Tenochtitlan", "is_base_form": true, "ipa": "/ˌtɛˌnɑːtʃtɪˈtlɑːn/", "phonetic": "teh-NOCH-tee-tlahn"}]}
+{"guid": "N46_159", "forms": [{"grammatical_form": "noun/en_singular", "text": "Versailles", "is_base_form": true, "ipa": "/vɛrˈsaɪ/", "phonetic": "ver-SYE"}]}

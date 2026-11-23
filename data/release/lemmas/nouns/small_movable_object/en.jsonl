@@ -273,3 +273,5 @@
 {"guid": "N08_373", "forms": [{"grammatical_form": "noun/en_singular", "text": "glasses", "is_base_form": true, "ipa": "/ˈɡlæsɪz/", "phonetic": "GLAS-iz"}]}
 {"guid": "N08_374", "forms": [{"grammatical_form": "noun/en_singular", "text": "comb-over", "is_base_form": true, "ipa": "/ˈkoʊmˌoʊvər/", "phonetic": "KOHM-oh-ver"}]}
 {"guid": "N08_375", "forms": [{"grammatical_form": "noun/en_singular", "text": "crew cut", "is_base_form": true, "ipa": "/ˈkruː ˌkʌt/", "phonetic": "KROO-kut"}]}
+{"guid": "N08_376", "forms": [{"grammatical_form": "noun/en_singular", "text": "joint", "is_base_form": true, "ipa": "/dʒɔɪnt/", "phonetic": "JOYNT"}]}
+{"guid": "N08_377", "forms": [{"grammatical_form": "noun/en_singular", "text": "bong", "is_base_form": true, "ipa": "/bɔŋ/", "phonetic": "BONG"}]}

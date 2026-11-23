@@ -695,3 +695,4 @@
 {"guid": "N02_727", "forms": [{"grammatical_form": "noun/en_plural", "text": "salmon", "is_base_form": false}]}
 {"guid": "N02_728", "forms": [{"grammatical_form": "noun/en_singular", "text": "tuna", "is_base_form": true, "ipa": "/ˈtuːnə/", "phonetic": "TOO-nuh"}, {"grammatical_form": "noun/en_plural", "text": "tuna", "is_base_form": false}]}
 {"guid": "N02_729", "forms": [{"grammatical_form": "noun/en_singular", "text": "shrimp", "is_base_form": true, "ipa": "/ʃrɪmp/", "phonetic": "SHRIP"}, {"grammatical_form": "noun/en_plural", "text": "shrimp", "is_base_form": false}]}
+{"guid": "N02_730", "forms": [{"grammatical_form": "noun/en_singular", "text": "sniffer dog", "is_base_form": true, "ipa": "/ˈsnɪfər dɔɡ/", "phonetic": "SNIF-er DAWG"}]}
