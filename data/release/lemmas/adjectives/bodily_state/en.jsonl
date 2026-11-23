@@ -55,3 +55,6 @@
 {"guid": "A30_055", "forms": [{"grammatical_form": "adjective/en_positive", "text": "emaciated", "is_base_form": true, "ipa": "/ɪˈmeɪʃiˌeɪtɪd/", "phonetic": "ih-MAY-shee-ay-tid"}]}
 {"guid": "A30_056", "forms": [{"grammatical_form": "adjective/en_positive", "text": "careworn", "is_base_form": true, "ipa": "/ˈkɛrˌwɔrn/", "phonetic": "KAIR-worn"}]}
 {"guid": "A30_057", "forms": [{"grammatical_form": "adjective/en_positive", "text": "bleary-eyed", "is_base_form": true, "ipa": "/ˌblɪriˈaɪd/", "phonetic": "BLEER-ee-eyed"}]}
+{"guid": "A30_058", "forms": [{"grammatical_form": "adjective/en_positive", "text": "high", "is_base_form": true, "ipa": "/haɪ/", "phonetic": "HY"}]}
+{"guid": "A30_059", "forms": [{"grammatical_form": "adjective/en_positive", "text": "stoned", "is_base_form": true, "ipa": "/stoʊnd/", "phonetic": "STOHND"}]}
+{"guid": "A30_060", "forms": [{"grammatical_form": "adjective/en_positive", "text": "intoxicated", "is_base_form": true, "ipa": "/ɪnˈtɑːksɪˌkeɪtɪd/", "phonetic": "in-TOK-si-kay-tid"}]}

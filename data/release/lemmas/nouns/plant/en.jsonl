@@ -64,3 +64,7 @@
 {"guid": "N05_073", "forms": [{"grammatical_form": "noun/en_singular", "text": "cedar", "is_base_form": true, "ipa": "/ˈsiːdər/", "phonetic": "SEE-der"}]}
 {"guid": "N05_074", "forms": [{"grammatical_form": "noun/en_singular", "text": "chestnut", "is_base_form": true, "ipa": "/ˈtʃɛsˌnʌt/", "phonetic": "CHES-nut"}]}
 {"guid": "N05_075", "forms": [{"grammatical_form": "noun/en_singular", "text": "herb", "is_base_form": true, "ipa": "/ɝb/", "phonetic": "URB"}]}
+{"guid": "N05_076", "forms": [{"grammatical_form": "noun/en_singular", "text": "cannabis", "is_base_form": true, "ipa": "/ˈkænəbɪs/", "phonetic": "KAN-uh-bis"}]}
+{"guid": "N05_077", "forms": [{"grammatical_form": "noun/en_singular", "text": "peyote", "is_base_form": true, "ipa": "/peɪˈoʊti/", "phonetic": "pay-OH-tee"}]}
+{"guid": "N05_078", "forms": [{"grammatical_form": "noun/en_singular", "text": "magic mushroom", "is_base_form": true, "ipa": "/ˈmædʒɪk ˌmʌʃˈruːm/", "phonetic": "MAJ-ik MUSH-room"}]}
+{"guid": "N05_079", "forms": [{"grammatical_form": "noun/en_singular", "text": "coca", "is_base_form": true, "ipa": "/ˈkoʊkə/", "phonetic": "KOH-kuh"}]}

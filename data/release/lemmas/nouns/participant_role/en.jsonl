@@ -96,3 +96,5 @@
 {"guid": "N63_097", "forms": [{"grammatical_form": "noun/en_singular", "text": "deputy", "is_base_form": true, "ipa": "/ˈdɛpjəti/", "phonetic": "DEP-yuh-tee"}]}
 {"guid": "N63_098", "forms": [{"grammatical_form": "noun/en_singular", "text": "deputy", "is_base_form": true, "ipa": "/ˈdɛpjəti/", "phonetic": "DEP-yuh-tee"}]}
 {"guid": "N63_099", "forms": [{"grammatical_form": "noun/en_singular", "text": "defence", "is_base_form": true, "ipa": "/dɪˈfɛns/", "phonetic": "dih-FENS"}]}
+{"guid": "N63_100", "forms": [{"grammatical_form": "noun/en_singular", "text": "private", "is_base_form": true, "ipa": "/ˈpraɪvət/", "phonetic": "PRY-vit"}], "variants": [{"kind": "spelling", "key": "Private", "forms": [{"grammatical_form": "noun/en_singular", "text": "Private", "is_base_form": true}]}]}
+{"guid": "N63_101", "forms": [{"grammatical_form": "noun/en_singular", "text": "senator", "is_base_form": true, "ipa": "/ˈsɛnətɚ/", "phonetic": "SEN-uh-ter"}], "variants": [{"kind": "spelling", "key": "Senator", "forms": [{"grammatical_form": "noun/en_singular", "text": "Senator", "is_base_form": true}]}]}

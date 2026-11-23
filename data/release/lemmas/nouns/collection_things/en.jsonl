@@ -127,3 +127,6 @@
 {"guid": "N28_150", "forms": [{"grammatical_form": "noun/en_singular", "text": "machinery", "is_base_form": true, "ipa": "/məˈʃiːnəri/", "phonetic": "muh-SHEE-nuh-ree"}]}
 {"guid": "N28_151", "forms": [{"grammatical_form": "noun/en_singular", "text": "succession", "is_base_form": true, "ipa": "/səkˈsɛʃən/", "phonetic": "suk-SESH-un"}]}
 {"guid": "N28_152", "forms": [{"grammatical_form": "noun/en_singular", "text": "constituent", "is_base_form": true, "ipa": "/kənˈstɪtʃuənt/", "phonetic": "kuhn-STICH-oo-uhnt"}]}
+{"guid": "N28_153", "forms": [{"grammatical_form": "noun/en_singular", "text": "paraphernalia", "is_base_form": true, "ipa": "/ˌpærəfərˈneɪliə/", "phonetic": "par-uh-fer-NAY-lee-uh"}]}
+{"guid": "N28_154", "forms": [{"grammatical_form": "noun/en_singular", "text": "stash", "is_base_form": true, "ipa": "/stæʃ/", "phonetic": "STASH"}]}
+{"guid": "N28_155", "forms": [{"grammatical_form": "noun/en_singular", "text": "contraband", "is_base_form": true, "ipa": "/ˈkɑntrəˌbænd/", "phonetic": "KON-truh-band"}]}

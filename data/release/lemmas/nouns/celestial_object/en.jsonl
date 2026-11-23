@@ -103,3 +103,13 @@
 {"guid": "N64_103", "forms": [{"grammatical_form": "noun/en_singular", "text": "nebula", "is_base_form": true, "ipa": "/ˈnɛbjələ/", "phonetic": "NEB-yuh-luh"}]}
 {"guid": "N64_104", "forms": [{"grammatical_form": "noun/en_singular", "text": "globe", "is_base_form": true, "ipa": "/ɡloʊb/", "phonetic": "GLOHB"}]}
 {"guid": "N64_105", "forms": [{"grammatical_form": "noun/en_singular", "text": "satellite", "is_base_form": true, "ipa": "/ˈsætəˌlaɪt/", "phonetic": "SAT-uh-lyte"}]}
+{"guid": "N64_106", "forms": [{"grammatical_form": "noun/en_singular", "text": "Mercury", "is_base_form": true, "ipa": "/ˈmɝːkjəri/", "phonetic": "MUR-kyuh-ree"}]}
+{"guid": "N64_107", "forms": [{"grammatical_form": "noun/en_singular", "text": "Venus", "is_base_form": true, "ipa": "/ˈviːnəs/", "phonetic": "VEE-nuhs"}]}
+{"guid": "N64_108", "forms": [{"grammatical_form": "noun/en_singular", "text": "Mars", "is_base_form": true, "ipa": "/mɑrz/", "phonetic": "MARZ"}]}
+{"guid": "N64_109", "forms": [{"grammatical_form": "noun/en_singular", "text": "Jupiter", "is_base_form": true, "ipa": "/ˈdʒuːpɪtɚ/", "phonetic": "JOO-pi-ter"}]}
+{"guid": "N64_110", "forms": [{"grammatical_form": "noun/en_singular", "text": "Saturn", "is_base_form": true, "ipa": "/ˈsætɚn/", "phonetic": "SA-ter n"}]}
+{"guid": "N64_111", "forms": [{"grammatical_form": "noun/en_singular", "text": "Uranus", "is_base_form": true, "ipa": "/ˈjʊrənəs/", "phonetic": "YOOR-uh-nus"}]}
+{"guid": "N64_112", "forms": [{"grammatical_form": "noun/en_singular", "text": "Neptune", "is_base_form": true, "ipa": "/ˈnɛptun/", "phonetic": "NEP-toon"}]}
+{"guid": "N64_113", "forms": [{"grammatical_form": "noun/en_singular", "text": "Pluto", "is_base_form": true, "ipa": "/ˈpluːtoʊ/", "phonetic": "PLOO-toh"}]}
+{"guid": "N64_114", "forms": [{"grammatical_form": "noun/en_singular", "text": "meteor", "is_base_form": true, "ipa": "/ˈmiː.ti.ɔɹ/", "phonetic": "MEE-tee-or"}]}
+{"guid": "N64_115", "forms": [{"grammatical_form": "noun/en_singular", "text": "dwarf planet", "is_base_form": true, "ipa": "/ˈdwɔrf ˌplænɪt/", "phonetic": "DWORF-PLAN-it"}]}
