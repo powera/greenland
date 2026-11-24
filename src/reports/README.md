@@ -33,6 +33,12 @@ Reports over the linguistic database. Run each one with
   request at `/reports/broadly-common`.
 - **missing_words.py**: high-frequency English words that are absent from the dictionary.
 - **wordlist_coverage.py**: dictionary coverage for an English word list in wikitext format.
+- **wordlist_annotate.py**: annotates an external English word list (TSV, one row per occurrence)
+  with every GUID candidate per word, and writes a JSON of missing words, POS mismatches and possible
+  names. Read-only; used for sanity-checking against lists we cannot import (e.g. CKLA).
+- **text_annotate.py**: the same classification over running text (a JSONL of passages):
+  per-token GUIDs and candidates, multi-word phrases, optional vocabulary attachment by scope,
+  in the pow3 annotated-reader shape (one JSON per group plus an index of missing words).
 
 ## Data health
 
