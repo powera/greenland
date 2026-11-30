@@ -20,16 +20,21 @@ once they are older than :data:`MINOR_MAX_AGE` *and* at least
 count toward that number.  A backup tied on time with another never counts as
 newer than it, so a tie keeps both.
 
-Pruning only happens when ``prune`` is run with ``--apply``; creating a backup
-never deletes one.
+On top of that rule the minor tier has a size budget,
+:data:`MINOR_MAX_TOTAL_BYTES`: while the minors that survive it add up to more
+than the budget, the oldest is pruned regardless of age or how many are newer.
+The newest minor is always kept.  A busy day of batch work can otherwise write
+dozens of 400 MB copies inside the 72-hour window.
+
+Creating a minor backup prunes the minor tier straight afterwards (pass
+``prune=False`` to skip it); creating a major one never deletes anything.
+``prune`` on the command line is a dry run unless given ``--apply``.
 
 Age is the file's creation time (``st_birthtime``), falling back to its
 modification time where the platform has no birth time.  Not ``st_ctime``: on
 macOS that changes when a file is renamed or moved between the tier
 directories.
 
-TODO: decide whether ``create`` should prune automatically, after a trial week
-(from 2026-10-16) of seeing how many backups a normal week produces.
 TODO: analyze zstd compression for major backups -- the size saved against the
 decompress step it adds before any restore.
 
@@ -63,6 +68,7 @@ TIERS: Sequence[Tier] = ("major", "minor")
 BACKUP_DIR_NAME = "backups"
 MINOR_MAX_AGE = timedelta(hours=72)
 MINOR_KEEP_NEWEST = 5
+MINOR_MAX_TOTAL_BYTES = 5_000_000_000
 
 # WAL-mode files SQLite leaves beside a backup that something has opened.
 SIDECAR_SUFFIXES = ("-wal", "-shm")
@@ -117,12 +123,14 @@ def create_backup(
     tier: Tier = "minor",
     *,
     today: Optional[date] = None,
+    prune: bool = True,
 ) -> Path:
     """Write a WAL-consistent copy of the database into the tier's directory.
 
     The name is ``<db>.bak-YYYYMMDD-<label>``; a second backup with the same
     date and label gets a ``-2`` suffix rather than replacing the first.
-    Nothing is deleted.
+    After a minor backup is written the minor tier is pruned, unless ``prune``
+    is False; a major backup never deletes anything.
     """
     if tier not in TIERS:
         raise ValueError(f"Unknown backup tier: {tier!r}")
@@ -146,6 +154,8 @@ def create_backup(
             destination_connection.close()
     finally:
         source_connection.close()
+    if tier == "minor" and prune:
+        prune_minor_backups(config, apply=True)
     return destination
 
 
@@ -191,15 +201,32 @@ def select_prunable(
     *,
     max_age: timedelta = MINOR_MAX_AGE,
     keep_newest: int = MINOR_KEEP_NEWEST,
+    max_total_bytes: Optional[int] = None,
 ) -> List[BackupFile]:
-    """The retention rule: older than ``max_age`` and ``keep_newest`` strictly newer."""
-    return [
+    """The retention rule, then the size budget; returned oldest first.
+
+    A minor is prunable when it is older than ``max_age`` with ``keep_newest``
+    strictly newer.  If the rest still exceed ``max_total_bytes``, the oldest
+    of them are added until the remainder fits, but the newest is never added.
+    ``max_total_bytes`` defaults to :data:`MINOR_MAX_TOTAL_BYTES`, read at call time.
+    """
+    budget = MINOR_MAX_TOTAL_BYTES if max_total_bytes is None else max_total_bytes
+    candidates = sorted(
+        (backup for backup in minors if backup.tier == "minor"),
+        key=lambda backup: (backup.created, backup.path.name),
+    )
+    doomed = [
         backup
-        for backup in minors
-        if backup.tier == "minor"
-        and now - backup.created > max_age
-        and newer_count(backup, minors) >= keep_newest
+        for backup in candidates
+        if now - backup.created > max_age and newer_count(backup, candidates) >= keep_newest
     ]
+    survivors = [backup for backup in candidates if backup not in doomed]
+    total = sum(backup.size for backup in survivors)
+    while len(survivors) > 1 and total > budget:
+        oldest = survivors.pop(0)
+        total -= oldest.size
+        doomed.append(oldest)
+    return sorted(doomed, key=lambda backup: (backup.created, backup.path.name))
 
 
 def prunable_minor_backups(
@@ -270,7 +297,10 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     config = DataSourceConfig(backend_type=BackendType.SQLITE, sqlite_path=args.db_path)
 
     if args.command == "create":
-        print(f"Backup: {create_backup(config, args.label, args.tier)}")
+        print(f"Backup: {create_backup(config, args.label, args.tier, prune=False)}")
+        if args.tier == "minor":
+            for pruned in prune_minor_backups(config, apply=True):
+                print(f"Pruned {pruned.path.name} ({pruned.created:%Y-%m-%d %H:%M})")
     elif args.command == "list":
         minors = list_backups(config, "minor")
         prunable = {backup.path for backup in prunable_minor_backups(config)}
