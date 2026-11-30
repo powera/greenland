@@ -16,12 +16,12 @@ from storage.backup import BackupFile
 NOW = datetime(2026, 10, 16, 12, 0)
 
 
-def make_backup(name: str, hours_old: float, tier: str = "minor") -> BackupFile:
+def make_backup(name: str, hours_old: float, tier: str = "minor", size: int = 0) -> BackupFile:
     return BackupFile(
         path=Path(name),
         tier=tier,  # type: ignore[arg-type]
         created=NOW - timedelta(hours=hours_old),
-        size=0,
+        size=size,
     )
 
 
@@ -66,6 +66,29 @@ class TestSelectPrunable:
         ]
         assert backup.select_prunable(mixed, NOW) == []
 
+    def test_size_budget_prunes_oldest_young_backups(self) -> None:
+        minors = [make_backup(f"young-{i}", 10 - i, size=400) for i in range(10)]
+        selected = backup.select_prunable(minors, NOW, max_total_bytes=1_000)
+        assert names(selected) == [f"young-{i}" for i in range(8)]
+
+    def test_size_budget_counts_only_survivors_of_the_age_rule(self) -> None:
+        minors = [make_backup("old", 200, size=900)] + [
+            make_backup(f"new-{i}", i, size=100) for i in range(5)
+        ]
+        selected = backup.select_prunable(minors, NOW, max_total_bytes=1_000)
+        assert names(selected) == ["old"]
+
+    def test_size_budget_always_keeps_the_newest(self) -> None:
+        minors = [make_backup("older", 5, size=2_000), make_backup("newest", 1, size=2_000)]
+        selected = backup.select_prunable(minors, NOW, max_total_bytes=1_000)
+        assert names(selected) == ["older"]
+
+    def test_size_budget_ignores_majors(self) -> None:
+        minors = [make_backup("major", 500, tier="major", size=10_000)] + [
+            make_backup("minor", 1, size=100)
+        ]
+        assert backup.select_prunable(minors, NOW, max_total_bytes=1_000) == []
+
 
 class TestCreateBackup:
     def test_copies_committed_wal_rows_into_the_tier_directory(
@@ -94,10 +117,35 @@ class TestCreateBackup:
         with pytest.raises(ValueError):
             backup.create_backup(config, "../escape")
 
-    def test_never_deletes_anything(self, config: DataSourceConfig) -> None:
+    def test_keeps_young_backups_within_budget(self, config: DataSourceConfig) -> None:
         for index in range(7):
             backup.create_backup(config, f"step-{index}")
         assert len(backup.list_backups(config, "minor")) == 7
+
+    def test_minor_create_prunes_over_budget(
+        self, config: DataSourceConfig, monkeypatch: pytest.MonkeyPatch
+    ) -> None:
+        first = backup.create_backup(config, "step-1")
+        monkeypatch.setattr(backup, "MINOR_MAX_TOTAL_BYTES", first.stat().st_size + 1)
+        monkeypatch.setattr(
+            backup,
+            "_created",
+            lambda path: datetime.now()
+            - timedelta(seconds=0 if path.name.endswith("step-2") else 60),
+        )
+        second = backup.create_backup(config, "step-2")
+        assert not first.exists()
+        assert second.exists()
+
+    def test_prune_false_and_major_create_delete_nothing(
+        self, config: DataSourceConfig, monkeypatch: pytest.MonkeyPatch
+    ) -> None:
+        monkeypatch.setattr(backup, "MINOR_MAX_TOTAL_BYTES", 1)
+        first = backup.create_backup(config, "step-1", prune=False)
+        backup.create_backup(config, "step-2", prune=False)
+        backup.create_backup(config, "big-change", "major")
+        assert first.exists()
+        assert len(backup.list_backups(config, "minor")) == 2
 
 
 class TestPruneAndPromote:

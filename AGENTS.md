@@ -20,9 +20,10 @@ src/storage/backup.py is the only way to take a backup, in scripts too (call
 storage.backup.create_backup); do not call sqlite3 ".backup", VACUUM INTO, or Connection.backup
 yourself.  There are two tiers.  Minor is the default.  Use `--tier major` only for an
 irreversible structural change (dropping a table, a rebuild, a bulk delete) or when the user
-asks; say which tier you used.  Majors are kept indefinitely; minors can be removed by
-`python -m storage.backup prune --apply` (older than 72 hours and 5 newer minors), which is
-only run by hand - never prune without the user asking.
+asks; say which tier you used.  Majors are kept indefinitely.  Every new minor backup
+prunes the minor tier automatically: minors older than 72 hours with 5 newer ones go, and
+then the oldest go until the minor tier is under 5 GB (the newest is always kept).  To keep
+a particular minor backup, `promote` it to major.
 Never copy, move, or overwrite the database files themselves (`cp`, `mv`, shutil) without
 coordinating with the user first.  The database runs in WAL mode: committed writes sit in
 linguistics.sqlite-wal until a checkpoint, often for days, so a file copy of linguistics.sqlite
