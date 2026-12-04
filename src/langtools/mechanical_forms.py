@@ -21,7 +21,9 @@ and optionally:
     Overrides the default single-word guard when a language's builder can
     validate compounds without dropping or incorrectly inflecting modifiers.
 ``USES_LEMMA_TEXT = True``
-    The word is the lemma text (English) rather than its translation.
+    The word is the lemma text (English) rather than its translation.  A
+    multi-word lemma text gets no mechanical forms of any part of speech
+    ("give up", "ice cream"): see :func:`is_mechanically_safe_lemma_text`.
 ``FORM_KEYS``
     POS -> builder key -> GrammaticalForm value, for builders whose keys do
     not match the enum.  Otherwise the value is ``<pos>/<lang>_<key>``.
@@ -77,6 +79,19 @@ def is_mechanically_safe_translation(word: str) -> bool:
     return word == word.lower()
 
 
+def is_mechanically_safe_lemma_text(text: str) -> bool:
+    """Whether a lemma's own text (English) may be inflected by rule at all.
+
+    Multi-word lemmas get no mechanical forms, whatever their part of speech.
+    The rules inflect the end of the string, which is wrong for a phrasal verb
+    ("send offs", "let going") and for plural-headed nouns ("french fries's",
+    "United States's").  Head-aware rules are deferred: a lot of rules for
+    little benefit.  Capitals are left to each builder -- "Amsterdam's" is fine.
+    """
+    stripped = text.strip()
+    return bool(stripped) and len(stripped.split()) == 1
+
+
 @lru_cache(maxsize=1)
 def _modules() -> Dict[str, ModuleType]:
     """Language code -> its mechanical module, dialects included."""
@@ -120,6 +135,8 @@ def build_for_lemma_with_metadata(session: Session, lemma: Any, language_code: s
 
     if getattr(module, "USES_LEMMA_TEXT", False):
         word = lemma.lemma_text
+        if not is_mechanically_safe_lemma_text(word or ""):
+            return None, {}
     else:
         snapshot = current_inputs(session)
         if snapshot is None:
@@ -149,6 +166,10 @@ def build_variant_paradigm(
     module = _modules().get(language_code)
     builder = getattr(module, "build_variant_paradigm", None) if module else None
     if builder is None:
+        return None
+    if getattr(module, "USES_LEMMA_TEXT", False) and not is_mechanically_safe_lemma_text(
+        lemma.lemma_text or ""
+    ):
         return None
     result: Optional[Dict[str, str]] = builder(session, lemma, lemma.pos_type.lower(), text)
     return result

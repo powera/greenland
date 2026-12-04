@@ -176,8 +176,10 @@ def _is_possessable(noun: str) -> bool:
     """Whether a possessive can be spelled by appending to *noun*.
 
     Unlike the plural, the possessive attaches to the end of the whole phrase
-    ("ice cream's", "mother-in-law's", "Shanghai's"), so multi-word and proper
-    nouns are fine.  Excluded: abbreviations ending in a period ("Mr."), text
+    ("mother-in-law's", "Shanghai's"), so hyphenated and proper nouns are fine.
+    Multi-word lemmas never reach this: ``langtools.mechanical_forms`` gives
+    them no mechanical forms at all, since a plural-headed phrase ("french
+    fries", "United States") came out as "french fries's".  Excluded: abbreviations ending in a period ("Mr."), text
     with a disambiguation ("head (of cattle)") or digits, and text already
     ending in an apostrophe ("hold 'em").
     """
