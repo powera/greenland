@@ -34,6 +34,7 @@ can launch or that back a Barsukas page.
 | **papuga** | parrot | Pronunciations (IPA, simplified phonetic) | queue, batch | yes | yes |
 | **sernas** | boar | Synonyms, abbreviations, expanded forms | queue | yes | yes |
 | **lape** | fox | Grammar facts (measure words, gender, declension class, ...) | queue, batch | yes | yes |
+| **varle** | frog | Derivational families per sense (speculation/speculate): link senses, stage missing relatives | inline, queue, batch | no | yes |
 | **gegute** | cuckoo | Idioms: generate, populate equivalents, audit equivalents | queue | yes | yes |
 | **zvirblis** | sparrow | Translate existing sentences linked to lemmas | shim → `sentences/`, queue, batch | yes | yes |
 | **buivolas** | buffalo | English example sentences (LLM / guided) | shim → `sentences/`, queue | yes | yes |
@@ -327,6 +328,37 @@ sernas.py --coverage --languages en fr
 sernas.py --populate --languages en --use-workqueue
 sernas.py --populate --type synonym --languages en
 sernas.py --regenerate --languages en --yes
+```
+
+### varle (Derivational Families)
+
+Scans one lemma sense at a time for its part-of-speech-changing relatives
+(speculation -> speculate, pathogen -> pathogenic, quick -> quickly).  Suffix
+rules (`words/derivations/candidates.py`) propose existing senses and
+corpus words with no lemma; the model confirms the matching senses, which are
+linked in `derivational` relation groups, and names missing relatives, which
+are staged as pending imports (source `varle`).  A relative that exists under
+several senses the rules did not show gets a second, resolving call.  Levels
+are never copied between relatives.  Same-POS affixes (un-, re-, -ist) are out
+of scope.
+
+Every scan is logged as a `derivation_scan` operation-log entry, including
+"nothing missing", so a sense is scanned once unless `--rescan`.  A relative
+that is already a form or variant of another lemma (quick is a synonym slot
+on fast) is reported in that entry, not staged.  Links reach the release
+through the Sync Relation Release page.
+
+One sense's work is `do_scan_derivations`
+(`workqueue/handlers/words/derivations.py`): `populate` calls it locally,
+`--throttle` seconds apart, and the `words.derivations` task runs it for the
+Barsukas worker.
+
+```bash
+varle.py coverage                                # Read-only: counts + rule candidates
+varle.py populate --dry-run --limit 20           # Plan and first prompt, no model
+varle.py populate --limit 20 --max-new-rank 30000
+varle.py populate --use-workqueue --limit 500    # words.derivations tasks
+varle.py populate --batch --limit 500            # OpenAI batches
 ```
 
 ### lape (Grammar Facts)

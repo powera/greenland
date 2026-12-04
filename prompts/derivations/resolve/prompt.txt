@@ -1,0 +1,11 @@
+This English word sense has derivational relatives that exist in the database under more than one sense.
+
+Word: {word}
+Part of speech: {pos_type}
+Sense disambiguation: {disambiguation}
+Definition: {definition}
+
+Senses of its relatives, each with an id:
+{relative_senses}
+
+Answer with matching_senses: the ids of the senses whose meaning corresponds to this sense. A relative may have zero, one, or occasionally more than one matching sense. Give each a confidence from 0.0 to 1.0. Return an empty list if none match.

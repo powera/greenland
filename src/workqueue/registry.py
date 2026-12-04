@@ -36,6 +36,7 @@ from workqueue.handlers.sentences import (
 from workqueue.handlers.jonvabalis import JONVABALIS_JOB
 from workqueue.handlers.wireword import handle_wireword_export_directory
 from workqueue.handlers.words import (
+    handle_words_derivations,
     handle_words_embeddings,
     handle_words_forms,
     handle_words_grammar_facts,
@@ -48,6 +49,7 @@ from workqueue.handlers.words import (
 from workqueue.handlers.sentences.translation import SENTENCE_TRANSLATION_JOB
 from workqueue.handlers.words.add_word import ADD_WORD_JOB
 from workqueue.handlers.words.definitions import DEFINITIONS_JOB
+from workqueue.handlers.words.derivations import VARLE_JOB
 from workqueue.handlers.words.forms import FORMS_JOB
 from workqueue.handlers.words.gender_variant_forms import GENDER_VARIANT_FORMS_JOB
 from workqueue.handlers.words.gender_variants import GENDER_VARIANTS_JOB
@@ -68,6 +70,7 @@ TASK_HANDLERS = {
     "words.synonyms": handle_words_synonyms,
     "words.embeddings": handle_words_embeddings,
     "words.grammar_facts": handle_words_grammar_facts,
+    TaskType.WORDS_DERIVATIONS: handle_words_derivations,
     "sentences.import": handle_sentences_import,
     "sentences.import.document": handle_sentences_import_document,
     TaskType.SENTENCES_PATTERNS_GENERATE: handle_sentences_patterns_generate,
@@ -128,6 +131,7 @@ LLM_JOBS: Dict[str, Job] = {
     PRONUNCIATIONS_JOB.name: PRONUNCIATIONS_JOB,
     SENTENCE_TRANSLATION_JOB.name: SENTENCE_TRANSLATION_JOB,
     TRANSLATIONS_JOB.name: TRANSLATIONS_JOB,
+    VARLE_JOB.name: VARLE_JOB,
 }
 
 
