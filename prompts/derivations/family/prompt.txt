@@ -1,0 +1,18 @@
+Find the derivational family of this English word sense.
+
+Word: {word}
+Part of speech: {pos_type}
+Sense disambiguation: {disambiguation}
+Definition: {definition}
+
+Existing senses in the database that may be relatives, found by spelling rules. Each has an id:
+{existing_senses}
+
+Words seen in the corpus that may be relatives but have no entry yet, with their frequency rank (lower is more common):
+{missing_words}
+
+Answer with:
+1. linked_senses: the ids of the existing senses above that are derivational relatives of this sense. Leave out any whose meaning does not match this sense, even if the spelling fits.
+2. new_words: relatives that have no entry among the existing senses above. Include corpus words from the list that are true relatives, and any other common relative the spelling rules missed. For each, give the word, its part of speech, a one-sentence definition of the sense that matches this one, and a Lithuanian translation of that sense. List a word here even if you suspect the database has it under another sense; do not invent rare or technical coinages.
+
+Give each answer a confidence from 0.0 to 1.0. Return empty lists if the sense has no relatives.

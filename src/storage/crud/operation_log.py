@@ -514,3 +514,52 @@ def delete_synonym_scan_records(session: Session, lemma_id: int, language_code: 
         .delete(synchronize_session=False)
     )
     return int(deleted)
+
+
+# Varle (words.derivations) records one entry per scanned lemma sense, whether
+# or not the scan linked or staged anything: "scanned, nothing missing" is the
+# state that stops the sense being paid for again.  Named like ``synonym_scan``,
+# the precedent for this kind of state record.
+DERIVATION_SCAN_OPERATION = "derivation_scan"
+DERIVATION_SCAN_SOURCE = "varle/scan"
+
+
+def record_derivation_scan(
+    session: Session, lemma_id: int, entity_guid: Optional[str], fact: Mapping[str, Any]
+) -> OperationLog:
+    """Record that varle scanned this lemma sense, with what it found."""
+    return _write_log(
+        session,
+        source=DERIVATION_SCAN_SOURCE,
+        operation_type=DERIVATION_SCAN_OPERATION,
+        entity_guid=entity_guid,
+        fact_data=dict(fact),
+        lemma_id=lemma_id,
+    )
+
+
+def has_derivation_scan_record(session: Session, lemma_id: int) -> bool:
+    """Whether varle has scanned this lemma sense before."""
+    return (
+        session.query(OperationLog.id)
+        .filter(
+            OperationLog.operation_type == DERIVATION_SCAN_OPERATION,
+            OperationLog.lemma_id == lemma_id,
+        )
+        .first()
+        is not None
+    )
+
+
+def get_derivation_scanned_lemma_ids(session: Session) -> set[int]:
+    """Every lemma sense varle has scanned, for selecting work in bulk."""
+    rows = (
+        session.query(OperationLog.lemma_id)
+        .filter(
+            OperationLog.operation_type == DERIVATION_SCAN_OPERATION,
+            OperationLog.lemma_id.isnot(None),
+        )
+        .distinct()
+        .all()
+    )
+    return {int(row[0]) for row in rows}

@@ -11,6 +11,7 @@ from sqlalchemy.orm import Session
 
 from agents.lape.cli import enqueue_grammar_fact_work
 from agents.sernas.cli import enqueue_sernas_work
+from agents.varle.cli import enqueue_derivation_work
 from agents.vilkas.cli import enqueue_vilkas_work
 from words.translation_workflow import enqueue_translation_population
 from storage.models.schema import BarsukasTask, Base, Lemma
@@ -122,6 +123,26 @@ def test_lemma_finders_recognize_active_legacy_dedup_keys() -> None:
             == 0
         )
         assert session.query(BarsukasTask).count() == 4
+    finally:
+        session.close()
+        engine.dispose()
+
+
+def test_varle_enqueues_canonical_derivation_tasks_once() -> None:
+    engine, session, lemma = _session_with_noun()
+    try:
+        first = enqueue_derivation_work(session, [lemma], max_new_rank=30000)
+        second = enqueue_derivation_work(session, [lemma], max_new_rank=30000)
+
+        assert (first["enqueued"], second["enqueued"], second["skipped"]) == (1, 0, 1)
+        task = session.query(BarsukasTask).one()
+        assert task.task_type == TaskType.WORDS_DERIVATIONS
+        assert task.dedup_key == f"{TaskType.WORDS_DERIVATIONS}:{lemma.id}"
+        assert "varle" not in (task.dedup_key or "")
+        payload = json.loads(task.payload or "{}")
+        assert payload["lemma_id"] == lemma.id
+        assert payload["max_new_rank"] == 30000
+        assert "lemma_guid" not in payload
     finally:
         session.close()
         engine.dispose()

@@ -333,6 +333,26 @@ WORD_CAPABILITIES: Tuple[CapabilityDescriptor, ...] = (
         produces=("one grammar fact, or a paired principal-parts bundle",),
         preconditions=("the lemma matches the grammar fact's part of speech",),
     ),
+    CapabilityDescriptor(
+        task_type="words.derivations",
+        summary=(
+            "Scan one lemma sense for its derivational family: link existing senses "
+            "and stage missing relatives as pending imports."
+        ),
+        target_kind="lemma",
+        required_payload=("lemma_id",),
+        optional_payload=("min_confidence", "max_new_rank", "rescan", "model"),
+        writes=True,
+        produces=(
+            "derivational relation-group links",
+            "pending imports for missing relatives",
+            "a derivation_scan operation-log record",
+        ),
+        preconditions=(
+            "the lemma is a curated single-word noun, verb, adjective or adverb",
+            "the lemma's English forms exist",
+        ),
+    ),
 )
 
 

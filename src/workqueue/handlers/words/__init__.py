@@ -1,5 +1,6 @@
 """Word-level capability handlers."""
 
+from workqueue.handlers.words.derivations import do_scan_derivations, handle_words_derivations
 from workqueue.handlers.words.embeddings import (
     do_rebuild_embeddings,
     do_refresh_embedding,
@@ -32,6 +33,8 @@ __all__ = [
     "do_generate_pronunciations",
     "do_generate_synonyms",
     "do_regenerate_translations",
+    "do_scan_derivations",
+    "handle_words_derivations",
     "handle_words_embeddings",
     "handle_words_forms",
     "handle_words_grammar_facts",

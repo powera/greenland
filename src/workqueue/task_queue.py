@@ -44,6 +44,7 @@ class TaskType:
     WORDS_SYNONYMS = "words.synonyms"
     WORDS_EMBEDDINGS = "words.embeddings"
     WORDS_GRAMMAR_FACTS = "words.grammar_facts"
+    WORDS_DERIVATIONS = "words.derivations"
     CONVERSATIONS_GENERATE = "conversations.generate"
     CONVERSATIONS_DEFINITIONS = "conversations.definitions.generate"
     CONVERSATIONS_SCENE_GENERATE = "conversations.scene.generate"

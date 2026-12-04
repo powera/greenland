@@ -28,6 +28,9 @@ TASK_PIPELINE_ORDER: Dict[str, int] = {
     # Step 5: Generate synonyms
     "words.synonyms": 5,
     "generate_synonyms": 5,
+    # Step 5: Derivational families -- after forms, since its "already a form
+    # of another lemma" check reads English forms
+    "words.derivations": 5,
     # Step 6: Refresh semantic embeddings
     "words.embeddings": 6,
     "word2vec_refresh_embeddings": 6,
