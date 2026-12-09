@@ -327,6 +327,33 @@ class TestDistinctVerdict(JonvabalisTestCase):
         self.assertEqual(created.disambiguation, "subjective experience")
         self.assertEqual(self.session.query(PendingImport).count(), 0)
 
+    def test_the_first_sense_of_a_pos_needs_no_disambiguation(self) -> None:
+        """The noun "pack" exists; the first verb "pack" is told apart by its POS."""
+        noun = self.add_lemma("pack")
+        pending = self.stage("pack", "packed", pos_type="verb", pos_subtype="physical_action")
+        decision = self.distinct(
+            "pack", "She packed her clothes for the trip.", pos_subtype="physical_action"
+        )
+
+        outcome = self.agent().apply_decision(self.session, pending, decision)
+
+        self.assertEqual(outcome["action"], "approved", outcome)
+        created = self.session.get(Lemma, outcome["lemma_id"])
+        assert created is not None
+        self.assertNotEqual(created.id, noun.id)
+        self.assertEqual(created.pos_type, "verb")
+        self.assertIsNone(created.disambiguation)
+
+    def test_a_second_sense_of_the_same_pos_needs_a_disambiguation(self) -> None:
+        self.add_lemma("pack", pos_type="verb", pos_subtype="physical_action")
+        pending = self.stage("pack", "packed", pos_type="verb", pos_subtype="physical_action")
+        decision = self.distinct("pack", "Fans packed the stadium.", pos_subtype="physical_action")
+
+        outcome = self.agent().apply_decision(self.session, pending, decision)
+
+        self.assertEqual(outcome["action"], "left_in_queue")
+        self.assertIn("no disambiguation", outcome["reason"])
+
     def test_an_existing_head_word_the_model_was_not_shown_stays_queued(self) -> None:
         """Its senses were not in the prompt, so one may already be this sense."""
         self.add_lemma("place value")

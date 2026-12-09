@@ -286,7 +286,8 @@ RESPONSE_SCHEMA: Dict[str, Any] = {
             "description": (
                 "Short tag telling this sense apart from others with the same head "
                 "word, e.g. 'area of activity' or a synonym such as 'realm'. "
-                "Required when the head word already has a sense; null otherwise."
+                "Required when the head word already has a sense of the same part of "
+                "speech; null otherwise."
             ),
         },
         "pos_subtype": {
@@ -1025,11 +1026,18 @@ class JonvabalisAgent:
         if missing:
             return self.leave_in_queue(f"missing translations {missing}")
 
+        # A tag tells apart senses that share a head word *and* a part of
+        # speech.  The first verb "pack" beside the noun "pack" needs none: the
+        # part of speech already separates them.
         if (
             not disambiguation
-            and session.query(Lemma.id).filter(Lemma.lemma_text == head_word).first()
+            and session.query(Lemma.id)
+            .filter(Lemma.lemma_text == head_word, Lemma.pos_type == pending.pos_type)
+            .first()
         ):
-            return self.leave_in_queue(f"{head_word!r} already has a sense; no disambiguation")
+            return self.leave_in_queue(
+                f"{head_word!r} already has a {pending.pos_type} sense; no disambiguation"
+            )
 
         # The "distinct" verdict was reached against the senses in the prompt,
         # which are those of the queried and proposed words.  A head word that
