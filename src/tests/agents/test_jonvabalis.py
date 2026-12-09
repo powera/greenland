@@ -111,6 +111,21 @@ class TestHeadWordProblem(unittest.TestCase):
     def test_the_sample_sentence_must_use_the_head_word(self) -> None:
         self.assertIsNotNone(head_word_problem("manage", "They run the shop."))
 
+    def test_a_regular_inflection_with_a_spelling_change_counts(self) -> None:
+        """The Dec 9 batch left these queued: a dropped -e, and y -> i."""
+        self.assertIsNone(head_word_problem("age", "The wine is aging well in the cellar."))
+        self.assertIsNone(head_word_problem("starve", "The blockade is starving the city."))
+        self.assertIsNone(head_word_problem("empty", "She emptied the drawer before moving."))
+        self.assertIsNone(head_word_problem("terrify", "The sudden crash terrified the dog."))
+
+    def test_an_irregular_verb_form_from_the_table_counts(self) -> None:
+        self.assertIsNone(head_word_problem("kneel", "She knelt beside the child."))
+        self.assertIsNone(head_word_problem("spring", "The cat sprang onto the table."))
+        self.assertIsNone(head_word_problem("string", "She strung the beads into a necklace."))
+
+    def test_a_different_verb_still_fails_through_the_inflection_paths(self) -> None:
+        self.assertIsNotNone(head_word_problem("speak", "She sped down the highway."))
+
 
 class TestQueriedWordVariant(unittest.TestCase):
     def test_an_equivalent_queried_word_is_recorded(self) -> None:

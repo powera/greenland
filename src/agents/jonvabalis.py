@@ -171,7 +171,8 @@ from storage.backend import create_session as create_backend_session
 from storage.models.guid_prefixes import classifiable_subtypes, render_subtype_list
 from storage.models.imports import PendingImport
 from storage.models.schema import Lemma
-from langtools.en.conjugation import expand_verb_forms
+from langtools.en.conjugation import IRREGULAR_CONJUGATIONS, expand_verb_forms
+from langtools.en.utils import candidate_base_forms
 from storage.models.variant_form import VARIANT_KIND_EQUIVALENT, VARIANT_KIND_SPELLING
 from storage.translation_helpers import LANG_CODE_TO_LLM_FIELD, convert_llm_response_to_lang_codes
 from words.linguistic_constants import MAJOR_POS_TYPES
@@ -324,14 +325,27 @@ RESPONSE_SCHEMA: Dict[str, Any] = {
 
 
 def uses_head_word(sentence: str, head_word: str) -> bool:
-    """Whether ``sentence`` uses ``head_word``, allowing a regular suffix.
+    """Whether ``sentence`` uses ``head_word`` or one of its inflections.
 
     A prefix match at a word boundary, so "continued" counts for "continue" and
-    "worlds" for "world".  An irregular form ("ran" for "run") does not; the
-    prompt asks for the dictionary form, and a miss only leaves a row queued.
+    "worlds" for "world".  A single-word head word also matches a word whose
+    regular base form it is ("aging" for "age", "emptied" for "empty") and an
+    irregular verb form from the conjugation table ("knelt" for "kneel").  An
+    irregular form missing from that table still fails; a miss only leaves a
+    row queued.
     """
-    pattern = rf"\b{re.escape(head_word.lower())}\w*\b"
-    return re.search(pattern, sentence.lower()) is not None
+    lowered_head = head_word.lower()
+    lowered_sentence = sentence.lower()
+    pattern = rf"\b{re.escape(lowered_head)}\w*\b"
+    if re.search(pattern, lowered_sentence) is not None:
+        return True
+    if " " in lowered_head:
+        return False
+    irregular_forms = set(IRREGULAR_CONJUGATIONS.get(lowered_head, {}).values())
+    for token in re.findall(r"[a-z]+", lowered_sentence):
+        if token in irregular_forms or lowered_head in candidate_base_forms(token):
+            return True
+    return False
 
 
 def head_word_problem(head_word: Any, sample_sentence: Any) -> Optional[str]:
