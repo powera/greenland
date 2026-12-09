@@ -58,7 +58,7 @@ import json
 import logging
 import math
 from dataclasses import dataclass, field
-from typing import Any, Callable, Dict, Iterable, List, Optional, Sequence, Tuple
+from typing import Any, Callable, Dict, Iterable, List, Mapping, Optional, Sequence, Tuple
 
 from sqlalchemy import func
 from sqlalchemy.orm import Session
@@ -67,7 +67,7 @@ from storage.lexeme import get_lexeme
 from storage.models.schema import ExternalLexemeAnnotation, Lemma, WordToken
 from wordfreq.frequency.corpus import get_enabled_corpus_names
 from wordfreq.frequency.corpus_skew import MIN_FREQUENCY, zipf_from_frequency
-from wordfreq.lexeme_frequency import get_lexeme_frequency
+from wordfreq.lexeme_frequency import get_bulk_lexeme_token_shares, get_lexeme_frequency
 
 logger = logging.getLogger(__name__)
 
@@ -249,11 +249,14 @@ def profile_lemma(
     corpus_names: Sequence[str],
     floors: Dict[str, float],
     min_skew: float = DEFAULT_MIN_SKEW,
+    token_shares: Optional[Mapping[int, float]] = None,
 ) -> Optional[LemmaCorpusProfile]:
     """Measure one lemma against every corpus.
 
     A lemma with no level is measured all the same, so a word waiting for a
-    level can be passed to :func:`suggest_levels`.
+    level can be passed to :func:`suggest_levels`.  ``token_shares`` is the
+    lemma's entry from :func:`get_bulk_lexeme_token_shares`; a pass over many
+    lemmas loads that once instead of querying each token's share.
 
     Returns None when the lemma has no English forms, or when no corpus lists
     any of them (multi-word lemmas, mostly): with nothing attested, every
@@ -267,7 +270,7 @@ def profile_lemma(
     zipf_by_corpus: Dict[str, float] = {}
     attested: List[str] = []
     for corpus_name in corpus_names:
-        rollup = get_lexeme_frequency(session, lexeme, corpus_name)
+        rollup = get_lexeme_frequency(session, lexeme, corpus_name, token_shares)
         floor = floors[corpus_name]
         zipf = zipf_from_frequency(rollup.total_frequency) if rollup.form_breakdown else None
         if rollup.form_breakdown:
@@ -344,11 +347,15 @@ def build_level_profiles(
     if limit is not None:
         lemmas = lemmas[:limit]
 
+    # One read of the forms tables for every lemma's shares; see get_lexeme_frequency.
+    shares_by_lemma = get_bulk_lexeme_token_shares(session, "en")
     lemma_profiles: List[LemmaCorpusProfile] = []
     unattested_by_level: Dict[int, int] = {}
     for index, lemma in enumerate(lemmas):
         assert lemma.difficulty_level is not None
-        lemma_profile = profile_lemma(session, lemma, names, floors, min_skew)
+        lemma_profile = profile_lemma(
+            session, lemma, names, floors, min_skew, shares_by_lemma.get(lemma.id, {})
+        )
         if lemma_profile is None:
             unattested_by_level[lemma.difficulty_level] = (
                 unattested_by_level.get(lemma.difficulty_level, 0) + 1
