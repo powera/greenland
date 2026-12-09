@@ -21,6 +21,14 @@ Exactly one lemma is created per call. There is no sense selection here: the
 caller has already decided that this term is one sense, which is what makes
 the path safe for a term whose senses the model cannot enumerate.
 
+There is also no disambiguation, and the existence guard is at the headword:
+if any lemma, form or spelling already has this text, nothing is created.  A
+second sense of a headword ("work out" the exercise beside "work out" the
+solve), or a new sense of a headword that already exists, needs
+:func:`words.add_sense.add_sense` instead.  It stores a disambiguation and asks
+the model whether one of the headword's existing senses is already the one
+wanted.
+
 Latin and Law French legal terms are the motivating case. No untranslatability
 marking is involved: a term that every Romance language borrows unchanged comes
 back as itself in each of them, which is a correct translation rather than an
@@ -100,6 +108,9 @@ def add_term(
     client: Optional[Any] = None,
 ) -> AddTermResult:
     """Create one lemma for a fully specified term, translating it with the LLM.
+
+    Returns ``already_exists`` when the headword is present in any sense; use
+    :func:`words.add_sense.add_sense` to add a disambiguated second sense.
 
     Args:
         session: Database session. Committed on success.
