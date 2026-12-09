@@ -74,3 +74,6 @@
 {"guid": "N18_093", "forms": [{"grammatical_form": "noun/en_singular", "text": "index", "is_base_form": true, "ipa": "/ˈɪnˌdɛks/", "phonetic": "IN-deks"}]}
 {"guid": "N18_094", "forms": [{"grammatical_form": "noun/en_singular", "text": "label", "is_base_form": true, "ipa": "/ˈleɪbəl/", "phonetic": "LAY-buhl"}]}
 {"guid": "N18_095", "forms": [{"grammatical_form": "noun/en_singular", "text": "colon", "is_base_form": true, "ipa": "/ˈkoʊlən/", "phonetic": "KOH-lun"}]}
+{"guid": "N18_096", "forms": [{"grammatical_form": "noun/en_singular", "text": "design", "is_base_form": true, "ipa": "/dɪˈzaɪn/", "phonetic": "dih-ZINE"}]}
+{"guid": "N18_097", "forms": [{"grammatical_form": "noun/en_singular", "text": "brand", "is_base_form": true, "ipa": "/brænd/", "phonetic": "BRAND"}]}
+{"guid": "N18_098", "forms": [{"grammatical_form": "noun/en_singular", "text": "look", "is_base_form": true, "ipa": "/lʊk/", "phonetic": "LOOK"}]}

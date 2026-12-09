@@ -16,7 +16,6 @@
 {"guid": "D07_016", "translations": {"ro": "în jur", "pl": "wokół", "th": "รอบๆ", "ms": "berkeliling", "ta": "சுற்றிலும்", "kn": "ಸುತ್ತಲು", "uk": "навколо", "bn": "চারে", "hi": "गृहگرد", "tr": "etrafta"}}
 {"guid": "D07_017", "translations": {"ro": "înainte", "pl": "naprzód", "th": "ข้างหน้า", "ms": "ke hadapan", "ta": "முன்னிட்டு", "kn": "ಮುಂದೆ", "uk": "уперед", "bn": "সামনে", "hi": "आगे", "tr": "ileri"}}
 {"guid": "D07_018", "translations": {"ro": "înainte", "pl": "naprzód", "th": "ข้างหน้า", "ms": "di hadapan", "ta": "முன்னிலையில்", "kn": "ಮುಂದೆ", "uk": "попереду", "bn": "সামনে", "hi": "आगे", "tr": "ileride"}}
-{"guid": "D07_019", "translations": {"ro": "departe", "pl": "daleko", "th": "ไกล", "ms": "jauh", "ta": "தூரமாக", "kn": "ದೂರವಾಗಿ", "uk": "далеко", "bn": "দূরে", "hi": "दूर", "tr": "uzakta"}}
 {"guid": "D07_020", "translations": {"ro": "direct", "pl": "bezpośrednio", "th": "โดยตรง", "ms": "terus", "ta": "நேரடியாக", "kn": "ನೇರವಾಗಿ", "uk": "безпосередньо", "bn": "সরাসরি", "hi": "प्रत्यक्ष रूप से", "tr": "doğrudan"}}
 {"guid": "D07_021", "translations": {"ro": "peste tot", "pl": "gdziekolwiek", "th": "ที่ใดก็ได้", "ms": "di mana-mana", "ta": "எந்தயிடத்திலும்", "kn": "ಯಾವುದಾದರು ಸ್ಥಳದಲ್ಲಿ", "uk": "будь-де", "bn": "কোথাও", "hi": "कहीं भी", "tr": "herhangi bir yerde"}}
 {"guid": "D07_022", "translations": {"ro": "deoparte", "pl": "na_bok", "th": "ข้าง", "ms": "ke tepi", "ta": "பக்கத்தில்", "kn": "ಬದಿಗೆ", "uk": "поряд", "bn": "পাশে", "hi": "बगल में", "tr": "bir yana"}}

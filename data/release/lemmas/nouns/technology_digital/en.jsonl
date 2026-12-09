@@ -97,3 +97,5 @@
 {"guid": "N52_113", "forms": [{"grammatical_form": "noun/en_singular", "text": "web", "is_base_form": true, "ipa": "/wɛb/", "phonetic": "WEB"}], "variants": [{"kind": "spelling", "key": "Web", "forms": [{"grammatical_form": "noun/en_singular", "text": "Web", "is_base_form": true}]}]}
 {"guid": "N52_114", "forms": [{"grammatical_form": "noun/en_singular", "text": "encoding", "is_base_form": true, "ipa": "/ɪnˈkoʊdɪŋ/", "phonetic": "en-KOH-ding"}]}
 {"guid": "N52_115", "forms": [{"grammatical_form": "noun/en_singular", "text": "interpreter", "is_base_form": true, "ipa": "/ɪnˈtɝːprɪtɚ/", "phonetic": "in-TUR-pruh-ter"}]}
+{"guid": "N52_116", "forms": [{"grammatical_form": "noun/en_singular", "text": "scan", "is_base_form": true, "ipa": "/skæn/", "phonetic": "SKAN"}]}
+{"guid": "N52_117", "forms": [{"grammatical_form": "noun/en_singular", "text": "help", "is_base_form": true, "ipa": "/hɛlp/", "phonetic": "HELP"}]}

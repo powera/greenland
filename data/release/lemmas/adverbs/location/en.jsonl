@@ -16,7 +16,6 @@
 {"guid": "D07_016", "forms": [{"grammatical_form": "adverb/en_positive", "text": "round", "is_base_form": true, "ipa": "/raʊnd/", "phonetic": "ROWnd"}]}
 {"guid": "D07_017", "forms": [{"grammatical_form": "adverb/en_positive", "text": "forward", "is_base_form": true, "ipa": "/ˈfɔːrd/", "phonetic": "FOWRD"}]}
 {"guid": "D07_018", "forms": [{"grammatical_form": "adverb/en_positive", "text": "ahead", "is_base_form": true, "ipa": "/əˈhɛd/", "phonetic": "uh-HED"}]}
-{"guid": "D07_019", "forms": [{"grammatical_form": "adverb/en_positive", "text": "distant", "is_base_form": true, "ipa": "/ˈdɪs.tənt/", "phonetic": "DIS-tuhnt"}]}
 {"guid": "D07_020", "forms": [{"grammatical_form": "adverb/en_positive", "text": "directly", "is_base_form": true, "ipa": "/dəˈrɛktli/", "phonetic": "DYUR-ek-tlee"}]}
 {"guid": "D07_021", "forms": [{"grammatical_form": "adverb/en_positive", "text": "anywhere", "is_base_form": true, "ipa": "/ˈɛniˌhɛwɚ/", "phonetic": "EH-nigh-HUR-er"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "non_gradable"}, {"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
 {"guid": "D07_022", "forms": [{"grammatical_form": "adverb/en_positive", "text": "aside", "is_base_form": true, "ipa": "/əˈsaɪd/", "phonetic": "uh-SYD"}]}

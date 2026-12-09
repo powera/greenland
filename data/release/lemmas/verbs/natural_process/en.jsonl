@@ -1,4 +1,4 @@
-{"guid": "V17_001", "grammar_facts": [{"fact_type": "past", "fact_value": "boomed"}, {"fact_type": "past_participle", "fact_value": "boomed"}]}
+{"guid": "V17_001", "grammar_facts": [{"fact_type": "past", "fact_value": "boomed"}, {"fact_type": "past_participle", "fact_value": "boomed"}, {"fact_type": "verb_transitivity", "fact_value": "intransitive"}]}
 {"guid": "V17_002", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "bubble", "is_base_form": true, "ipa": "/ˈbʌbəl/", "phonetic": "BUB-uhl"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "bubbled"}, {"fact_type": "past_participle", "fact_value": "bubbled"}]}
 {"guid": "V17_003", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "freeze", "is_base_form": true, "ipa": "/friz/", "phonetic": "FREEZ"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "ambitransitive"}, {"fact_type": "past", "fact_value": "froze"}, {"fact_type": "past_participle", "fact_value": "frozen"}]}
 {"guid": "V17_004", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "shine", "is_base_form": true, "ipa": "/ʃaɪn/", "phonetic": "SHINE"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "shone"}, {"fact_type": "past_participle", "fact_value": "shone"}]}
@@ -23,4 +23,14 @@
 {"guid": "V17_023", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "blaze", "is_base_form": true, "ipa": "/bleɪz/", "phonetic": "BLAYZ"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "blazed"}, {"fact_type": "past_participle", "fact_value": "blazed"}]}
 {"guid": "V17_024", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "blossom", "is_base_form": true, "ipa": "/ˈblɑsəm/", "phonetic": "BLOSS-um"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "blossomed"}, {"fact_type": "past_participle", "fact_value": "blossomed"}]}
 {"guid": "V17_025", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "gleam", "is_base_form": true, "ipa": "/ɡlim/", "phonetic": "GLEEM"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "ambitransitive"}, {"fact_type": "past", "fact_value": "gleamed"}, {"fact_type": "past_participle", "fact_value": "gleamed"}]}
-{"guid": "V17_026", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "dawn", "is_base_form": true, "ipa": "/dɔn/", "phonetic": "DAWN"}]}
+{"guid": "V17_026", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "dawn", "is_base_form": true, "ipa": "/dɔn/", "phonetic": "DAWN"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "dawned"}, {"fact_type": "past_participle", "fact_value": "dawned"}]}
+{"guid": "V17_027", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "flow", "is_base_form": true, "ipa": "/floʊ/", "phonetic": "FLOH"}]}
+{"guid": "V17_028", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "flow", "is_base_form": true, "ipa": "/floʊ/", "phonetic": "FLOH"}]}
+{"guid": "V17_029", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "flow", "is_base_form": true, "ipa": "/floʊ/", "phonetic": "FLOH"}]}
+{"guid": "V17_030", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "drip", "is_base_form": true}]}
+{"guid": "V17_031", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "ferment", "is_base_form": true}]}
+{"guid": "V17_032", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "refract", "is_base_form": true}]}
+{"guid": "V17_033", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "tangle", "is_base_form": true}]}
+{"guid": "V17_034", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "twinkle", "is_base_form": true}]}
+{"guid": "V17_035", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "condense", "is_base_form": true}]}
+{"guid": "V17_036", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "elapse", "is_base_form": true}]}

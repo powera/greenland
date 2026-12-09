@@ -26,3 +26,4 @@
 {"guid": "N58_036", "forms": [{"grammatical_form": "noun/en_singular", "text": "constitution", "is_base_form": true, "ipa": "/ˌkɑːnstɪˈtuːʃən/", "phonetic": "kon-stuh-TOO-shun"}], "variants": [{"kind": "spelling", "key": "Constitution", "forms": [{"grammatical_form": "noun/en_singular", "text": "Constitution", "is_base_form": true}]}]}
 {"guid": "N58_037", "forms": [{"grammatical_form": "noun/en_singular", "text": "act", "is_base_form": true, "ipa": "/ækt/", "phonetic": "AKT"}], "variants": [{"kind": "spelling", "key": "Act", "forms": [{"grammatical_form": "noun/en_singular", "text": "Act", "is_base_form": true}]}]}
 {"guid": "N58_038", "forms": [{"grammatical_form": "noun/en_singular", "text": "membership", "is_base_form": true, "ipa": "/ˈmɛmbɚˌʃɪp/", "phonetic": "MEM-ber-ship"}]}
+{"guid": "N58_039", "forms": [{"grammatical_form": "noun/en_singular", "text": "pass", "is_base_form": true, "ipa": "/pæs/", "phonetic": "PASS"}]}

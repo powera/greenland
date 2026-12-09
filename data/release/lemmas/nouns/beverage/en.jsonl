@@ -34,3 +34,4 @@
 {"guid": "N42_047", "forms": [{"grammatical_form": "noun/en_singular", "text": "alcohol", "is_base_form": true, "ipa": "/ˈæl.kəˌhɔl/", "phonetic": "AL-kuh-hawl"}]}
 {"guid": "N42_048", "forms": [{"grammatical_form": "noun/en_singular", "text": "ale", "is_base_form": true, "ipa": "/eɪl/", "phonetic": "AYL"}]}
 {"guid": "N42_049", "forms": [{"grammatical_form": "noun/en_singular", "text": "draught", "is_base_form": true, "ipa": "/dræft/", "phonetic": "DRAFT"}]}
+{"guid": "N42_050", "forms": [{"grammatical_form": "noun/en_singular", "text": "drink", "is_base_form": true, "ipa": "/drɪŋk/", "phonetic": "DRINK"}]}

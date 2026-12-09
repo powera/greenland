@@ -136,3 +136,5 @@
 {"guid": "A21_140", "forms": [{"grammatical_form": "adjective/en_positive", "text": "medial", "is_base_form": true, "ipa": "/ˈmiːdiəl/", "phonetic": "MEE-dee-uhl"}]}
 {"guid": "A21_141", "forms": [{"grammatical_form": "adjective/en_positive", "text": "oblique", "is_base_form": true, "ipa": "/oʊˈbliːk/", "phonetic": "oh-BLEEK"}]}
 {"guid": "A21_142", "forms": [{"grammatical_form": "adjective/en_positive", "text": "hunched", "is_base_form": true, "ipa": "/hʌntʃt/", "phonetic": "HUNCHED"}]}
+{"guid": "A21_143", "forms": [{"grammatical_form": "adjective/en_positive", "text": "close", "is_base_form": true, "ipa": "/kloʊs/", "phonetic": "KLOHS"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "synthetic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
+{"guid": "A21_144", "forms": [{"grammatical_form": "adjective/en_positive", "text": "far", "is_base_form": true, "ipa": "/fɑr/", "phonetic": "FAR"}]}

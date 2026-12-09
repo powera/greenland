@@ -442,7 +442,7 @@
 {"guid": "N02_474", "forms": [{"grammatical_form": "noun/en_singular", "text": "mamba", "is_base_form": true, "ipa": "/ˈmæm.bə/", "phonetic": "MAM-buh"}]}
 {"guid": "N02_475", "forms": [{"grammatical_form": "noun/en_singular", "text": "king cobra", "is_base_form": true, "ipa": "/ˈkɪŋ ˈkoʊ.brə/", "phonetic": "KING-KOH-bruh"}]}
 {"guid": "N02_476", "forms": [{"grammatical_form": "noun/en_singular", "text": "terrapin", "is_base_form": true, "ipa": "/ˈtɛrəpɪn/", "phonetic": "TAIR-uh-pin"}]}
-{"guid": "N02_477", "forms": [{"grammatical_form": "noun/en_singular", "text": "caiman", "is_base_form": true, "ipa": "/ˈkeɪmən/", "phonetic": "KAY-muhn"}]}
+{"guid": "N02_477", "forms": [{"grammatical_form": "noun/en_singular", "text": "caiman", "is_base_form": true, "ipa": "/ˈkeɪmən/", "phonetic": "KAY-muhn"}, {"grammatical_form": "noun/en_plural", "text": "caimans", "is_base_form": false}]}
 {"guid": "N02_478", "forms": [{"grammatical_form": "noun/en_singular", "text": "sea turtle", "is_base_form": true, "ipa": "/ˈsi ˌtɝtəl/", "phonetic": "SEE TUR-tul"}]}
 {"guid": "N02_479", "forms": [{"grammatical_form": "noun/en_singular", "text": "skink", "is_base_form": true, "ipa": "/skɪŋk/", "phonetic": "SKINK"}]}
 {"guid": "N02_480", "forms": [{"grammatical_form": "noun/en_singular", "text": "axolotl", "is_base_form": true, "ipa": "/ˈæk.səˌlɑː.təl/", "phonetic": "AK-suh-lot-ul"}]}
