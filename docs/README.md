@@ -13,6 +13,8 @@ Design documents and reference documentation.
   `common` gender), and which are classifications vs. overrides
 - `pending_imports.md` — the staged-term review queue: what a term becomes
   (lemma, name, or concept) and how sentences wait on one
+- `phrasal_verbs_plan.md` — plan to add phrasal verbs (give up, turn on): scope,
+  the multi-word verb form fix, import, ranking, open questions
 - `sentence_sync_design.md` — design for syncing sentences between SQLite and
   `data/release`
 - `word2vec_pgvector_plan.md` — plan for word embeddings with PostgreSQL

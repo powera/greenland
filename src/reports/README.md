@@ -32,6 +32,10 @@ Reports over the linguistic database. Run each one with
   then the next 50 combined ranks not in that list. It is cheap enough that Barsukas renders it on
   request at `/reports/broadly-common`.
 - **missing_words.py**: high-frequency English words that are absent from the dictionary.
+- **sense_gaps.py**: words we hold, but probably without their everyday sense. It flags CEFR entries
+  (default A1-B1) where every sense of that POS is rated rare/uncommon (we have only the chess and
+  hockey senses of the noun `check`), and entries where we hold the spelling but not the CEFR POS.
+  It cannot see a second common sense missing beside a common one (`bank`); that needs an LLM.
 - **wordlist_coverage.py**: dictionary coverage for an English word list in wikitext format.
 - **wordlist_annotate.py**: annotates an external English word list (TSV, one row per occurrence)
   with every GUID candidate per word, and writes a JSON of missing words, POS mismatches and possible
