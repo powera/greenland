@@ -5,7 +5,8 @@ gradability, the irregular plural/comparative/superlative, and the verb
 principal parts (past, past_participle) from the lemma's grammar facts.
 """
 
-from typing import Any, Callable, Dict, Optional, Tuple
+import weakref
+from typing import Any, Callable, Dict, Optional, Set, Tuple
 
 from sqlalchemy.orm import Session
 
@@ -82,6 +83,42 @@ def _stored_plural(session: Session, lemma: Any) -> Optional[str]:
     return row[0] if row else None
 
 
+# Session -> its known-word set.  Weak keys, so a closed session's set goes
+# with it; a dict on the session itself would not work for JSONLSession.
+_KNOWN_WORDS: "weakref.WeakKeyDictionary[Any, Set[str]]" = weakref.WeakKeyDictionary()
+
+
+def known_english_words(session: Session) -> Callable[[str], bool]:
+    """A lookup over every English word the database holds, lowercased.
+
+    Lemma texts plus English inflections and variants, so a stem may match in
+    any form: "bats" in "batsman" is a stored plural of "bat".  This is the
+    dictionary for :func:`langtools.en.utils.man_compound_plural`.  Built once
+    per session: a full forms pass asks for it once per lemma.  Words added
+    later in the same session are not seen, which only costs a "-man"
+    compound its rule-based plural.
+    """
+    from storage.models.schema import DerivativeForm, Lemma
+    from storage.models.variant_form import VariantForm
+
+    words = _KNOWN_WORDS.get(session)
+    if words is None:
+        words = set()
+        for (text,) in session.query(Lemma.lemma_text):
+            words.add(text.lower())
+        for (text,) in session.query(DerivativeForm.derivative_form_text).filter(
+            DerivativeForm.language_code == "en"
+        ):
+            words.add(text.lower())
+        for (text,) in session.query(VariantForm.variant_form_text).filter(
+            VariantForm.language_code == "en"
+        ):
+            words.add(text.lower())
+        _KNOWN_WORDS[session] = words
+    known: Set[str] = words
+    return lambda word: word.lower() in known
+
+
 def build_paradigm(
     session: Session, lemma: Any, pos_type: str, language_code: str, word: str
 ) -> Paradigm:
@@ -90,7 +127,13 @@ def build_paradigm(
         countability, number_type, irregular_plural = read_facts(
             session, lemma.id, "en", "countability", "number_type", "plural"
         )
-        forms = build_noun_forms(word, countability, number_type, irregular_plural)
+        forms = build_noun_forms(
+            word,
+            countability,
+            number_type,
+            irregular_plural,
+            is_known_word=known_english_words(session),
+        )
         # The plural the database already holds wins over the rule's: it may be
         # one the rules declined ("cactus"), and the possessive must agree
         # with the plural actually stored.
@@ -141,7 +184,9 @@ def build_variant_paradigm(
     """
     if pos_type == "noun":
         (countability,) = read_facts(session, lemma.id, "en", "countability")
-        forms = build_noun_forms(text, countability, None, None)
+        forms = build_noun_forms(
+            text, countability, None, None, is_known_word=known_english_words(session)
+        )
         possessives = build_possessive_forms(text, (forms or {}).get("plural"))
         if forms is None and possessives is None:
             return None
