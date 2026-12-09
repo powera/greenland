@@ -10,8 +10,9 @@ sense, is the queried word a variant of it, or are both separate lemmas?
 
 Nothing answers that today, and the queue holds a few thousand rows.  This agent
 reviews the tractable slice of it: rows whose proposed ``english_word`` does not
-yet exist as a lemma at all, so the decision is "add this sense or don't" rather
-than a merge into an existing paradigm.
+yet exist as a lemma of the row's part of speech (the verb "pack" while only the
+noun exists), so the decision is "add this sense or don't" rather than a merge
+into an existing paradigm.
 
 The queried word usually *does* exist, and that is the trap.  A row proposing a
 new head word can still duplicate a sense the queried word already carries --
@@ -142,7 +143,7 @@ import logging
 import re
 import sys
 from pathlib import Path
-from typing import Any, Collection, Dict, List, Optional, Sequence, Tuple
+from typing import Any, Collection, Dict, List, Optional, Sequence, Set, Tuple
 
 if str(Path(__file__).parent.parent) not in sys.path:
     sys.path.insert(0, str(Path(__file__).parent.parent))
@@ -416,29 +417,78 @@ def _sql_spacing_key(column: Any) -> Any:
     return func.replace(func.replace(func.lower(column), "-", ""), " ", "")
 
 
+def _sibling_keys(pending: PendingImport) -> List[Tuple[str, Optional[str]]]:
+    """The (word, POS) pairs a row's verdict could file a lemma under."""
+    words = {(pending.english_word or "").lower(), (pending.queried_word or "").lower()}
+    return [(word, pending.pos_type) for word in sorted(words) if word]
+
+
+def one_row_per_word(rows: Sequence[PendingImport]) -> List[PendingImport]:
+    """Keep the first row (by id) for each word and POS; drop its siblings.
+
+    A batch builds every prompt before any verdict is applied, so sibling rows
+    -- "forged" queued three times under "forge" -- are judged without seeing
+    one another.  The first one approved is kept and the rest are left queued
+    by :meth:`JonvabalisAgent.approve_distinct` as created after the prompt
+    was built, wasting their calls.  A row shares a word with a sibling when
+    either its proposed or its queried word matches, since the model may file
+    the sense under either.  The dropped rows go in the next round.
+    """
+    taken: Set[Tuple[str, Optional[str]]] = set()
+    kept: List[PendingImport] = []
+    for pending in sorted(rows, key=lambda row: int(row.id)):
+        keys = _sibling_keys(pending)
+        if any(key in taken for key in keys):
+            continue
+        taken.update(keys)
+        kept.append(pending)
+    return kept
+
+
+def is_multi_word(pending: PendingImport) -> bool:
+    """Whether the proposed head word has more than one word ("sum up", "log in")."""
+    return len((pending.english_word or "").split()) > 1
+
+
 def select_pending_rows(
     session: Session,
     limit: int,
     pending_ids: Optional[Sequence[int]] = None,
     only: Optional[str] = None,
     pos_type: Optional[str] = None,
+    skip_multi_word: bool = False,
+    one_per_word: bool = False,
 ) -> List[PendingImport]:
     """Return the queued lemma rows this agent can review.
 
-    That is rows whose proposed head word is not yet a lemma, whether or not
-    the queried word is; plus subtype-review rows and spacing variants,
-    whatever either word.  ``only`` (one of ``ONLY_KINDS``) narrows
-    it to one of the latter two kinds, and ``pos_type`` to one part of speech.
+    That is rows whose proposed head word is not yet a lemma of the row's part
+    of speech, whether or not the queried word is; plus subtype-review rows and
+    spacing variants, whatever either word.  The verb "pack" is reviewable
+    while only the noun exists.  ``only`` (one of ``ONLY_KINDS``) narrows it to
+    one of the latter two kinds, and ``pos_type`` to one part of speech.
+
+    ``skip_multi_word`` leaves out phrasal head words ("sum up"), which need the
+    lemma-or-variant test in docs/phrasal_verbs_plan.md rather than this review.
+    ``one_per_word`` keeps one row per word and POS (see
+    :func:`one_row_per_word`); batched runs always ask for it.
 
     Explicit ``pending_ids`` are returned as given, so a specific row can be
     re-reviewed after a prompt change without waiting for it to come up in the
-    ordinary scan.
+    ordinary scan -- except that ``one_per_word`` still applies to them.
     """
     query = session.query(PendingImport).filter(PendingImport.target_kind == "lemma")
     if pending_ids:
-        return query.filter(PendingImport.id.in_(list(pending_ids))).all()
+        explicit = query.filter(PendingImport.id.in_(list(pending_ids))).all()
+        return one_row_per_word(explicit) if one_per_word else explicit
 
-    existing_lemma_texts = session.query(Lemma.lemma_text)
+    same_pos_lemma = (
+        session.query(Lemma.id)
+        .filter(
+            Lemma.lemma_text == PendingImport.english_word,
+            Lemma.pos_type == PendingImport.pos_type,
+        )
+        .exists()
+    )
     subtype_review = PendingImport.notes.contains(SUBTYPE_REVIEW_NOTE)
     spacing_variant = (
         PendingImport.queried_word.isnot(None)
@@ -454,12 +504,18 @@ def select_pending_rows(
     elif only == ONLY_SPACING_VARIANTS:
         query = query.filter(spacing_variant)
     else:
-        query = query.filter(
-            ~PendingImport.english_word.in_(existing_lemma_texts) | subtype_review | spacing_variant
-        )
+        query = query.filter(~same_pos_lemma | subtype_review | spacing_variant)
     if pos_type:
         query = query.filter(PendingImport.pos_type == pos_type)
-    return query.order_by(PendingImport.id).limit(limit).all()
+    query = query.order_by(PendingImport.id)
+    if not (skip_multi_word or one_per_word):
+        return query.limit(limit).all()
+
+    # Filtered in Python, so the limit counts rows that will actually be sent.
+    rows = [row for row in query.all() if not (skip_multi_word and is_multi_word(row))]
+    if one_per_word:
+        rows = one_row_per_word(rows)
+    return rows[:limit]
 
 
 def existing_senses_for(session: Session, lemma_text: Optional[str]) -> List[Dict[str, Any]]:
@@ -831,12 +887,20 @@ class JonvabalisAgent:
         pending_ids: Optional[Sequence[int]] = None,
         only: Optional[str] = None,
         pos_type: Optional[str] = None,
+        skip_multi_word: bool = False,
     ) -> List[Dict[str, Any]]:
-        """Review a batch of queued rows, one LLM call each, and act on each."""
+        """Review a batch of queued rows, one LLM call each, and act on each.
+
+        Rows run one after another, each prompt built just before its call, so
+        a row sees the lemmas its siblings created and no one-per-word limit
+        is needed here.
+        """
         results: List[Dict[str, Any]] = []
         session = create_backend_session(self.config)
         try:
-            rows = select_pending_rows(session, limit, pending_ids, only, pos_type)
+            rows = select_pending_rows(
+                session, limit, pending_ids, only, pos_type, skip_multi_word=skip_multi_word
+            )
             LOGGER.info("Reviewing %d pending row(s)", len(rows))
             for index, pending in enumerate(rows, start=1):
                 LOGGER.info(
@@ -1195,8 +1259,16 @@ def submit_batch(config: DataSourceConfig, args: argparse.Namespace) -> None:
     args.model = config.model or constants.DEFAULT_MODEL
     session = create_backend_session(config)
     try:
-        rows = select_pending_rows(session, args.limit, args.pending_ids, args.only, args.pos)
-        summary = [f"Rows selected: {len(rows)}"]
+        rows = select_pending_rows(
+            session,
+            args.limit,
+            args.pending_ids,
+            args.only,
+            args.pos,
+            skip_multi_word=args.skip_multi_word,
+            one_per_word=True,
+        )
+        summary = [f"Rows selected: {len(rows)} (one per word; siblings wait for the next round)"]
         if args.pos:
             summary.append(f"POS: {args.pos}")
         if args.only:
@@ -1219,11 +1291,14 @@ def print_dry_run(
     pending_ids: Sequence[int],
     only: Optional[str] = None,
     pos_type: Optional[str] = None,
+    skip_multi_word: bool = False,
 ) -> None:
     """Print the rows a run would review, making no LLM calls."""
     session = create_backend_session(config, readonly=True)
     try:
-        rows = select_pending_rows(session, limit, pending_ids, only, pos_type)
+        rows = select_pending_rows(
+            session, limit, pending_ids, only, pos_type, skip_multi_word=skip_multi_word
+        )
         print(f"Rows selected for review: {len(rows)}")
         for pending in rows:
             senses = existing_senses_for(session, pending.queried_word)
@@ -1337,6 +1412,14 @@ def main() -> int:
         help="Review only rows of this part of speech.",
     )
     parser.add_argument(
+        "--skip-multi-word",
+        action="store_true",
+        help=(
+            'Leave rows with a multi-word head word ("sum up", "log in") in the queue; '
+            "phrasal verbs need the lemma-or-variant test in docs/phrasal_verbs_plan.md."
+        ),
+    )
+    parser.add_argument(
         "--output",
         type=Path,
         help="Write the full decisions to this path as JSON.",
@@ -1346,8 +1429,9 @@ def main() -> int:
         action="store_true",
         help=(
             "Send the reviews as OpenAI batches (half price); the Barsukas batch "
-            "poller applies each verdict when its batch completes. With --dry-run, "
-            "shows the plan without submitting."
+            "poller applies each verdict when its batch completes. Only one row per "
+            "word goes in a batch; re-run for the rest once it is applied. With "
+            "--dry-run, shows the plan without submitting."
         ),
     )
     parser.add_argument(
@@ -1390,7 +1474,9 @@ def main() -> int:
         return 0
 
     if args.dry_run:
-        print_dry_run(config, args.limit, args.pending_ids, args.only, args.pos)
+        print_dry_run(
+            config, args.limit, args.pending_ids, args.only, args.pos, args.skip_multi_word
+        )
         return 0
 
     agent = JonvabalisAgent(
@@ -1401,6 +1487,7 @@ def main() -> int:
         pending_ids=args.pending_ids,
         only=args.only,
         pos_type=args.pos,
+        skip_multi_word=args.skip_multi_word,
     )
     print_results(results)
 
