@@ -53,6 +53,10 @@ LEXICON: Dict[str, Set[str]] = {
     "number": {TAG_NOUN, TAG_VERB_FINITE, TAG_VERB_BASE},
     "7": {TAG_NUM},
     "lucky": {TAG_ADJ},
+    "placenta": {TAG_NOUN},
+    "supplies": {TAG_NOUN},  # "supply" is only a noun lemma
+    "oxygen": {TAG_NOUN},
+    "fetus": {TAG_NOUN},
     "receiving": {TAG_VERB_NONFINITE},
     "award": {TAG_NOUN},
     "was": {TAG_AUX},
@@ -79,6 +83,12 @@ class TestCheckShape(unittest.TestCase):
         result = check("He mans the boat.")
         self.assertEqual(result.flags, [FLAG_NO_VERB])
         self.assertIn("verb? mans", result.suspects)
+
+    def test_one_verb_suspect_per_noun_run(self) -> None:
+        # "supplies" is only a noun here; "oxygen" after it is not a suspect.
+        result = check("The placenta supplies oxygen to the fetus.")
+        self.assertEqual(result.flags, [FLAG_NO_VERB])
+        self.assertEqual(result.suspects, ["verb? supplies"])
 
     def test_word_after_article_is_not_the_verb(self) -> None:
         # "boat" can be a verb, but not right after "the".
