@@ -27,7 +27,7 @@ The ``corpus_name`` argument is the wordfreq corpus identifier (e.g.
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Dict, List, Optional, Tuple, Union
+from typing import Dict, List, Mapping, Optional, Tuple, Union
 
 from sqlalchemy.orm import Session
 
@@ -254,12 +254,19 @@ def get_lexeme_frequency(
     session: Session,
     lexeme: Lexeme,
     corpus_name: str,
+    token_shares: Optional[Mapping[int, float]] = None,
 ) -> LexemeFrequency:
     """Roll up token-level frequencies into a single lexeme frequency for a corpus.
 
     Both the lexeme's own forms and its variant spellings contribute:
     "aluminium" is the same word as "aluminum", so a corpus using the British
     spelling is still counting this lexeme.
+
+    ``token_shares`` is this lemma's ``{word_token_id: share}`` from
+    :func:`get_bulk_lexeme_token_shares`, for a pass over many lemmas: without
+    it each token's share is a ``get_token_share`` query, and ``word_token_id``
+    is unindexed on the forms tables, so every such query scans them.  A token
+    missing from the map (a form added after the snapshot) is still queried.
 
     Returns a zero-frequency LexemeFrequency (with empty breakdown) if the
     lexeme has no forms with matching ExternalLexemeAnnotation rows for the
@@ -304,7 +311,10 @@ def get_lexeme_frequency(
         )
         if annotation is None or annotation.frequency is None:
             continue
-        share = get_token_share(session, form.word_token_id, lexeme.lemma.id)
+        if token_shares is not None and form.word_token_id in token_shares:
+            share = token_shares[form.word_token_id]
+        else:
+            share = get_token_share(session, form.word_token_id, lexeme.lemma.id)
         contribution = annotation.frequency * share
         total += contribution
         breakdown.append(

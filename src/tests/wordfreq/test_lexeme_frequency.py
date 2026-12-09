@@ -26,6 +26,7 @@ from storage.models.variant_form import (
 )
 from wordfreq.lexeme_frequency import (
     ARCHAIC_VARIANT_WEIGHT_FACTOR,
+    get_bulk_lexeme_token_shares,
     get_lexeme_form_ranks,
     get_lexeme_frequency,
     get_token_share,
@@ -496,5 +497,81 @@ def test_link_forms_links_name_forms_too() -> None:
         assert counts["derivative_forms"] == 0
         assert {form.word_token_id is not None for form in name.derivative_forms} == {True}
         assert link_forms_to_word_tokens(session)["name_derivative_forms"] == 0
+    finally:
+        session.close()
+
+
+def test_bulk_token_shares_give_the_same_rollup_as_per_token_queries() -> None:
+    """The bulk snapshot a many-lemma pass passes in must match get_token_share.
+
+    Covers a contested homograph token, a spelling variant, and an archaic
+    variant claim, the three ways a share departs from 1.0.
+    """
+    session = _make_session()
+    try:
+        bank_fin = _add_lemma(
+            session, "bank", "N02_001", sense_prominence=SENSE_PROMINENCE_VERY_COMMON
+        )
+        bank_riv = _add_lemma(session, "bank", "N02_002", sense_prominence=SENSE_PROMINENCE_COMMON)
+        bank = _add_token_with_freq(session, "bank", "testcorpus", 100.0)
+        banks = _add_token_with_freq(session, "banks", "testcorpus", 40.0)
+        for lemma in (bank_fin, bank_riv):
+            _add_form(session, lemma, "bank", "singular", word_token=bank, is_base_form=True)
+            _add_form(session, lemma, "banks", "plural", word_token=banks)
+
+        aluminum = _add_lemma(session, "aluminum", "N14_005")
+        own = _add_token_with_freq(session, "aluminum", "testcorpus", 83.0)
+        _add_form(session, aluminum, "aluminum", "singular", word_token=own, is_base_form=True)
+        british = _add_token_with_freq(session, "aluminium", "testcorpus", 350.0)
+        _add_variant(session, aluminum, "aluminium", "aluminium", "singular", word_token=british)
+
+        art = _add_lemma(session, "art", "N01_001")
+        be = _add_lemma(session, "be", "V01_001", pos_type="verb")
+        art_token = _add_token_with_freq(session, "art", "testcorpus", 100.0)
+        _add_form(session, art, "art", "singular", word_token=art_token, is_base_form=True)
+        be_token = _add_token_with_freq(session, "be", "testcorpus", 900.0)
+        _add_form(session, be, "be", "verb/en_infinitive", word_token=be_token, is_base_form=True)
+        _add_variant(
+            session,
+            be,
+            "art",
+            "archaic",
+            "verb/en_2s_present",
+            word_token=art_token,
+            variant_kind=VARIANT_KIND_ARCHAIC,
+        )
+        session.commit()
+
+        bulk = get_bulk_lexeme_token_shares(session, "en")
+        for lemma in (bank_fin, bank_riv, aluminum, art, be):
+            lexeme = get_lexeme(session, lemma.id, "en")
+            assert lexeme is not None
+            queried = get_lexeme_frequency(session, lexeme, "testcorpus")
+            from_bulk = get_lexeme_frequency(session, lexeme, "testcorpus", bulk[lemma.id])
+            assert from_bulk.total_frequency == pytest.approx(queried.total_frequency)
+            assert sorted((f.word_token_id, f.share) for f in from_bulk.form_breakdown) == sorted(
+                (f.word_token_id, pytest.approx(f.share)) for f in queried.form_breakdown
+            )
+    finally:
+        session.close()
+
+
+def test_a_token_missing_from_the_share_snapshot_is_still_queried() -> None:
+    """A form linked after the snapshot was taken falls back to get_token_share."""
+    session = _make_session()
+    try:
+        bank_fin = _add_lemma(
+            session, "bank", "N02_001", sense_prominence=SENSE_PROMINENCE_VERY_COMMON
+        )
+        bank_riv = _add_lemma(session, "bank", "N02_002", sense_prominence=SENSE_PROMINENCE_COMMON)
+        token = _add_token_with_freq(session, "bank", "testcorpus", 100.0)
+        _add_form(session, bank_fin, "bank", "singular", word_token=token, is_base_form=True)
+        _add_form(session, bank_riv, "bank", "singular", word_token=token, is_base_form=True)
+        session.commit()
+
+        lexeme = get_lexeme(session, bank_fin.id, "en")
+        assert lexeme is not None
+        rollup = get_lexeme_frequency(session, lexeme, "testcorpus", {})
+        assert rollup.total_frequency == pytest.approx(80.0)
     finally:
         session.close()
