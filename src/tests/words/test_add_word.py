@@ -41,7 +41,9 @@ from words.add_word import (
     _extend_for_prominence_ties,
     _review_reason,
     divergent_english_term,
+    is_verb_object_phrase,
     source_word_from_note,
+    verb_object_phrase,
     _inflected_candidates,
     _normalize_subtype,
     _sense_bounds,
@@ -295,6 +297,71 @@ def test_divergent_english_term_routes_to_review() -> None:
     assert (
         _review_reason({"english_translation": "gas"}, "noun", "material_substance", "gas") is None
     )
+
+
+def test_is_verb_object_phrase_separates_objects_from_particles() -> None:
+    # A verb with an object is two lemmas, not one.
+    assert is_verb_object_phrase("fly a kite")
+    assert is_verb_object_phrase("ride a bicycle")
+    assert is_verb_object_phrase("cease fire")
+    # Particles and prepositions after the verb make a phrasal verb.
+    assert not is_verb_object_phrase("give up")
+    assert not is_verb_object_phrase("put up with")
+    assert not is_verb_object_phrase("log in")
+    assert not is_verb_object_phrase("sit down")
+    assert not is_verb_object_phrase("Run Away")
+    # A single word is never a phrase.
+    assert not is_verb_object_phrase("cycle")
+    assert not is_verb_object_phrase("")
+
+
+def test_verb_object_gloss_stays_with_the_queried_word() -> None:
+    sense = {"pos": "verb", "english_translation": "ride a bicycle"}
+    # No other headword to queue under: the sense belongs to "cycle" or nowhere.
+    assert divergent_english_term(sense, "cycle") is None
+    assert verb_object_phrase(sense, "cycle") == "ride a bicycle"
+    reason = _review_reason(sense, "verb", "directional_movement", "cycle")
+    assert reason is not None
+    assert "ride a bicycle" in reason and "cycle" in reason
+    # Not a divergent row: there is no second term for jonvabalis to relate.
+    assert source_word_from_note(f"add_word: {reason}") is None
+
+
+def test_phrasal_verbs_and_non_verbs_keep_the_divergent_route() -> None:
+    # A real phrasal verb is a headword in its own right ("fill out" for
+    # "complete"), so it still queues under its own name.
+    phrasal = {"pos": "verb", "english_translation": "fill out"}
+    assert verb_object_phrase(phrasal, "complete") is None
+    assert divergent_english_term(phrasal, "complete") == "fill out"
+    # The rule is for verbs only; a multi-word noun is an ordinary headword.
+    noun = {"pos": "noun", "english_translation": "video game"}
+    assert verb_object_phrase(noun, "game") is None
+    assert divergent_english_term(noun, "game") == "video game"
+
+
+def test_verb_object_sense_is_queued_under_the_queried_word(
+    session: Session, config: DataSourceConfig, patch_client: Any
+) -> None:
+    patch_client(
+        [
+            _def(
+                "to travel on a bicycle",
+                pos="verb",
+                pos_subtype="directional_movement",
+                english_translation="ride a bicycle",
+            )
+        ]
+    )
+    _seed_word_token(session, "cycle", rank=1500)
+
+    result = add_word(session, "cycle", config=config)
+
+    assert len(result.pending_senses) == 1
+    assert session.query(Lemma).count() == 0
+    pending = session.query(PendingImport).one()
+    assert pending.english_word == "cycle"
+    assert pending.queried_word is None
+    assert "ride a bicycle" in (pending.notes or "")
 
 
 def test_source_word_is_not_recovered_from_other_pending_rows() -> None:
