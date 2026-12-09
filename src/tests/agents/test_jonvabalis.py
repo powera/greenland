@@ -192,6 +192,40 @@ class TestSelectPendingRows(JonvabalisTestCase):
         verb_row = self.stage("proclaim", "say", pos_type="verb", pos_subtype="communication")
         self.assertEqual(self.selected_ids(pos_type="verb"), {verb_row.id})
 
+    def test_a_head_word_stored_only_in_another_pos_is_selected(self) -> None:
+        """The noun "pack" exists; the first verb "pack" is still a new lemma."""
+        self.add_lemma("pack")
+        verb_row = self.stage("pack", "packed", pos_type="verb", pos_subtype="physical_action")
+        self.assertIn(verb_row.id, self.selected_ids())
+
+    def test_skip_multi_word_leaves_phrasal_head_words(self) -> None:
+        phrasal = self.stage("sum up", "sum", pos_type="verb", pos_subtype="communication")
+        self.assertIn(phrasal.id, self.selected_ids())
+        self.assertNotIn(phrasal.id, self.selected_ids(skip_multi_word=True))
+
+    def test_one_per_word_keeps_the_first_sibling_per_word_and_pos(self) -> None:
+        first = self.stage("forge", "forged", pos_type="verb", pos_subtype="creation_action")
+        same_head = self.stage("forge", "forged", pos_type="verb", pos_subtype="creation_action")
+        # Shares only the queried word: the model may still file it under "forged".
+        same_query = self.stage(
+            "counterfeit", "forged", pos_type="verb", pos_subtype="creation_action"
+        )
+        noun = self.stage("forge", "forge", pos_subtype="building_structure")
+
+        selected = self.selected_ids(pos_type=None, one_per_word=True)
+
+        self.assertIn(first.id, selected)
+        self.assertNotIn(same_head.id, selected)
+        self.assertNotIn(same_query.id, selected)
+        self.assertIn(noun.id, selected)
+
+    def test_one_per_word_applies_to_explicit_ids(self) -> None:
+        first = self.stage("forge", "forged", pos_type="verb", pos_subtype="creation_action")
+        second = self.stage("forge", "forged", pos_type="verb", pos_subtype="creation_action")
+        ids = [first.id, second.id]
+        self.assertEqual(self.selected_ids(pending_ids=ids), {first.id, second.id})
+        self.assertEqual(self.selected_ids(pending_ids=ids, one_per_word=True), {first.id})
+
 
 class TestDuplicateVerdict(JonvabalisTestCase):
     def duplicate_of(self, pending: PendingImport, lemma: Lemma, relation: Any = None) -> Any:
