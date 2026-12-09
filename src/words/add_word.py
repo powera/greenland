@@ -49,6 +49,7 @@ from langtools.en.utils import (
     generate_superlative,
 )
 from langtools.collation import strip_diacritics
+from langtools.en.grammatical_words import ENGLISH_PREPOSITIONS
 from storage.backend.config import DataSourceConfig
 from storage.crud.operation_log import (
     PENDING_IMPORT_CREATE,
@@ -141,6 +142,27 @@ _REVIEW_REASON_KEY = "_review_reason"
 # source word is what that step will need, so parse it with
 # :func:`source_word_from_note` rather than re-deriving the format.
 DIVERGENT_TERM_NOTE = "queued from"
+
+# Words that may follow the verb in a phrasal verb.  The preposition list lacks
+# the adverbial particles ("down", "away", "back"), so they are added here.
+_VERB_PARTICLES: frozenset[str] = frozenset(ENGLISH_PREPOSITIONS) | frozenset(
+    {
+        "across",
+        "against",
+        "ahead",
+        "along",
+        "apart",
+        "around",
+        "aside",
+        "away",
+        "back",
+        "behind",
+        "down",
+        "forth",
+        "forward",
+        "together",
+    }
+)
 
 # POS types with no "<pos>_other" catch-all subtype to fall back on. Only
 # numeral qualifies: its subtypes are "cardinal" and "ordinal" and nothing else,
@@ -507,7 +529,45 @@ def divergent_english_term(sense: Dict[str, Any], word: str) -> Optional[str]:
     english = str(sense.get("english_translation") or "").strip()
     if not english:
         return None
-    return None if english.casefold() == word.strip().casefold() else english
+    if english.casefold() == word.strip().casefold():
+        return None
+    # A verb + object gloss is not a headword at all, so there is no other
+    # term to queue the sense under; it stays with the queried word.
+    if verb_object_phrase(sense, word) is not None:
+        return None
+    return english
+
+
+def is_verb_object_phrase(term: str) -> bool:
+    """Whether a multi-word verb term carries an object rather than particles.
+
+    A phrasal verb is a verb followed only by particles and prepositions ("give
+    up", "put up with", "log in").  Anything else after the verb -- an article,
+    a noun -- makes it a verb with its object ("fly a kite", "ride a bicycle",
+    "cease fire"), which is a collocation of two lemmas and not one.  This also
+    catches verb + verb idioms ("let go"); those are rare enough to leave to
+    the reviewer.  A single word is never a phrase.
+    """
+    words = term.casefold().split()
+    if len(words) < 2:
+        return False
+    return any(rest not in _VERB_PARTICLES for rest in words[1:])
+
+
+def verb_object_phrase(sense: Dict[str, Any], word: str) -> Optional[str]:
+    """The sense's English term when it is a verb + object gloss, else None.
+
+    add_word asked "cycle" and got back a verb sense named "ride a bicycle";
+    queued under that name, it was approved as a lemma.  The sense is real --
+    it is the verb "cycle" -- but the phrase is only the LLM's description of
+    it.  Only a verb sense whose term differs from the queried word counts.
+    """
+    if str(sense.get("pos") or "").lower() != "verb":
+        return None
+    english = str(sense.get("english_translation") or "").strip()
+    if not english or english.casefold() == word.strip().casefold():
+        return None
+    return english if is_verb_object_phrase(english) else None
 
 
 def source_word_from_note(notes: Optional[str]) -> Optional[str]:
@@ -541,6 +601,16 @@ def _review_reason(
     tie_reason = sense.get(_REVIEW_REASON_KEY)
     if isinstance(tie_reason, str) and tie_reason:
         return tie_reason
+    phrase = verb_object_phrase(sense, word)
+    if phrase is not None:
+        # Queued under the queried word (divergent_english_term returns None
+        # for these), and deliberately without the "queued from" marker: there
+        # is no second term for a reviewer to weigh, only whether the sense
+        # belongs to this word at all.
+        return (
+            f"verb sense glossed as the phrase {phrase!r} (verb + object, not a "
+            f"headword): is it a sense of {word!r}?"
+        )
     divergent = divergent_english_term(sense, word)
     if divergent is not None:
         # Three different relationships reach this note and the LLM cannot tell
