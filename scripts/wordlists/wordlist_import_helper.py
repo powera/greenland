@@ -184,11 +184,18 @@ def execute_assignments(
     model: str,
     limit: int | None,
     queued: Set[str] | None = None,
+    pos_type: str | None = None,
 ) -> None:
     """Import ranked ``(word, level)`` assignments, skipping known words.
 
     ``queued`` is the pending-import survey, passed in when a caller has
     already made it so one run does not repeat the request.
+
+    ``pos_type`` asks ``add_word`` for senses of that part of speech only.
+    ``words_exist`` cannot tell parts of speech apart -- it would count the
+    verb "store" as present because the noun is -- so with a ``pos_type`` that
+    preflight is skipped and the server's own check decides: an existing sense
+    of that part of speech comes back ``already_exists`` without an LLM call.
     """
     if limit is not None and limit < 1:
         raise RuntimeError("--limit must be at least 1")
@@ -197,7 +204,7 @@ def execute_assignments(
     level_by_word = {word: level for word, level in assignments}
     if len(level_by_word) != len(words):
         raise RuntimeError("A wordlist import assigns the same word more than once")
-    existence_data = check_words_exist(words)
+    existence_data = {} if pos_type else check_words_exist(words)
     if queued is None:
         queued = pending_queue_words()
 
@@ -228,7 +235,7 @@ def execute_assignments(
         # separate patch can fail once the lemma is already committed, and the
         # stranded lemma is then invisible to a re-run: words_exist counts it as
         # accounted for, so nothing ever sets its level.
-        addition_response = add_word(word, model, difficulty_level=level)
+        addition_response = add_word(word, model, difficulty_level=level, pos_type=pos_type)
         addition_data = _response_data(addition_response, operation=f"adding {word!r}")
         if not isinstance(addition_data, dict):
             raise RuntimeError(f"Adding {word!r} returned invalid data: {addition_data!r}")
@@ -265,9 +272,12 @@ def execute(
     model: str,
     limit: int | None,
     queued: Set[str] | None = None,
+    pos_type: str | None = None,
 ) -> None:
     """Import ``words`` at one ``level``, skipping what is already accounted for."""
-    execute_assignments([(word, level) for word in words], model, limit, queued=queued)
+    execute_assignments(
+        [(word, level) for word in words], model, limit, queued=queued, pos_type=pos_type
+    )
 
 
 class TermEntry(NamedTuple):
@@ -406,26 +416,32 @@ def run_term_import(
     return 0
 
 
-def run_import(words: Sequence[str], level: int, description: str) -> int:
+def run_import(
+    words: Sequence[str], level: int, description: str, pos_type: str | None = None
+) -> int:
     """Entry point for a wordlist import script.
 
     Args:
         words: The curated wordlist, in the order it should be imported.
         level: The difficulty level to stamp on every sense created.
         description: The calling script's docstring, used as ``--help`` text.
+        pos_type: Add only senses of this part of speech -- the verb "store"
+            when the noun is already stored.  See :func:`execute_assignments`.
 
     Returns:
         A process exit status: 0 on success, 1 if the import stopped early.
     """
     args = parse_args(description)
     print_plan(words, level)
+    if pos_type:
+        print(f"Part of speech: {pos_type} only")
     if not args.execute:
         print("\nNo API calls made. Re-run with --execute only after approval.")
         return 0
 
     print(f"\nLIVE MODE: Barsukas will use {args.model!r} for paid sense/translation calls.")
     try:
-        execute(words, level, args.model, args.limit)
+        execute(words, level, args.model, args.limit, pos_type=pos_type)
     except (BarsukasAPIError, RuntimeError, requests.exceptions.RequestException) as error:
         print(f"Import stopped: {error}", file=sys.stderr)
         return 1

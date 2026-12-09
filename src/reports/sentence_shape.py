@@ -412,12 +412,9 @@ def _suspects(tokens: Sequence[str], tags: Sequence[Set[str]], flags: Sequence[s
     examined" -- "study" is only a verb).
     """
     found: List[str] = []
+    if FLAG_NO_VERB in flags:
+        found += [f"verb? {tokens[position]}" for position in _verb_suspects(tokens, tags)]
     for position in range(1, len(tags)):
-        here = tags[position]
-        if FLAG_NO_VERB in flags and _can_be_subject(tokens, tags, position - 1):
-            # Content words only: "and" or "her" after a noun is not a lost verb.
-            if here <= _VERB_SUSPECT_TAGS:
-                found.append(f"verb? {tokens[position]}")
         if FLAG_NO_SUBJECT in flags and TAG_DET in tags[position - 1]:
             # Past any adjectives: "The long *wait* tortured her".
             head = position
@@ -426,6 +423,35 @@ def _suspects(tokens: Sequence[str], tags: Sequence[Set[str]], flags: Sequence[s
             if tags[head] <= _NOUN_SUSPECT_TAGS:
                 found.append(f"noun? {tokens[head]}")
     return found
+
+
+def _verb_suspects(tokens: Sequence[str], tags: Sequence[Set[str]]) -> List[int]:
+    """One position per run of noun/adjective-only words that should hold the verb.
+
+    In "The placenta supplies oxygen" every word after "The" is only a noun,
+    so each one follows a possible subject; naming them all would accuse
+    "oxygen" too.  A run gets one suspect: the first word after a possible
+    subject that looks inflected (-s, -ed: "supplies", "forged"), else the
+    first word after a possible subject ("He *mans*", "The gnat *bit*").
+    """
+    suspects: List[int] = []
+    position = 0
+    while position < len(tags):
+        # Content words only: "and" or "her" after a noun is not a lost verb.
+        if not tags[position] <= _VERB_SUSPECT_TAGS:
+            position += 1
+            continue
+        run_end = position
+        while run_end < len(tags) and tags[run_end] <= _VERB_SUSPECT_TAGS:
+            run_end += 1
+        candidates = [
+            i for i in range(max(position, 1), run_end) if _can_be_subject(tokens, tags, i - 1)
+        ]
+        inflected = [i for i in candidates if tokens[i].lower().endswith(("s", "ed"))]
+        if inflected or candidates:
+            suspects.append((inflected or candidates)[0])
+        position = run_end
+    return suspects
 
 
 # Readings a word may have and still be suspected of a missing verb or noun.
