@@ -35,3 +35,5 @@
 {"guid": "N13_052", "forms": [{"grammatical_form": "noun/en_singular", "text": "roadway", "is_base_form": true, "ipa": "/ˈroʊdˌweɪ/", "phonetic": "ROHD-way"}]}
 {"guid": "N13_053", "forms": [{"grammatical_form": "noun/en_singular", "text": "drainage", "is_base_form": true, "ipa": "/ˈdreɪnɪdʒ/", "phonetic": "DRAY-nij"}]}
 {"guid": "N13_054", "forms": [{"grammatical_form": "noun/en_singular", "text": "avenue", "is_base_form": true, "ipa": "/ˈævəˌnuː/", "phonetic": "AV-uh-noo"}]}
+{"guid": "N13_055", "forms": [{"grammatical_form": "noun/en_singular", "text": "climb", "is_base_form": true, "ipa": "/klaɪm/", "phonetic": "KLYME"}]}
+{"guid": "N13_056", "forms": [{"grammatical_form": "noun/en_singular", "text": "lane", "is_base_form": true, "ipa": "/leɪn/", "phonetic": "LAYN"}]}

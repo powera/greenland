@@ -38,7 +38,7 @@
 {"guid": "N63_038", "forms": [{"grammatical_form": "noun/en_singular", "text": "all-rounder", "is_base_form": true, "ipa": "/ˌɔlˈraʊndər/", "phonetic": "AWL-ROWN-der"}]}
 {"guid": "N63_039", "forms": [{"grammatical_form": "noun/en_singular", "text": "opener", "is_base_form": true, "ipa": "/ˈoʊpənər/", "phonetic": "OH-puh-ner"}]}
 {"guid": "N63_040", "forms": [{"grammatical_form": "noun/en_singular", "text": "tail-ender", "is_base_form": true, "ipa": "/ˈteɪlˌɛndər/", "phonetic": "TAYL-EN-der"}]}
-{"guid": "N63_041", "forms": [{"grammatical_form": "noun/en_singular", "text": "nightwatchman", "is_base_form": true, "ipa": "/ˈnaɪtˌwɑtʃmən/", "phonetic": "NYTE-WOCH-muhn"}]}
+{"guid": "N63_041", "forms": [{"grammatical_form": "noun/en_singular", "text": "nightwatchman", "is_base_form": true, "ipa": "/ˈnaɪtˌwɑtʃmən/", "phonetic": "NYTE-WOCH-muhn"}, {"grammatical_form": "noun/en_plural", "text": "nightwatchmen", "is_base_form": false}]}
 {"guid": "N63_042", "forms": [{"grammatical_form": "noun/en_singular", "text": "quarterback", "is_base_form": true, "ipa": "/ˈkwɔrtərˌbæk/", "phonetic": "KWOR-ter-bak"}]}
 {"guid": "N63_043", "forms": [{"grammatical_form": "noun/en_singular", "text": "running back", "is_base_form": true, "ipa": "/ˈrʌnɪŋ bæk/", "phonetic": "RUN-ing bak"}]}
 {"guid": "N63_044", "forms": [{"grammatical_form": "noun/en_singular", "text": "wide receiver", "is_base_form": true, "ipa": "/ˌwaɪd rɪˈsiːvər/", "phonetic": "WYD-ri-SEE-ver"}]}
@@ -98,3 +98,4 @@
 {"guid": "N63_099", "forms": [{"grammatical_form": "noun/en_singular", "text": "defence", "is_base_form": true, "ipa": "/dɪˈfɛns/", "phonetic": "dih-FENS"}]}
 {"guid": "N63_100", "forms": [{"grammatical_form": "noun/en_singular", "text": "private", "is_base_form": true, "ipa": "/ˈpraɪvət/", "phonetic": "PRY-vit"}], "variants": [{"kind": "spelling", "key": "Private", "forms": [{"grammatical_form": "noun/en_singular", "text": "Private", "is_base_form": true}]}]}
 {"guid": "N63_101", "forms": [{"grammatical_form": "noun/en_singular", "text": "senator", "is_base_form": true, "ipa": "/ˈsɛnətɚ/", "phonetic": "SEN-uh-ter"}], "variants": [{"kind": "spelling", "key": "Senator", "forms": [{"grammatical_form": "noun/en_singular", "text": "Senator", "is_base_form": true}]}]}
+{"guid": "N63_102", "forms": [{"grammatical_form": "noun/en_singular", "text": "reserve", "is_base_form": true, "ipa": "/rɪˈzɝv/", "phonetic": "ri-ZURV"}]}

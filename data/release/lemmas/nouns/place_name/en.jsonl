@@ -71,3 +71,5 @@
 {"guid": "N30_130", "forms": [{"grammatical_form": "noun/en_singular", "text": "quarry", "is_base_form": true, "ipa": "/ˈkwɔri/", "phonetic": "KWOR-ee"}]}
 {"guid": "N30_131", "forms": [{"grammatical_form": "noun/en_singular", "text": "sanctuary", "is_base_form": true, "ipa": "/ˈsæŋk.tʃuˌɛr.i/", "phonetic": "SANK-choo-air-ee"}]}
 {"guid": "N30_132", "forms": [{"grammatical_form": "noun/en_singular", "text": "sanctuary", "is_base_form": true, "ipa": "/ˈsæŋk.tʃuˌɛr.i/", "phonetic": "SANK-choo-air-ee"}]}
+{"guid": "N30_133", "forms": [{"grammatical_form": "noun/en_singular", "text": "reserve", "is_base_form": true, "ipa": "/rɪˈzɝv/", "phonetic": "ri-ZURV"}]}
+{"guid": "N30_134", "forms": [{"grammatical_form": "noun/en_singular", "text": "bar", "is_base_form": true, "ipa": "/bɑr/", "phonetic": "BAR"}]}

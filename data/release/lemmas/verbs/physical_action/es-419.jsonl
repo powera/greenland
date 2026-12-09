@@ -16,7 +16,7 @@
 {"guid": "V01_025", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "llevado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_026", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tocado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_028", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "cortado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V01_032", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sentado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
+{"guid": "V01_032", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "estado sentado"}]}
 {"guid": "V01_033", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "estado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_040", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "colgado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_041", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "esperado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}

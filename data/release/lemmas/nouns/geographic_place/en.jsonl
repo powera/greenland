@@ -69,3 +69,4 @@
 {"guid": "N56_090", "forms": [{"grammatical_form": "noun/en_singular", "text": "county", "is_base_form": true, "ipa": "/ˈkaʊnti/", "phonetic": "KOWN-tee"}], "variants": [{"kind": "spelling", "key": "County", "forms": [{"grammatical_form": "noun/en_singular", "text": "County", "is_base_form": true}]}]}
 {"guid": "N56_091", "forms": [{"grammatical_form": "noun/en_singular", "text": "democracy", "is_base_form": true, "ipa": "/dɪˈmɑːkrəsi/", "phonetic": "duh-MOK-ruh-see"}]}
 {"guid": "N56_092", "forms": [{"grammatical_form": "noun/en_singular", "text": "strip", "is_base_form": true, "ipa": "/strɪp/", "phonetic": "STRIP"}]}
+{"guid": "N56_093", "forms": [{"grammatical_form": "noun/en_singular", "text": "block", "is_base_form": true, "ipa": "/blɑk/", "phonetic": "BLOK"}]}

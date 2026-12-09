@@ -272,4 +272,15 @@
 {"guid": "N17_560", "forms": [{"grammatical_form": "noun/en_singular", "text": "criteria", "is_base_form": true, "ipa": "/kraɪˈtɪriə/", "phonetic": "kry-TEER-ee-uh"}]}
 {"guid": "N17_561", "forms": [{"grammatical_form": "noun/en_singular", "text": "offspring", "is_base_form": true, "ipa": "/ˈɔfˌsprɪŋ/", "phonetic": "AWF-spring"}]}
 {"guid": "N17_562", "forms": [{"grammatical_form": "noun/en_singular", "text": "topic", "is_base_form": true, "ipa": "/ˈtɑpɪk/", "phonetic": "TOP-ik"}]}
+{"guid": "N17_563", "forms": [{"grammatical_form": "noun/en_singular", "text": "issue", "is_base_form": true, "ipa": "/ˈɪʃu/", "phonetic": "ISH-oo"}]}
+{"guid": "N17_564", "forms": [{"grammatical_form": "noun/en_singular", "text": "issue", "is_base_form": true, "ipa": "/ˈɪʃu/", "phonetic": "ISH-oo"}]}
+{"guid": "N17_565", "forms": [{"grammatical_form": "noun/en_singular", "text": "function", "is_base_form": true, "ipa": "/ˈfʌŋkʃən/", "phonetic": "FUNK-shun"}]}
+{"guid": "N17_566", "forms": [{"grammatical_form": "noun/en_singular", "text": "brand", "is_base_form": true, "ipa": "/brænd/", "phonetic": "BRAND"}]}
+{"guid": "N17_567", "forms": [{"grammatical_form": "noun/en_singular", "text": "look", "is_base_form": true, "ipa": "/lʊk/", "phonetic": "LOOK"}]}
+{"guid": "N17_568", "forms": [{"grammatical_form": "noun/en_singular", "text": "concern", "is_base_form": true, "ipa": "/kənˈsɝn/", "phonetic": "kuhn-SURN"}]}
+{"guid": "N17_569", "forms": [{"grammatical_form": "noun/en_singular", "text": "share", "is_base_form": true, "ipa": "/ʃɛr/", "phonetic": "SHAIR"}]}
+{"guid": "N17_570", "forms": [{"grammatical_form": "noun/en_singular", "text": "start", "is_base_form": true, "ipa": "/stɑrt/", "phonetic": "START"}]}
+{"guid": "N17_571", "forms": [{"grammatical_form": "noun/en_singular", "text": "fix", "is_base_form": true, "ipa": "/fɪks/", "phonetic": "FIKS"}]}
+{"guid": "N17_572", "forms": [{"grammatical_form": "noun/en_singular", "text": "slip", "is_base_form": true, "ipa": "/slɪp/", "phonetic": "SLIP"}]}
+{"guid": "N17_573", "forms": [{"grammatical_form": "noun/en_singular", "text": "rank", "is_base_form": true, "ipa": "/ræŋk/", "phonetic": "RANK"}]}
 {"guid": "N59_012", "forms": [{"grammatical_form": "noun/en_singular", "text": "quid pro quo", "is_base_form": true}]}

@@ -28,7 +28,7 @@
 {"guid": "V01_028", "translations": {"ro": "tăia", "pl": "ciąć", "th": "ตัด", "ms": "memotong", "ta": "ஒருத்து", "kn": "ಕತ್ತು", "uk": "різати", "bn": "কাটা", "hi": "काटना", "tr": "kesmek", "bs": "rezati"}}
 {"guid": "V01_030", "translations": {"ro": "arde", "pl": "palić", "th": "เผา", "ms": "terbakar", "ta": "கழுகுதல்", "kn": "ದಹಿಸುವುದು", "uk": "горіти", "bn": "দাহ করা", "hi": "जलना", "tr": "yanmak"}}
 {"guid": "V01_031", "translations": {"ro": "purta", "pl": "nosić", "th": "สวมใส่", "ms": "memakai", "ta": "அணிக", "kn": "ಧರಿಸು", "uk": "носити", "bn": "পরিধান করা", "hi": "पहनना", "tr": "giymek", "bs": "nositi"}}
-{"guid": "V01_032", "translations": {"ro": "a ședea", "pl": "siadać", "th": "นั่ง", "ms": "duduk", "ta": "இருக்க", "kn": "ಕುಳಿತಿರಳಲು", "uk": "сидіти", "bn": "বসা", "hi": "बैठना", "tr": "oturmak", "bs": "sjediti"}}
+{"guid": "V01_032", "translations": {"ro": "a ședea", "pl": "siedzieć", "th": "นั่ง", "ms": "duduk", "ta": "இருக்க", "kn": "ಕುಳಿತಿರಳಲು", "uk": "сидіти", "bn": "বসা", "hi": "बैठना", "tr": "oturmak", "bs": "sjediti"}}
 {"guid": "V01_033", "translations": {"ro": "sta", "pl": "stać", "th": "ยืน", "ms": "berdiri", "ta": "நிற்க", "kn": "ನಿಂತಿರು", "uk": "стояти", "bn": "টাকা", "hi": "खड़ा होना", "tr": "ayakta durmak", "bs": "stajati"}}
 {"guid": "V01_034", "translations": {"ro": "culca", "pl": "leżeć", "th": "นอน", "ms": "berbaring", "ta": "பட்டு தங்கு", "kn": "ಬಿದ್ದು ಬೀಳಲು", "uk": "лежати", "bn": "শুতে", "hi": "लेटना", "tr": "yatmak"}}
 {"guid": "V01_035", "translations": {"ro": "îndoi", "pl": "zginać", "th": "งอ", "ms": "membengkokkan", "ta": "வங்கிக்கொள்ள தொடங்கு", "kn": "ವಂಗು (ವಂಗಿಸು)", "uk": "нагнути", "bn": "বাঁকানো", "hi": "मोड़ना", "tr": "bükmek"}}

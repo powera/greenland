@@ -257,3 +257,6 @@
 {"guid": "N60_257", "forms": [{"grammatical_form": "noun/en_singular", "text": "examination", "is_base_form": true, "ipa": "/ɪɡˌzæməˈneɪʃən/", "phonetic": "ig-zam-uh-NAY-shun"}]}
 {"guid": "N60_258", "forms": [{"grammatical_form": "noun/en_singular", "text": "murder", "is_base_form": true, "ipa": "/ˈmɝdɚ/", "phonetic": "MUR-der"}]}
 {"guid": "N60_259", "forms": [{"grammatical_form": "noun/en_singular", "text": "interference", "is_base_form": true, "ipa": "/ˌɪntərˈfɪrəns/", "phonetic": "in-ter-FEER-uhns"}]}
+{"guid": "N60_260", "forms": [{"grammatical_form": "noun/en_singular", "text": "fight", "is_base_form": true, "ipa": "/faɪt/", "phonetic": "FYTE"}]}
+{"guid": "N60_261", "forms": [{"grammatical_form": "noun/en_singular", "text": "pass", "is_base_form": true, "ipa": "/pæs/", "phonetic": "PASS"}]}
+{"guid": "N60_262", "forms": [{"grammatical_form": "noun/en_singular", "text": "start", "is_base_form": true, "ipa": "/stɑrt/", "phonetic": "START"}]}

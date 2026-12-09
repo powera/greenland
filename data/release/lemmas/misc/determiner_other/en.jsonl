@@ -5,7 +5,7 @@
 {"guid": "T99_005", "forms": [{"grammatical_form": "determiner/base", "text": "any", "is_base_form": true, "ipa": "/ˈeni/", "phonetic": "AY-ni"}]}
 {"guid": "T99_006", "forms": [{"grammatical_form": "determiner/base", "text": "another", "is_base_form": true, "ipa": "/ˌenəˈðɚ/", "phonetic": "EN-uh-DHUR"}]}
 {"guid": "T99_007", "forms": [{"grammatical_form": "determiner/base", "text": "other", "is_base_form": true, "ipa": "/ˈʌðər/", "phonetic": "OOD-der"}]}
-{"guid": "T99_008", "forms": [{"grammatical_form": "determiner/base", "text": "few", "is_base_form": true, "ipa": "fjuː", "phonetic": "FYOO"}]}
+{"guid": "T99_008", "forms": [{"grammatical_form": "adjective/en_comparative", "text": "fewer", "is_base_form": false}, {"grammatical_form": "adjective/en_superlative", "text": "fewest", "is_base_form": false}, {"grammatical_form": "determiner/base", "text": "few", "is_base_form": true, "ipa": "fjuː", "phonetic": "FYOO"}]}
 {"guid": "T99_009", "forms": [{"grammatical_form": "determiner/base", "text": "such", "is_base_form": true, "ipa": "/sʌtʃ/", "phonetic": "SOOCH"}]}
 {"guid": "T99_010", "forms": [{"grammatical_form": "determiner/base", "text": "both", "is_base_form": true, "ipa": "/boʊθ/", "phonetic": "BOH-th"}]}
 {"guid": "T99_011", "forms": [{"grammatical_form": "determiner/base", "text": "same", "is_base_form": true}]}

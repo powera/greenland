@@ -77,3 +77,5 @@
 {"guid": "N04_085", "forms": [{"grammatical_form": "noun/en_singular", "text": "pimple", "is_base_form": true, "ipa": "/ˈpɪmpəl/", "phonetic": "PIM-puhl"}]}
 {"guid": "N04_086", "forms": [{"grammatical_form": "noun/en_singular", "text": "overdose", "is_base_form": true, "ipa": "/ˈoʊvərˌdoʊs/", "phonetic": "OH-ver-dose"}]}
 {"guid": "N04_087", "forms": [{"grammatical_form": "noun/en_singular", "text": "addiction", "is_base_form": true, "ipa": "/əˈdɪkʃən/", "phonetic": "uh-DIK-shun"}]}
+{"guid": "N04_088", "forms": [{"grammatical_form": "noun/en_singular", "text": "bleeding", "is_base_form": true, "ipa": "/ˈbliːdɪŋ/", "phonetic": "BLEE-ding"}]}
+{"guid": "N04_089", "forms": [{"grammatical_form": "noun/en_singular", "text": "cut", "is_base_form": true, "ipa": "/kʌt/", "phonetic": "KUT"}]}

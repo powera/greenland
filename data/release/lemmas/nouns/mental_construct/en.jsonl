@@ -140,3 +140,5 @@
 {"guid": "N20_164", "forms": [{"grammatical_form": "noun/en_singular", "text": "recall", "is_base_form": true, "ipa": "/ˈriˌkɔl/", "phonetic": "REE-kawl"}]}
 {"guid": "N20_165", "forms": [{"grammatical_form": "noun/en_singular", "text": "uncertainty", "is_base_form": true, "ipa": "/ʌnˈsɝːtənəti/", "phonetic": "un-SUR-tuhn-tee"}]}
 {"guid": "N20_166", "forms": [{"grammatical_form": "noun/en_singular", "text": "aspiration", "is_base_form": true, "ipa": "/ˌæspəˈreɪʃən/", "phonetic": "as-puh-RAY-shun"}]}
+{"guid": "N20_167", "forms": [{"grammatical_form": "noun/en_singular", "text": "notice", "is_base_form": true, "ipa": "/ˈnoʊtɪs/", "phonetic": "NOH-tis"}]}
+{"guid": "N20_168", "forms": [{"grammatical_form": "noun/en_singular", "text": "understanding", "is_base_form": true, "ipa": "/ˌʌndərˈstændɪŋ/", "phonetic": "un-der-STAN-ding"}]}

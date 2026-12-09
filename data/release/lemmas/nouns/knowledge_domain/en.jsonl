@@ -141,3 +141,5 @@
 {"guid": "N21_184", "forms": [{"grammatical_form": "noun/en_singular", "text": "familiarity", "is_base_form": true, "ipa": "/fəˌmɪliˈærəti/", "phonetic": "fuh-mil-ee-AIR-uh-tee"}]}
 {"guid": "N21_185", "forms": [{"grammatical_form": "noun/en_singular", "text": "astrology", "is_base_form": true, "ipa": "/əˈstrɑlədʒi/", "phonetic": "uh-STRAH-luh-jee"}]}
 {"guid": "N21_186", "forms": [{"grammatical_form": "noun/en_singular", "text": "lore", "is_base_form": true, "ipa": "/lɔr/", "phonetic": "LOR"}]}
+{"guid": "N21_187", "forms": [{"grammatical_form": "noun/en_singular", "text": "study", "is_base_form": true, "ipa": "/ˈstʌdi/", "phonetic": "STUH-dee"}]}
+{"guid": "N21_188", "forms": [{"grammatical_form": "noun/en_singular", "text": "understanding", "is_base_form": true, "ipa": "/ˌʌndərˈstændɪŋ/", "phonetic": "un-der-STAN-ding"}]}
