@@ -65,6 +65,20 @@ class TestNounRegularPlurals(unittest.TestCase):
                 assert forms is not None
                 self.assertEqual(forms["plural"], singular + "s")
 
+    def test_man_compound_takes_men(self) -> None:
+        known = {"gentle"}.__contains__
+        forms = build_noun_forms("gentleman", is_known_word=known)
+        assert forms is not None
+        self.assertEqual(forms["plural"], "gentlemen")
+
+    def test_unconfirmed_man_noun_falls_through(self) -> None:
+        # "human" takes -s and "fisherman" -men; neither is guessed.
+        known = {"gentle"}.__contains__
+        for singular in ("human", "fisherman"):
+            with self.subTest(singular=singular):
+                self.assertIsNone(build_noun_forms(singular, is_known_word=known))
+        self.assertIsNone(build_noun_forms("gentleman"))
+
     def test_double_f_never_takes_ves(self) -> None:
         for singular, plural in (("giraffe", "giraffes"), ("cliff", "cliffs")):
             with self.subTest(singular=singular):

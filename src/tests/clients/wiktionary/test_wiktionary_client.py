@@ -1162,6 +1162,7 @@ from langtools.en.utils import (
     generate_present_participle,
     generate_regular_plural,
     generate_superlative,
+    man_compound_plural,
     should_double_final_consonant,
 )
 from langtools.en.wiktionary import EnglishParser
@@ -1225,6 +1226,43 @@ class TestEnglishUtils(unittest.TestCase):
         # Soft /tS/ "-ch" still takes "-es".
         self.assertEqual(generate_regular_plural("church"), "churches")
         self.assertEqual(generate_regular_plural("watch"), "watches")
+
+    def test_generate_regular_plural_man_compounds(self) -> None:
+        """ "-man" takes "-men" when the part before "man" is a known word."""
+        known = {"gentle", "police", "english", "bats"}.__contains__
+        for singular, plural in (
+            ("man", "men"),
+            ("woman", "women"),
+            ("gentleman", "gentlemen"),
+            ("policeman", "policemen"),
+            ("batsman", "batsmen"),
+            ("Englishman", "Englishmen"),
+        ):
+            with self.subTest(singular=singular):
+                self.assertEqual(generate_regular_plural(singular, known), plural)
+
+    def test_generate_regular_plural_non_compound_man(self) -> None:
+        """A "-man" word whose first part is not a known word takes "-s"."""
+        known = {"gentle", "police"}.__contains__
+        for singular in ("human", "caiman", "shaman", "talisman", "Oman", "German"):
+            with self.subTest(singular=singular):
+                self.assertEqual(generate_regular_plural(singular, known), singular + "s")
+
+    def test_generate_regular_plural_man_without_dictionary(self) -> None:
+        """Without a dictionary only "man" and "woman" are recognised."""
+        self.assertEqual(generate_regular_plural("woman"), "women")
+        self.assertEqual(generate_regular_plural("human"), "humans")
+        self.assertEqual(generate_regular_plural("policeman"), "policemans")
+
+    def test_man_compound_plural_declines_unknown_stems(self) -> None:
+        """ "None" means "not shown to be a compound", for callers to decline."""
+        known = {"police", "hu", "o"}.__contains__
+        self.assertEqual(man_compound_plural("policeman", known), "policemen")
+        self.assertIsNone(man_compound_plural("fisherman", known))
+        # Two-letter and one-letter stems are never words here.
+        self.assertIsNone(man_compound_plural("human", known))
+        self.assertIsNone(man_compound_plural("oman", known))
+        self.assertIsNone(man_compound_plural("policeman"))
 
     def test_generate_3s_present_s(self) -> None:
         """Test 3rd person singular with -s."""

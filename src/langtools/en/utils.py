@@ -1,6 +1,6 @@
 """English-specific utility functions."""
 
-from typing import List, Set
+from typing import Callable, List, Optional, Set, Tuple
 
 # Verbs whose final syllable is stressed and therefore double the final
 # consonant despite having more than one syllable (e.g. "prefer" -> "preferred").
@@ -52,6 +52,43 @@ HARD_CH_NOUNS: Set[str] = {
     "patriarch",
     "stomach",
 }
+
+# "man" itself and the one compound whose first part is not a modern word.
+_MAN_BASE_NOUNS: Tuple[str, ...] = ("man", "woman")
+
+# Shortest first part accepted as a word in a "man" compound.  Two-letter
+# stems are noise, not words: "human" ("hu"), "Oman" ("o").
+_MIN_MAN_COMPOUND_STEM = 3
+
+
+def man_compound_plural(
+    word: str, is_known_word: Optional[Callable[[str], bool]] = None
+) -> Optional[str]:
+    """The "-men" plural of a "man" compound, or ``None`` if *word* is not one.
+
+    A noun ending in "man" is a compound of "man" -- and changes to "-men" --
+    when what comes before "man" is itself an English word: "police|man",
+    "chair|man", "bats|man".  Non-compounds take a plain "-s" ("human",
+    "caiman", "shaman", "talisman"), and nothing in their spelling marks them,
+    so the test is a dictionary lookup rather than a list of exceptions.
+    *is_known_word* is that dictionary; without one only "man" and "woman"
+    are recognised.
+
+    ``None`` means "not shown to be a compound", not "takes -s": "fisherman"
+    is a compound even if "fisher" is not in the dictionary.  Callers that
+    must not guess should decline the word rather than add "-s".
+    """
+    lowered = word.lower()
+    if lowered in _MAN_BASE_NOUNS:
+        return word[:-2] + "en"
+    if not lowered.endswith("man") or is_known_word is None:
+        return None
+    stem = lowered[:-3]
+    if len(stem) < _MIN_MAN_COMPOUND_STEM or not stem.isalpha():
+        return None
+    if not is_known_word(stem):
+        return None
+    return word[:-2] + "en"
 
 
 def _count_syllable_groups(word: str) -> int:
@@ -142,7 +179,9 @@ def clean_form(text: str) -> List[str]:
     return forms
 
 
-def generate_regular_plural(word: str) -> str:
+def generate_regular_plural(
+    word: str, is_known_word: Optional[Callable[[str], bool]] = None
+) -> str:
     """
     Generate regular English plural form.
 
@@ -156,6 +195,9 @@ def generate_regular_plural(word: str) -> str:
 
     Args:
         word: Singular noun
+        is_known_word: Dictionary lookup for :func:`man_compound_plural`.
+            Without it, only "man" and "woman" get "-men"; any other "-man"
+            word gets "-s", which is wrong for "policeman".
 
     Returns:
         Plural form following regular rules
@@ -197,6 +239,11 @@ def generate_regular_plural(word: str) -> str:
     # This is a heuristic
     if word.endswith("o") and word[-2:] not in ("oo", "io", "eo"):
         return word + "es"
+
+    # "man" and its compounds: "policeman" -> "policemen", "woman" -> "women".
+    man_plural = man_compound_plural(word, is_known_word)
+    if man_plural is not None:
+        return man_plural
 
     # Regular plural: add -s
     return word + "s"

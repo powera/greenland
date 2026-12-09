@@ -38,6 +38,10 @@ Nouns (``build_noun_forms``)
     5. Everything else takes the regular ``-s``/``-es``/``-ies`` rule, which
        also covers the hard-``-ch`` ("stomach" -> "stomachs") and
        ``-ff``/``-ffe`` ("giraffe" -> "giraffes") spelling exceptions.
+    6. ``-man`` nouns take ``-men`` when the part before "man" is a known
+       word ("policeman" -> "policemen"), via the caller's dictionary.  Any
+       other ``-man`` noun falls through, since nothing in the spelling
+       separates "human" and "shaman" (``-s``) from a compound.
 
 Adjectives (``build_adjective_forms``)
     1. Explicit ``comparative``/``superlative`` facts win outright; a lemma in
@@ -60,13 +64,14 @@ Adverbs (``build_adverb_forms``)
     ``more``/``most`` and everything else falls through.
 """
 
-from typing import Dict, Optional, Tuple
+from typing import Callable, Dict, Optional, Tuple
 
 from langtools.en.utils import (
     HARD_CH_NOUNS,
     generate_comparative,
     generate_regular_plural,
     generate_superlative,
+    man_compound_plural,
 )
 
 # Values of the "number_type" grammar fact that suppress the plural slot.
@@ -122,6 +127,7 @@ def build_noun_forms(
     countability: Optional[str] = None,
     number_type: Optional[str] = None,
     irregular_plural: Optional[str] = None,
+    is_known_word: Optional[Callable[[str], bool]] = None,
 ) -> Optional[Dict[str, str]]:
     """Build ``singular``/``plural`` for *noun*, or ``None`` if unsure.
 
@@ -136,6 +142,9 @@ def build_noun_forms(
             ``"plurale_tantum"`` or ``"singulare_tantum"``). Older data may
             still use ``"uncountable"`` or ``"both"``.
         irregular_plural: The ``plural`` fact, used verbatim when present.
+        is_known_word: English dictionary lookup, used to recognise "man"
+            compounds (see :func:`langtools.en.utils.man_compound_plural`).
+            Without it every "-man" noun but "man"/"woman" falls through.
 
     Returns:
         A mapping with ``singular`` and usually ``plural``; uncountable and
@@ -164,6 +173,15 @@ def build_noun_forms(
         _REGULAR_DESPITE_AMBIGUOUS_ENDING
     ):
         return None
+
+    if singular.endswith("man"):
+        # "policeman" -> "policemen" when "police" is a known word; "human",
+        # "shaman" and a compound whose first part is not in the dictionary
+        # ("fisherman") fall through rather than risk "-mans".
+        man_plural = man_compound_plural(singular, is_known_word)
+        if man_plural is None:
+            return None
+        return {"singular": singular, "plural": man_plural}
 
     # Hard "-ch" ("stomach" -> "stomachs") and "-ff"/"-ffe" ("giraffe" ->
     # "giraffes") are handled by generate_regular_plural itself; the
