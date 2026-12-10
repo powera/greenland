@@ -4,7 +4,7 @@ Greenland is the core data and tooling repository for the **Trakaido** language-
 It combines a multilingual linguistic database, editing interfaces, automation agents,
 and language-model evaluation tools.
 
-**Python 3.12+** | **SQLite-backed** | **15 supported languages**
+**Python 3.12+** | **SQLite (local) / PostgreSQL (prod)** | **~70 languages, 5 served**
 
 ## Main Components
 
@@ -26,9 +26,18 @@ and language-model evaluation tools.
 
 ## Supported Languages
 
-English, Lithuanian, Chinese (Simplified), Chinese (Traditional), French,
-German, Spanish, Portuguese, Korean, Swahili, Vietnamese, Japanese, Italian,
-Dutch, Swedish.
+English is the pivot language. Target languages are tiered in
+`src/storage/translation_helpers.py`:
+
+- **Tier 1 (served in Trakaido):** Lithuanian, Chinese (Simplified), French,
+  Spanish, Spanish (Latin America)
+- **Tier 2:** German, Italian, Dutch, Portuguese, Swedish
+- **Tier 3 (experimental):** 15 languages, including Vietnamese, Japanese,
+  Korean, Portuguese (Brazil) and Chinese (Taiwan)
+- **Tier 4 (minimal coverage):** 45 more, plus an "ancient" group (Latin,
+  Sanskrit, Ancient Greek, Classical Arabic, Old Norse)
+
+Regional varieties are defined in `src/langtools/dialect_overrides.py`.
 
 ## Quick Start
 
@@ -41,8 +50,8 @@ PYTHONPATH=src python src/barsukas/app.py
 # Open an interactive shell with project imports
 PYTHONPATH=src python -i src/interactive.py
 
-# Run tests
-./run_tests.sh base
+# Run tests (smoke | affected | all)
+./run_tests.sh smoke
 ```
 
 ## Repository Layout
@@ -52,19 +61,23 @@ greenland/
 ├── src/                 # Application and tooling source code
 ├── api/                 # Typed HTTP client facade over the Barsukas API
 ├── data/                # Source corpora and versioned release data
-├── audio/               # Audio tooling (git submodule: powera/audiotools)
+├── audio/               # Audio research tooling (git submodule: powera/audiotools);
+│                        #   production audio lives in src/audiotools
 ├── prompts/             # Prompt templates used by agents/tools
 ├── docs/                # Project documentation
-├── scripts/             # Bootstrap, pipeline, and pre-commit check scripts
+├── migrations/          # Dated one-off data migrations (YYYYMMDD_*.py)
+├── scripts/             # Bootstrap, wordlist import, and pre-commit check scripts
 ├── strings/             # Localized UI string catalogs for Barsukas
 ├── prod/                # Production deployment configuration
 ├── .githooks/           # Git hooks (pre-commit config)
 ├── pyproject.toml       # Python/tooling configuration
-└── run_tests.sh         # Test runner entry point (smoke|base|all)
+└── run_tests.sh         # Test runner entry point (smoke|affected|all)
 ```
 
 ## Documentation
 
+- [OVERVIEW.md](OVERVIEW.md) — what the system does: data model, languages, data flow
+- [PHILOSOPHY.md](PHILOSOPHY.md) — design and editorial principles
 - [INSTALL.md](INSTALL.md) — setup, database initialization, running tests
 - [CONTRIBUTING.md](CONTRIBUTING.md) — contribution guidelines
 - [src/README.md](src/README.md) — source-level structure and agent list

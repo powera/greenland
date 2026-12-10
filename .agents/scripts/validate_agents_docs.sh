@@ -27,13 +27,13 @@ for file in "${required_files[@]}"; do
     continue
   fi
 
-  if ! head -n 1 "$path" | rg -q '^# .+ - Current Status$'; then
+  if ! head -n 1 "$path" | grep -Eq '^# .+ - Current Status$'; then
     echo "[ERROR] Invalid title format in $file (expected '# <Repo> - Current Status')"
     status=1
   fi
 
   for section in "${required_sections[@]}"; do
-    if ! rg -q "^${section}$" "$path"; then
+    if ! grep -Eq "^${section}$" "$path"; then
       echo "[ERROR] Missing section '${section}' in $file"
       status=1
     fi
