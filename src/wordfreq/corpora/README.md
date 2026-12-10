@@ -80,6 +80,9 @@ and writes only the JSON files, which are in version control. It took about
 | `oanc_slate` | ~1 min | `/Volumes/Dorothy Day/data/oanc` |
 | 9 Wikipedia | ~10 min (`wiki_history` alone 3.5 min) | `data/working/wiki_cache`; the dump is needed only for uncached titles |
 
+`scripts/build_all_corpora.sh` runs exactly these steps; the loop is kept here
+for reference and for rebuilding a single corpus:
+
 ```bash
 export GREENLAND_DISABLE_LLM=1 PYTHONPATH=src
 for c in 19th_books 20th_books religious_translated early_modern_science cooking; do
