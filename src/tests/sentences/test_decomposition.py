@@ -63,8 +63,6 @@ def test_all_schema_builders_share_one_word_shape() -> None:
     editing build_decomposed_word_schema alone; this test fails if a caller
     starts inlining its own copy again.
     """
-    from verbalator.actions.decomposition import DecompositionAction
-
     canonical = build_decomposed_word_schema()
 
     single = build_single_language_decomposition_schema()
@@ -76,10 +74,7 @@ def test_all_schema_builders_share_one_word_shape() -> None:
     legacy = build_decomposition_schema(target_languages=["lt"], include_english=False)
     legacy_word = legacy["properties"]["words_lt"]["items"]
 
-    verbalator = DecompositionAction().build_schema()
-    verbalator_word = verbalator["properties"]["languages"]["items"]["properties"]["words"]["items"]
-
-    for word_schema in (single_word, multi_word, legacy_word, verbalator_word):
+    for word_schema in (single_word, multi_word, legacy_word):
         assert word_schema["properties"] == canonical["properties"]
         assert sorted(word_schema["required"]) == sorted(canonical["required"])
 

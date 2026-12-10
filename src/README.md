@@ -33,7 +33,6 @@ src/
 ├── sentences/             # Sentence and conversation workflows
 ├── strings/               # Barsukas UI string localization tooling
 ├── words/                 # Word-level capabilities; pending_imports/ holds the review queue
-├── verbalator/            # Text analysis tooling
 ├── workqueue/             # Background task queue (capability-named tasks)
 ├── regtest/               # Regression snapshots (langtools output, release export)
 ├── tests/                 # Tests
