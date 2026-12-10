@@ -14,7 +14,7 @@ pip install -e .
 # Install development dependencies (black, mypy, pytest)
 pip install -e ".[dev]"
 
-# Install ML dependencies (optional, for benchmarks)
+# Install local TTS and ML model dependencies (optional)
 pip install -e ".[ml]"
 ```
 
@@ -44,9 +44,6 @@ When setting up a new environment, initialize it:
 PYTHONPATH=src python src/agents/pradzia.py
 ```
 
-A secondary benchmarks database (`src/benchmarks/schema/benchmarks.db`) is also
-gitignored and created on first use.
-
 ## API Keys
 
 LLM API keys are stored in `keys/` (gitignored). Create this directory and add
@@ -55,39 +52,40 @@ key files as needed by the providers you use (OpenAI, Anthropic, Google).
 ## Running the Web Editor
 
 ```bash
-# Start Barsukas on port 5555
-PYTHONPATH=src python src/barsukas/app.py
-
-# Or use the launch script:
+# Start Barsukas (web server + workqueue worker) on port 5555
 src/barsukas/launch.sh
 ```
 
-Access at `http://127.0.0.1:5555`.
+Access at `http://127.0.0.1:5555`. Use `launch.sh` rather than running
+`app.py` directly: its loop is what brings Barsukas back after a restart from
+the Settings page.
 
 ## Running Tests
 
 ```bash
-# Fast import/startup checks; run on every commit
+# Import and Barsukas-startup checks (~1s); run frequently
 ./run_tests.sh smoke
 
-# The tests known to pass; run often, not every commit
-./run_tests.sh base
+# Tests covering the directories you changed; the normal check after a change
+./run_tests.sh affected
 
-# Everything, including known-failing suites
+# Everything (~45s); run once, after black and mypy, before pushing
 ./run_tests.sh all
 ```
 
-Extra arguments are passed through to pytest, so you can narrow a run:
+`affected` maps changed directories to test directories through
+`src/tests/affected_map.py`. Extra arguments are passed through to pytest, so
+you can narrow a run:
 
 ```bash
 # Specific directory
-./run_tests.sh base src/tests/wordfreq
+./run_tests.sh all src/tests/wordfreq
 
 # Specific file
-./run_tests.sh base src/tests/wordfreq/test_storage.py
+./run_tests.sh all src/tests/wordfreq/test_storage.py
 
 # By keyword, stopping at the first failure
-./run_tests.sh base -k combined_rank -x
+./run_tests.sh all -k combined_rank -x
 ```
 
 ## Running Agents
@@ -124,9 +122,7 @@ These are not checked in and must be initialized or copied:
 
 - `keys/` - API keys
 - `data/wordfreq/linguistics.sqlite` - Linguistics database
-- `src/benchmarks/schema/benchmarks.db` - Benchmarks database
 - `src/clients/data/batch_tracking.sqlite` - Batch tracking
-- `src/wordfreq/output/` - Generated outputs
 
 ## Key Path Constants
 
@@ -137,6 +133,5 @@ All important paths are defined in `src/constants.py`:
 | `SRC_DIR` | `src/` |
 | `PROJECT_ROOT` | Repository root |
 | `WORDFREQ_DB_PATH` | `data/wordfreq/linguistics.sqlite` |
-| `SQLITE_DB_PATH` | `src/benchmarks/schema/benchmarks.db` |
 | `KEY_DIR` | `keys/` |
 | `OUTPUT_DIR` | `../greenland_output` |

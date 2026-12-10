@@ -44,6 +44,8 @@ content is in the database - it is faster and less dense than doing sqlite queri
 
 The main purpose of the project is to create a multilingual linguistic
 database, and to generate files for the Trakaido language-learning app.
+OVERVIEW.md describes the product, data model and data flow; PHILOSOPHY.md
+explains the reasons behind the rules in this file.
 
 Use DataSourceConfig (defined in src/storage/backend/config.py) to
 pass configuration (db_path, model_name, debug, backend_type, etc.) to agents
@@ -160,6 +162,20 @@ for database selection, and be safe to rerun.
 When writing HTML templates, try to avoid inline CSS/JS; use separate files.
 Also, always use ordinary form submits for POST data - do not do an AJAX-based
 submission.  Avoid using disappearing UX elements most of the time.
+
+== Common mistakes ==
+
+* Don't run a package's cli.py directly (e.g. src/exports/wireword/cli.py): it
+  defines the commands but has no __main__ guard, so it exits 0 having done
+  nothing.  Run the package (`python -m exports.wireword`) or the agent wrapper.
+* Restart Barsukas after changing code it has loaded (new batch job
+  registrations, workqueue handlers, route changes); the running process keeps
+  the old code.  Restart from the Settings page, POST /api/v1/admin/restart, or
+  api.admin.restart().  This only works under src/barsukas/launch.sh, whose loop
+  relaunches on the restart exit code.
+* Generated audio always goes to S3 staging (staging/{language}/{voice}/{md5}.mp3
+  plus its manifest), never only to a local directory and never straight to
+  prod/.  Audio reaches prod through review.
 
 == Testing ==
 
