@@ -4,7 +4,7 @@ import json
 from types import TracebackType
 from typing import Any, Optional, cast
 
-from sqlalchemy.orm import Session
+from sqlalchemy.orm import Mapper, Session, class_mapper
 
 from langtools.mechanical_inputs import MechanicalInputs
 from storage.models.grammar_fact import GrammarFact
@@ -86,23 +86,15 @@ class MechanicalBatch:
         token_ids: dict[str, int] = {}
         for start in range(0, len(texts), 500):
             chunk = texts[start : start + 500]
-            existing = dict(
-                self.session.query(WordToken.token, WordToken.id)
-                .filter(WordToken.language_code == self.language, WordToken.token.in_(chunk))
-                .all()
-            )
+            existing = self._existing_token_ids(chunk)
             missing = [
                 dict(token=value, language_code=self.language)
                 for value in chunk
                 if value not in existing
             ]
             if missing:
-                self.session.bulk_insert_mappings(WordToken, missing)
-                existing = dict(
-                    self.session.query(WordToken.token, WordToken.id)
-                    .filter(WordToken.language_code == self.language, WordToken.token.in_(chunk))
-                    .all()
-                )
+                self.session.bulk_insert_mappings(class_mapper(WordToken), missing)
+                existing = self._existing_token_ids(chunk)
             token_ids.update(existing)
         for row in self.forms:
             row["word_token_id"] = token_ids[row["derivative_form_text"]]
@@ -110,14 +102,24 @@ class MechanicalBatch:
             row["word_token_id"] = token_ids[row["variant_form_text"]]
         # These forms have no pronunciation; their rhyme key is necessarily NULL.
         # Bulk mappings intentionally avoid per-row ORM insert hooks/refreshes.
-        for model, rows in (
-            (GrammarFact, self.facts),
-            (DerivativeForm, self.forms),
-            (VariantForm, self.variants),
-            (OperationLog, self.logs),
-        ):
+        inserts: list[tuple[Mapper[Any], list[dict[str, Any]]]] = [
+            (class_mapper(GrammarFact), self.facts),
+            (class_mapper(DerivativeForm), self.forms),
+            (class_mapper(VariantForm), self.variants),
+            (class_mapper(OperationLog), self.logs),
+        ]
+        for mapper, rows in inserts:
             if rows:
-                self.session.bulk_insert_mappings(model, rows)
+                self.session.bulk_insert_mappings(mapper, rows)
+
+    def _existing_token_ids(self, texts: list[str]) -> dict[str, int]:
+        """Map each of ``texts`` that already has a WordToken in this language to its id."""
+        rows = (
+            self.session.query(WordToken.token, WordToken.id)
+            .filter(WordToken.language_code == self.language, WordToken.token.in_(texts))
+            .all()
+        )
+        return dict(row.tuple() for row in rows)
 
 
 def current_batch(session: Session) -> Optional[MechanicalBatch]:
