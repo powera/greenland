@@ -20,7 +20,7 @@ src/tests/clients exercise more langtools code than src/tests/langtools does.
 A mirror-only map would have missed all of it.
 
 Source dirs with no tests of their own (audioshoe, strings, exports, util,
-verbalator, reports) map to whatever actually covers them.
+reports) map to whatever actually covers them.
 
 Regenerate the underlying measurement with tools/measure_test_coverage.py after
 a large refactor, then update this map by hand.  Over-selection is the intended
@@ -49,7 +49,6 @@ DIRECTORY_MAP: dict[str, tuple[str, ...]] = {
     "storage": ("storage", "barsukas", "words", "wordfreq", "sentences", "quality"),
     "strings": ("strings", "barsukas"),
     "util": ("clients", "workqueue", "sentences", "agents", "benchmarks"),
-    "verbalator": ("sentences",),
     "verification": ("words", "storage"),
     "wordfreq": ("wordfreq", "words", "sentences", "storage"),
     "words": ("words", "agents", "sentences", "barsukas", "quality"),

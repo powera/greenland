@@ -81,8 +81,8 @@ def _normalize_target_languages(target_languages: List[str]) -> List[str]:
 def build_decomposed_word_schema(*, additional_properties: bool = True) -> Dict[str, Any]:
     """Return the canonical JSON schema for one decomposed word.
 
-    Every decomposition path - single-language, multi-language, translate+
-    decompose, and verbalator - shares this shape. Add new per-word fields
+    Every decomposition path - single-language, multi-language, and translate+
+    decompose - shares this shape. Add new per-word fields
     here and only here, so the schemas cannot drift apart.
 
     Set ``additional_properties=False`` for providers that need the object

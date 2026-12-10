@@ -21,4 +21,3 @@ and/or `context.txt`.
 - `synonyms/` — synonym discovery
 - `translation/` — word, definition, and sentence translation
 - `validation/` — definition/lemma/translation validation
-- `verbalator/` — text analysis prompts for the verbalator tooling
