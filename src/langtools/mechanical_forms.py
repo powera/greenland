@@ -162,14 +162,18 @@ def build_for_lemma_with_metadata(session: Session, lemma: Any, language_code: s
 def build_variant_paradigm(
     session: Session, lemma: Any, language_code: str, text: str
 ) -> Optional[Dict[str, str]]:
-    """Inflect a spelling variant, or None if the language has no variant rules."""
+    """Inflect a spelling variant, or None if the language has no variant rules.
+
+    The multi-word guard applies to the text being inflected, which here is the
+    variant's own: "spinning" beside "indoor cycling" is one word and inflects
+    by rule.  Whether a multi-word lemma's facts are enough to inflect its
+    variant is the language builder's question.
+    """
     module = _modules().get(language_code)
     builder = getattr(module, "build_variant_paradigm", None) if module else None
     if builder is None:
         return None
-    if getattr(module, "USES_LEMMA_TEXT", False) and not is_mechanically_safe_lemma_text(
-        lemma.lemma_text or ""
-    ):
+    if getattr(module, "USES_LEMMA_TEXT", False) and not is_mechanically_safe_lemma_text(text):
         return None
     result: Optional[Dict[str, str]] = builder(session, lemma, lemma.pos_type.lower(), text)
     return result
