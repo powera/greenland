@@ -136,8 +136,14 @@ def build_paradigm(
         )
         # The plural the database already holds wins over the rule's: it may be
         # one the rules declined ("cactus"), and the possessive must agree
-        # with the plural actually stored.
-        plural = _stored_plural(session, lemma) or (forms or {}).get("plural")
+        # with the plural actually stored.  Not when the rules answered and
+        # gave no plural (an uncountable noun): a stored "happinesses" is then
+        # a leftover from before the fact, and letting it win would make it
+        # look derivable, so the release export would withhold it rather
+        # than show it.
+        rule_says_no_plural = forms is not None and "plural" not in forms
+        stored = None if rule_says_no_plural else _stored_plural(session, lemma)
+        plural = stored or (forms or {}).get("plural")
         possessives = build_possessive_forms(
             word, plural, plurale_tantum=number_type == "plurale_tantum"
         )
@@ -181,9 +187,17 @@ def build_variant_paradigm(
     the pattern.  Only irregular *spellings* are dropped: an irregular
     plural stored for the lemma ("people") is not the variant's, and
     applying it would give the variant the lemma's spelling.
+
+    A multi-word lemma gets no forms of its own, so nothing has ever settled
+    its grammar, and the rules' defaults (countable, gradable) would be a
+    guess: "spinning" beside "indoor cycling" is not "spinnings".  Its variant
+    is inflected only once the deciding fact is stored.
     """
+    multi_word = len((lemma.lemma_text or "").split()) > 1
     if pos_type == "noun":
         (countability,) = read_facts(session, lemma.id, "en", "countability")
+        if multi_word and not countability:
+            return None
         forms = build_noun_forms(
             text, countability, None, None, is_known_word=known_english_words(session)
         )
@@ -193,6 +207,8 @@ def build_variant_paradigm(
         return {**(forms or {}), **(possessives or {})}
     if pos_type in ("adjective", "adverb"):
         (gradability,) = read_facts(session, lemma.id, "en", "gradability")
+        if multi_word and not gradability:
+            return None
         builder: Callable[..., Optional[Dict[str, str]]] = (
             build_adjective_forms if pos_type == "adjective" else build_adverb_forms
         )

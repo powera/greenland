@@ -97,10 +97,45 @@ def test_single_word_lemmas_still_get_forms(session: Session) -> None:
     assert dog_forms is not None and dog_forms["plural"] == "dogs"
 
 
-def test_multi_word_lemma_variants_get_no_forms(session: Session) -> None:
+def test_multi_word_variant_text_gets_no_forms(session: Session) -> None:
     lemma = _lemma(session, "ice cream", "noun", countability="uncountable")
 
-    assert build_variant_paradigm(session, lemma, "en", "icecream") is None
+    assert build_variant_paradigm(session, lemma, "en", "ice creams") is None
+
+
+def test_single_word_variant_of_multi_word_lemma_follows_its_facts(session: Session) -> None:
+    """The guard is on the variant's text; the lemma's facts decide the forms."""
+    cycling = _lemma(session, "indoor cycling", "noun", countability="uncountable")
+    forms = build_variant_paradigm(session, cycling, "en", "spinning")
+    assert forms is not None and forms["singular"] == "spinning"
+    assert "plural" not in forms
+
+    destination = _lemma(session, "tourist destination", "noun", countability="countable")
+    forms = build_variant_paradigm(session, destination, "en", "destination")
+    assert forms is not None and forms["plural"] == "destinations"
+
+
+def test_single_word_variant_of_multi_word_lemma_needs_the_fact(session: Session) -> None:
+    """With no countability stored, the rule's countable default is a guess."""
+    lemma = _lemma(session, "network traffic", "noun")
+
+    assert build_variant_paradigm(session, lemma, "en", "traffic") is None
+
+
+def test_stored_plural_does_not_override_uncountable(session: Session) -> None:
+    """A plural stored before the countability fact is not derivable."""
+    lemma = _lemma(session, "happiness", "noun", countability="uncountable")
+    stale = DerivativeForm(
+        lemma_id=lemma.id,
+        language_code="en",
+        grammatical_form="noun/en_plural",
+        derivative_form_text="happinesses",
+        is_base_form=False,
+    )
+    session.add(stale)
+    session.flush()
+
+    assert not is_derivable(session, lemma, stale)
 
 
 def test_existing_multi_word_forms_are_no_longer_derivable(session: Session) -> None:
