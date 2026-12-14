@@ -40,7 +40,12 @@ from audioshoe.espeak import EspeakVoice
 from audioshoe.qwen.types import QwenVoice
 from audioshoe.piper import PiperVoice
 from audiotools.review_records import propagate_asset_review
-from barsukas.helpers.audio_analysis import analyze_review, expected_ipa, local_clip
+from barsukas.helpers.audio_analysis import (
+    analyze_review,
+    expected_ipa,
+    local_clip,
+    review_clip_url,
+)
 from barsukas.helpers.audio_helpers import (
     link_audio_to_lemma,
     sync_rejection_to_s3,
@@ -493,9 +498,16 @@ def analyze_file(review_id: int) -> ResponseReturnValue:
         logger.exception("Analysis failed for audio review %s", review_id)
         flash("Unable to load or analyze this clip. See the Barsukas log for details.", "error")
     else:
+        clip_url = review_clip_url(review) or url_for(
+            "audio.serve_audio_file",
+            language=review.language_code,
+            voice=review.voice_name,
+            filename=review.filename,
+        )
         return render_template(
             "audio/analysis.html",
             review=review,
+            clip_url=clip_url,
             expected=expected_ipa(review),
             detected=detected,
             report=report,

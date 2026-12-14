@@ -50,11 +50,23 @@ def local_clip(language: str, voice: str, filename: str) -> Path | None:
     return None
 
 
+def review_clip_url(review: AudioQualityReview) -> str | None:
+    """CDN URL of this review's exact recording.
+
+    A prod URL can name a later recording of the same word, so only a URL
+    containing the review's md5 counts.
+    """
+    for url in (review.s3_prod_url, review.s3_staging_url):
+        if url and review.manifest_md5 in url:
+            return url
+    return None
+
+
 def _clip_bytes(review: AudioQualityReview) -> bytes:
     import requests
 
     limit = 10 * 1024 * 1024
-    url = review.s3_prod_url or review.s3_staging_url
+    url = review_clip_url(review)
     if url:
         cdn = current_app.config.get("S3_CDN_BASE_URL", Config.S3_CDN_BASE_URL)
         if not url.startswith(cdn.rstrip("/") + "/"):

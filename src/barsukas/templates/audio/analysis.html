@@ -5,7 +5,6 @@
     <a href="{{ url_for('audio.review_file', review_id=review.id) }}">← Review audio</a>
     <h1 class="mt-3">{{ review.expected_text }}</h1>
     <p>{{ review.language_code }} · {{ review.display_voice }} · {{ review.filename }}</p>
-    {% set clip_url = review.s3_prod_url or review.s3_staging_url or url_for('audio.serve_audio_file', language=review.language_code, voice=review.voice_name, filename=review.filename) %}
     <audio class="w-100" controls preload="metadata" src="{{ clip_url }}"></audio>
     <p><a href="{{ clip_url }}" target="_blank" rel="noopener">Open original recording ↗</a></p>
     <dl class="row">
@@ -20,6 +19,10 @@
     </dl>
     <p class="text-muted">Experimental estimates. Unclassified sounds are omitted from the summary.
         This analysis does not change the review status.</p>
+    <p class="text-muted">Rhotics are written in the language's usual form (r, ɾ or ʁ) but mean
+        "some r sound": trill, tap and uvular are not told apart. A detected ɹ has the low third
+        formant of English r. <strong>D</strong> is a voiced stop (b, d or g) heard only as closure
+        voicing, whose place was not measured. The segment table marks each class symbol.</p>
     <iframe title="Waveform, spectrogram and sound segments" sandbox
             class="w-100 border rounded" height="1100" srcdoc="{{ report }}"></iframe>
 </div>
