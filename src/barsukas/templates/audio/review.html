@@ -53,6 +53,11 @@
                 </audio>
             </div>
 
+            <a href="{{ url_for('audio.analyze_file', review_id=review.id) }}"
+               class="btn btn-outline-primary" target="_blank" rel="noopener">
+                <i class="bi bi-soundwave"></i> Analyze sounds (IPA) ↗
+            </a>
+
             <!-- Metadata -->
             <div class="row mt-4">
                 <div class="col-md-6">

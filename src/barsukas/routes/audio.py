@@ -40,6 +40,7 @@ from audioshoe.espeak import EspeakVoice
 from audioshoe.qwen.types import QwenVoice
 from audioshoe.piper import PiperVoice
 from audiotools.review_records import propagate_asset_review
+from barsukas.helpers.audio_analysis import analyze_review, expected_ipa, local_clip
 from barsukas.helpers.audio_helpers import (
     link_audio_to_lemma,
     sync_rejection_to_s3,
@@ -464,22 +465,42 @@ def serve_audio_file(language: str, voice: str, filename: str) -> ResponseReturn
     if not audio_base_dir:
         return jsonify({"error": "Audio directory not configured and no S3 URL available"}), 500
 
-    # Try language code directory first (new structure: e.g., 'lt', 'zh')
-    file_path = Path(audio_base_dir) / language / voice / filename
-
-    # If not found, try legacy language name directory (e.g., 'lithuanian', 'chinese')
-    if not file_path.exists():
-        from storage.translation_helpers import LANGUAGE_NAMES
-
-        legacy_name = LANGUAGE_NAMES.get(language, language).lower()
-        file_path = Path(audio_base_dir) / legacy_name / voice / filename
-
-    logger.info(f"Serving audio file: {file_path} (exists: {file_path.exists()})")
-
-    if not file_path.exists():
-        return jsonify({"error": f"Audio file not found locally: {file_path}"}), 404
+    file_path = local_clip(language, voice, filename)
+    if not file_path:
+        return jsonify({"error": "Audio file not found locally"}), 404
 
     return send_file(str(file_path), mimetype="audio/mpeg")
+
+
+@bp.get("/review/<int:review_id>/analysis")
+def analyze_file(review_id: int) -> ResponseReturnValue:
+    """Render an experimental phonetic report without changing review state."""
+    review = g.db.get(AudioQualityReview, review_id)
+    if review is None:
+        return "Audio review not found", 404
+
+    try:
+        detected, report = analyze_review(review)
+    except ImportError:
+        logger.exception("Audio analysis dependencies unavailable")
+        flash(
+            "Check out the audio submodule and install audio/requirements.txt to analyze clips.",
+            "error",
+        )
+    except ValueError as exc:
+        flash(f"Cannot analyze clip. {exc}", "error")
+    except Exception:
+        logger.exception("Analysis failed for audio review %s", review_id)
+        flash("Unable to load or analyze this clip. See the Barsukas log for details.", "error")
+    else:
+        return render_template(
+            "audio/analysis.html",
+            review=review,
+            expected=expected_ipa(review),
+            detected=detected,
+            report=report,
+        )
+    return redirect(url_for("audio.review_file", review_id=review_id))
 
 
 @bp.route("/review/<int:review_id>", methods=["GET", "POST"])
