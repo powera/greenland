@@ -117,6 +117,37 @@ Score each one with the harness before adopting it.
       promote it into the harness if it scores well against the golden set,
       or leave it as research.
 
+### Phonetic segmenter: most common remaining errors
+
+Measured December 14, 2026 with `qualityreview/ipa_eval.py` on the
+`qualityreview/eval/` set (3,470 clips; de, fr, it, lt, nl, pt, sv). Every
+reference is still eSpeak's estimate; no `reference_ipa` has been written yet.
+Broad accuracy per sound is 32-47% by language, consonants 26-38%.
+Development and held-out words score alike except German (39% vs 32%).
+Counts below are broad errors, so near-miss vowels (e/ɛ) and any rhotic for
+any rhotic are not counted.
+
+1. **Dropped consonants** (2,513): sonorants n 345, r 271, l 269, m 141;
+   stops t 205, p 176, b 123, d 114, k 111. These are probably absorbed into
+   a neighbouring vowel rather than segmented on their own.
+2. **Inserted sounds** (2,501), mostly inside the word (1,690) rather than at
+   its edges (811): j 203, h 174, r 138, l 129, ʁ 111 (most of the ʁ were h
+   before French and Portuguese h was mapped to ʁ), plus vowels. Probably
+   vowel transitions split into separate segments.
+3. **Wrong place, right manner**: stops k→t 102, t→k 84, k→p 65, p→k 35;
+   nasals m→n 109, n→ŋ 42, n→m 39.
+4. **Vowel height**: e→i 125, o→u 106, the commonest of 2,282 vowel
+   substitutions that fall outside the broad classes.
+5. **Sonorant manner**: l→n 56, l→w 36, n→ɹ 36.
+6. **Fricative voicing**: s→z 70, ʃ→ʒ 36.
+7. **v is never detected** (v→n 79, v→j 47). Deferred.
+8. **Voiced stops** improved but remain weak. Only 26-41% are found as stops,
+   up from 19-30%; about a quarter of those found are written D (place not
+   measured).
+
+Writing `reference_ipa`, starting with Lithuanian, should come before tuning
+against these numbers, since part of each count is eSpeak error.
+
 ## 6. Review workflow
 
 Manual review of about 10k files has not been justified without a working
