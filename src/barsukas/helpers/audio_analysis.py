@@ -1,19 +1,13 @@
 """Read-only adapter for the optional audio submodule."""
 
-import importlib
-import io
-import sys
-import tempfile
 from pathlib import Path
-from threading import Lock
 
 from flask import current_app, g
+
+from audiotools.phonetic_analysis import analyze_clip
 from barsukas.config import Config
 from storage.models.schema import AudioQualityReview, DerivativeForm, LemmaTranslation
 from storage.translation_helpers import LANGUAGE_NAMES
-
-# The segmenter's matplotlib renderer uses process-wide pyplot state.
-_render_lock = Lock()
 
 
 def expected_ipa(review: AudioQualityReview) -> str | None:
@@ -81,25 +75,5 @@ def _clip_bytes(review: AudioQualityReview) -> bytes:
 
 
 def analyze_review(review: AudioQualityReview) -> tuple[str, str]:
-    import soundfile as sf
-
-    audio_root = str(Config.BASE_DIR / "audio")
-    if audio_root not in sys.path:
-        sys.path.append(audio_root)
-    segmenter = importlib.import_module("qualityreview.phonetic_segmenter")
-
-    # The report embeds the input bytes as WAV, including for MP3 sources.
-    with sf.SoundFile(io.BytesIO(_clip_bytes(review))) as clip:
-        if clip.frames > 30 * clip.samplerate:
-            raise ValueError("Analysis is limited to clips up to 30 seconds.")
-        samples = clip.read(dtype="float32", always_2d=True).mean(axis=1)
-        rate = clip.samplerate
-    with tempfile.TemporaryDirectory() as folder:
-        path = str(Path(folder) / "clip.wav")
-        sf.write(path, samples, rate)
-        result = segmenter.analyze(path, language=review.language_code)
-        waveform, sr = segmenter.librosa.load(path, sr=segmenter.SAMPLE_RATE)
-        with _render_lock:
-            report = segmenter.format_html(result, waveform, sr)
-    parts = [" " if s.label in ("SIL", "QUIET") else s.ipa or "" for s in result.segments]
-    return " ".join("".join(parts).split()), report
+    word = "" if review.sentence_id else review.expected_text.strip()
+    return analyze_clip(_clip_bytes(review), review.language_code, word=word)

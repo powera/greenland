@@ -112,6 +112,14 @@
             <span><strong>Voice:</strong> <span class="badge bg-info" id="voice">{{ review.display_voice }}</span></span>
         </div>
 
+        <div class="text-center mb-3">
+            <a id="review-details" href="{{ url_for('audio.review_file', review_id=review.id) }}"
+               data-url="{{ url_for('audio.review_file', review_id=0) }}"
+               target="_blank" rel="noopener" class="btn btn-sm btn-outline-primary">
+                Full audio details <i class="bi bi-box-arrow-up-right"></i>
+            </a>
+        </div>
+
         <!-- Issue Tags (collapsible) -->
         <div class="text-center mb-2">
             <button class="btn btn-sm btn-outline-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#issue-tags-container">
