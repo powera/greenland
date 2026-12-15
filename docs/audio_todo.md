@@ -135,11 +135,17 @@ any rhotic are not counted.
    before French and Portuguese h was mapped to ʁ), plus vowels. Probably
    vowel transitions split into separate segments.
 3. **Wrong place, right manner**: stops k→t 102, t→k 84, k→p 65, p→k 35;
-   nasals m→n 109, n→ŋ 42, n→m 39.
+   nasals m→n 109, n→ŋ 42, n→m 39. *Stops improved December 14*: a
+   burst-band profile (`qualityreview/consonant_profiles.json`) moved
+   held-out stop place from 79% to 84%. Nasal place is unchanged: murmur
+   F2/F3 and vowel transitions did not separate m/n/ŋ consistently.
 4. **Vowel height**: e→i 125, o→u 106, the commonest of 2,282 vowel
    substitutions that fall outside the broad classes.
-5. **Sonorant manner**: l→n 56, l→w 36, n→ɹ 36.
-6. **Fricative voicing**: s→z 70, ʃ→ʒ 36.
+5. **Sonorant manner**: l→n 56, l→w 36, n→ɹ 36. *Improved December 14*: a
+   nasal/lateral/other profile moved held-out /l/ from 5% to 13% and
+   nasals from 33% to 39%. Still weak.
+6. **Fricative voicing**: s→z 70, ʃ→ʒ 36. *Improved December 14*: voicing
+   read from the middle of the fricative, 89% to 92% held out.
 7. **v is never detected** (v→n 79, v→j 47). Deferred.
 8. **Voiced stops** improved but remain weak. Only 26-41% are found as stops,
    up from 19-30%; about a quarter of those found are written D (place not
@@ -147,6 +153,12 @@ any rhotic are not counted.
 
 Writing `reference_ipa`, starting with Lithuanian, should come before tuning
 against these numbers, since part of each count is eSpeak error.
+
+Next: **segmentation** (items 1 and 2). Dropped and inserted sounds are now
+the largest error groups, and the labelling fixes above can only help
+segments that exist. Refit the consonant profiles
+(`python -m qualityreview.profile_calibration`) after any segmentation
+change, since they were fitted on today's segment boundaries.
 
 ## 6. Review workflow
 
