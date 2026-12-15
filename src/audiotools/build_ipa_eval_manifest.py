@@ -158,16 +158,22 @@ def sampled_reviews(
 
 def merge(language: str, picked: list[tuple[AudioQualityReview, str]]) -> None:
     folder = EVAL_DIR / language
-    clips = {row["review_id"]: row for row in read_tsv(folder / "clips.tsv")}
+    # Regenerating audio updates the review row in place, so review_id alone
+    # does not identify a recording.
+    clips = {(row["review_id"], row["md5"]): row for row in read_tsv(folder / "clips.tsv")}
+    # New recordings of a known word stay in its split, so no word is in both.
+    word_splits = {row["word"]: row["split"] for row in clips.values()}
     added = 0
     for review, split in picked:
         row = clip_row(review, split)
         if row is None:
             continue
-        if row["review_id"] in clips:
-            clips[row["review_id"]]["url"] = row["url"]
+        key = (row["review_id"], row["md5"])
+        if key in clips:
+            clips[key]["url"] = row["url"]
             continue
-        clips[row["review_id"]] = row
+        row["split"] = word_splits.setdefault(row["word"], row["split"])
+        clips[key] = row
         added += 1
     words = {row["word"]: row for row in read_tsv(folder / "words.tsv")}
     for clip in clips.values():
@@ -183,6 +189,7 @@ def merge(language: str, picked: list[tuple[AudioQualityReview, str]]) -> None:
             r["guid"],
             r["word"],
             r["voice"],
+            r["md5"],
         ),
     )
     write_tsv(folder / "clips.tsv", CLIP_FIELDS, ordered_clips)

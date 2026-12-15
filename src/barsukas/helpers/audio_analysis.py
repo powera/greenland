@@ -6,6 +6,7 @@ from flask import current_app, g
 
 from audiotools.phonetic_analysis import analyze_clip
 from barsukas.config import Config
+from langtools.dialect_overrides import get_translation_language
 from storage.models.schema import AudioQualityReview, DerivativeForm, LemmaTranslation
 from storage.translation_helpers import LANGUAGE_NAMES
 
@@ -13,12 +14,14 @@ from storage.translation_helpers import LANGUAGE_NAMES
 def expected_ipa(review: AudioQualityReview) -> str | None:
     if not review.lemma_id or review.sentence_id:
         return None
+    # Presentation dialects (fr-ca, en-gb) store no text or IPA of their own.
+    text_language = get_translation_language(review.language_code)
     if review.grammatical_form:
         form: DerivativeForm | None = (
             g.db.query(DerivativeForm)
             .filter_by(
                 lemma_id=review.lemma_id,
-                language_code=review.language_code,
+                language_code=text_language,
                 grammatical_form=review.grammatical_form,
                 derivative_form_text=review.expected_text,
             )
@@ -30,7 +33,7 @@ def expected_ipa(review: AudioQualityReview) -> str | None:
         g.db.query(LemmaTranslation)
         .filter_by(
             lemma_id=review.lemma_id,
-            language_code=review.language_code,
+            language_code=text_language,
             translation=review.expected_text,
         )
         .first()
