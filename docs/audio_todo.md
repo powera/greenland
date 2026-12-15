@@ -160,6 +160,20 @@ segments that exist. Refit the consonant profiles
 (`python -m qualityreview.profile_calibration`) after any segmentation
 change, since they were fitted on today's segment boundaries.
 
+Segmentation, December 14 (Spanish added to the eval set, 300 words):
+
+- Done: word-initial consonants lost before the first vowel are recovered
+  from 1 ms onset timing (a click leading the voicing, or murmur before it).
+  Dropped initial consonants 23% to 17% held out, in every language;
+  Spanish broad accuracy 38% to 42% (mostly from Spanish joining the
+  measured languages). Recovered voiced onsets are often the wrong sound
+  (b written n, r written l): presence is reliable, identity is not.
+- Tried and rejected: relaxing the English initial-release recovery for
+  other languages; relabelling trailing QUIET or VOWEL/VOWEL splits as
+  sonorants (about 50% precision); dropping short approximants (real ones
+  are as short). Word-internal and word-final sonorants (n, l, r) are still
+  the main drops.
+
 ## 6. Review workflow
 
 Manual review of about 10k files has not been justified without a working

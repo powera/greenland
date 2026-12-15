@@ -17,10 +17,11 @@ Seed from an earlier audit TSV (columns review_id and optionally split):
   PYTHONPATH=src python src/audiotools/build_ipa_eval_manifest.py \\
       --seed audio/qualityreview/eval_out/consonant-audit.tsv
 
-Or sample single-word reviews for a new language:
+Or sample single words (every voice) for a new language; each word is
+assigned to development or held_out by a stable hash:
 
   PYTHONPATH=src python src/audiotools/build_ipa_eval_manifest.py \\
-      --language es --sample 200 --split development
+      --language es --sample 300
 
 The database is opened read-only in practice: this script only queries it.
 """
@@ -29,6 +30,7 @@ import argparse
 import csv
 import random
 import subprocess
+import zlib
 import sys
 from pathlib import Path
 from typing import Iterable
@@ -120,9 +122,19 @@ def seeded_reviews(session: Session, seed: Path) -> list[tuple[AudioQualityRevie
     return [(review, wanted[review.id]) for review in reviews]
 
 
+def word_split(word: str, held_out_share: int = 4) -> str:
+    """Stable split by word, so no word is in both splits.
+
+    One word in held_out_share (by CRC32, not Python's salted hash) is
+    held out; reruns and new samples keep the same assignment.
+    """
+    return "held_out" if zlib.crc32(word.encode("utf-8")) % held_out_share == 0 else "development"
+
+
 def sampled_reviews(
-    session: Session, language: str, count: int, split: str, rng_seed: int
+    session: Session, language: str, count: int, rng_seed: int
 ) -> list[tuple[AudioQualityReview, str]]:
+    """Every voice's recording of `count` randomly chosen single words."""
     candidates = (
         session.query(AudioQualityReview)
         .filter(
@@ -134,8 +146,14 @@ def sampled_reviews(
         .all()
     )
     single = [r for r in candidates if " " not in r.expected_text.strip()]
-    random.Random(rng_seed).shuffle(single)
-    return [(review, split) for review in single[:count]]
+    words = sorted({r.expected_text.strip() for r in single})
+    random.Random(rng_seed).shuffle(words)
+    chosen = set(words[:count])
+    return [
+        (review, word_split(review.expected_text.strip()))
+        for review in single
+        if review.expected_text.strip() in chosen
+    ]
 
 
 def merge(language: str, picked: list[tuple[AudioQualityReview, str]]) -> None:
@@ -180,8 +198,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--seed", type=Path, help="TSV with review_id [and split]")
     parser.add_argument("--language", help="Sample reviews for this language")
-    parser.add_argument("--sample", type=int, default=100)
-    parser.add_argument("--split", choices=SPLITS, default="development")
+    parser.add_argument("--sample", type=int, default=100, help="Number of words")
     parser.add_argument("--rng-seed", type=int, default=1)
     args = parser.parse_args()
     if not args.seed and not args.language:
@@ -195,7 +212,7 @@ def main() -> None:
     if args.seed:
         picked += seeded_reviews(session, args.seed)
     if args.language:
-        picked += sampled_reviews(session, args.language, args.sample, args.split, args.rng_seed)
+        picked += sampled_reviews(session, args.language, args.sample, args.rng_seed)
     by_language: dict[str, list[tuple[AudioQualityReview, str]]] = {}
     for review, split in picked:
         by_language.setdefault(review.language_code, []).append((review, split))
