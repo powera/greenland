@@ -304,3 +304,7 @@
 {"guid": "V09_304", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "enlighten", "is_base_form": true}]}
 {"guid": "V09_305", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "advertise", "is_base_form": true}]}
 {"guid": "V09_306", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "promote", "is_base_form": true, "ipa": "/prəˈmoʊt/", "phonetic": "pruh-MOHT"}]}
+{"guid": "V09_307", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "claim", "is_base_form": true, "ipa": "/kleɪm/", "phonetic": "KLAYM"}]}
+{"guid": "V09_308", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "read", "is_base_form": true, "ipa": "/ɹiːd/", "phonetic": "REED"}]}
+{"guid": "V09_309", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "cover", "is_base_form": true, "ipa": "/ˈkʌvər/", "phonetic": "KUH-ver"}]}
+{"guid": "V09_310", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "address", "is_base_form": true}]}

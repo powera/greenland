@@ -143,3 +143,10 @@
 {"guid": "V20_143", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "affiliate", "is_base_form": true}]}
 {"guid": "V20_144", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "detain", "is_base_form": true}]}
 {"guid": "V20_145", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "startle", "is_base_form": true}]}
+{"guid": "V20_146", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "head", "is_base_form": true, "ipa": "/hɛd/", "phonetic": "HED"}]}
+{"guid": "V20_147", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "decline", "is_base_form": true, "ipa": "/dɪˈklaɪn/", "phonetic": "duh-KLINE"}]}
+{"guid": "V20_149", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "settle", "is_base_form": true, "ipa": "/ˈsɛtəl/", "phonetic": "SET-ul"}]}
+{"guid": "V20_150", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "hold", "is_base_form": true, "ipa": "/hoʊld/", "phonetic": "HOHLD"}]}
+{"guid": "V20_151", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "call", "is_base_form": true, "ipa": "/kɔl/", "phonetic": "KAWL"}]}
+{"guid": "V20_152", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "serve", "is_base_form": true}]}
+{"guid": "V20_153", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "serve", "is_base_form": true}]}

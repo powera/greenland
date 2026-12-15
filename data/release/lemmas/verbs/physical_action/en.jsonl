@@ -619,3 +619,18 @@
 {"guid": "V01_622", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "string", "is_base_form": true}]}
 {"guid": "V01_623", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "strike", "is_base_form": true}]}
 {"guid": "V01_624", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "capture", "is_base_form": true, "ipa": "/ˈkæptʃɚ/", "phonetic": "KAP-cher"}]}
+{"guid": "V01_625", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "run", "is_base_form": true, "ipa": "/rʌn/", "phonetic": "RUN"}]}
+{"guid": "V01_626", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "get up", "is_base_form": true, "ipa": "/ɡɛt ˈʌp/", "phonetic": "get UP"}]}
+{"guid": "V01_627", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "switch on", "is_base_form": true, "ipa": "/ˌswɪtʃ ˈɑn/", "phonetic": "SWITCH ON"}]}
+{"guid": "V01_628", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "switch off", "is_base_form": true, "ipa": "/ˌswɪtʃ ˈɔf/", "phonetic": "SWITCH OFF"}]}
+{"guid": "V01_629", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "shoot", "is_base_form": true, "ipa": "/ʃuːt/", "phonetic": "SHOOT"}]}
+{"guid": "V01_630", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "catch", "is_base_form": true, "ipa": "/kætʃ/", "phonetic": "KATCH"}]}
+{"guid": "V01_631", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "handle", "is_base_form": true, "ipa": "/ˈhændəl/", "phonetic": "HAN-dul"}]}
+{"guid": "V01_632", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "apply", "is_base_form": true, "ipa": "/əˈplaɪ/", "phonetic": "uh-PLY"}]}
+{"guid": "V01_633", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "conduct", "is_base_form": true, "ipa": "/kənˈdʌkt/", "phonetic": "kuhn-DUKT"}]}
+{"guid": "V01_634", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "promote", "is_base_form": true, "ipa": "/prəˈmoʊt/", "phonetic": "pruh-MOHT"}]}
+{"guid": "V01_635", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "grab", "is_base_form": true, "ipa": "/ɡræb/", "phonetic": "GRAB"}]}
+{"guid": "V01_636", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "address", "is_base_form": true}]}
+{"guid": "V01_637", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "serve", "is_base_form": true}]}
+{"guid": "V01_638", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "brake", "is_base_form": true, "ipa": "/breɪk/", "phonetic": "BRAYK"}]}
+{"guid": "V01_639", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "save", "is_base_form": true, "ipa": "/seɪv/", "phonetic": "SAYV"}]}

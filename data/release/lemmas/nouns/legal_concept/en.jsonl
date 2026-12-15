@@ -88,3 +88,5 @@
 {"guid": "N59_129", "forms": [{"grammatical_form": "noun/en_singular", "text": "legitimacy", "is_base_form": true, "ipa": "/ləˈdʒɪtəməsi/", "phonetic": "luh-JI-tuh-muh-see"}]}
 {"guid": "N59_130", "forms": [{"grammatical_form": "noun/en_singular", "text": "rape", "is_base_form": true, "ipa": "/reɪp/", "phonetic": "RAYP"}]}
 {"guid": "N59_131", "forms": [{"grammatical_form": "noun/en_singular", "text": "sovereignty", "is_base_form": true, "ipa": "/ˈsɑːvərnti/", "phonetic": "SOV-rin-tee"}]}
+{"guid": "N59_132", "forms": [{"grammatical_form": "noun/en_singular", "text": "case", "is_base_form": true, "ipa": "/keɪs/", "phonetic": "KAYS"}]}
+{"guid": "N59_133", "forms": [{"grammatical_form": "noun/en_singular", "text": "kidnapping", "is_base_form": true, "ipa": "/ˈkɪdˌnæpɪŋ/", "phonetic": "KID-nap-ing"}], "variants": [{"kind": "equivalent", "key": "abduction", "forms": [{"grammatical_form": "noun/en_singular", "text": "abduction", "is_base_form": true}]}]}

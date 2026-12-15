@@ -92,3 +92,4 @@
 {"guid": "N47_100", "forms": [{"grammatical_form": "noun/en_singular", "text": "altar", "is_base_form": true, "ipa": "/ˈɔltər/", "phonetic": "AWL-ter"}]}
 {"guid": "N47_101", "forms": [{"grammatical_form": "noun/en_singular", "text": "sanctuary", "is_base_form": true, "ipa": "/ˈsæŋk.tʃuˌɛr.i/", "phonetic": "SANK-choo-air-ee"}]}
 {"guid": "N47_102", "forms": [{"grammatical_form": "noun/en_singular", "text": "study", "is_base_form": true, "ipa": "/ˈstʌdi/", "phonetic": "STUH-dee"}]}
+{"guid": "N47_104", "forms": [{"grammatical_form": "noun/en_singular", "text": "facade", "is_base_form": true, "ipa": "/fəˈsɑːd/", "phonetic": "fuh-SOD"}]}

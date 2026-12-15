@@ -344,3 +344,5 @@
 {"guid": "N19_377", "forms": [{"grammatical_form": "noun/en_singular", "text": "reserve", "is_base_form": true, "ipa": "/rɪˈzɝv/", "phonetic": "ri-ZURV"}]}
 {"guid": "N19_378", "forms": [{"grammatical_form": "noun/en_singular", "text": "tint", "is_base_form": true, "ipa": "/tɪnt/", "phonetic": "TINT"}]}
 {"guid": "N19_379", "forms": [{"grammatical_form": "noun/en_singular", "text": "character", "is_base_form": true, "ipa": "/ˈkɛrɪktər/", "phonetic": "KAIR-ik-ter"}]}
+{"guid": "N19_380", "forms": [{"grammatical_form": "noun/en_singular", "text": "kind", "is_base_form": true, "ipa": "/kaɪnd/", "phonetic": "KIND"}]}
+{"guid": "N19_381", "forms": [{"grammatical_form": "noun/en_singular", "text": "urgency", "is_base_form": true, "ipa": "/ˈɝːdʒənsi/", "phonetic": "UR-juhn-see"}]}

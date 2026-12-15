@@ -20,3 +20,4 @@
 {"guid": "C99_048", "forms": [{"grammatical_form": "conjunction/base", "text": "inasmuch", "is_base_form": true, "ipa": "/ˌɪnəzˈmʌtʃ/", "phonetic": "in-uhz-MUCH"}]}
 {"guid": "C99_049", "forms": [{"grammatical_form": "conjunction/base", "text": "insofar", "is_base_form": true, "ipa": "/ˌɪnsoʊˈfɑr/", "phonetic": "in-soh-FAR"}]}
 {"guid": "C99_050", "forms": [{"grammatical_form": "conjunction/base", "text": "albeit", "is_base_form": true, "ipa": "/ɔlˈbiːɪt/", "phonetic": "awl-BEE-it"}]}
+{"guid": "C99_051", "forms": [{"grammatical_form": "conjunction/base", "text": "but", "is_base_form": true}]}

@@ -11,3 +11,5 @@
 {"guid": "D03_011", "forms": [{"grammatical_form": "adverb/en_positive", "text": "historically", "is_base_form": true, "ipa": "/hɪˈstɔrɪkli/", "phonetic": "hi-STOR-ih-kuh-lee"}]}
 {"guid": "D03_012", "forms": [{"grammatical_form": "adverb/en_positive", "text": "nowadays", "is_base_form": true, "ipa": "/ˈnaʊəˌdeɪz/", "phonetic": "NOW-uh-dayz"}]}
 {"guid": "D03_013", "forms": [{"grammatical_form": "adverb/en_positive", "text": "simultaneously", "is_base_form": true, "ipa": "/ˌsaɪməlˈteɪniəsli/", "phonetic": "sigh-mul-TAY-nee-us-lee"}]}
+{"guid": "D03_014", "forms": [{"grammatical_form": "adverb/en_positive", "text": "for the first time", "is_base_form": true, "ipa": "/fɚ ðə fɝst taɪm/", "phonetic": "fer thuh FURST TIME"}]}
+{"guid": "D03_015", "forms": [{"grammatical_form": "adverb/en_positive", "text": "last night", "is_base_form": true, "ipa": "/læst naɪt/", "phonetic": "last NIGHT"}]}

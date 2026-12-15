@@ -184,3 +184,7 @@
 {"guid": "N55_200", "forms": [{"grammatical_form": "noun/en_singular", "text": "cartel", "is_base_form": true, "ipa": "/kɑrˈtɛl/", "phonetic": "kar-TEL"}]}
 {"guid": "N55_201", "forms": [{"grammatical_form": "noun/en_singular", "text": "mail", "is_base_form": true, "ipa": "/meɪl/", "phonetic": "MAYL"}]}
 {"guid": "N55_202", "forms": [{"grammatical_form": "noun/en_singular", "text": "understanding", "is_base_form": true, "ipa": "/ˌʌndərˈstændɪŋ/", "phonetic": "un-der-STAN-ding"}]}
+{"guid": "N55_203", "forms": [{"grammatical_form": "noun/en_singular", "text": "body", "is_base_form": true, "ipa": "/ˈbɑdi/", "phonetic": "BAH-dee"}]}
+{"guid": "N55_204", "forms": [{"grammatical_form": "noun/en_singular", "text": "group", "is_base_form": true, "ipa": "/ɡruːp/", "phonetic": "GROOP"}]}
+{"guid": "N55_205", "forms": [{"grammatical_form": "noun/en_singular", "text": "center", "is_base_form": true, "ipa": "/ˈsɛntər/", "phonetic": "SEN-ter"}]}
+{"guid": "N55_206", "forms": [{"grammatical_form": "noun/en_singular", "text": "military affairs", "is_base_form": true, "ipa": "/ˈmɪləˌtɛri əˈfɛrz/", "phonetic": "MIL-uh-ter-ee uh-FAIRZ"}]}

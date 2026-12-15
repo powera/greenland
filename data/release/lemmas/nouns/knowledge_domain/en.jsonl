@@ -143,3 +143,6 @@
 {"guid": "N21_186", "forms": [{"grammatical_form": "noun/en_singular", "text": "lore", "is_base_form": true, "ipa": "/lɔr/", "phonetic": "LOR"}]}
 {"guid": "N21_187", "forms": [{"grammatical_form": "noun/en_singular", "text": "study", "is_base_form": true, "ipa": "/ˈstʌdi/", "phonetic": "STUH-dee"}]}
 {"guid": "N21_188", "forms": [{"grammatical_form": "noun/en_singular", "text": "understanding", "is_base_form": true, "ipa": "/ˌʌndərˈstændɪŋ/", "phonetic": "un-der-STAN-ding"}]}
+{"guid": "N21_189", "forms": [{"grammatical_form": "noun/en_singular", "text": "major", "is_base_form": true, "ipa": "/ˈmeɪdʒər/", "phonetic": "MAY-jer"}]}
+{"guid": "N21_190", "forms": [{"grammatical_form": "noun/en_singular", "text": "medicine", "is_base_form": true, "ipa": "/ˈmɛdɪsɪn/", "phonetic": "MED-uh-sin"}]}
+{"guid": "N21_191", "forms": [{"grammatical_form": "noun/en_singular", "text": "subject", "is_base_form": true, "ipa": "/ˈsʌbdʒɪkt/", "phonetic": "SUHB-jikt"}]}

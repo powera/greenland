@@ -123,3 +123,11 @@
 {"guid": "V12_124", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "dispatch", "is_base_form": true}]}
 {"guid": "V12_125", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "crowd", "is_base_form": true}]}
 {"guid": "V12_126", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "wheel", "is_base_form": true}]}
+{"guid": "V12_127", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "head", "is_base_form": true, "ipa": "/hɛd/", "phonetic": "HED"}]}
+{"guid": "V12_128", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "head", "is_base_form": true, "ipa": "/hɛd/", "phonetic": "HED"}]}
+{"guid": "V12_129", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "take", "is_base_form": true, "ipa": "/teɪk/", "phonetic": "TAYK"}]}
+{"guid": "V12_130", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "attend", "is_base_form": true, "ipa": "/əˈtɛnd/", "phonetic": "uh-TEND"}]}
+{"guid": "V12_131", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "proceed", "is_base_form": true, "ipa": "/prəˈsiːd/", "phonetic": "pruh-SEED"}]}
+{"guid": "V12_132", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "station", "is_base_form": true, "ipa": "/ˈsteɪʃən/", "phonetic": "STAY-shun"}]}
+{"guid": "V12_133", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "lower", "is_base_form": true, "ipa": "/ˈloʊ.ɚ/", "phonetic": "LOH-er"}]}
+{"guid": "V12_134", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "access", "is_base_form": true, "ipa": "/ˈæk.sɛs/", "phonetic": "AK-sess"}]}

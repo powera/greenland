@@ -552,4 +552,6 @@
 {"guid": "A05_684", "forms": [{"grammatical_form": "adjective/en_positive", "text": "worthy", "is_base_form": true, "ipa": "/ˈwɝði/", "phonetic": "WUR-thee"}]}
 {"guid": "A05_685", "forms": [{"grammatical_form": "adjective/en_positive", "text": "emphatic", "is_base_form": true, "ipa": "/ɛmˈfætɪk/", "phonetic": "em-FAT-ik"}]}
 {"guid": "A05_686", "forms": [{"grammatical_form": "adjective/en_positive", "text": "synonymous", "is_base_form": true, "ipa": "/sɪˈnɑːnəməs/", "phonetic": "sin-ON-uh-mus"}]}
+{"guid": "A05_687", "forms": [{"grammatical_form": "adjective/en_positive", "text": "free", "is_base_form": true, "ipa": "/friː/", "phonetic": "FREE"}]}
+{"guid": "A05_688", "forms": [{"grammatical_form": "adjective/en_positive", "text": "so-so", "is_base_form": true, "ipa": "/ˈsoʊˌsoʊ/", "phonetic": "SOH-SOH"}]}
 {"guid": "A27_044", "forms": [{"grammatical_form": "adjective/en_positive", "text": "sui generis", "is_base_form": true}]}

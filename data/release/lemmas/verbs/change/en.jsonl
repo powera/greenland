@@ -231,3 +231,8 @@
 {"guid": "V08_231", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "heat", "is_base_form": true}]}
 {"guid": "V08_232", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "age", "is_base_form": true}]}
 {"guid": "V08_233", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "promote", "is_base_form": true, "ipa": "/prəˈmoʊt/", "phonetic": "pruh-MOHT"}]}
+{"guid": "V08_234", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "decline", "is_base_form": true, "ipa": "/dɪˈklaɪn/", "phonetic": "duh-KLINE"}]}
+{"guid": "V08_235", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "decline", "is_base_form": true, "ipa": "/dɪˈklaɪn/", "phonetic": "duh-KLINE"}]}
+{"guid": "V08_236", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "turn", "is_base_form": true, "ipa": "/tɝn/", "phonetic": "TURN"}]}
+{"guid": "V08_237", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "take office", "is_base_form": true, "ipa": "/teɪk ˈɔfɪs/", "phonetic": "tayk AW-fis"}]}
+{"guid": "V08_238", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "correct", "is_base_form": true, "ipa": "/kəˈrɛkt/", "phonetic": "kuh-REKT"}]}

@@ -102,3 +102,6 @@
 {"guid": "V18_102", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "behave", "is_base_form": true}]}
 {"guid": "V18_103", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "pertain", "is_base_form": true}]}
 {"guid": "V18_104", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "surpass", "is_base_form": true}]}
+{"guid": "V18_105", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "head", "is_base_form": true, "ipa": "/hɛd/", "phonetic": "HED"}]}
+{"guid": "V18_106", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "count", "is_base_form": true, "ipa": "/kaʊnt/", "phonetic": "KOWNT"}]}
+{"guid": "V18_107", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "serve", "is_base_form": true}]}

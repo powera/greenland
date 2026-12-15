@@ -104,3 +104,6 @@
 {"guid": "V02_104", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "code", "is_base_form": true}]}
 {"guid": "V02_105", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "structure", "is_base_form": true}]}
 {"guid": "V02_106", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "tape", "is_base_form": true, "ipa": "/teɪp/", "phonetic": "TAYP"}]}
+{"guid": "V02_107", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "draft", "is_base_form": true, "ipa": "/dræft/", "phonetic": "DRAFT"}]}
+{"guid": "V02_108", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "launch", "is_base_form": true, "ipa": "/lɔntʃ/", "phonetic": "LAWNCH"}]}
+{"guid": "V02_109", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "form", "is_base_form": true, "ipa": "/fɔrm/", "phonetic": "FORM"}]}

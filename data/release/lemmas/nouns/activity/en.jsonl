@@ -279,7 +279,7 @@
 {"guid": "N41_339", "forms": [{"grammatical_form": "noun/en_singular", "text": "management", "is_base_form": true, "ipa": "/ˈmænɪdʒmənt/", "phonetic": "MAN-ij-munt"}]}
 {"guid": "N41_340", "forms": [{"grammatical_form": "noun/en_singular", "text": "review", "is_base_form": true, "ipa": "/rɪˈvjuː/", "phonetic": "ri-VYOO"}]}
 {"guid": "N41_341", "forms": [{"grammatical_form": "noun/en_singular", "text": "usage", "is_base_form": true, "ipa": "/ˈjuːsɪdʒ/", "phonetic": "YOO-sij"}]}
-{"guid": "N41_342", "forms": [{"grammatical_form": "noun/en_singular", "text": "usage", "is_base_form": true, "ipa": "/ˈjuːsɪdʒ/", "phonetic": "YOO-sij"}]}
+{"guid": "N41_342", "forms": [{"grammatical_form": "noun/en_singular", "text": "usage", "is_base_form": true, "ipa": "/ˈjuːsɪdʒ/", "phonetic": "YOO-sij"}], "variants": [{"kind": "equivalent", "key": "use", "forms": [{"grammatical_form": "noun/en_singular", "text": "use", "is_base_form": true}]}]}
 {"guid": "N41_343", "forms": [{"grammatical_form": "noun/en_singular", "text": "violence", "is_base_form": true, "ipa": "/ˈvaɪələns/", "phonetic": "VY-uh-luhns"}]}
 {"guid": "N41_344", "forms": [{"grammatical_form": "noun/en_singular", "text": "vote", "is_base_form": true, "ipa": "/voʊt/", "phonetic": "VOHT"}]}
 {"guid": "N41_345", "forms": [{"grammatical_form": "noun/en_singular", "text": "expenditure", "is_base_form": true, "ipa": "/ɪkˈspɛndɪtʃɚ/", "phonetic": "ik-SPEN-di-cher"}]}
@@ -423,3 +423,6 @@
 {"guid": "N41_483", "forms": [{"grammatical_form": "noun/en_singular", "text": "bowling", "is_base_form": true, "ipa": "/ˈboʊlɪŋ/", "phonetic": "BOH-ling"}]}
 {"guid": "N41_484", "forms": [{"grammatical_form": "noun/en_singular", "text": "run", "is_base_form": true, "ipa": "/rʌn/", "phonetic": "RUN"}]}
 {"guid": "N41_485", "forms": [{"grammatical_form": "noun/en_singular", "text": "throw", "is_base_form": true, "ipa": "/θroʊ/", "phonetic": "THROH"}]}
+{"guid": "N41_486", "forms": [{"grammatical_form": "noun/en_singular", "text": "politics", "is_base_form": true, "ipa": "/ˈpɑːlətɪks/", "phonetic": "PAH-luh-tiks"}]}
+{"guid": "N41_487", "forms": [{"grammatical_form": "noun/en_singular", "text": "business", "is_base_form": true, "ipa": "/ˈbɪznəs/", "phonetic": "BIZ-nis"}]}
+{"guid": "N41_488", "forms": [{"grammatical_form": "noun/en_singular", "text": "planning", "is_base_form": true, "ipa": "/ˈplænɪŋ/", "phonetic": "PLAN-ning"}]}

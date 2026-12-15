@@ -21,3 +21,4 @@
 {"guid": "V19_021", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "pursue", "is_base_form": true, "ipa": "/pərˈsuː/", "phonetic": "per-SOO"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "pursued"}, {"fact_type": "past_participle", "fact_value": "pursued"}]}
 {"guid": "V19_022", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "flow", "is_base_form": true, "ipa": "/floʊ/", "phonetic": "FLOH"}]}
 {"guid": "V19_023", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "culminate", "is_base_form": true}]}
+{"guid": "V19_024", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "attempt", "is_base_form": true, "ipa": "/əˈtɛmpt/", "phonetic": "uh-TEMPT"}]}

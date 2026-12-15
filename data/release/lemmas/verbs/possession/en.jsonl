@@ -125,3 +125,6 @@
 {"guid": "V06_126", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "entrust", "is_base_form": true}]}
 {"guid": "V06_127", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "endow", "is_base_form": true}]}
 {"guid": "V06_128", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "vest", "is_base_form": true}]}
+{"guid": "V06_129", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "change", "is_base_form": true, "ipa": "/tʃeɪndʒ/", "phonetic": "CHAYNJ"}]}
+{"guid": "V06_130", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "bear", "is_base_form": true, "ipa": "/bɛr/", "phonetic": "BAIR"}]}
+{"guid": "V06_131", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "return", "is_base_form": true, "ipa": "/rɪˈtɝn/", "phonetic": "rih-TURN"}]}

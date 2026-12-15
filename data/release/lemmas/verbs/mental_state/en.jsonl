@@ -180,3 +180,8 @@
 {"guid": "V04_191", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "ascribe", "is_base_form": true}]}
 {"guid": "V04_192", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "multiply", "is_base_form": true}]}
 {"guid": "V04_193", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "localize", "is_base_form": true}]}
+{"guid": "V04_194", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "know", "is_base_form": true, "ipa": "/noʊ/", "phonetic": "NOH"}]}
+{"guid": "V04_195", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "know", "is_base_form": true, "ipa": "/noʊ/", "phonetic": "NOH"}]}
+{"guid": "V04_196", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "mean", "is_base_form": true, "ipa": "/miːn/", "phonetic": "MEEN"}]}
+{"guid": "V04_197", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "follow", "is_base_form": true, "ipa": "/ˈfɑloʊ/", "phonetic": "FAH-loh"}]}
+{"guid": "V04_198", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "major", "is_base_form": true, "ipa": "/ˈmeɪdʒər/", "phonetic": "MAY-jer"}]}

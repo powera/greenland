@@ -77,3 +77,7 @@
 {"guid": "N18_096", "forms": [{"grammatical_form": "noun/en_singular", "text": "design", "is_base_form": true, "ipa": "/dɪˈzaɪn/", "phonetic": "dih-ZINE"}]}
 {"guid": "N18_097", "forms": [{"grammatical_form": "noun/en_singular", "text": "brand", "is_base_form": true, "ipa": "/brænd/", "phonetic": "BRAND"}]}
 {"guid": "N18_098", "forms": [{"grammatical_form": "noun/en_singular", "text": "look", "is_base_form": true, "ipa": "/lʊk/", "phonetic": "LOOK"}]}
+{"guid": "N18_099", "forms": [{"grammatical_form": "noun/en_singular", "text": "character", "is_base_form": true, "ipa": "/ˈkærɪktɚ/", "phonetic": "KAIR-ik-ter"}]}
+{"guid": "N18_100", "forms": [{"grammatical_form": "noun/en_singular", "text": "grade", "is_base_form": true, "ipa": "/ɡreɪd/", "phonetic": "GRAYD"}]}
+{"guid": "N18_101", "forms": [{"grammatical_form": "noun/en_singular", "text": "number", "is_base_form": true, "ipa": "/ˈnʌmbɚ/", "phonetic": "NUM-ber"}]}
+{"guid": "N18_102", "forms": [{"grammatical_form": "noun/en_singular", "text": "letter", "is_base_form": true, "ipa": "/ˈlɛtɚ/", "phonetic": "LET-er"}]}

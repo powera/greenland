@@ -777,3 +777,5 @@
 {"guid": "N24_893", "forms": [{"grammatical_form": "noun/en_singular", "text": "fall", "is_base_form": true, "ipa": "/fɔl/", "phonetic": "FAWL"}]}
 {"guid": "N24_894", "forms": [{"grammatical_form": "noun/en_singular", "text": "twist", "is_base_form": true, "ipa": "/twɪst/", "phonetic": "TWIST"}]}
 {"guid": "N24_895", "forms": [{"grammatical_form": "noun/en_singular", "text": "round", "is_base_form": true, "ipa": "/raʊnd/", "phonetic": "ROUND"}]}
+{"guid": "N24_896", "forms": [{"grammatical_form": "noun/en_singular", "text": "emergency", "is_base_form": true, "ipa": "/ɪˈmɝdʒənsi/", "phonetic": "ih-MER-juhn-see"}]}
+{"guid": "N24_897", "forms": [{"grammatical_form": "noun/en_singular", "text": "betrayal", "is_base_form": true, "ipa": "/bɪˈtreɪəl/", "phonetic": "bih-TRAY-uhl"}]}

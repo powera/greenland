@@ -92,3 +92,5 @@
 {"guid": "N69_098", "forms": [{"grammatical_form": "noun/en_singular", "text": "ending", "is_base_form": true, "ipa": "/ˈɛn.dɪŋ/", "phonetic": "EN-ding"}]}
 {"guid": "N69_099", "forms": [{"grammatical_form": "noun/en_singular", "text": "shot", "is_base_form": true, "ipa": "/ʃɑt/", "phonetic": "SHAHT"}]}
 {"guid": "N69_100", "forms": [{"grammatical_form": "noun/en_singular", "text": "single", "is_base_form": true, "ipa": "/ˈsɪŋɡəl/", "phonetic": "SING-guhl"}]}
+{"guid": "N69_101", "forms": [{"grammatical_form": "noun/en_singular", "text": "film", "is_base_form": true, "ipa": "/fɪlm/", "phonetic": "FILM"}]}
+{"guid": "N69_102", "forms": [{"grammatical_form": "noun/en_singular", "text": "clip", "is_base_form": true, "ipa": "/klɪp/", "phonetic": "KLIP"}]}
