@@ -103,6 +103,7 @@ def add_lemma() -> ResponseReturnValue:
         # Get form data
         lemma_text = request.form.get("lemma_text", "").strip()
         definition_text = request.form.get("definition_text", "").strip()
+        disambiguation = request.form.get("disambiguation", "").strip() or None
         pos_type = request.form.get("pos_type", "").strip()
         pos_subtype = request.form.get("pos_subtype", "").strip() or None
         difficulty_level_str = request.form.get("difficulty_level", "").strip()
@@ -132,11 +133,15 @@ def add_lemma() -> ResponseReturnValue:
             return render_template("lemmas/add.html")
 
         # Check if lemma already exists
-        existing = (
-            g.db.query(Lemma)
-            .filter(Lemma.lemma_text == lemma_text, Lemma.pos_type == pos_type)
-            .first()
+        matching_lemmas = g.db.query(Lemma).filter(
+            Lemma.lemma_text == lemma_text, Lemma.pos_type == pos_type
         )
+        if disambiguation is not None:
+            matching_lemmas = matching_lemmas.filter(
+                (Lemma.disambiguation == disambiguation)
+                | (Lemma.definition_text == definition_text)
+            )
+        existing = matching_lemmas.order_by(Lemma.id).first()
 
         if existing:
             flash(f'Lemma "{lemma_text}" with POS type "{pos_type}" already exists', "error")
@@ -167,6 +172,7 @@ def add_lemma() -> ResponseReturnValue:
             new_lemma = Lemma(
                 lemma_text=lemma_text,
                 definition_text=definition_text,
+                disambiguation=disambiguation,
                 pos_type=pos_type,
                 pos_subtype=pos_subtype,
                 guid=generate_guid(g.db, pos_type, pos_subtype),

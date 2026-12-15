@@ -159,6 +159,15 @@ New one-off migrations live in the root-level `migrations/` directory and use a
 they should set the python path to do imports like code in src does. Use DataSourceConfig
 for database selection, and be safe to rerun.
 
+Curated word additions (a wordlist, missing senses, a missing part of speech)
+are Python scripts in `scripts/wordlists/`, one per batch, never shell loops of
+curl calls.  Each is a docstring recording where the list came from and what
+was left out, plus the words and their levels, and calls the shared driver in
+`scripts/wordlists/wordlist_import_helper.py` (run_import, run_leveled_import,
+run_sense_import, execute_assignments with pos_type, ...).  They go through the
+Barsukas API, print the plan by default, and make paid calls only with
+--execute.
+
 When writing HTML templates, try to avoid inline CSS/JS; use separate files.
 Also, always use ordinary form submits for POST data - do not do an AJAX-based
 submission.  Avoid using disappearing UX elements most of the time.

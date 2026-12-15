@@ -211,6 +211,7 @@ class AddLemmaInput(TypedDict, total=False):
     definition_text: str
     pos_type: str
     pos_subtype: str
+    disambiguation: str
     difficulty_level: Optional[int]
     translations: Dict[str, str]
 
@@ -221,8 +222,9 @@ def add_lemmas(lemmas: List[AddLemmaInput]) -> Any:
 
     Each entry requires ``lemma_text``, ``definition_text``, ``pos_type`` and
     ``pos_subtype``; ``difficulty_level`` and ``translations`` are optional.
-    An entry whose ``(lemma_text, pos_type)`` already exists is returned with
-    ``status`` ``"already_exists"`` and is not modified.
+    Supply ``disambiguation`` to add a distinct, explicitly defined sense.
+    An existing sense with that label or definition is returned unchanged.
+    Without a label, the existence check uses headword and part of speech.
     """
     return post_json(f"{API_V1_PREFIX}/lemmas/add", {"lemmas": lemmas})
 

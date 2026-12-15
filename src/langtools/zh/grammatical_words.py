@@ -31,6 +31,7 @@ CHINESE_PERSONAL_PRONOUNS: Final[frozenset[str]] = frozenset(
     {
         "我",
         "你",
+        "您",
         "他",
         "她",
         "它",
@@ -38,6 +39,8 @@ CHINESE_PERSONAL_PRONOUNS: Final[frozenset[str]] = frozenset(
         "你们",
         "他们",
         "她们",
+        "它们",
+        "咱们",
         "自己",
         # Plural marker
         "们",
