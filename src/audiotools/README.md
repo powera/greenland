@@ -14,6 +14,17 @@ Run these as ordinary modules with the project's `PYTHONPATH`:
 
 ## Top-level Python files
 
+### `phonetic_analysis.py`
+Barsukas calls `analyze_clip(data, language_code)` for on-demand IPA and
+an HTML report. For single words, the optional `word=` argument enables
+review hints from `qualityreview.word_flags` when installed with `espeak-ng`.
+The hints use estimated pronunciations independently of stored IPA.
+It loads the optional `audio/qualityreview` segmenter lazily.
+The temporary mono WAV uses floating-point samples so quiet intervals keep
+the same energy as the decoded recording. German analysis enables experimental
+prevoiced /b/ recovery when the installed segmenter supports it. These
+estimates do not update stored IPA or audio approval status.
+
 ### `audio_checker.py`
 LLM-based audio content checker. Sends WAV/MP3 files to an OpenAI
 audio-aware model (`gpt-4o-mini-audio-preview`) and asks whether the

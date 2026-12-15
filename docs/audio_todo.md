@@ -117,6 +117,63 @@ Score each one with the harness before adopting it.
       promote it into the harness if it scores well against the golden set,
       or leave it as research.
 
+### Phonetic segmenter: most common remaining errors
+
+Measured December 14, 2026 with `qualityreview/ipa_eval.py` on the
+`qualityreview/eval/` set (3,470 clips; de, fr, it, lt, nl, pt, sv). Every
+reference is still eSpeak's estimate; no `reference_ipa` has been written yet.
+Broad accuracy per sound is 32-47% by language, consonants 26-38%.
+Development and held-out words score alike except German (39% vs 32%).
+Counts below are broad errors, so near-miss vowels (e/ɛ) and any rhotic for
+any rhotic are not counted.
+
+1. **Dropped consonants** (2,513): sonorants n 345, r 271, l 269, m 141;
+   stops t 205, p 176, b 123, d 114, k 111. These are probably absorbed into
+   a neighbouring vowel rather than segmented on their own.
+2. **Inserted sounds** (2,501), mostly inside the word (1,690) rather than at
+   its edges (811): j 203, h 174, r 138, l 129, ʁ 111 (most of the ʁ were h
+   before French and Portuguese h was mapped to ʁ), plus vowels. Probably
+   vowel transitions split into separate segments.
+3. **Wrong place, right manner**: stops k→t 102, t→k 84, k→p 65, p→k 35;
+   nasals m→n 109, n→ŋ 42, n→m 39. *Stops improved December 14*: a
+   burst-band profile (`qualityreview/consonant_profiles.json`) moved
+   held-out stop place from 79% to 84%. Nasal place is unchanged: murmur
+   F2/F3 and vowel transitions did not separate m/n/ŋ consistently.
+4. **Vowel height**: e→i 125, o→u 106, the commonest of 2,282 vowel
+   substitutions that fall outside the broad classes.
+5. **Sonorant manner**: l→n 56, l→w 36, n→ɹ 36. *Improved December 14*: a
+   nasal/lateral/other profile moved held-out /l/ from 5% to 13% and
+   nasals from 33% to 39%. Still weak.
+6. **Fricative voicing**: s→z 70, ʃ→ʒ 36. *Improved December 14*: voicing
+   read from the middle of the fricative, 89% to 92% held out.
+7. **v is never detected** (v→n 79, v→j 47). Deferred.
+8. **Voiced stops** improved but remain weak. Only 26-41% are found as stops,
+   up from 19-30%; about a quarter of those found are written D (place not
+   measured).
+
+Writing `reference_ipa`, starting with Lithuanian, should come before tuning
+against these numbers, since part of each count is eSpeak error.
+
+Next: **segmentation** (items 1 and 2). Dropped and inserted sounds are now
+the largest error groups, and the labelling fixes above can only help
+segments that exist. Refit the consonant profiles
+(`python -m qualityreview.profile_calibration`) after any segmentation
+change, since they were fitted on today's segment boundaries.
+
+Segmentation, December 14 (Spanish added to the eval set, 300 words):
+
+- Done: word-initial consonants lost before the first vowel are recovered
+  from 1 ms onset timing (a click leading the voicing, or murmur before it).
+  Dropped initial consonants 23% to 17% held out, in every language;
+  Spanish broad accuracy 38% to 42% (mostly from Spanish joining the
+  measured languages). Recovered voiced onsets are often the wrong sound
+  (b written n, r written l): presence is reliable, identity is not.
+- Tried and rejected: relaxing the English initial-release recovery for
+  other languages; relabelling trailing QUIET or VOWEL/VOWEL splits as
+  sonorants (about 50% precision); dropping short approximants (real ones
+  are as short). Word-internal and word-final sonorants (n, l, r) are still
+  the main drops.
+
 ## 6. Review workflow
 
 Manual review of about 10k files has not been justified without a working

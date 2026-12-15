@@ -25,6 +25,12 @@ function initRapidReview(config) {
     const levelFilter = config.levelFilter;
     const typeFilter = config.typeFilter || '';
 
+    function setCurrentReview(id) {
+        currentReviewId = id;
+        const details = document.getElementById('review-details');
+        details.href = details.dataset.url.replace(/0$/, String(id));
+    }
+
     // Undo stack - stores last 5 reviews
     const MAX_UNDO_STACK = 5;
     let undoStack = [];
@@ -227,7 +233,7 @@ function initRapidReview(config) {
     }
 
     function loadNextReview(review) {
-        currentReviewId = review.id;
+        setCurrentReview(review.id);
         selectedIssues = [];
 
         // Update UI
@@ -354,7 +360,7 @@ function initRapidReview(config) {
     }
 
     function loadPreviousReview(review) {
-        currentReviewId = review.id;
+        setCurrentReview(review.id);
         selectedIssues = [];
 
         // Update UI
