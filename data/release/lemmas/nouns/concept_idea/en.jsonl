@@ -291,4 +291,21 @@
 {"guid": "N17_579", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N17_580", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N17_581", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N17_582", "forms": [{"grammatical_form": "noun/en_singular", "text": "garbage", "is_base_form": true, "ipa": "/ˈɡɑrbɪdʒ/", "phonetic": "GAR-bij"}]}
+{"guid": "N17_583", "forms": [{"grammatical_form": "noun/en_singular", "text": "maze", "is_base_form": true, "ipa": "/meɪz/", "phonetic": "MAYZ"}]}
+{"guid": "N17_584", "forms": [{"grammatical_form": "noun/en_singular", "text": "guideline", "is_base_form": true, "ipa": "/ˈɡaɪdˌlaɪn/", "phonetic": "GYDE-line"}]}
+{"guid": "N17_585", "forms": [{"grammatical_form": "noun/en_singular", "text": "bracket", "is_base_form": true, "ipa": "/ˈbrækɪt/", "phonetic": "BRAK-it"}]}
+{"guid": "N17_586", "forms": [{"grammatical_form": "noun/en_singular", "text": "crutch", "is_base_form": true, "ipa": "/krʌtʃ/", "phonetic": "KRUCH"}]}
+{"guid": "N17_587", "forms": [{"grammatical_form": "noun/en_singular", "text": "dividend", "is_base_form": true, "ipa": "/ˈdɪvɪˌdɛnd/", "phonetic": "DIV-uh-dend"}]}
+{"guid": "N17_588", "forms": [{"grammatical_form": "noun/en_singular", "text": "morsel", "is_base_form": true, "ipa": "/ˈmɔrsəl/", "phonetic": "MOR-suhl"}]}
+{"guid": "N17_589", "forms": [{"grammatical_form": "noun/en_singular", "text": "contrast", "is_base_form": true, "ipa": "/ˈkɑntræst/", "phonetic": "KON-trast"}]}
+{"guid": "N17_590", "forms": [{"grammatical_form": "noun/en_singular", "text": "opposite", "is_base_form": true, "ipa": "/ˈɑpəzɪt/", "phonetic": "AH-puh-zit"}]}
+{"guid": "N17_591", "forms": [{"grammatical_form": "noun/en_singular", "text": "stand", "is_base_form": true, "ipa": "/stænd/", "phonetic": "STAND"}]}
+{"guid": "N17_592", "forms": [{"grammatical_form": "noun/en_singular", "text": "means", "is_base_form": true, "ipa": "/miːnz/", "phonetic": "MEENZ"}]}
+{"guid": "N17_593", "forms": [{"grammatical_form": "noun/en_singular", "text": "angle", "is_base_form": true, "ipa": "/ˈæŋɡəl/", "phonetic": "ANG-guhl"}]}
+{"guid": "N17_594", "forms": [{"grammatical_form": "noun/en_singular", "text": "value", "is_base_form": true, "ipa": "/ˈvælju/", "phonetic": "VAL-yoo"}]}
+{"guid": "N17_595", "forms": [{"grammatical_form": "noun/en_singular", "text": "course", "is_base_form": true, "ipa": "/kɔrs/", "phonetic": "KORS"}]}
+{"guid": "N17_596", "forms": [{"grammatical_form": "noun/en_singular", "text": "end", "is_base_form": true, "ipa": "/ɛnd/", "phonetic": "END"}]}
+{"guid": "N17_597", "forms": [{"grammatical_form": "noun/en_singular", "text": "condition", "is_base_form": true, "ipa": "/kənˈdɪʃən/", "phonetic": "kuhn-DI-shuhn"}]}
+{"guid": "N17_598", "forms": [{"grammatical_form": "noun/en_singular", "text": "sphere", "is_base_form": true, "ipa": "/sfɪr/", "phonetic": "SFEER"}]}
 {"guid": "N59_012", "forms": [{"grammatical_form": "noun/en_singular", "text": "quid pro quo", "is_base_form": true}]}

@@ -178,3 +178,14 @@
 {"guid": "N03_214", "forms": [{"grammatical_form": "noun/en_singular", "text": "pituitary gland", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pituitary glands"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N03_215", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vertebrae"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N03_216", "forms": [{"grammatical_form": "noun/en_singular", "text": "body hair", "is_base_form": true, "ipa": "/ˈbɑdi hɛr/", "phonetic": "BAH-dee HAIR"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "body hairs"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N03_217", "forms": [{"grammatical_form": "noun/en_singular", "text": "suntan", "is_base_form": true, "ipa": "/ˈsʌnˌtæn/", "phonetic": "SUN-tan"}]}
+{"guid": "N03_218", "forms": [{"grammatical_form": "noun/en_singular", "text": "grimace", "is_base_form": true, "ipa": "/ˈɡrɪməs/", "phonetic": "grim-ACE"}]}
+{"guid": "N03_219", "forms": [{"grammatical_form": "noun/en_singular", "text": "bowel", "is_base_form": true, "ipa": "/ˈbaʊəl/", "phonetic": "BOW-ul"}]}
+{"guid": "N03_220", "forms": [{"grammatical_form": "noun/en_singular", "text": "bowel", "is_base_form": true, "ipa": "/ˈbaʊəl/", "phonetic": "BOW-ul"}]}
+{"guid": "N03_221", "forms": [{"grammatical_form": "noun/en_singular", "text": "buttocks", "is_base_form": true, "ipa": "/ˈbʌtəks/", "phonetic": "BUT-uks"}]}
+{"guid": "N03_222", "forms": [{"grammatical_form": "noun/en_singular", "text": "taste", "is_base_form": true, "ipa": "/teɪst/", "phonetic": "TAYST"}]}
+{"guid": "N03_223", "forms": [{"grammatical_form": "noun/en_singular", "text": "beat", "is_base_form": true, "ipa": "/biːt/", "phonetic": "BEET"}]}
+{"guid": "N03_224", "forms": [{"grammatical_form": "noun/en_singular", "text": "bill", "is_base_form": true, "ipa": "/bɪl/", "phonetic": "BIL"}]}
+{"guid": "N03_225", "forms": [{"grammatical_form": "noun/en_singular", "text": "scale", "is_base_form": true, "ipa": "/skeɪl/", "phonetic": "SKAYL"}]}
+{"guid": "N03_226", "forms": [{"grammatical_form": "noun/en_singular", "text": "nail", "is_base_form": true, "ipa": "/neɪl/", "phonetic": "NAYL"}]}
+{"guid": "N03_227", "forms": [{"grammatical_form": "noun/en_singular", "text": "hemisphere", "is_base_form": true, "ipa": "/ˈhɛmɪˌsfɪr/", "phonetic": "HEM-uh-sfeer"}]}

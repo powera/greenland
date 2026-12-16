@@ -785,3 +785,8 @@
 {"guid": "N16_799", "forms": [{"grammatical_form": "noun/en_singular", "text": "fix", "is_base_form": true, "ipa": "/fɪks/", "phonetic": "FIKS"}]}
 {"guid": "N16_800", "forms": [{"grammatical_form": "noun/en_singular", "text": "dietary supplement", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "dietary supplements"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N16_801", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N16_802", "forms": [{"grammatical_form": "noun/en_singular", "text": "pill", "is_base_form": true, "ipa": "/pɪl/", "phonetic": "PIL"}]}
+{"guid": "N16_803", "forms": [{"grammatical_form": "noun/en_singular", "text": "pill", "is_base_form": true, "ipa": "/pɪl/", "phonetic": "PIL"}]}
+{"guid": "N16_804", "forms": [{"grammatical_form": "noun/en_singular", "text": "dressing", "is_base_form": true, "ipa": "/ˈdrɛsɪŋ/", "phonetic": "DRES-ing"}]}
+{"guid": "N16_805", "forms": [{"grammatical_form": "noun/en_singular", "text": "grass", "is_base_form": true, "ipa": "/ɡræs/", "phonetic": "GRASS"}]}
+{"guid": "N16_806", "forms": [{"grammatical_form": "noun/en_singular", "text": "speed", "is_base_form": true, "ipa": "/spid/", "phonetic": "SPEED"}]}

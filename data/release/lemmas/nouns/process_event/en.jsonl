@@ -789,3 +789,37 @@
 {"guid": "N24_905", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N24_906", "forms": [{"grammatical_form": "noun/en_singular", "text": "leak", "is_base_form": true, "ipa": "/liːk/", "phonetic": "LEEK"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N24_907", "forms": [{"grammatical_form": "noun/en_singular", "text": "blunder", "is_base_form": true, "ipa": "/ˈblʌndɚ/", "phonetic": "BLUN-der"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N24_908", "forms": [{"grammatical_form": "noun/en_singular", "text": "drive", "is_base_form": true, "ipa": "/draɪv/", "phonetic": "DRYV"}]}
+{"guid": "N24_909", "forms": [{"grammatical_form": "noun/en_singular", "text": "sacrifice", "is_base_form": true, "ipa": "/ˈsækrəˌfaɪs/", "phonetic": "SAK-ruh-fाइस"}]}
+{"guid": "N24_910", "forms": [{"grammatical_form": "noun/en_singular", "text": "rally", "is_base_form": true, "ipa": "/ˈræli/", "phonetic": "RAL-ee"}]}
+{"guid": "N24_911", "forms": [{"grammatical_form": "noun/en_singular", "text": "rotation", "is_base_form": true, "ipa": "/roʊˈteɪʃən/", "phonetic": "roh-TAY-shun"}]}
+{"guid": "N24_912", "forms": [{"grammatical_form": "noun/en_singular", "text": "transfer", "is_base_form": true, "ipa": "/ˈtrænsfɚ/", "phonetic": "TRANS-fer"}]}
+{"guid": "N24_913", "forms": [{"grammatical_form": "noun/en_singular", "text": "safari", "is_base_form": true, "ipa": "/səˈfɑri/", "phonetic": "suh-FAR-ee"}]}
+{"guid": "N24_914", "forms": [{"grammatical_form": "noun/en_singular", "text": "mourning", "is_base_form": true, "ipa": "/ˈmɔrnɪŋ/", "phonetic": "MOR-ning"}]}
+{"guid": "N24_915", "forms": [{"grammatical_form": "noun/en_singular", "text": "clash", "is_base_form": true, "ipa": "/klæʃ/", "phonetic": "KLASH"}]}
+{"guid": "N24_916", "forms": [{"grammatical_form": "noun/en_singular", "text": "snub", "is_base_form": true, "ipa": "/snʌb/", "phonetic": "SNUB"}]}
+{"guid": "N24_917", "forms": [{"grammatical_form": "noun/en_singular", "text": "referral", "is_base_form": true, "ipa": "/rɪˈfɝːəl/", "phonetic": "rih-FUR-uhl"}]}
+{"guid": "N24_918", "forms": [{"grammatical_form": "noun/en_singular", "text": "convulsion", "is_base_form": true, "ipa": "/kənˈvʌlʃən/", "phonetic": "kun-VUHL-shun"}]}
+{"guid": "N24_919", "forms": [{"grammatical_form": "noun/en_singular", "text": "crusade", "is_base_form": true, "ipa": "/kruːˈseɪd/", "phonetic": "kroo-SAYD"}]}
+{"guid": "N24_920", "forms": [{"grammatical_form": "noun/en_singular", "text": "bloodshed", "is_base_form": true, "ipa": "/ˈblʌdˌʃɛd/", "phonetic": "BLUD-shed"}]}
+{"guid": "N24_921", "forms": [{"grammatical_form": "noun/en_singular", "text": "inhibition", "is_base_form": true, "ipa": "/ˌɪnəˈbɪʃən/", "phonetic": "in-uh-BISH-un"}]}
+{"guid": "N24_922", "forms": [{"grammatical_form": "noun/en_singular", "text": "gaffe", "is_base_form": true, "ipa": "/ɡæf/", "phonetic": "GAF"}]}
+{"guid": "N24_923", "forms": [{"grammatical_form": "noun/en_singular", "text": "fluctuation", "is_base_form": true, "ipa": "/ˌflʌk.tʃuˈeɪ.ʃən/", "phonetic": "fluk-choo-AY-shun"}]}
+{"guid": "N24_924", "forms": [{"grammatical_form": "noun/en_singular", "text": "fluctuation", "is_base_form": true, "ipa": "/ˌflʌk.tʃuˈeɪ.ʃən/", "phonetic": "fluk-choo-AY-shun"}]}
+{"guid": "N24_925", "forms": [{"grammatical_form": "noun/en_singular", "text": "progress", "is_base_form": true, "ipa": "/ˈprɑːɡrɛs/", "phonetic": "PRAH-gres"}]}
+{"guid": "N24_926", "forms": [{"grammatical_form": "noun/en_singular", "text": "lift", "is_base_form": true, "ipa": "/lɪft/", "phonetic": "LIFT"}]}
+{"guid": "N24_927", "forms": [{"grammatical_form": "noun/en_singular", "text": "quarrel", "is_base_form": true, "ipa": "/ˈkwɔrəl/", "phonetic": "KWOR-uhl"}]}
+{"guid": "N24_928", "forms": [{"grammatical_form": "noun/en_singular", "text": "welcome", "is_base_form": true, "ipa": "/ˈwɛlkəm/", "phonetic": "WEL-kum"}]}
+{"guid": "N24_929", "forms": [{"grammatical_form": "noun/en_singular", "text": "confrontation", "is_base_form": true, "ipa": "/ˌkɑnfrənˈteɪʃən/", "phonetic": "kon-frun-TAY-shun"}]}
+{"guid": "N24_930", "forms": [{"grammatical_form": "noun/en_singular", "text": "ball", "is_base_form": true, "ipa": "/bɔl/", "phonetic": "BAWL"}]}
+{"guid": "N24_931", "forms": [{"grammatical_form": "noun/en_singular", "text": "shift", "is_base_form": true, "ipa": "/ʃɪft/", "phonetic": "SHIFT"}]}
+{"guid": "N24_932", "forms": [{"grammatical_form": "noun/en_singular", "text": "order", "is_base_form": true, "ipa": "/ˈɔɹdɚ/", "phonetic": "OR-der"}]}
+{"guid": "N24_933", "forms": [{"grammatical_form": "noun/en_singular", "text": "march", "is_base_form": true, "ipa": "/mɑrtʃ/", "phonetic": "MARCH"}]}
+{"guid": "N24_934", "forms": [{"grammatical_form": "noun/en_singular", "text": "drill", "is_base_form": true, "ipa": "/drɪl/", "phonetic": "DRIL"}]}
+{"guid": "N24_935", "forms": [{"grammatical_form": "noun/en_singular", "text": "date", "is_base_form": true, "ipa": "/deɪt/", "phonetic": "DAYT"}]}
+{"guid": "N24_936", "forms": [{"grammatical_form": "noun/en_singular", "text": "proposal", "is_base_form": true, "ipa": "/prəˈpoʊzəl/", "phonetic": "pruh-POH-zuhl"}]}
+{"guid": "N24_937", "forms": [{"grammatical_form": "noun/en_singular", "text": "reaction", "is_base_form": true, "ipa": "/riˈækʃən/", "phonetic": "ree-AK-shun"}]}
+{"guid": "N24_938", "forms": [{"grammatical_form": "noun/en_singular", "text": "operation", "is_base_form": true, "ipa": "/ˌɑpəˈreɪʃən/", "phonetic": "op-uh-RAY-shun"}]}
+{"guid": "N24_939", "forms": [{"grammatical_form": "noun/en_singular", "text": "selection", "is_base_form": true, "ipa": "/səˈlɛkʃən/", "phonetic": "suh-LEK-shun"}]}
+{"guid": "N24_940", "forms": [{"grammatical_form": "noun/en_singular", "text": "operation", "is_base_form": true, "ipa": "/ˌɑpəˈreɪʃən/", "phonetic": "op-uh-RAY-shun"}]}
+{"guid": "N24_941", "forms": [{"grammatical_form": "noun/en_singular", "text": "service", "is_base_form": true, "ipa": "/ˈsɝvɪs/", "phonetic": "SUR-viss"}]}

@@ -195,3 +195,11 @@
 {"guid": "N22_233", "forms": [{"grammatical_form": "noun/en_singular", "text": "floor area", "is_base_form": true, "ipa": "/ˈflɔr ˌɛriə/", "phonetic": "FLOR AIR-ee-uh"}]}
 {"guid": "N22_237", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N22_238", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N22_239", "forms": [{"grammatical_form": "noun/en_singular", "text": "decrease", "is_base_form": true, "ipa": "/ˈdiːkriːs/", "phonetic": "DEE-krees"}]}
+{"guid": "N22_240", "forms": [{"grammatical_form": "noun/en_singular", "text": "limit", "is_base_form": true, "ipa": "/ˈlɪmɪt/", "phonetic": "LIM-it"}]}
+{"guid": "N22_241", "forms": [{"grammatical_form": "noun/en_singular", "text": "rise", "is_base_form": true, "ipa": "/raɪz/", "phonetic": "RYZE"}]}
+{"guid": "N22_242", "forms": [{"grammatical_form": "noun/en_singular", "text": "ceiling", "is_base_form": true, "ipa": "/ˈsiːlɪŋ/", "phonetic": "SEE-ling"}]}
+{"guid": "N22_243", "forms": [{"grammatical_form": "noun/en_singular", "text": "credit", "is_base_form": true, "ipa": "/ˈkrɛdɪt/", "phonetic": "KREH-dit"}]}
+{"guid": "N22_244", "forms": [{"grammatical_form": "noun/en_singular", "text": "value", "is_base_form": true, "ipa": "/ˈvæljuː/", "phonetic": "VAL-yoo"}]}
+{"guid": "N22_245", "forms": [{"grammatical_form": "noun/en_singular", "text": "lead", "is_base_form": true, "ipa": "/liːd/", "phonetic": "LEED"}]}
+{"guid": "N22_246", "forms": [{"grammatical_form": "noun/en_singular", "text": "degree", "is_base_form": true, "ipa": "/dɪˈɡriː/", "phonetic": "duh-GREE"}]}

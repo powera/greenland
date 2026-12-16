@@ -176,3 +176,5 @@
 {"guid": "N14_216", "forms": [{"grammatical_form": "noun/en_singular", "text": "tint", "is_base_form": true, "ipa": "/tɪnt/", "phonetic": "TINT"}]}
 {"guid": "N14_217", "forms": [{"grammatical_form": "noun/en_singular", "text": "hair gel", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hair gels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N14_218", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N14_219", "forms": [{"grammatical_form": "noun/en_singular", "text": "solution", "is_base_form": true, "ipa": "/səˈluːʃən/", "phonetic": "suh-LOO-shun"}]}
+{"guid": "N14_220", "forms": [{"grammatical_form": "noun/en_singular", "text": "conductor", "is_base_form": true, "ipa": "/kənˈdʌktər/", "phonetic": "kuhn-DUHK-ter"}]}

@@ -411,3 +411,25 @@
 {"guid": "N54_457", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N54_458", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N54_459", "forms": [{"grammatical_form": "noun/en_singular", "text": "sleep", "is_base_form": true, "ipa": "/sliːp/", "phonetic": "SLEEP"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N54_460", "forms": [{"grammatical_form": "noun/en_singular", "text": "leash", "is_base_form": true, "ipa": "/liːʃ/", "phonetic": "LEESH"}]}
+{"guid": "N54_461", "forms": [{"grammatical_form": "noun/en_singular", "text": "clash", "is_base_form": true, "ipa": "/klæʃ/", "phonetic": "KLASH"}]}
+{"guid": "N54_462", "forms": [{"grammatical_form": "noun/en_singular", "text": "courtesy", "is_base_form": true, "ipa": "/ˈkɝːtəsi/", "phonetic": "KUR-tuh-see"}]}
+{"guid": "N54_463", "forms": [{"grammatical_form": "noun/en_singular", "text": "complication", "is_base_form": true, "ipa": "/ˌkɑmplɪˈkeɪʃən/", "phonetic": "kom-pli-KAY-shun"}]}
+{"guid": "N54_464", "forms": [{"grammatical_form": "noun/en_singular", "text": "pill", "is_base_form": true, "ipa": "/pɪl/", "phonetic": "PIL"}]}
+{"guid": "N54_465", "forms": [{"grammatical_form": "noun/en_singular", "text": "drunkenness", "is_base_form": true, "ipa": "/ˈdrʌŋkənnəs/", "phonetic": "DRUNK-en-ness"}]}
+{"guid": "N54_466", "forms": [{"grammatical_form": "noun/en_singular", "text": "gutter", "is_base_form": true, "ipa": "/ˈɡʌtər/", "phonetic": "GUH-ter"}]}
+{"guid": "N54_467", "forms": [{"grammatical_form": "noun/en_singular", "text": "apathy", "is_base_form": true, "ipa": "/ˈæpəθi/", "phonetic": "AP-uh-thee"}]}
+{"guid": "N54_468", "forms": [{"grammatical_form": "noun/en_singular", "text": "inhibition", "is_base_form": true, "ipa": "/ˌɪnəˈbɪʃən/", "phonetic": "in-uh-BISH-un"}]}
+{"guid": "N54_469", "forms": [{"grammatical_form": "noun/en_singular", "text": "preoccupation", "is_base_form": true, "ipa": "/priˌɑkjəˈpeɪʃən/", "phonetic": "pree-ok-yuh-PAY-shun"}]}
+{"guid": "N54_470", "forms": [{"grammatical_form": "noun/en_singular", "text": "trance", "is_base_form": true, "ipa": "/træns/", "phonetic": "TRANS"}]}
+{"guid": "N54_471", "forms": [{"grammatical_form": "noun/en_singular", "text": "trance", "is_base_form": true, "ipa": "/træns/", "phonetic": "TRANS"}]}
+{"guid": "N54_472", "forms": [{"grammatical_form": "noun/en_singular", "text": "redundancy", "is_base_form": true, "ipa": "/rɪˈdʌndənsi/", "phonetic": "ri-DUN-dun-see"}]}
+{"guid": "N54_473", "forms": [{"grammatical_form": "noun/en_singular", "text": "brink", "is_base_form": true, "ipa": "/brɪŋk/", "phonetic": "BRINK"}]}
+{"guid": "N54_474", "forms": [{"grammatical_form": "noun/en_singular", "text": "catch", "is_base_form": true, "ipa": "/kætʃ/", "phonetic": "KATCH"}]}
+{"guid": "N54_475", "forms": [{"grammatical_form": "noun/en_singular", "text": "conflict", "is_base_form": true, "ipa": "/ˈkɑn.flɪkt/", "phonetic": "KON-flikt"}]}
+{"guid": "N54_476", "forms": [{"grammatical_form": "noun/en_singular", "text": "blow", "is_base_form": true, "ipa": "/bloʊ/", "phonetic": "BLOH"}]}
+{"guid": "N54_477", "forms": [{"grammatical_form": "noun/en_singular", "text": "comfort", "is_base_form": true, "ipa": "/ˈkʌmfərt/", "phonetic": "KUHM-fert"}]}
+{"guid": "N54_478", "forms": [{"grammatical_form": "noun/en_singular", "text": "peace", "is_base_form": true, "ipa": "/piːs/", "phonetic": "PEES"}]}
+{"guid": "N54_479", "forms": [{"grammatical_form": "noun/en_singular", "text": "shame", "is_base_form": true, "ipa": "/ʃeɪm/", "phonetic": "SHAYM"}]}
+{"guid": "N54_480", "forms": [{"grammatical_form": "noun/en_singular", "text": "company", "is_base_form": true, "ipa": "/ˈkʌmpəni/", "phonetic": "KUM-puh-nee"}]}
+{"guid": "N54_481", "forms": [{"grammatical_form": "noun/en_singular", "text": "cheek", "is_base_form": true, "ipa": "/tʃik/", "phonetic": "CHEEK"}]}

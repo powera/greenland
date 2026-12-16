@@ -87,7 +87,7 @@
 {"guid": "N06_106", "forms": [{"grammatical_form": "noun/en_singular", "text": "peanut butter", "is_base_form": true}]}
 {"guid": "N06_107", "forms": [{"grammatical_form": "noun/en_singular", "text": "olive oil", "is_base_form": true}]}
 {"guid": "N06_108", "forms": [{"grammatical_form": "noun/en_singular", "text": "soy sauce", "is_base_form": true}]}
-{"guid": "N06_109", "forms": [{"grammatical_form": "noun/en_singular", "text": "hot dog", "is_base_form": true}]}
+{"guid": "N06_109", "forms": [{"grammatical_form": "noun/en_singular", "text": "hot dog", "is_base_form": true}], "variants": [{"kind": "spelling", "key": "hotdog", "forms": [{"grammatical_form": "noun/en_singular", "text": "hotdog", "is_base_form": true}, {"grammatical_form": "noun/en_plural", "text": "hotdogs", "is_base_form": false}]}]}
 {"guid": "N06_110", "forms": [{"grammatical_form": "noun/en_singular", "text": "french fries", "is_base_form": true}]}
 {"guid": "N06_111", "forms": [{"grammatical_form": "noun/en_singular", "text": "mashed potatoes", "is_base_form": true}]}
 {"guid": "N06_112", "forms": [{"grammatical_form": "noun/en_singular", "text": "green beans", "is_base_form": true}]}
@@ -266,3 +266,8 @@
 {"guid": "N06_295", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N06_296", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N06_297", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N06_298", "forms": [{"grammatical_form": "noun/en_singular", "text": "buffet", "is_base_form": true, "ipa": "/bəˈfeɪ/", "phonetic": "buh-FAY"}]}
+{"guid": "N06_299", "forms": [{"grammatical_form": "noun/en_singular", "text": "slab", "is_base_form": true, "ipa": "/slæb/", "phonetic": "SLAB"}]}
+{"guid": "N06_300", "forms": [{"grammatical_form": "noun/en_singular", "text": "morsel", "is_base_form": true, "ipa": "/ˈmɔrsəl/", "phonetic": "MOR-suhl"}]}
+{"guid": "N06_301", "forms": [{"grammatical_form": "noun/en_singular", "text": "leftovers", "is_base_form": true, "ipa": "/ˈlɛftˌoʊvərz/", "phonetic": "LEFT-oh-verz"}]}
+{"guid": "N06_302", "forms": [{"grammatical_form": "noun/en_singular", "text": "dressing", "is_base_form": true, "ipa": "/ˈdrɛsɪŋ/", "phonetic": "DRES-ing"}]}

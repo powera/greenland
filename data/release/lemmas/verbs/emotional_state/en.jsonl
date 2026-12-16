@@ -121,3 +121,17 @@
 {"guid": "V05_121", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "get angry", "is_base_form": true, "ipa": "/ɡɛt ˈæŋɡri/", "phonetic": "get ANG-gree"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "got angry"}, {"fact_type": "past_participle", "fact_value": "gotten angry"}]}
 {"guid": "V05_122", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "displease", "is_base_form": true, "ipa": "/dɪsˈpliːz/", "phonetic": "dis-PLEEZ"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "displeased"}, {"fact_type": "past_participle", "fact_value": "displeased"}]}
 {"guid": "V05_123", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "humiliate", "is_base_form": true, "ipa": "/hjuːˈmɪliˌeɪt/", "phonetic": "hyoo-MIL-ee-ayt"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "humiliated"}, {"fact_type": "past_participle", "fact_value": "humiliated"}]}
+{"guid": "V05_124", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "mourn", "is_base_form": true}]}
+{"guid": "V05_125", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "mind", "is_base_form": true, "ipa": "/maɪnd/", "phonetic": "MYND"}]}
+{"guid": "V05_126", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "trouble", "is_base_form": true, "ipa": "/ˈtrʌbəl/", "phonetic": "TRUH-buhl"}]}
+{"guid": "V05_127", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "disappoint", "is_base_form": true, "ipa": "/ˌdɪsəˈpɔɪnt/", "phonetic": "dis-uh-POINT"}]}
+{"guid": "V05_128", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "resent", "is_base_form": true, "ipa": "/rɪˈzɛnt/", "phonetic": "ri-ZENT"}]}
+{"guid": "V05_129", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "yearn", "is_base_form": true, "ipa": "/jɝn/", "phonetic": "YURN"}]}
+{"guid": "V05_130", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "tempt", "is_base_form": true, "ipa": "/tɛmpt/", "phonetic": "TEMPT"}]}
+{"guid": "V05_131", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "stun", "is_base_form": true, "ipa": "/stʌn/", "phonetic": "STUN"}]}
+{"guid": "V05_132", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "calm", "is_base_form": true, "ipa": "/kɑm/", "phonetic": "KAHM"}]}
+{"guid": "V05_133", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "please", "is_base_form": true, "ipa": "/pliːz/", "phonetic": "PLEEZ"}]}
+{"guid": "V05_134", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "overwhelm", "is_base_form": true, "ipa": "/ˌoʊvərˈwɛlm/", "phonetic": "OH-ver-WELM"}]}
+{"guid": "V05_135", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "provoke", "is_base_form": true, "ipa": "/prəˈvoʊk/", "phonetic": "pruh-VOHK"}]}
+{"guid": "V05_136", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "captivate", "is_base_form": true, "ipa": "/ˈkæptɪveɪt/", "phonetic": "KAP-tuh-vayt"}]}
+{"guid": "V05_137", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "move", "is_base_form": true, "ipa": "/muːv/", "phonetic": "MOOV"}]}

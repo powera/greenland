@@ -87,3 +87,5 @@
 {"guid": "N66_096", "forms": [{"grammatical_form": "noun/en_singular", "text": "integral", "is_base_form": true, "ipa": "/ˈɪntɪɡrəl/", "phonetic": "IN-tuh-gruhl"}]}
 {"guid": "N66_097", "forms": [{"grammatical_form": "noun/en_singular", "text": "function", "is_base_form": true, "ipa": "/ˈfʌŋkʃən/", "phonetic": "FUNK-shun"}]}
 {"guid": "N66_098", "forms": [{"grammatical_form": "noun/en_singular", "text": "line segment", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "line segments"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N66_099", "forms": [{"grammatical_form": "noun/en_singular", "text": "dividend", "is_base_form": true, "ipa": "/ˈdɪvɪˌdɛnd/", "phonetic": "DIV-uh-dend"}]}
+{"guid": "N66_100", "forms": [{"grammatical_form": "noun/en_singular", "text": "curve", "is_base_form": true, "ipa": "/kɝv/", "phonetic": "KURV"}]}

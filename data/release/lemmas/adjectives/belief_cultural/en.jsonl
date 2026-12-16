@@ -173,3 +173,5 @@
 {"guid": "A24_178", "forms": [{"grammatical_form": "adjective/en_positive", "text": "radical", "is_base_form": true, "ipa": "/ˈrædɪkəl/", "phonetic": "RAD-ih-kul"}]}
 {"guid": "A24_179", "forms": [{"grammatical_form": "adjective/en_positive", "text": "mental", "is_base_form": true, "ipa": "/ˈmɛntəl/", "phonetic": "MEN-tuhl"}]}
 {"guid": "A24_180", "forms": [{"grammatical_form": "adjective/en_positive", "text": "social", "is_base_form": true, "ipa": "/ˈsoʊʃəl/", "phonetic": "SOH-shuhl"}]}
+{"guid": "A24_181", "forms": [{"grammatical_form": "adjective/en_positive", "text": "color-blind", "is_base_form": true, "ipa": "/ˈkʌlərˌblaɪnd/", "phonetic": "KUL-er-BLYND"}]}
+{"guid": "A24_182", "forms": [{"grammatical_form": "adjective/en_positive", "text": "chauvinist", "is_base_form": true, "ipa": "/ˈʃoʊvənɪst/", "phonetic": "SHOH-vuh-nist"}]}

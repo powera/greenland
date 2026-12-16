@@ -31,3 +31,7 @@
 {"guid": "N70_033", "forms": [{"grammatical_form": "noun/en_singular", "text": "slide", "is_base_form": true, "ipa": "/slaɪd/", "phonetic": "SLYD"}]}
 {"guid": "N70_034", "forms": [{"grammatical_form": "noun/en_singular", "text": "handball", "is_base_form": true, "ipa": "/ˈhændˌbɔl/", "phonetic": "HAND-bawl"}]}
 {"guid": "N70_035", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N70_036", "forms": [{"grammatical_form": "noun/en_singular", "text": "gutter", "is_base_form": true, "ipa": "/ˈɡʌtər/", "phonetic": "GUH-ter"}]}
+{"guid": "N70_037", "forms": [{"grammatical_form": "noun/en_singular", "text": "card", "is_base_form": true, "ipa": "/kɑrd/", "phonetic": "KARD"}]}
+{"guid": "N70_038", "forms": [{"grammatical_form": "noun/en_singular", "text": "marble", "is_base_form": true, "ipa": "/ˈmɑrbəl/", "phonetic": "MAR-buhl"}]}
+{"guid": "N70_039", "forms": [{"grammatical_form": "noun/en_singular", "text": "weight", "is_base_form": true, "ipa": "/weɪt/", "phonetic": "WAYT"}]}

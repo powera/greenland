@@ -29,3 +29,5 @@
 {"guid": "A28_046", "forms": [{"grammatical_form": "adjective/en_positive", "text": "synonymous", "is_base_form": true, "ipa": "/sɪˈnɑːnəməs/", "phonetic": "sin-ON-uh-mus"}]}
 {"guid": "A28_047", "forms": [{"grammatical_form": "adjective/en_positive", "text": "syntactic", "is_base_form": true, "ipa": "/sɪnˈtæktɪk/", "phonetic": "sin-TAK-tik"}]}
 {"guid": "A28_048", "forms": [{"grammatical_form": "adjective/en_positive", "text": "voiceless", "is_base_form": true, "ipa": "/ˈvɔɪsləs/", "phonetic": "VOYS-lis"}]}
+{"guid": "A28_049", "forms": [{"grammatical_form": "adjective/en_positive", "text": "feminine", "is_base_form": true, "ipa": "/ˈfɛmənɪn/", "phonetic": "FEM-uh-nin"}]}
+{"guid": "A28_050", "forms": [{"grammatical_form": "adjective/en_positive", "text": "written", "is_base_form": true, "ipa": "/ˈrɪtən/", "phonetic": "RIT-un"}]}

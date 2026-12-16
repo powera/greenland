@@ -396,3 +396,45 @@
 {"guid": "N01_509", "forms": [{"grammatical_form": "noun/en_singular", "text": "hostage", "is_base_form": true, "ipa": "/ˈhɑstɪdʒ/", "phonetic": "HOS-tij"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N01_510", "forms": [{"grammatical_form": "noun/en_singular", "text": "traitor", "is_base_form": true, "ipa": "/ˈtreɪtər/", "phonetic": "TRAY-ter"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N01_511", "forms": [{"grammatical_form": "noun/en_singular", "text": "assassin", "is_base_form": true, "ipa": "/əˈsæsɪn/", "phonetic": "uh-SASS-in"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N01_512", "forms": [{"grammatical_form": "noun/en_singular", "text": "opponent", "is_base_form": true, "ipa": "/əˈpoʊnənt/", "phonetic": "uh-POH-nent"}]}
+{"guid": "N01_513", "forms": [{"grammatical_form": "noun/en_singular", "text": "motorist", "is_base_form": true, "ipa": "/ˈmoʊtərɪst/", "phonetic": "MOH-ter-ist"}]}
+{"guid": "N01_514", "forms": [{"grammatical_form": "noun/en_singular", "text": "pedestrian", "is_base_form": true, "ipa": "/pəˈdɛstriən/", "phonetic": "puh-DES-tree-un"}]}
+{"guid": "N01_515", "forms": [{"grammatical_form": "noun/en_singular", "text": "supervisor", "is_base_form": true, "ipa": "/ˈsuːpɚˌvaɪzɚ/", "phonetic": "SOO-per-vy-zer"}]}
+{"guid": "N01_516", "forms": [{"grammatical_form": "noun/en_singular", "text": "demonstrator", "is_base_form": true, "ipa": "/ˈdɛmənˌstreɪtɚ/", "phonetic": "DEM-un-stray-ter"}]}
+{"guid": "N01_517", "forms": [{"grammatical_form": "noun/en_singular", "text": "spokesperson", "is_base_form": true, "ipa": "/ˈspoʊksˌpɝːsən/", "phonetic": "SPOHKS-pur-suhn"}]}
+{"guid": "N01_518", "forms": [{"grammatical_form": "noun/en_singular", "text": "survivor", "is_base_form": true, "ipa": "/sərˈvaɪvər/", "phonetic": "ser-VY-ver"}]}
+{"guid": "N01_519", "forms": [{"grammatical_form": "noun/en_singular", "text": "inhabitant", "is_base_form": true, "ipa": "/ɪnˈhæbɪtənt/", "phonetic": "in-HAB-uh-tunt"}]}
+{"guid": "N01_520", "forms": [{"grammatical_form": "noun/en_singular", "text": "villager", "is_base_form": true, "ipa": "/ˈvɪlɪdʒər/", "phonetic": "VIL-uh-jer"}]}
+{"guid": "N01_521", "forms": [{"grammatical_form": "noun/en_singular", "text": "foreigner", "is_base_form": true, "ipa": "/ˈfɔrənɚ/", "phonetic": "FOR-uh-ner"}]}
+{"guid": "N01_522", "forms": [{"grammatical_form": "noun/en_singular", "text": "foreigner", "is_base_form": true, "ipa": "/ˈfɔrənɚ/", "phonetic": "FOR-uh-ner"}]}
+{"guid": "N01_523", "forms": [{"grammatical_form": "noun/en_singular", "text": "freshman", "is_base_form": true, "ipa": "/ˈfrɛʃmən/", "phonetic": "FRESH-muhn"}]}
+{"guid": "N01_524", "forms": [{"grammatical_form": "noun/en_singular", "text": "imposter", "is_base_form": true, "ipa": "/ɪmˈpɑstɚ/", "phonetic": "im-PAH-ster"}]}
+{"guid": "N01_525", "forms": [{"grammatical_form": "noun/en_singular", "text": "retiree", "is_base_form": true, "ipa": "/rɪˌtaɪˈriː/", "phonetic": "rih-tie-REE"}]}
+{"guid": "N01_526", "forms": [{"grammatical_form": "noun/en_singular", "text": "teenager", "is_base_form": true, "ipa": "/ˈtinˌeɪdʒɚ/", "phonetic": "TEEN-ay-jer"}]}
+{"guid": "N01_527", "forms": [{"grammatical_form": "noun/en_singular", "text": "craftsman", "is_base_form": true, "ipa": "/ˈkræfts.mən/", "phonetic": "KRAFTS-muhn"}]}
+{"guid": "N01_528", "forms": [{"grammatical_form": "noun/en_singular", "text": "theorist", "is_base_form": true, "ipa": "/ˈθiːərɪst/", "phonetic": "THEE-uh-rist"}]}
+{"guid": "N01_529", "forms": [{"grammatical_form": "noun/en_singular", "text": "thinker", "is_base_form": true, "ipa": "/ˈθɪŋkər/", "phonetic": "THING-ker"}]}
+{"guid": "N01_530", "forms": [{"grammatical_form": "noun/en_singular", "text": "thinker", "is_base_form": true, "ipa": "/ˈθɪŋkər/", "phonetic": "THING-ker"}]}
+{"guid": "N01_531", "forms": [{"grammatical_form": "noun/en_singular", "text": "referral", "is_base_form": true, "ipa": "/rɪˈfɝːəl/", "phonetic": "rih-FUR-uhl"}]}
+{"guid": "N01_532", "forms": [{"grammatical_form": "noun/en_singular", "text": "casualty", "is_base_form": true, "ipa": "/ˈkæʒuəlti/", "phonetic": "KAZH-oo-uhl-tee"}]}
+{"guid": "N01_533", "forms": [{"grammatical_form": "noun/en_singular", "text": "casualty", "is_base_form": true, "ipa": "/ˈkæʒuəlti/", "phonetic": "KAZH-oo-uhl-tee"}]}
+{"guid": "N01_534", "forms": [{"grammatical_form": "noun/en_singular", "text": "veteran", "is_base_form": true, "ipa": "/ˈvɛtərən/", "phonetic": "VET-er-un"}]}
+{"guid": "N01_535", "forms": [{"grammatical_form": "noun/en_singular", "text": "veteran", "is_base_form": true, "ipa": "/ˈvɛtərən/", "phonetic": "VET-er-un"}]}
+{"guid": "N01_536", "forms": [{"grammatical_form": "noun/en_singular", "text": "chauvinist", "is_base_form": true, "ipa": "/ˈʃoʊvənɪst/", "phonetic": "SHOH-vuh-nist"}]}
+{"guid": "N01_537", "forms": [{"grammatical_form": "noun/en_singular", "text": "crackpot", "is_base_form": true, "ipa": "/ˈkrækˌpɑt/", "phonetic": "KRAK-pot"}]}
+{"guid": "N01_538", "forms": [{"grammatical_form": "noun/en_singular", "text": "insider", "is_base_form": true, "ipa": "/ˈɪnˌsaɪdər/", "phonetic": "in-SYE-der"}]}
+{"guid": "N01_539", "forms": [{"grammatical_form": "noun/en_singular", "text": "insider", "is_base_form": true, "ipa": "/ˈɪnˌsaɪdər/", "phonetic": "in-SYE-der"}]}
+{"guid": "N01_540", "forms": [{"grammatical_form": "noun/en_singular", "text": "insider", "is_base_form": true, "ipa": "/ˈɪnˌsaɪdər/", "phonetic": "in-SYE-der"}]}
+{"guid": "N01_541", "forms": [{"grammatical_form": "noun/en_singular", "text": "strikebreaker", "is_base_form": true, "ipa": "/ˈstraɪkˌbreɪkər/", "phonetic": "STRIKE-bray-ker"}]}
+{"guid": "N01_542", "forms": [{"grammatical_form": "noun/en_singular", "text": "tycoon", "is_base_form": true, "ipa": "/taɪˈkun/", "phonetic": "ty-KOON"}]}
+{"guid": "N01_543", "forms": [{"grammatical_form": "noun/en_singular", "text": "landowner", "is_base_form": true, "ipa": "/ˈlændˌoʊnər/", "phonetic": "LAND-oh-ner"}]}
+{"guid": "N01_544", "forms": [{"grammatical_form": "noun/en_singular", "text": "graduate", "is_base_form": true, "ipa": "/ˈɡrædʒuət/", "phonetic": "GRA-joo-it"}]}
+{"guid": "N01_545", "forms": [{"grammatical_form": "noun/en_singular", "text": "head", "is_base_form": true, "ipa": "/hɛd/", "phonetic": "HED"}]}
+{"guid": "N01_546", "forms": [{"grammatical_form": "noun/en_singular", "text": "body", "is_base_form": true, "ipa": "/ˈbɑdi/", "phonetic": "BAH-dee"}]}
+{"guid": "N01_547", "forms": [{"grammatical_form": "noun/en_singular", "text": "model", "is_base_form": true, "ipa": "/ˈmɑdəl/", "phonetic": "MAH-dul"}]}
+{"guid": "N01_548", "forms": [{"grammatical_form": "noun/en_singular", "text": "host", "is_base_form": true, "ipa": "/hoʊst/", "phonetic": "HOHST"}]}
+{"guid": "N01_549", "forms": [{"grammatical_form": "noun/en_singular", "text": "model", "is_base_form": true, "ipa": "/ˈmɑdəl/", "phonetic": "MAH-dul"}]}
+{"guid": "N01_550", "forms": [{"grammatical_form": "noun/en_singular", "text": "authority", "is_base_form": true, "ipa": "/əˈθɔːrəti/", "phonetic": "uh-THOR-uh-tee"}]}
+{"guid": "N01_551", "forms": [{"grammatical_form": "noun/en_singular", "text": "speaker", "is_base_form": true, "ipa": "/ˈspiːkər/", "phonetic": "SPEE-ker"}]}
+{"guid": "N01_552", "forms": [{"grammatical_form": "noun/en_singular", "text": "mole", "is_base_form": true, "ipa": "/moʊl/", "phonetic": "MOHL"}]}
+{"guid": "N01_553", "forms": [{"grammatical_form": "noun/en_singular", "text": "subject", "is_base_form": true, "ipa": "/ˈsʌbdʒɪkt/", "phonetic": "SUHB-jekt"}]}

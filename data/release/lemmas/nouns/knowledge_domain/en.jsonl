@@ -146,3 +146,5 @@
 {"guid": "N21_189", "forms": [{"grammatical_form": "noun/en_singular", "text": "major", "is_base_form": true, "ipa": "/ˈmeɪdʒər/", "phonetic": "MAY-jer"}]}
 {"guid": "N21_190", "forms": [{"grammatical_form": "noun/en_singular", "text": "medicine", "is_base_form": true, "ipa": "/ˈmɛdɪsɪn/", "phonetic": "MED-uh-sin"}]}
 {"guid": "N21_191", "forms": [{"grammatical_form": "noun/en_singular", "text": "subject", "is_base_form": true, "ipa": "/ˈsʌbdʒɪkt/", "phonetic": "SUHB-jikt"}]}
+{"guid": "N21_192", "forms": [{"grammatical_form": "noun/en_singular", "text": "forestry", "is_base_form": true, "ipa": "/ˈfɔrɪstri/", "phonetic": "FOR-uh-stree"}]}
+{"guid": "N21_193", "forms": [{"grammatical_form": "noun/en_singular", "text": "law", "is_base_form": true, "ipa": "/lɔ/", "phonetic": "LAW"}]}

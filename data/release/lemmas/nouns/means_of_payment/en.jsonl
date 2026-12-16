@@ -15,6 +15,9 @@
 {"guid": "N75_018", "forms": [{"grammatical_form": "noun/en_singular", "text": "buck", "is_base_form": true, "ipa": "/bʌk/", "phonetic": "BUK"}]}
 {"guid": "N75_019", "forms": [{"grammatical_form": "noun/en_singular", "text": "cent", "is_base_form": true, "ipa": "/sɛnt/", "phonetic": "SENT"}]}
 {"guid": "N75_020", "forms": [{"grammatical_form": "noun/en_singular", "text": "cent", "is_base_form": true, "ipa": "/sɛnt/", "phonetic": "SENT"}]}
-{"guid": "N75_021", "forms": [{"grammatical_form": "noun/en_singular", "text": "check", "is_base_form": true, "ipa": "/tʃɛk/", "phonetic": "CHEK"}]}
+{"guid": "N75_021", "forms": [{"grammatical_form": "noun/en_singular", "text": "check", "is_base_form": true, "ipa": "/tʃɛk/", "phonetic": "CHEK"}], "variants": [{"kind": "spelling", "key": "cheque", "forms": [{"grammatical_form": "noun/en_singular", "text": "cheque", "is_base_form": true}]}]}
 {"guid": "N75_022", "forms": [{"grammatical_form": "noun/en_singular", "text": "dollar", "is_base_form": true, "ipa": "/ˈdɑlər/", "phonetic": "DAH-lur"}]}
 {"guid": "N75_023", "forms": [{"grammatical_form": "noun/en_singular", "text": "dollar", "is_base_form": true, "ipa": "/ˈdɑlər/", "phonetic": "DAH-lur"}]}
+{"guid": "N75_024", "forms": [{"grammatical_form": "noun/en_singular", "text": "voucher", "is_base_form": true, "ipa": "/ˈvaʊtʃɚ/", "phonetic": "VOW-chur"}]}
+{"guid": "N75_025", "forms": [{"grammatical_form": "noun/en_singular", "text": "note", "is_base_form": true, "ipa": "/noʊt/", "phonetic": "NOHT"}]}
+{"guid": "N75_026", "forms": [{"grammatical_form": "noun/en_singular", "text": "quarter", "is_base_form": true, "ipa": "/ˈkwɔrtər/", "phonetic": "KWOR-ter"}]}

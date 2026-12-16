@@ -55,3 +55,5 @@
 {"guid": "A02_064", "forms": [{"grammatical_form": "adjective/en_positive", "text": "mousy", "is_base_form": true, "ipa": "/ˈmaʊsi/", "phonetic": "MOW-see"}]}
 {"guid": "A02_065", "forms": [{"grammatical_form": "adjective/en_positive", "text": "jet-black", "is_base_form": true, "ipa": "/ˌdʒɛtˈblæk/", "phonetic": "JET-blak"}]}
 {"guid": "A02_066", "forms": [{"grammatical_form": "adjective/en_positive", "text": "strawberry blonde", "is_base_form": true, "ipa": "/ˈstrɔˌbɛri blɑnd/", "phonetic": "STRAW-ber-ee BLOND"}]}
+{"guid": "A02_067", "forms": [{"grammatical_form": "adjective/en_positive", "text": "colorful", "is_base_form": true, "ipa": "/ˈkʌlərfəl/", "phonetic": "KUL-er-ful"}]}
+{"guid": "A02_068", "forms": [{"grammatical_form": "adjective/en_positive", "text": "pastel", "is_base_form": true, "ipa": "/pæˈstɛl/", "phonetic": "pas-TEL"}]}

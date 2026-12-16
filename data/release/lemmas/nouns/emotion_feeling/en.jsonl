@@ -146,3 +146,9 @@
 {"guid": "N23_159", "forms": [{"grammatical_form": "noun/en_singular", "text": "concern", "is_base_form": true, "ipa": "/kənˈsɝn/", "phonetic": "kuhn-SURN"}]}
 {"guid": "N23_160", "forms": [{"grammatical_form": "noun/en_singular", "text": "understanding", "is_base_form": true, "ipa": "/ˌʌndərˈstændɪŋ/", "phonetic": "un-der-STAN-ding"}]}
 {"guid": "N23_161", "forms": [{"grammatical_form": "noun/en_singular", "text": "suffering", "is_base_form": true, "ipa": "/ˈsʌfərɪŋ/", "phonetic": "SUH-fer-ing"}]}
+{"guid": "N23_162", "forms": [{"grammatical_form": "noun/en_singular", "text": "grudge", "is_base_form": true, "ipa": "/ɡrʌdʒ/", "phonetic": "GRUJ"}]}
+{"guid": "N23_163", "forms": [{"grammatical_form": "noun/en_singular", "text": "apathy", "is_base_form": true, "ipa": "/ˈæpəθi/", "phonetic": "AP-uh-thee"}]}
+{"guid": "N23_164", "forms": [{"grammatical_form": "noun/en_singular", "text": "regret", "is_base_form": true, "ipa": "/rɪˈɡrɛt/", "phonetic": "ri-GRET"}]}
+{"guid": "N23_165", "forms": [{"grammatical_form": "noun/en_singular", "text": "urge", "is_base_form": true, "ipa": "/ɝdʒ/", "phonetic": "URJ"}]}
+{"guid": "N23_166", "forms": [{"grammatical_form": "noun/en_singular", "text": "attachment", "is_base_form": true, "ipa": "/əˈtætʃmənt/", "phonetic": "uh-TACH-muhnt"}]}
+{"guid": "N23_167", "forms": [{"grammatical_form": "noun/en_singular", "text": "pain", "is_base_form": true, "ipa": "/peɪn/", "phonetic": "PAYN"}]}

@@ -67,3 +67,6 @@
 {"guid": "A29_069", "forms": [{"grammatical_form": "adjective/en_positive", "text": "silvery", "is_base_form": true, "ipa": "/ˈsɪlvəri/", "phonetic": "SIL-ver-ee"}]}
 {"guid": "A29_070", "forms": [{"grammatical_form": "adjective/en_positive", "text": "suggestive", "is_base_form": true, "ipa": "/səˈdʒɛstɪv/", "phonetic": "suh-JES-tiv"}]}
 {"guid": "A29_071", "forms": [{"grammatical_form": "adjective/en_positive", "text": "intelligible", "is_base_form": true, "ipa": "/ɪnˈtɛlɪdʒəbəl/", "phonetic": "in-TEL-uh-juh-bul"}]}
+{"guid": "A29_072", "forms": [{"grammatical_form": "adjective/en_positive", "text": "hilarious", "is_base_form": true, "ipa": "/hɪˈlɛriəs/", "phonetic": "hi-LAIR-ee-us"}]}
+{"guid": "A29_073", "forms": [{"grammatical_form": "adjective/en_positive", "text": "tasty", "is_base_form": true, "ipa": "/ˈteɪsti/", "phonetic": "TAYS-tee"}]}
+{"guid": "A29_074", "forms": [{"grammatical_form": "adjective/en_positive", "text": "bland", "is_base_form": true, "ipa": "/blænd/", "phonetic": "BLAND"}]}

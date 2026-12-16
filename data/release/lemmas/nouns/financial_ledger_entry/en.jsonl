@@ -92,3 +92,11 @@
 {"guid": "N76_112", "forms": [{"grammatical_form": "noun/en_singular", "text": "spending", "is_base_form": true, "ipa": "/ˈspɛndɪŋ/", "phonetic": "SPEN-ding"}]}
 {"guid": "N76_113", "forms": [{"grammatical_form": "noun/en_singular", "text": "credit", "is_base_form": true, "ipa": "/ˈkrɛdɪt/", "phonetic": "KREH-dit"}]}
 {"guid": "N76_114", "forms": [{"grammatical_form": "noun/en_singular", "text": "donation", "is_base_form": true, "ipa": "/doʊˈneɪʃən/", "phonetic": "doh-NAY-shun"}]}
+{"guid": "N76_115", "forms": [{"grammatical_form": "noun/en_singular", "text": "bail", "is_base_form": true, "ipa": "/beɪl/", "phonetic": "BAYL"}]}
+{"guid": "N76_116", "forms": [{"grammatical_form": "noun/en_singular", "text": "voucher", "is_base_form": true, "ipa": "/ˈvaʊtʃɚ/", "phonetic": "VOW-chur"}]}
+{"guid": "N76_117", "forms": [{"grammatical_form": "noun/en_singular", "text": "alimony", "is_base_form": true, "ipa": "/ˈæləˌmoʊni/", "phonetic": "AL-uh-moh-nee"}]}
+{"guid": "N76_118", "forms": [{"grammatical_form": "noun/en_singular", "text": "dividend", "is_base_form": true, "ipa": "/ˈdɪvɪˌdɛnd/", "phonetic": "DIV-uh-dend"}]}
+{"guid": "N76_119", "forms": [{"grammatical_form": "noun/en_singular", "text": "value-added tax", "is_base_form": true}]}
+{"guid": "N76_120", "forms": [{"grammatical_form": "noun/en_singular", "text": "toll", "is_base_form": true, "ipa": "/toʊl/", "phonetic": "TOHL"}]}
+{"guid": "N76_121", "forms": [{"grammatical_form": "noun/en_singular", "text": "tip", "is_base_form": true, "ipa": "/tɪp/", "phonetic": "TIP"}]}
+{"guid": "N76_122", "forms": [{"grammatical_form": "noun/en_singular", "text": "loss", "is_base_form": true, "ipa": "/lɔs/", "phonetic": "LOSS"}]}

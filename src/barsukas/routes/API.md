@@ -129,6 +129,11 @@ Base prefix: `/api`.
   - Adds the synonym lemma text/translations as per-language `synonym` derivative forms on the main lemma (skipping languages whose translations already match), tombstones `synonym_guid`, repoints sentence/audio references, and deletes the synonym lemma row.
   - Optional body: `{"changed_by": "...", "notes": "..."}`.
 
+- `POST /api/v1/lemma/<guid>/variants`
+  - Add a variant to one lemma, as the Barsukas "Add Variant" form does. No LLM call.
+  - Body: `{"variant_text": "cheque", "variant_kind": "spelling", "language_code": "en"}`; kind defaults to `spelling`, language to `en`. `gender` is refused.
+  - `data.status` is `created` (with `data.forms`, grammatical form -> text) or `already_exists`.
+
 - `GET /api/v1/lemma/<guid>/translations[?language=<code>]`
   - Translations keyed by language code.
   - With `language=<code>`, a missing translation returns an empty `data` map

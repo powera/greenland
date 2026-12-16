@@ -351,3 +351,20 @@
 {"guid": "N19_384", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
 {"guid": "N19_385", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
 {"guid": "N19_386", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N19_387", "forms": [{"grammatical_form": "noun/en_singular", "text": "drive", "is_base_form": true, "ipa": "/draɪv/", "phonetic": "DRIVE"}]}
+{"guid": "N19_388", "forms": [{"grammatical_form": "noun/en_singular", "text": "courtesy", "is_base_form": true, "ipa": "/ˈkɝːtəsi/", "phonetic": "KUR-tuh-see"}]}
+{"guid": "N19_389", "forms": [{"grammatical_form": "noun/en_singular", "text": "pastel", "is_base_form": true, "ipa": "/pæˈstɛl/", "phonetic": "pas-TEL"}]}
+{"guid": "N19_390", "forms": [{"grammatical_form": "noun/en_singular", "text": "redundancy", "is_base_form": true, "ipa": "/rɪˈdʌndənsi/", "phonetic": "ri-DUN-dun-see"}]}
+{"guid": "N19_391", "forms": [{"grammatical_form": "noun/en_singular", "text": "redundancy", "is_base_form": true, "ipa": "/rɪˈdʌndənsi/", "phonetic": "ri-DUN-dun-see"}]}
+{"guid": "N19_392", "forms": [{"grammatical_form": "noun/en_singular", "text": "nuance", "is_base_form": true, "ipa": "/ˈnuːɑːns/", "phonetic": "NOO-ahns"}]}
+{"guid": "N19_393", "forms": [{"grammatical_form": "noun/en_singular", "text": "good", "is_base_form": true, "ipa": "/ɡʊd/", "phonetic": "GOOD"}]}
+{"guid": "N19_394", "forms": [{"grammatical_form": "noun/en_singular", "text": "volume", "is_base_form": true, "ipa": "/ˈvɑljuːm/", "phonetic": "VOL-yoom"}]}
+{"guid": "N19_395", "forms": [{"grammatical_form": "noun/en_singular", "text": "honor", "is_base_form": true, "ipa": "/ˈɑnər/", "phonetic": "AH-nur"}]}
+{"guid": "N19_396", "forms": [{"grammatical_form": "noun/en_singular", "text": "balance", "is_base_form": true, "ipa": "/ˈbæl.əns/", "phonetic": "BAL-uhns"}]}
+{"guid": "N19_397", "forms": [{"grammatical_form": "noun/en_singular", "text": "control", "is_base_form": true, "ipa": "/kənˈtroʊl/", "phonetic": "kuhn-TROHL"}]}
+{"guid": "N19_398", "forms": [{"grammatical_form": "noun/en_singular", "text": "consideration", "is_base_form": true, "ipa": "/kənˌsɪdəˈreɪʃən/", "phonetic": "kuhn-sid-uh-RAY-shuhn"}]}
+{"guid": "N19_399", "forms": [{"grammatical_form": "noun/en_singular", "text": "property", "is_base_form": true, "ipa": "/ˈprɑpərti/", "phonetic": "PROP-er-tee"}]}
+{"guid": "N19_400", "forms": [{"grammatical_form": "noun/en_singular", "text": "command", "is_base_form": true, "ipa": "/kəˈmænd/", "phonetic": "kuh-MAND"}]}
+{"guid": "N19_401", "forms": [{"grammatical_form": "noun/en_singular", "text": "nature", "is_base_form": true, "ipa": "/ˈneɪtʃɚ/", "phonetic": "NAY-cher"}]}
+{"guid": "N19_402", "forms": [{"grammatical_form": "noun/en_singular", "text": "strength", "is_base_form": true, "ipa": "/strɛŋθ/", "phonetic": "STRENGTH"}]}
+{"guid": "N19_403", "forms": [{"grammatical_form": "noun/en_singular", "text": "gravity", "is_base_form": true, "ipa": "/ˈɡrævəti/", "phonetic": "GRAV-uh-tee"}]}

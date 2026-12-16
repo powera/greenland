@@ -247,3 +247,13 @@
 {"guid": "V08_247", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "delay", "is_base_form": true, "ipa": "/dɪˈleɪ/", "phonetic": "di-LAY"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "delayed"}, {"fact_type": "past_participle", "fact_value": "delayed"}]}
 {"guid": "V08_248", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "resurrect", "is_base_form": true, "ipa": "/ˌrɛzəˈrɛkt/", "phonetic": "reh-zuh-REKT"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "resurrected"}, {"fact_type": "past_participle", "fact_value": "resurrected"}]}
 {"guid": "V08_249", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "straighten", "is_base_form": true, "ipa": "/ˈstreɪtən/", "phonetic": "STRAY-tuhn"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "ambitransitive"}, {"fact_type": "past", "fact_value": "straightened"}, {"fact_type": "past_participle", "fact_value": "straightened"}]}
+{"guid": "V08_250", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "suntan", "is_base_form": true, "ipa": "/ˈsʌnˌtæn/", "phonetic": "SUN-tan"}]}
+{"guid": "V08_251", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "widen", "is_base_form": true, "ipa": "/ˈwaɪdən/", "phonetic": "WAI-duhn"}]}
+{"guid": "V08_252", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "enlarge", "is_base_form": true, "ipa": "/ɪnˈlɑrdʒ/", "phonetic": "en-LARJ"}]}
+{"guid": "V08_253", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "deteriorate", "is_base_form": true, "ipa": "/dɪˈtɪriəˌreɪt/", "phonetic": "dih-TEER-ee-uh-rayt"}]}
+{"guid": "V08_254", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "intensify", "is_base_form": true, "ipa": "/ɪnˈtɛnsɪˌfaɪ/", "phonetic": "in-TEN-suh-fy"}]}
+{"guid": "V08_255", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "update", "is_base_form": true, "ipa": "/ʌpˈdeɪt/", "phonetic": "up-DAYT"}]}
+{"guid": "V08_256", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "revise", "is_base_form": true, "ipa": "/rɪˈvaɪz/", "phonetic": "ri-VIZE"}]}
+{"guid": "V08_257", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "wear out", "is_base_form": true, "ipa": "/wɛr aʊt/", "phonetic": "WAIR-owt"}]}
+{"guid": "V08_258", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "topple", "is_base_form": true, "ipa": "/ˈtɑpəl/", "phonetic": "TAH-puhl"}]}
+{"guid": "V08_259", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "modernize", "is_base_form": true, "ipa": "/ˈmɑːdərˌnaɪz/", "phonetic": "MOD-er-nize"}]}

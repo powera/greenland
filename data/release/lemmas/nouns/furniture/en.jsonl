@@ -23,3 +23,5 @@
 {"guid": "N39_028", "forms": [{"grammatical_form": "noun/en_singular", "text": "cot", "is_base_form": true, "ipa": "/kɑt/", "phonetic": "KOT"}]}
 {"guid": "N39_029", "forms": [{"grammatical_form": "noun/en_singular", "text": "bureau", "is_base_form": true, "ipa": "/ˈbjʊroʊ/", "phonetic": "BYOO-roh"}]}
 {"guid": "N39_030", "forms": [{"grammatical_form": "noun/en_singular", "text": "vanity table", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vanity tables"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N39_031", "forms": [{"grammatical_form": "noun/en_singular", "text": "buffet", "is_base_form": true, "ipa": "/ˈbʌfɪt/", "phonetic": "BUFF-it"}]}
+{"guid": "N39_032", "forms": [{"grammatical_form": "noun/en_singular", "text": "leg", "is_base_form": true, "ipa": "/lɛɡ/", "phonetic": "LEG"}]}

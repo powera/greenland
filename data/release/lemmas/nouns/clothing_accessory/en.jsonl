@@ -89,3 +89,4 @@
 {"guid": "N09_096", "forms": [{"grammatical_form": "noun/en_singular", "text": "hair extension", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hair extensions"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_097", "forms": [{"grammatical_form": "noun/en_singular", "text": "thermal underwear", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
 {"guid": "N09_098", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N09_099", "forms": [{"grammatical_form": "noun/en_singular", "text": "crown", "is_base_form": true, "ipa": "/kraʊn/", "phonetic": "KROWN"}]}

@@ -32,3 +32,6 @@
 {"guid": "N34_033", "forms": [{"grammatical_form": "noun/en_singular", "text": "hectare", "is_base_form": true, "ipa": "/ˈhɛkˌtɛr/", "phonetic": "HEK-tair"}]}
 {"guid": "N34_034", "forms": [{"grammatical_form": "noun/en_singular", "text": "fluid ounce", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "fluid ounces"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N34_035", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N34_036", "forms": [{"grammatical_form": "noun/en_singular", "text": "calorie", "is_base_form": true, "ipa": "/ˈkæləri/", "phonetic": "KAL-uh-ree"}]}
+{"guid": "N34_037", "forms": [{"grammatical_form": "noun/en_singular", "text": "foot", "is_base_form": true, "ipa": "/fʊt/", "phonetic": "FOOT"}]}
+{"guid": "N34_038", "forms": [{"grammatical_form": "noun/en_singular", "text": "yard", "is_base_form": true, "ipa": "/jɑrd/", "phonetic": "YARD"}]}

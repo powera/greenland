@@ -112,3 +112,11 @@
 {"guid": "N80_124", "forms": [{"grammatical_form": "noun/en_singular", "text": "static electricity", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
 {"guid": "N80_125", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N80_126", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N80_127", "forms": [{"grammatical_form": "noun/en_singular", "text": "draft", "is_base_form": true, "ipa": "/dræft/", "phonetic": "DRAFT"}]}
+{"guid": "N80_128", "forms": [{"grammatical_form": "noun/en_singular", "text": "twilight", "is_base_form": true, "ipa": "/ˈtwaɪˌlaɪt/", "phonetic": "TWY-light"}]}
+{"guid": "N80_129", "forms": [{"grammatical_form": "noun/en_singular", "text": "X-ray", "is_base_form": true, "ipa": "/ˈɛksˌreɪ/", "phonetic": "EKS-ray"}]}
+{"guid": "N80_130", "forms": [{"grammatical_form": "noun/en_singular", "text": "short circuit", "is_base_form": true, "ipa": "/ˌʃɔrt ˈsɝkɪt/", "phonetic": "SHORT SUR-kit"}]}
+{"guid": "N80_131", "forms": [{"grammatical_form": "noun/en_singular", "text": "dark", "is_base_form": true, "ipa": "/dɑrk/", "phonetic": "DARK"}]}
+{"guid": "N80_132", "forms": [{"grammatical_form": "noun/en_singular", "text": "charge", "is_base_form": true, "ipa": "/tʃɑrdʒ/", "phonetic": "CHARJ"}]}
+{"guid": "N80_133", "forms": [{"grammatical_form": "noun/en_singular", "text": "bolt", "is_base_form": true, "ipa": "/boʊlt/", "phonetic": "BOHLT"}]}
+{"guid": "N80_134", "forms": [{"grammatical_form": "noun/en_singular", "text": "shock", "is_base_form": true, "ipa": "/ʃɑk/", "phonetic": "SHAHK"}]}

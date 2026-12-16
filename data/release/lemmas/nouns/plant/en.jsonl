@@ -69,3 +69,5 @@
 {"guid": "N05_078", "forms": [{"grammatical_form": "noun/en_singular", "text": "magic mushroom", "is_base_form": true, "ipa": "/ˈmædʒɪk ˌmʌʃˈruːm/", "phonetic": "MAJ-ik MUSH-room"}]}
 {"guid": "N05_079", "forms": [{"grammatical_form": "noun/en_singular", "text": "coca", "is_base_form": true, "ipa": "/ˈkoʊkə/", "phonetic": "KOH-kuh"}]}
 {"guid": "N05_080", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N05_081", "forms": [{"grammatical_form": "noun/en_singular", "text": "houseplant", "is_base_form": true, "ipa": "/ˈhaʊsˌplænt/", "phonetic": "HOWSS-plant"}]}
+{"guid": "N05_082", "forms": [{"grammatical_form": "noun/en_singular", "text": "mold", "is_base_form": true, "ipa": "/moʊld/", "phonetic": "MOHLD"}]}

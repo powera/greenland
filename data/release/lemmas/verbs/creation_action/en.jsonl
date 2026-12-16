@@ -109,3 +109,10 @@
 {"guid": "V02_109", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "form", "is_base_form": true, "ipa": "/fɔrm/", "phonetic": "FORM"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "formed"}, {"fact_type": "past_participle", "fact_value": "formed"}]}
 {"guid": "V02_110", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "mapped"}, {"fact_type": "past_participle", "fact_value": "mapped"}]}
 {"guid": "V02_111", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "cast"}, {"fact_type": "past_participle", "fact_value": "cast"}]}
+{"guid": "V02_112", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "brainstorm", "is_base_form": true, "ipa": "/ˈbreɪnˌstɔrm/", "phonetic": "BRAYN-storm"}]}
+{"guid": "V02_113", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "copy", "is_base_form": true, "ipa": "/ˈkɑpi/", "phonetic": "KAH-pee"}]}
+{"guid": "V02_114", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "photocopy", "is_base_form": true, "ipa": "/ˈfoʊtoʊˌkɑpi/", "phonetic": "FOH-toh-kop-ee"}]}
+{"guid": "V02_115", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "legislate", "is_base_form": true, "ipa": "/ˈlɛdʒɪˌsleɪt/", "phonetic": "LEJ-uh-slayt"}]}
+{"guid": "V02_116", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "consolidate", "is_base_form": true, "ipa": "/kənˈsɑːləˌdeɪt/", "phonetic": "kuhn-SAH-li-dayt"}]}
+{"guid": "V02_117", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "fabricate", "is_base_form": true, "ipa": "/ˈfæbrɪˌkeɪt/", "phonetic": "FAB-ri-kayt"}]}
+{"guid": "V02_118", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "abridge", "is_base_form": true, "ipa": "/əˈbrɪdʒ/", "phonetic": "uh-BRIJ"}]}

@@ -199,3 +199,5 @@
 {"guid": "A31_199", "forms": [{"grammatical_form": "adjective/en_positive", "text": "literal", "is_base_form": true, "ipa": "/ˈlɪt̬ərəl/", "phonetic": "LIT-er-uhl"}]}
 {"guid": "A31_200", "forms": [{"grammatical_form": "adjective/en_positive", "text": "oblique", "is_base_form": true, "ipa": "/oʊˈbliːk/", "phonetic": "oh-BLEEK"}]}
 {"guid": "A31_201", "forms": [{"grammatical_form": "adjective/en_positive", "text": "relative", "is_base_form": true, "ipa": "/ˈrɛlətɪv/", "phonetic": "REL-uh-tiv"}]}
+{"guid": "A31_202", "forms": [{"grammatical_form": "adjective/en_positive", "text": "incongruous", "is_base_form": true, "ipa": "/ɪnˈkɑŋɡruəs/", "phonetic": "in-KONG-groo-us"}]}
+{"guid": "A31_203", "forms": [{"grammatical_form": "adjective/en_positive", "text": "right", "is_base_form": true, "ipa": "/raɪt/", "phonetic": "RYTE"}]}

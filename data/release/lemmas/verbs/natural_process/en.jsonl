@@ -36,3 +36,11 @@
 {"guid": "V17_036", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "elapsed"}, {"fact_type": "past_participle", "fact_value": "elapsed"}]}
 {"guid": "V17_037", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "cast"}, {"fact_type": "past_participle", "fact_value": "cast"}]}
 {"guid": "V17_038", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "stink", "is_base_form": true, "ipa": "/stɪŋk/", "phonetic": "STINK"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "stank"}, {"fact_type": "past_participle", "fact_value": "stunk"}]}
+{"guid": "V17_039", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "dribble", "is_base_form": true, "ipa": "/ˈdrɪbəl/", "phonetic": "DRIB-uhl"}]}
+{"guid": "V17_040", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "ring", "is_base_form": true, "ipa": "/rɪŋ/", "phonetic": "RING"}]}
+{"guid": "V17_041", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "tick", "is_base_form": true, "ipa": "/tɪk/", "phonetic": "TIK"}]}
+{"guid": "V17_042", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "thaw", "is_base_form": true, "ipa": "/θɔ/", "phonetic": "THAW"}]}
+{"guid": "V17_043", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "ignite", "is_base_form": true, "ipa": "/ɪɡˈnaɪt/", "phonetic": "ig-NYTE"}]}
+{"guid": "V17_044", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "flash", "is_base_form": true, "ipa": "/flæʃ/", "phonetic": "FLASH"}]}
+{"guid": "V17_045", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "branch", "is_base_form": true, "ipa": "/bræntʃ/", "phonetic": "BRANCH"}]}
+{"guid": "V17_046", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "storm", "is_base_form": true, "ipa": "/stɔrm/", "phonetic": "STORM"}]}
