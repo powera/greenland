@@ -23,3 +23,4 @@
 {"guid": "N43_033", "forms": [{"grammatical_form": "noun/en_singular", "text": "food processor", "is_base_form": true}]}
 {"guid": "N43_034", "forms": [{"grammatical_form": "noun/en_singular", "text": "boiler", "is_base_form": true, "ipa": "/ˈbɔɪlər/", "phonetic": "BOY-ler"}]}
 {"guid": "N43_035", "forms": [{"grammatical_form": "noun/en_singular", "text": "furnace", "is_base_form": true, "ipa": "/ˈfɝːnɪs/", "phonetic": "FUR-nis"}]}
+{"guid": "N43_036", "forms": [{"grammatical_form": "noun/en_singular", "text": "garbage disposal", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "garbage disposals"}, {"fact_type": "plural_status", "fact_value": "override"}]}

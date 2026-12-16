@@ -203,4 +203,11 @@
 {"guid": "A09_212", "forms": [{"grammatical_form": "adjective/en_positive", "text": "mobile", "is_base_form": true, "ipa": "/ˈmoʊbəl/", "phonetic": "MOH-buhl"}]}
 {"guid": "A09_213", "forms": [{"grammatical_form": "adjective/en_positive", "text": "auxiliary", "is_base_form": true, "ipa": "/ɔɡˈzɪljəri/", "phonetic": "awg-ZIL-yuh-ree"}]}
 {"guid": "A09_214", "forms": [{"grammatical_form": "adjective/en_positive", "text": "constituent", "is_base_form": true, "ipa": "/kənˈstɪtʃuənt/", "phonetic": "kuhn-STICH-oo-uhnt"}]}
+{"guid": "A09_215", "forms": [{"grammatical_form": "adjective/en_positive", "text": "specialized", "is_base_form": true, "ipa": "/ˈspɛʃəˌlaɪzd/", "phonetic": "SPESH-uh-lyzd"}]}
+{"guid": "A09_216", "forms": [{"grammatical_form": "adjective/en_positive", "text": "oriented", "is_base_form": true, "ipa": "/ˈɔriˌɛntɪd/", "phonetic": "OR-ee-en-tid"}]}
+{"guid": "A09_217", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dedicated", "is_base_form": true, "ipa": "/ˈdɛdɪˌkeɪtɪd/", "phonetic": "DED-ih-kay-tid"}]}
+{"guid": "A09_218", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dedicated", "is_base_form": true, "ipa": "/ˈdɛdɪˌkeɪtɪd/", "phonetic": "DED-ih-kay-tid"}]}
+{"guid": "A09_219", "forms": [{"grammatical_form": "adjective/en_positive", "text": "military", "is_base_form": true, "ipa": "/ˈmɪləˌtɛri/", "phonetic": "MIL-uh-ter-ee"}]}
+{"guid": "A09_223", "forms": [{"grammatical_form": "adjective/en_positive", "text": "lunar", "is_base_form": true}]}
+{"guid": "A09_228", "forms": [{"grammatical_form": "adjective/en_positive", "text": "civil", "is_base_form": true}]}
 {"guid": "A27_047", "forms": [{"grammatical_form": "adjective/en_positive", "text": "pro bono", "is_base_form": true}]}

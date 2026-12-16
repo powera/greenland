@@ -88,3 +88,8 @@
 {"guid": "N59_129", "forms": [{"grammatical_form": "noun/en_singular", "text": "legitimacy", "is_base_form": true, "ipa": "/ləˈdʒɪtəməsi/", "phonetic": "luh-JI-tuh-muh-see"}]}
 {"guid": "N59_130", "forms": [{"grammatical_form": "noun/en_singular", "text": "rape", "is_base_form": true, "ipa": "/reɪp/", "phonetic": "RAYP"}]}
 {"guid": "N59_131", "forms": [{"grammatical_form": "noun/en_singular", "text": "sovereignty", "is_base_form": true, "ipa": "/ˈsɑːvərnti/", "phonetic": "SOV-rin-tee"}]}
+{"guid": "N59_132", "forms": [{"grammatical_form": "noun/en_singular", "text": "case", "is_base_form": true, "ipa": "/keɪs/", "phonetic": "KAYS"}]}
+{"guid": "N59_133", "forms": [{"grammatical_form": "noun/en_singular", "text": "kidnapping", "is_base_form": true, "ipa": "/ˈkɪdˌnæpɪŋ/", "phonetic": "KID-nap-ing"}], "variants": [{"kind": "equivalent", "key": "abduction", "forms": [{"grammatical_form": "noun/en_singular", "text": "abduction", "is_base_form": true}]}]}
+{"guid": "N59_134", "forms": [{"grammatical_form": "noun/en_singular", "text": "contempt of court", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N59_135", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N59_136", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

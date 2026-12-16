@@ -136,3 +136,4 @@
 {"guid": "N28_159", "forms": [{"grammatical_form": "noun/en_singular", "text": "reserve", "is_base_form": true, "ipa": "/rɪˈzɝv/", "phonetic": "ri-ZURV"}]}
 {"guid": "N28_160", "forms": [{"grammatical_form": "noun/en_singular", "text": "pack", "is_base_form": true, "ipa": "/pæk/", "phonetic": "PAK"}]}
 {"guid": "N28_161", "forms": [{"grammatical_form": "noun/en_singular", "text": "combination", "is_base_form": true, "ipa": "/ˌkɑmbəˈneɪʃən/", "phonetic": "kom-buh-NAY-shun"}]}
+{"guid": "N28_162", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

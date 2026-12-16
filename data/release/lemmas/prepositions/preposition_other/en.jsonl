@@ -54,3 +54,5 @@
 {"guid": "R99_065", "forms": [{"grammatical_form": "preposition/base", "text": "aboard", "is_base_form": true, "ipa": "/əˈbɔrd/", "phonetic": "uh-BORD"}]}
 {"guid": "R99_066", "forms": [{"grammatical_form": "preposition/base", "text": "minus", "is_base_form": true, "ipa": "/ˈmaɪnəs/", "phonetic": "MY-nus"}]}
 {"guid": "R99_067", "forms": [{"grammatical_form": "preposition/base", "text": "anti", "is_base_form": true, "ipa": "/ˈæn.ti/", "phonetic": "AN-tee"}]}
+{"guid": "R99_068", "forms": [{"grammatical_form": "preposition/base", "text": "owing to", "is_base_form": true}]}
+{"guid": "R99_069", "forms": [{"grammatical_form": "preposition/base", "text": "in the midst of", "is_base_form": true}]}

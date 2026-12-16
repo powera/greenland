@@ -178,3 +178,7 @@
 {"guid": "N15_193", "forms": [{"grammatical_form": "noun/en_singular", "text": "alcohol", "is_base_form": true, "ipa": "/ˈæl.kəˌhɔl/", "phonetic": "AL-kuh-hawl"}]}
 {"guid": "N15_194", "forms": [{"grammatical_form": "noun/en_singular", "text": "crack", "is_base_form": true, "ipa": "/kræk/", "phonetic": "KRAK"}]}
 {"guid": "N15_195", "forms": [{"grammatical_form": "noun/en_singular", "text": "psilocybin", "is_base_form": true, "ipa": "/ˌsaɪləˈsaɪbɪn/", "phonetic": "SY-luh-SY-bin"}]}
+{"guid": "N15_196", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N15_197", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N15_198", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N15_199", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

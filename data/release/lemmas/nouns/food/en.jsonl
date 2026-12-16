@@ -172,7 +172,7 @@
 {"guid": "N06_191", "forms": [{"grammatical_form": "noun/en_singular", "text": "pastry crust", "is_base_form": true}], "variants": [{"kind": "equivalent", "key": "crust", "forms": [{"grammatical_form": "noun/en_singular", "text": "crust", "is_base_form": true}]}]}
 {"guid": "N06_192", "forms": [{"grammatical_form": "noun/en_singular", "text": "dietary fibre", "is_base_form": true}], "variants": [{"kind": "equivalent", "key": "fibre", "forms": [{"grammatical_form": "noun/en_singular", "text": "fibre", "is_base_form": true}]}]}
 {"guid": "N06_194", "forms": [{"grammatical_form": "noun/en_singular", "text": "crayfish meat", "is_base_form": true}]}
-{"guid": "N06_195", "forms": [{"grammatical_form": "noun/en_singular", "text": "potato chip", "is_base_form": true}]}
+{"guid": "N06_195", "forms": [{"grammatical_form": "noun/en_singular", "text": "potato chip", "is_base_form": true}], "variants": [{"kind": "equivalent", "key": "potato crisp", "forms": [{"grammatical_form": "noun/en_singular", "text": "potato crisp", "is_base_form": true}, {"grammatical_form": "noun/en_plural", "text": "potato crisps", "is_base_form": false}, {"grammatical_form": "noun/en_possessive_plural", "text": "potato crisps'", "is_base_form": false}, {"grammatical_form": "noun/en_possessive_singular", "text": "potato crisp's", "is_base_form": false}]}]}
 {"guid": "N06_197", "variants": [{"kind": "equivalent", "key": "portion", "forms": [{"grammatical_form": "noun/en_singular", "text": "portion", "is_base_form": true}]}]}
 {"guid": "N06_198", "forms": [{"grammatical_form": "noun/en_singular", "text": "custard filling", "is_base_form": true}]}
 {"guid": "N06_199", "forms": [{"grammatical_form": "noun/en_singular", "text": "cayenne pepper", "is_base_form": true}]}
@@ -258,3 +258,11 @@
 {"guid": "N06_287", "forms": [{"grammatical_form": "noun/en_singular", "text": "chestnut", "is_base_form": true, "ipa": "/ˈtʃɛsˌnʌt/", "phonetic": "CHES-nut"}]}
 {"guid": "N06_288", "forms": [{"grammatical_form": "noun/en_singular", "text": "herb", "is_base_form": true, "ipa": "/ɝb/", "phonetic": "URB"}]}
 {"guid": "N06_289", "forms": [{"grammatical_form": "noun/en_singular", "text": "slice", "is_base_form": true, "ipa": "/slaɪs/", "phonetic": "SLYSS"}]}
+{"guid": "N06_290", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N06_291", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N06_292", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N06_293", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N06_294", "forms": [{"grammatical_form": "noun/en_singular", "text": "infant formula", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "infant formulas"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_295", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N06_296", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N06_297", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

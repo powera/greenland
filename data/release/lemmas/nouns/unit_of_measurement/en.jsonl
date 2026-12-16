@@ -29,3 +29,6 @@
 {"guid": "N34_030", "forms": [{"grammatical_form": "noun/en_singular", "text": "wavelength", "is_base_form": true, "ipa": "/ˈweɪvˌlɛŋkθ/", "phonetic": "WAYV-length"}]}
 {"guid": "N34_031", "forms": [{"grammatical_form": "noun/en_singular", "text": "barrel", "is_base_form": true, "ipa": "/ˈbærəl/", "phonetic": "BAIR-uhl"}]}
 {"guid": "N34_032", "forms": [{"grammatical_form": "noun/en_singular", "text": "inch", "is_base_form": true, "ipa": "/ɪntʃ/", "phonetic": "INCH"}]}
+{"guid": "N34_033", "forms": [{"grammatical_form": "noun/en_singular", "text": "hectare", "is_base_form": true, "ipa": "/ˈhɛkˌtɛr/", "phonetic": "HEK-tair"}]}
+{"guid": "N34_034", "forms": [{"grammatical_form": "noun/en_singular", "text": "fluid ounce", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "fluid ounces"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N34_035", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

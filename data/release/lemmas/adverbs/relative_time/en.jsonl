@@ -46,3 +46,7 @@
 {"guid": "D04_050", "forms": [{"grammatical_form": "adverb/en_positive", "text": "hereinafter", "is_base_form": true, "ipa": "/ˌhɪrɪnˈæftər/", "phonetic": "HEER-in-AF-ter"}]}
 {"guid": "D04_051", "forms": [{"grammatical_form": "adverb/en_positive", "text": "thereafter", "is_base_form": true, "ipa": "/ˌðɛrˈæftər/", "phonetic": "thair-AF-ter"}]}
 {"guid": "D04_052", "forms": [{"grammatical_form": "adverb/en_positive", "text": "henceforth", "is_base_form": true, "ipa": "/ˌhɛnsˈfɔrθ/", "phonetic": "HENS-forth"}]}
+{"guid": "D04_053", "forms": [{"grammatical_form": "adverb/en_positive", "text": "since then", "is_base_form": true, "ipa": "/sɪns ðɛn/", "phonetic": "sins THEN"}]}
+{"guid": "D04_054", "forms": [{"grammatical_form": "adverb/en_positive", "text": "as before", "is_base_form": true, "ipa": "/æz bɪˈfɔr/", "phonetic": "uhz buh-FOR"}]}
+{"guid": "D04_055", "forms": [{"grammatical_form": "adverb/en_positive", "text": "to this day", "is_base_form": true, "ipa": "/tə ðɪs ˈdeɪ/", "phonetic": "tuh this DAY"}]}
+{"guid": "D04_056", "forms": [{"grammatical_form": "adverb/en_positive", "text": "then", "is_base_form": true}]}

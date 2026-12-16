@@ -30,3 +30,4 @@
 {"guid": "N70_032", "forms": [{"grammatical_form": "noun/en_singular", "text": "monopoly", "is_base_form": true, "ipa": "/məˈnɑpəli/", "phonetic": "muh-NOP-uh-lee"}]}
 {"guid": "N70_033", "forms": [{"grammatical_form": "noun/en_singular", "text": "slide", "is_base_form": true, "ipa": "/slaɪd/", "phonetic": "SLYD"}]}
 {"guid": "N70_034", "forms": [{"grammatical_form": "noun/en_singular", "text": "handball", "is_base_form": true, "ipa": "/ˈhændˌbɔl/", "phonetic": "HAND-bawl"}]}
+{"guid": "N70_035", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

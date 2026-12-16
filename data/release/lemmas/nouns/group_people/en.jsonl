@@ -124,3 +124,8 @@
 {"guid": "N26_139", "forms": [{"grammatical_form": "noun/en_singular", "text": "minority", "is_base_form": true, "ipa": "/məˈnɔrəti/", "phonetic": "my-NOR-uh-tee"}]}
 {"guid": "N26_140", "forms": [{"grammatical_form": "noun/en_singular", "text": "minority", "is_base_form": true, "ipa": "/məˈnɔrəti/", "phonetic": "my-NOR-uh-tee"}]}
 {"guid": "N26_141", "forms": [{"grammatical_form": "noun/en_singular", "text": "fold", "is_base_form": true, "ipa": "/foʊld/", "phonetic": "FOHLD"}]}
+{"guid": "N26_142", "forms": [{"grammatical_form": "noun/en_singular", "text": "people", "is_base_form": true, "ipa": "/ˈpiːpəl/", "phonetic": "PEE-puhl"}]}
+{"guid": "N26_143", "forms": [{"grammatical_form": "noun/en_singular", "text": "record label", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "record labels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N26_144", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N26_145", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "strata"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N26_146", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

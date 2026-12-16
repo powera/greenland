@@ -867,11 +867,11 @@ def add_lemmas() -> ResponseReturnValue:
         Optional per-lemma fields: ``difficulty_level`` (int in the configured
         range, ``-1`` to exclude, or ``null``/omitted to leave unset) and
         ``translations`` (mapping of language code to translation text used to
-        seed initial translations).
+        seed initial translations), and ``disambiguation`` (a distinct sense label).
 
-    A lemma whose ``(lemma_text, pos_type)`` pair already exists is reported
-    with ``status: "already_exists"`` and its existing GUID; it is not
-    modified. The GUID for created lemmas is assigned automatically from the
+    Unlabeled entries match by headword and part of speech. Labeled entries
+    match by headword, part of speech, and either the label or the definition.
+    Matching entries are returned unchanged. New GUIDs are assigned from the
     ``pos_type``/``pos_subtype`` prefix.
     """
     payload = request.get_json(silent=True) or {}
@@ -904,6 +904,14 @@ def add_lemmas() -> ResponseReturnValue:
             definition_text = required_fields["definition_text"]
             pos_type = required_fields["pos_type"]
             pos_subtype = required_fields["pos_subtype"]
+            label_value = item.get("disambiguation")
+            disambiguation: Optional[str] = None
+            if "disambiguation" in item:
+                if not isinstance(label_value, str) or not label_value.strip():
+                    raise _LemmaItemError(
+                        f"lemmas[{index}].disambiguation must be a non-empty string"
+                    )
+                disambiguation = label_value.strip()
 
             difficulty_value = item.get("difficulty_level")
             if difficulty_value is None:
@@ -956,11 +964,15 @@ def add_lemmas() -> ResponseReturnValue:
                         )
                     translations[lang_code.strip().lower()] = translation_text.strip()
 
-            existing = (
-                g.db.query(Lemma)
-                .filter(Lemma.lemma_text == lemma_text, Lemma.pos_type == pos_type)
-                .first()
+            matching_lemmas = g.db.query(Lemma).filter(
+                Lemma.lemma_text == lemma_text, Lemma.pos_type == pos_type
             )
+            if disambiguation is not None:
+                matching_lemmas = matching_lemmas.filter(
+                    (Lemma.disambiguation == disambiguation)
+                    | (Lemma.definition_text == definition_text)
+                )
+            existing = matching_lemmas.order_by(Lemma.id).first()
             if existing is not None:
                 results.append(
                     {
@@ -983,6 +995,7 @@ def add_lemmas() -> ResponseReturnValue:
                 definition_text=definition_text,
                 pos_type=pos_type,
                 pos_subtype=pos_subtype,
+                disambiguation=disambiguation,
                 guid=guid,
                 difficulty_level=difficulty_level,
                 confidence=0.0,

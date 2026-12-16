@@ -90,3 +90,5 @@
 {"guid": "N76_110", "forms": [{"grammatical_form": "noun/en_singular", "text": "share", "is_base_form": true, "ipa": "/ʃɛr/", "phonetic": "SHAIR"}]}
 {"guid": "N76_111", "forms": [{"grammatical_form": "noun/en_singular", "text": "share", "is_base_form": true, "ipa": "/ʃɛr/", "phonetic": "SHAIR"}]}
 {"guid": "N76_112", "forms": [{"grammatical_form": "noun/en_singular", "text": "spending", "is_base_form": true, "ipa": "/ˈspɛndɪŋ/", "phonetic": "SPEN-ding"}]}
+{"guid": "N76_113", "forms": [{"grammatical_form": "noun/en_singular", "text": "credit", "is_base_form": true, "ipa": "/ˈkrɛdɪt/", "phonetic": "KREH-dit"}]}
+{"guid": "N76_114", "forms": [{"grammatical_form": "noun/en_singular", "text": "donation", "is_base_form": true, "ipa": "/doʊˈneɪʃən/", "phonetic": "doh-NAY-shun"}]}

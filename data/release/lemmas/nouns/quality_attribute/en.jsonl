@@ -344,3 +344,10 @@
 {"guid": "N19_377", "forms": [{"grammatical_form": "noun/en_singular", "text": "reserve", "is_base_form": true, "ipa": "/rɪˈzɝv/", "phonetic": "ri-ZURV"}]}
 {"guid": "N19_378", "forms": [{"grammatical_form": "noun/en_singular", "text": "tint", "is_base_form": true, "ipa": "/tɪnt/", "phonetic": "TINT"}]}
 {"guid": "N19_379", "forms": [{"grammatical_form": "noun/en_singular", "text": "character", "is_base_form": true, "ipa": "/ˈkɛrɪktər/", "phonetic": "KAIR-ik-ter"}]}
+{"guid": "N19_380", "forms": [{"grammatical_form": "noun/en_singular", "text": "kind", "is_base_form": true, "ipa": "/kaɪnd/", "phonetic": "KIND"}]}
+{"guid": "N19_381", "forms": [{"grammatical_form": "noun/en_singular", "text": "urgency", "is_base_form": true, "ipa": "/ˈɝːdʒənsi/", "phonetic": "UR-juhn-see"}]}
+{"guid": "N19_382", "forms": [{"grammatical_form": "noun/en_singular", "text": "head start", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "head starts"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N19_383", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N19_384", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N19_385", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N19_386", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

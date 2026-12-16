@@ -185,5 +185,6 @@
 {"guid": "A17_185", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unkempt", "is_base_form": true, "ipa": "/ʌnˈkɛmpt/", "phonetic": "un-KEMPT"}]}
 {"guid": "A17_186", "forms": [{"grammatical_form": "adjective/en_positive", "text": "disheveled", "is_base_form": true, "ipa": "/dɪˈʃɛvəld/", "phonetic": "dih-SHEV-uhld"}]}
 {"guid": "A17_187", "forms": [{"grammatical_form": "adjective/en_positive", "text": "bedraggled", "is_base_form": true, "ipa": "/bɪˈdræɡəld/", "phonetic": "bih-DRAG-uhld"}]}
+{"guid": "A17_188", "forms": [{"grammatical_form": "adjective/en_positive", "text": "old", "is_base_form": true, "ipa": "/oʊld/", "phonetic": "OHLD"}]}
 {"guid": "A27_038", "forms": [{"grammatical_form": "adjective/en_positive", "text": "de facto", "is_base_form": true, "ipa": "/də ˈfæktoʊ/", "phonetic": "duh-FAK-toh"}]}
 {"guid": "A27_042", "forms": [{"grammatical_form": "adjective/en_positive", "text": "de jure", "is_base_form": true}]}

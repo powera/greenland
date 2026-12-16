@@ -142,3 +142,6 @@
 {"guid": "N20_166", "forms": [{"grammatical_form": "noun/en_singular", "text": "aspiration", "is_base_form": true, "ipa": "/ˌæspəˈreɪʃən/", "phonetic": "as-puh-RAY-shun"}]}
 {"guid": "N20_167", "forms": [{"grammatical_form": "noun/en_singular", "text": "notice", "is_base_form": true, "ipa": "/ˈnoʊtɪs/", "phonetic": "NOH-tis"}]}
 {"guid": "N20_168", "forms": [{"grammatical_form": "noun/en_singular", "text": "understanding", "is_base_form": true, "ipa": "/ˌʌndərˈstændɪŋ/", "phonetic": "un-der-STAN-ding"}]}
+{"guid": "N20_169", "forms": [{"grammatical_form": "noun/en_singular", "text": "idea", "is_base_form": true, "ipa": "/aɪˈdiːə/", "phonetic": "eye-DEE-uh"}]}
+{"guid": "N20_170", "forms": [{"grammatical_form": "noun/en_singular", "text": "will", "is_base_form": true, "ipa": "/wɪl/", "phonetic": "WIL"}], "variants": [{"kind": "equivalent", "key": "willpower", "forms": [{"grammatical_form": "noun/en_singular", "text": "willpower", "is_base_form": true}]}]}
+{"guid": "N20_171", "forms": [{"grammatical_form": "noun/en_singular", "text": "nightmare", "is_base_form": true, "ipa": "/ˈnaɪtˌmɛr/", "phonetic": "NYTE-mair"}]}

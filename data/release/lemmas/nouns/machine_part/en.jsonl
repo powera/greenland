@@ -54,3 +54,10 @@
 {"guid": "N72_064", "forms": [{"grammatical_form": "noun/en_singular", "text": "bonnet", "is_base_form": true, "ipa": "/ˈbɑnɪt/", "phonetic": "BON-it"}]}
 {"guid": "N72_065", "forms": [{"grammatical_form": "noun/en_singular", "text": "clutch", "is_base_form": true, "ipa": "/klʌtʃ/", "phonetic": "KLUCH"}]}
 {"guid": "N72_066", "forms": [{"grammatical_form": "noun/en_singular", "text": "tread", "is_base_form": true, "ipa": "/trɛd/", "phonetic": "TRED"}]}
+{"guid": "N72_067", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N72_068", "forms": [{"grammatical_form": "noun/en_singular", "text": "exhaust system", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "exhaust systems"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N72_069", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N72_070", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N72_071", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N72_072", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N72_073", "forms": [{"grammatical_form": "noun/en_singular", "text": "trunk", "is_base_form": true, "ipa": "/trʌŋk/", "phonetic": "TRUNK"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

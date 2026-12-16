@@ -777,3 +777,15 @@
 {"guid": "N24_893", "forms": [{"grammatical_form": "noun/en_singular", "text": "fall", "is_base_form": true, "ipa": "/fɔl/", "phonetic": "FAWL"}]}
 {"guid": "N24_894", "forms": [{"grammatical_form": "noun/en_singular", "text": "twist", "is_base_form": true, "ipa": "/twɪst/", "phonetic": "TWIST"}]}
 {"guid": "N24_895", "forms": [{"grammatical_form": "noun/en_singular", "text": "round", "is_base_form": true, "ipa": "/raʊnd/", "phonetic": "ROUND"}]}
+{"guid": "N24_896", "forms": [{"grammatical_form": "noun/en_singular", "text": "emergency", "is_base_form": true, "ipa": "/ɪˈmɝdʒənsi/", "phonetic": "ih-MER-juhn-see"}]}
+{"guid": "N24_897", "forms": [{"grammatical_form": "noun/en_singular", "text": "betrayal", "is_base_form": true, "ipa": "/bɪˈtreɪəl/", "phonetic": "bih-TRAY-uhl"}]}
+{"guid": "N24_898", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N24_899", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N24_900", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N24_901", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N24_902", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N24_903", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N24_904", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N24_905", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N24_906", "forms": [{"grammatical_form": "noun/en_singular", "text": "leak", "is_base_form": true, "ipa": "/liːk/", "phonetic": "LEEK"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N24_907", "forms": [{"grammatical_form": "noun/en_singular", "text": "blunder", "is_base_form": true, "ipa": "/ˈblʌndɚ/", "phonetic": "BLUN-der"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

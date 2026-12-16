@@ -125,3 +125,8 @@
 {"guid": "N65_131", "forms": [{"grammatical_form": "noun/en_singular", "text": "rear", "is_base_form": true, "ipa": "/rɪr/", "phonetic": "REER"}]}
 {"guid": "N65_132", "forms": [{"grammatical_form": "noun/en_singular", "text": "spacing", "is_base_form": true, "ipa": "/ˈspeɪsɪŋ/", "phonetic": "SPAY-sing"}]}
 {"guid": "N65_133", "forms": [{"grammatical_form": "noun/en_singular", "text": "lane", "is_base_form": true, "ipa": "/leɪn/", "phonetic": "LAYN"}]}
+{"guid": "N65_134", "forms": [{"grammatical_form": "noun/en_singular", "text": "cardinal direction", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "cardinal directions"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N65_135", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "strata"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N65_136", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N65_137", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N65_138", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

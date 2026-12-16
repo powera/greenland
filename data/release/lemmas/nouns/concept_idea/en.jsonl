@@ -283,4 +283,12 @@
 {"guid": "N17_571", "forms": [{"grammatical_form": "noun/en_singular", "text": "fix", "is_base_form": true, "ipa": "/fɪks/", "phonetic": "FIKS"}]}
 {"guid": "N17_572", "forms": [{"grammatical_form": "noun/en_singular", "text": "slip", "is_base_form": true, "ipa": "/slɪp/", "phonetic": "SLIP"}]}
 {"guid": "N17_573", "forms": [{"grammatical_form": "noun/en_singular", "text": "rank", "is_base_form": true, "ipa": "/ræŋk/", "phonetic": "RANK"}]}
+{"guid": "N17_574", "forms": [{"grammatical_form": "noun/en_singular", "text": "politics", "is_base_form": true, "ipa": "/ˈpɑːlətɪks/", "phonetic": "PAH-luh-tiks"}]}
+{"guid": "N17_575", "forms": [{"grammatical_form": "noun/en_singular", "text": "kind", "is_base_form": true, "ipa": "/kaɪnd/", "phonetic": "KIND"}]}
+{"guid": "N17_576", "forms": [{"grammatical_form": "noun/en_singular", "text": "doctorate", "is_base_form": true, "ipa": "/ˈdɑːktərət/", "phonetic": "DOK-ter-it"}], "variants": [{"kind": "abbreviation", "key": "PhD", "forms": [{"grammatical_form": "noun/en_singular", "text": "PhD", "is_base_form": true}, {"grammatical_form": "noun/en_plural", "text": "PhDs", "is_base_form": false}, {"grammatical_form": "noun/en_possessive_plural", "text": "PhDs'", "is_base_form": false}, {"grammatical_form": "noun/en_possessive_singular", "text": "PhD's", "is_base_form": false}]}]}
+{"guid": "N17_577", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N17_578", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mediums"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N17_579", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N17_580", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N17_581", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N59_012", "forms": [{"grammatical_form": "noun/en_singular", "text": "quid pro quo", "is_base_form": true}]}

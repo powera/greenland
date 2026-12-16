@@ -287,3 +287,5 @@
 {"guid": "A16_292", "forms": [{"grammatical_form": "adjective/en_positive", "text": "subtle", "is_base_form": true, "ipa": "/ˈsʌtəl/", "phonetic": "SUH-tuhl"}]}
 {"guid": "A16_293", "forms": [{"grammatical_form": "adjective/en_positive", "text": "possessive", "is_base_form": true, "ipa": "/pəˈzɛsɪv/", "phonetic": "puh-ZES-iv"}]}
 {"guid": "A16_294", "forms": [{"grammatical_form": "adjective/en_positive", "text": "pragmatic", "is_base_form": true, "ipa": "/præɡˈmætɪk/", "phonetic": "prag-MAT-ik"}]}
+{"guid": "A16_295", "forms": [{"grammatical_form": "adjective/en_positive", "text": "specialized", "is_base_form": true, "ipa": "/ˈspɛʃəˌlaɪzd/", "phonetic": "SPESH-uh-lyzd"}]}
+{"guid": "A16_296", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dedicated", "is_base_form": true, "ipa": "/ˈdɛdɪˌkeɪtɪd/", "phonetic": "DED-ih-kay-tid"}]}

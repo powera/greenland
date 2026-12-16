@@ -161,3 +161,10 @@
 {"guid": "N07_197", "forms": [{"grammatical_form": "noun/en_singular", "text": "shed", "is_base_form": true, "ipa": "/ʃɛd/", "phonetic": "SHED"}]}
 {"guid": "N07_198", "forms": [{"grammatical_form": "noun/en_singular", "text": "rehab", "is_base_form": true, "ipa": "/ˈriːhæb/", "phonetic": "REE-hab"}]}
 {"guid": "N07_199", "forms": [{"grammatical_form": "noun/en_singular", "text": "ruin", "is_base_form": true, "ipa": "/ˈruːɪn/", "phonetic": "ROO-in"}]}
+{"guid": "N07_201", "forms": [{"grammatical_form": "noun/en_singular", "text": "concession stand", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "concession stands"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N07_202", "forms": [{"grammatical_form": "noun/en_singular", "text": "doctor's office", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "doctor's offices"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N07_203", "forms": [{"grammatical_form": "noun/en_singular", "text": "drinking fountain", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "drinking fountains"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N07_204", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N07_205", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N07_206", "forms": [{"grammatical_form": "noun/en_singular", "text": "mental asylum", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mental asylums"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N07_207", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

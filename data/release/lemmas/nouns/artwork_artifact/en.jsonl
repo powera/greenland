@@ -95,3 +95,5 @@
 {"guid": "N10_129", "forms": [{"grammatical_form": "noun/en_singular", "text": "exhibit", "is_base_form": true, "ipa": "/ˈɪɡzɪbɪt/", "phonetic": "IG-zib-it"}]}
 {"guid": "N10_130", "forms": [{"grammatical_form": "noun/en_singular", "text": "organ", "is_base_form": true, "ipa": "/ˈɔrɡən/", "phonetic": "OR-gun"}]}
 {"guid": "N10_131", "forms": [{"grammatical_form": "noun/en_singular", "text": "tattoo", "is_base_form": true, "ipa": "/tæˈtuː/", "phonetic": "ta-TOO"}]}
+{"guid": "N10_132", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N10_133", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

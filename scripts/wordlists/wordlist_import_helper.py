@@ -52,7 +52,16 @@ if str(ROOT) not in sys.path:
 from api import BarsukasAPIError
 from api.batch_operations import pending_import_words
 from api.constants import BASE_URL
-from api.lemmas import add_sense, add_term, add_word, get_lemma, set_lemma_difficulty, words_exist
+from api.lemmas import (
+    AddLemmaInput,
+    add_lemmas,
+    add_sense,
+    add_term,
+    add_word,
+    get_lemma,
+    set_lemma_difficulty,
+    words_exist,
+)
 
 DEFAULT_MODEL = "gpt-6-luna"
 
@@ -150,7 +159,7 @@ def pending_queue_words() -> Set[str]:
     return {word.strip().lower() for word in words if isinstance(word, str) and word.strip()}
 
 
-def parse_args(description: str) -> argparse.Namespace:
+def parse_args(description: str, *, has_explicit_senses: bool = False) -> argparse.Namespace:
     """The argument parser every one of these scripts shares."""
     parser = argparse.ArgumentParser(description=description)
     parser.add_argument(
@@ -168,6 +177,12 @@ def parse_args(description: str) -> argparse.Namespace:
         type=int,
         help="Import at most this many currently unlinked words.",
     )
+    if has_explicit_senses:
+        parser.add_argument(
+            "--explicit-only",
+            action="store_true",
+            help="Process only the fully specified senses, without paid calls.",
+        )
     return parser.parse_args()
 
 
@@ -792,6 +807,7 @@ def run_sense_import(
     term_groups: Sequence[tuple[int, Sequence[TermEntry]]] = (),
     term_tags: Sequence[str] | None = None,
     moves: Sequence[LevelMove] = (),
+    explicit_senses: Sequence[AddLemmaInput] = (),
 ) -> int:
     """Entry point for a domain-sense import script.
 
@@ -804,6 +820,9 @@ def run_sense_import(
     they name, where sense discovery would file the brand under its generic.
 
     ``moves`` are existing lemmas moved by GUID, after the senses and terms.
+
+    ``explicit_senses`` are reviewed definitions and translations sent to
+    the lemma API without a model call. Use ``--explicit-only`` to run just them.
     """
     _check_sense_lists(sense_lists)
     sense_terms = {_normalized(entry.term) for sl in sense_lists for entry in sl.entries}
@@ -814,8 +833,31 @@ def run_sense_import(
     if len({_normalized(term) for term in term_texts}) != len(term_texts):
         raise ValueError("A term is listed more than once")
 
-    args = parse_args(description)
+    args = parse_args(description, has_explicit_senses=bool(explicit_senses))
+    if args.limit is not None and args.limit < 1:
+        print("--limit must be at least 1", file=sys.stderr)
+        return 1
     print(f"Barsukas: {BASE_URL}")
+    if explicit_senses:
+        selected = explicit_senses if args.limit is None else explicit_senses[: args.limit]
+        for entry in selected:
+            print(
+                f"Explicit sense: {entry['lemma_text']} ({entry['disambiguation']}) "
+                f"at level {entry['difficulty_level']}"
+            )
+        if args.execute:
+            try:
+                response = _response_data(
+                    add_lemmas(list(selected)), operation="adding explicit senses"
+                )
+            except (BarsukasAPIError, RuntimeError, requests.exceptions.RequestException) as error:
+                print(f"Import stopped: {error}", file=sys.stderr)
+                return 1
+            print(response)
+        if args.explicit_only:
+            if not args.execute:
+                print("No API calls made.")
+            return 0
     for sense_list in sense_lists:
         print_sense_plan(sense_list)
         print()

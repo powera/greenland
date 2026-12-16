@@ -18,3 +18,8 @@
 {"guid": "D16_018", "forms": [{"grammatical_form": "adverb/en_positive", "text": "accordingly", "is_base_form": true, "ipa": "/əˈkɔrdɪŋli/", "phonetic": "uh-KOR-ding-lee"}]}
 {"guid": "D16_019", "forms": [{"grammatical_form": "adverb/en_positive", "text": "additionally", "is_base_form": true, "ipa": "/əˈdɪʃənəli/", "phonetic": "uh-DISH-uh-nuh-lee"}]}
 {"guid": "D16_020", "forms": [{"grammatical_form": "adverb/en_positive", "text": "thirdly", "is_base_form": true, "ipa": "/ˈθɝdli/", "phonetic": "THURD-lee"}]}
+{"guid": "D16_021", "forms": [{"grammatical_form": "adverb/en_positive", "text": "on the contrary", "is_base_form": true}]}
+{"guid": "D16_022", "forms": [{"grammatical_form": "adverb/en_positive", "text": "regardless", "is_base_form": true}]}
+{"guid": "D16_024", "forms": [{"grammatical_form": "adverb/en_positive", "text": "thereof", "is_base_form": true}]}
+{"guid": "D16_025", "forms": [{"grammatical_form": "adverb/en_positive", "text": "vice versa", "is_base_form": true}]}
+{"guid": "D16_026", "forms": [{"grammatical_form": "adverb/en_positive", "text": "whereby", "is_base_form": true}]}

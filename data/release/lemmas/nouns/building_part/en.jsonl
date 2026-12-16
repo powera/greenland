@@ -24,7 +24,7 @@
 {"guid": "N47_031", "forms": [{"grammatical_form": "noun/en_singular", "text": "guest room", "is_base_form": true}]}
 {"guid": "N47_032", "forms": [{"grammatical_form": "noun/en_singular", "text": "front door", "is_base_form": true}]}
 {"guid": "N47_033", "forms": [{"grammatical_form": "noun/en_singular", "text": "back door", "is_base_form": true}]}
-{"guid": "N47_034", "forms": [{"grammatical_form": "noun/en_singular", "text": "power outlet", "is_base_form": true}]}
+{"guid": "N47_034", "forms": [{"grammatical_form": "noun/en_singular", "text": "power outlet", "is_base_form": true}], "variants": [{"kind": "equivalent", "key": "electrical outlet", "forms": [{"grammatical_form": "noun/en_singular", "text": "electrical outlet", "is_base_form": true}, {"grammatical_form": "noun/en_plural", "text": "electrical outlets", "is_base_form": false}, {"grammatical_form": "noun/en_possessive_plural", "text": "electrical outlets'", "is_base_form": false}, {"grammatical_form": "noun/en_possessive_singular", "text": "electrical outlet's", "is_base_form": false}]}]}
 {"guid": "N47_035", "forms": [{"grammatical_form": "noun/en_singular", "text": "lining", "is_base_form": true, "ipa": "/ˈlaɪnɪŋ/", "phonetic": "LY-ning"}]}
 {"guid": "N47_036", "forms": [{"grammatical_form": "noun/en_singular", "text": "exit", "is_base_form": true, "ipa": "/ˈɛɡzɪt/", "phonetic": "EG-zit"}]}
 {"guid": "N47_037", "forms": [{"grammatical_form": "noun/en_singular", "text": "nave", "is_base_form": true, "ipa": "/neɪv/", "phonetic": "NAYV"}]}
@@ -92,3 +92,4 @@
 {"guid": "N47_100", "forms": [{"grammatical_form": "noun/en_singular", "text": "altar", "is_base_form": true, "ipa": "/ˈɔltər/", "phonetic": "AWL-ter"}]}
 {"guid": "N47_101", "forms": [{"grammatical_form": "noun/en_singular", "text": "sanctuary", "is_base_form": true, "ipa": "/ˈsæŋk.tʃuˌɛr.i/", "phonetic": "SANK-choo-air-ee"}]}
 {"guid": "N47_102", "forms": [{"grammatical_form": "noun/en_singular", "text": "study", "is_base_form": true, "ipa": "/ˈstʌdi/", "phonetic": "STUH-dee"}]}
+{"guid": "N47_104", "forms": [{"grammatical_form": "noun/en_singular", "text": "facade", "is_base_form": true, "ipa": "/fəˈsɑːd/", "phonetic": "fuh-SOD"}]}

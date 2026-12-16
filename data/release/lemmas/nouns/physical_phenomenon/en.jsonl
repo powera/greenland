@@ -106,3 +106,9 @@
 {"guid": "N80_118", "forms": [{"grammatical_form": "noun/en_singular", "text": "manifestation", "is_base_form": true, "ipa": "/ˌmænəfɛˈsteɪʃən/", "phonetic": "man-uh-fes-TAY-shun"}]}
 {"guid": "N80_119", "forms": [{"grammatical_form": "noun/en_singular", "text": "light", "is_base_form": true, "ipa": "/laɪt/", "phonetic": "LYTE"}], "variants": [{"kind": "spelling", "key": "Light", "forms": [{"grammatical_form": "noun/en_singular", "text": "Light", "is_base_form": true}]}]}
 {"guid": "N80_120", "forms": [{"grammatical_form": "noun/en_singular", "text": "tension", "is_base_form": true, "ipa": "/ˈtɛnʃən/", "phonetic": "TEN-shun"}]}
+{"guid": "N80_121", "forms": [{"grammatical_form": "noun/en_singular", "text": "beta radiation", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N80_122", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N80_123", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N80_124", "forms": [{"grammatical_form": "noun/en_singular", "text": "static electricity", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N80_125", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N80_126", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
