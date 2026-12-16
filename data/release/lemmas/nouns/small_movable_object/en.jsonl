@@ -290,4 +290,4 @@
 {"guid": "N08_390", "forms": [{"grammatical_form": "noun/en_singular", "text": "template", "is_base_form": true, "ipa": "/ˈtɛm.plɪt/", "phonetic": "TEM-plit"}]}
 {"guid": "N08_391", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N08_392", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
-{"guid": "N08_393", "forms": [{"grammatical_form": "noun/en_singular", "text": "cassette", "is_base_form": true, "ipa": "/kəˈsɛt/", "phonetic": "kuh-SET"}]}
+{"guid": "N08_393", "forms": [{"grammatical_form": "noun/en_singular", "text": "cassette", "is_base_form": true, "ipa": "/kəˈsɛt/", "phonetic": "kuh-SET"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

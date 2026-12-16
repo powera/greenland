@@ -35,4 +35,4 @@
 {"guid": "V17_035", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "condensed"}, {"fact_type": "past_participle", "fact_value": "condensed"}]}
 {"guid": "V17_036", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "elapsed"}, {"fact_type": "past_participle", "fact_value": "elapsed"}]}
 {"guid": "V17_037", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "cast"}, {"fact_type": "past_participle", "fact_value": "cast"}]}
-{"guid": "V17_038", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "stink", "is_base_form": true, "ipa": "/stɪŋk/", "phonetic": "STINK"}]}
+{"guid": "V17_038", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "stink", "is_base_form": true, "ipa": "/stɪŋk/", "phonetic": "STINK"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "stank"}, {"fact_type": "past_participle", "fact_value": "stunk"}]}

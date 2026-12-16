@@ -787,5 +787,5 @@
 {"guid": "N24_903", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N24_904", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N24_905", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
-{"guid": "N24_906", "forms": [{"grammatical_form": "noun/en_singular", "text": "leak", "is_base_form": true, "ipa": "/liːk/", "phonetic": "LEEK"}]}
-{"guid": "N24_907", "forms": [{"grammatical_form": "noun/en_singular", "text": "blunder", "is_base_form": true, "ipa": "/ˈblʌndɚ/", "phonetic": "BLUN-der"}]}
+{"guid": "N24_906", "forms": [{"grammatical_form": "noun/en_singular", "text": "leak", "is_base_form": true, "ipa": "/liːk/", "phonetic": "LEEK"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N24_907", "forms": [{"grammatical_form": "noun/en_singular", "text": "blunder", "is_base_form": true, "ipa": "/ˈblʌndɚ/", "phonetic": "BLUN-der"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

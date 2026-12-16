@@ -290,4 +290,5 @@
 {"guid": "N17_578", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mediums"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N17_579", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N17_580", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N17_581", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N59_012", "forms": [{"grammatical_form": "noun/en_singular", "text": "quid pro quo", "is_base_form": true}]}

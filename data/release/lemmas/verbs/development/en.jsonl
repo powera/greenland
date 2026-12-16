@@ -37,4 +37,4 @@
 {"guid": "V07_037", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "fared"}, {"fact_type": "past_participle", "fact_value": "fared"}]}
 {"guid": "V07_038", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "shone"}, {"fact_type": "past_participle", "fact_value": "shone"}]}
 {"guid": "V07_039", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "ambitransitive"}, {"fact_type": "past", "fact_value": "aged"}, {"fact_type": "past_participle", "fact_value": "aged"}]}
-{"guid": "V07_040", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "gain weight", "is_base_form": true, "ipa": "/ɡeɪn weɪt/", "phonetic": "gayn WAYT"}]}
+{"guid": "V07_040", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "gain weight", "is_base_form": true, "ipa": "/ɡeɪn weɪt/", "phonetic": "gayn WAYT"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "gained weight"}, {"fact_type": "past_participle", "fact_value": "gained weight"}]}

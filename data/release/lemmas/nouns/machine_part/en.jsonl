@@ -60,4 +60,4 @@
 {"guid": "N72_070", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N72_071", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N72_072", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
-{"guid": "N72_073", "forms": [{"grammatical_form": "noun/en_singular", "text": "trunk", "is_base_form": true, "ipa": "/trʌŋk/", "phonetic": "TRUNK"}]}
+{"guid": "N72_073", "forms": [{"grammatical_form": "noun/en_singular", "text": "trunk", "is_base_form": true, "ipa": "/trʌŋk/", "phonetic": "TRUNK"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

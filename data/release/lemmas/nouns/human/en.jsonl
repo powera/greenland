@@ -393,6 +393,6 @@
 {"guid": "N01_506", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N01_507", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N01_508", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
-{"guid": "N01_509", "forms": [{"grammatical_form": "noun/en_singular", "text": "hostage", "is_base_form": true, "ipa": "/ˈhɑstɪdʒ/", "phonetic": "HOS-tij"}]}
-{"guid": "N01_510", "forms": [{"grammatical_form": "noun/en_singular", "text": "traitor", "is_base_form": true, "ipa": "/ˈtreɪtər/", "phonetic": "TRAY-ter"}]}
-{"guid": "N01_511", "forms": [{"grammatical_form": "noun/en_singular", "text": "assassin", "is_base_form": true, "ipa": "/əˈsæsɪn/", "phonetic": "uh-SASS-in"}]}
+{"guid": "N01_509", "forms": [{"grammatical_form": "noun/en_singular", "text": "hostage", "is_base_form": true, "ipa": "/ˈhɑstɪdʒ/", "phonetic": "HOS-tij"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N01_510", "forms": [{"grammatical_form": "noun/en_singular", "text": "traitor", "is_base_form": true, "ipa": "/ˈtreɪtər/", "phonetic": "TRAY-ter"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N01_511", "forms": [{"grammatical_form": "noun/en_singular", "text": "assassin", "is_base_form": true, "ipa": "/əˈsæsɪn/", "phonetic": "uh-SASS-in"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
