@@ -405,3 +405,6 @@
 {"guid": "N50_501", "forms": [{"grammatical_form": "noun/en_singular", "text": "reference", "is_base_form": true, "ipa": "/ˈrɛfərəns/", "phonetic": "REF-er-uhns"}]}
 {"guid": "N50_502", "forms": [{"grammatical_form": "noun/en_singular", "text": "statement", "is_base_form": true, "ipa": "/ˈsteɪtmənt/", "phonetic": "STAYT-muhnt"}]}
 {"guid": "N50_503", "forms": [{"grammatical_form": "noun/en_singular", "text": "tongue", "is_base_form": true, "ipa": "/tʌŋ/", "phonetic": "TUNG"}]}
+{"guid": "N50_504", "forms": [{"grammatical_form": "noun/en_singular", "text": "media", "is_base_form": true, "ipa": "/ˈmiːdiə/", "phonetic": "MEE-dee-uh"}]}
+{"guid": "N50_505", "forms": [{"grammatical_form": "noun/en_singular", "text": "allegation", "is_base_form": true, "ipa": "/ˌælɪˈɡeɪʃən/", "phonetic": "al-uh-GAY-shun"}]}
+{"guid": "N50_506", "forms": [{"grammatical_form": "noun/en_singular", "text": "catalog", "is_base_form": true, "ipa": "/ˈkætəlɔɡ/", "phonetic": "KAT-uh-log"}]}

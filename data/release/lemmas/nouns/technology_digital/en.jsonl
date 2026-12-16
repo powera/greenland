@@ -108,3 +108,5 @@
 {"guid": "N52_124", "forms": [{"grammatical_form": "noun/en_singular", "text": "program", "is_base_form": true, "ipa": "/ˈproʊˌɡræm/", "phonetic": "PROH-gram"}]}
 {"guid": "N52_125", "forms": [{"grammatical_form": "noun/en_singular", "text": "site", "is_base_form": true, "ipa": "/saɪt/", "phonetic": "SITE"}]}
 {"guid": "N52_126", "forms": [{"grammatical_form": "noun/en_singular", "text": "worm", "is_base_form": true, "ipa": "/wɝm/", "phonetic": "WURM"}]}
+{"guid": "N52_127", "forms": [{"grammatical_form": "noun/en_singular", "text": "setting", "is_base_form": true, "ipa": "/ˈsɛtɪŋ/", "phonetic": "SET-ing"}]}
+{"guid": "N52_128", "forms": [{"grammatical_form": "noun/en_singular", "text": "spreadsheet", "is_base_form": true, "ipa": "/ˈsprɛdˌʃit/", "phonetic": "SPRED-sheet"}]}

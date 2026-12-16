@@ -189,3 +189,7 @@
 {"guid": "N03_225", "forms": [{"grammatical_form": "noun/en_singular", "text": "scale", "is_base_form": true, "ipa": "/skeɪl/", "phonetic": "SKAYL"}]}
 {"guid": "N03_226", "forms": [{"grammatical_form": "noun/en_singular", "text": "nail", "is_base_form": true, "ipa": "/neɪl/", "phonetic": "NAYL"}]}
 {"guid": "N03_227", "forms": [{"grammatical_form": "noun/en_singular", "text": "hemisphere", "is_base_form": true, "ipa": "/ˈhɛmɪˌsfɪr/", "phonetic": "HEM-uh-sfeer"}]}
+{"guid": "N03_228", "forms": [{"grammatical_form": "noun/en_singular", "text": "saliva", "is_base_form": true, "ipa": "/səˈlaɪvə/", "phonetic": "suh-LIE-vuh"}]}
+{"guid": "N03_229", "forms": [{"grammatical_form": "noun/en_singular", "text": "snout", "is_base_form": true, "ipa": "/snaʊt/", "phonetic": "SNOUT"}]}
+{"guid": "N03_230", "forms": [{"grammatical_form": "noun/en_singular", "text": "tusk", "is_base_form": true, "ipa": "/tʌsk/", "phonetic": "TUSK"}]}
+{"guid": "N03_231", "forms": [{"grammatical_form": "noun/en_singular", "text": "tentacle", "is_base_form": true, "ipa": "/ˈtɛntəkəl/", "phonetic": "TEN-tuh-kuhl"}]}

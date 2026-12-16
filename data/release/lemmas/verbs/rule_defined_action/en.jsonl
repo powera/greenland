@@ -93,3 +93,9 @@
 {"guid": "V14_094", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "tie", "is_base_form": true, "ipa": "/taɪ/", "phonetic": "TYE"}]}
 {"guid": "V14_095", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "try", "is_base_form": true, "ipa": "/traɪ/", "phonetic": "TRY"}]}
 {"guid": "V14_096", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "enter", "is_base_form": true, "ipa": "/ˈɛntər/", "phonetic": "EN-ter"}]}
+{"guid": "V14_097", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "schedule", "is_base_form": true, "ipa": "/ˈskɛdʒuːl/", "phonetic": "SKE-jool"}]}
+{"guid": "V14_098", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "overturn", "is_base_form": true, "ipa": "/ˌoʊvərˈtɝːn/", "phonetic": "OH-ver-turn"}]}
+{"guid": "V14_099", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "suspend", "is_base_form": true, "ipa": "/səˈspɛnd/", "phonetic": "suh-SPEND"}]}
+{"guid": "V14_100", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "sentence", "is_base_form": true, "ipa": "/ˈsɛntəns/", "phonetic": "SEN-tuhns"}]}
+{"guid": "V14_101", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "fine", "is_base_form": true, "ipa": "/faɪn/", "phonetic": "FINE"}]}
+{"guid": "V14_102", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "recount", "is_base_form": true, "ipa": "/ˌriːˈkaʊnt/", "phonetic": "ree-KOWNT"}]}

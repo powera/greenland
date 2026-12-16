@@ -293,3 +293,8 @@
 {"guid": "A18_310", "forms": [{"grammatical_form": "adjective/en_positive", "text": "even", "is_base_form": true, "ipa": "/ˈiːvən/", "phonetic": "EE-vuhn"}]}
 {"guid": "A18_311", "forms": [{"grammatical_form": "adjective/en_positive", "text": "light", "is_base_form": true, "ipa": "/laɪt/", "phonetic": "LYTE"}]}
 {"guid": "A18_312", "forms": [{"grammatical_form": "adjective/en_positive", "text": "thick", "is_base_form": true, "ipa": "/θɪk/", "phonetic": "THIK"}]}
+{"guid": "A18_315", "forms": [{"grammatical_form": "adjective/en_positive", "text": "rechargeable", "is_base_form": true, "ipa": "/ˌriːˈtʃɑrdʒəbəl/", "phonetic": "ree-CHAR-juh-bul"}]}
+{"guid": "A18_316", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unsafe", "is_base_form": true, "ipa": "/ʌnˈseɪf/", "phonetic": "un-SAYF"}]}
+{"guid": "A18_317", "forms": [{"grammatical_form": "adjective/en_positive", "text": "leaky", "is_base_form": true, "ipa": "/ˈliːki/", "phonetic": "LEE-kee"}]}
+{"guid": "A18_318", "forms": [{"grammatical_form": "adjective/en_positive", "text": "airtight", "is_base_form": true, "ipa": "/ˈɛrˌtaɪt/", "phonetic": "AIR-tyte"}]}
+{"guid": "A18_319", "forms": [{"grammatical_form": "adjective/en_positive", "text": "handwritten", "is_base_form": true, "ipa": "/ˌhændˈrɪtən/", "phonetic": "HAND-rit-uhn"}]}

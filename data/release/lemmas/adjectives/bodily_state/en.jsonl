@@ -64,3 +64,6 @@
 {"guid": "A30_064", "forms": [{"grammatical_form": "adjective/en_positive", "text": "color-blind", "is_base_form": true, "ipa": "/ˈkʌlərˌblaɪnd/", "phonetic": "KUL-er-BLYND"}]}
 {"guid": "A30_065", "forms": [{"grammatical_form": "adjective/en_positive", "text": "well", "is_base_form": true, "ipa": "/wɛl/", "phonetic": "WEL"}]}
 {"guid": "A30_066", "forms": [{"grammatical_form": "adjective/en_positive", "text": "terminal", "is_base_form": true, "ipa": "/ˈtɝː.mə.nəl/", "phonetic": "TER-muh-nuhl"}]}
+{"guid": "A30_067", "forms": [{"grammatical_form": "adjective/en_positive", "text": "sleepless", "is_base_form": true, "ipa": "/ˈsliːpləs/", "phonetic": "SLEEP-luhs"}]}
+{"guid": "A30_068", "forms": [{"grammatical_form": "adjective/en_positive", "text": "drowsy", "is_base_form": true, "ipa": "/ˈdraʊzi/", "phonetic": "DROW-zee"}]}
+{"guid": "A30_069", "forms": [{"grammatical_form": "adjective/en_positive", "text": "numb", "is_base_form": true, "ipa": "/nʌm/", "phonetic": "NUM"}]}

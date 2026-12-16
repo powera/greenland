@@ -31,3 +31,4 @@
 {"guid": "N77_038", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N77_039", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N77_040", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N77_041", "forms": [{"grammatical_form": "noun/en_singular", "text": "microorganism", "is_base_form": true, "ipa": "/ˌmaɪkroʊˈɔrɡəˌnɪzəm/", "phonetic": "MY-kroh-OR-guh-niz-um"}]}

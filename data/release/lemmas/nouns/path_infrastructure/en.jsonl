@@ -44,3 +44,6 @@
 {"guid": "N13_061", "forms": [{"grammatical_form": "noun/en_singular", "text": "line", "is_base_form": true, "ipa": "/laɪn/", "phonetic": "LINE"}]}
 {"guid": "N13_062", "forms": [{"grammatical_form": "noun/en_singular", "text": "shoulder", "is_base_form": true, "ipa": "/ˈʃoʊldər/", "phonetic": "SHOHL-der"}]}
 {"guid": "N13_063", "forms": [{"grammatical_form": "noun/en_singular", "text": "way", "is_base_form": true, "ipa": "/weɪ/", "phonetic": "WAY"}]}
+{"guid": "N13_064", "forms": [{"grammatical_form": "noun/en_singular", "text": "runway", "is_base_form": true, "ipa": "/ˈrʌnˌweɪ/", "phonetic": "RUN-way"}]}
+{"guid": "N13_065", "forms": [{"grammatical_form": "noun/en_singular", "text": "driveway", "is_base_form": true, "ipa": "/ˈdraɪvˌweɪ/", "phonetic": "DRYV-way"}]}
+{"guid": "N13_066", "forms": [{"grammatical_form": "noun/en_singular", "text": "detour", "is_base_form": true, "ipa": "/ˈdiːtʊr/", "phonetic": "DEE-toor"}]}

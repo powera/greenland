@@ -40,3 +40,5 @@
 {"guid": "V07_040", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "gain weight", "is_base_form": true, "ipa": "/ɡeɪn weɪt/", "phonetic": "gayn WAYT"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "gained weight"}, {"fact_type": "past_participle", "fact_value": "gained weight"}]}
 {"guid": "V07_041", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "prosper", "is_base_form": true, "ipa": "/ˈprɑːspɚ/", "phonetic": "PRAHS-per"}]}
 {"guid": "V07_042", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "master", "is_base_form": true, "ipa": "/ˈmæstər/", "phonetic": "MAS-ter"}]}
+{"guid": "V07_043", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "ripen", "is_base_form": true, "ipa": "/ˈraɪpən/", "phonetic": "RY-puhn"}]}
+{"guid": "V07_044", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "specialize", "is_base_form": true, "ipa": "/ˈspɛʃəˌlaɪz/", "phonetic": "SPESH-uh-lyze"}]}

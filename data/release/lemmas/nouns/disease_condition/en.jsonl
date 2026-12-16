@@ -92,3 +92,11 @@
 {"guid": "N04_100", "forms": [{"grammatical_form": "noun/en_singular", "text": "break", "is_base_form": true, "ipa": "/breɪk/", "phonetic": "BRAYK"}]}
 {"guid": "N04_101", "forms": [{"grammatical_form": "noun/en_singular", "text": "AIDS", "is_base_form": true, "ipa": "/eɪdz/", "phonetic": "AYDZ"}]}
 {"guid": "N04_102", "forms": [{"grammatical_form": "noun/en_singular", "text": "growth", "is_base_form": true, "ipa": "/ɡroʊθ/", "phonetic": "GROHTH"}]}
+{"guid": "N04_103", "forms": [{"grammatical_form": "noun/en_singular", "text": "migraine", "is_base_form": true, "ipa": "/ˈmaɪɡreɪn/", "phonetic": "MY-grayn"}]}
+{"guid": "N04_104", "forms": [{"grammatical_form": "noun/en_singular", "text": "insomnia", "is_base_form": true, "ipa": "/ɪnˈsɑmniə/", "phonetic": "in-SOM-nee-uh"}]}
+{"guid": "N04_105", "forms": [{"grammatical_form": "noun/en_singular", "text": "acne", "is_base_form": true, "ipa": "/ˈækni/", "phonetic": "AK-nee"}]}
+{"guid": "N04_106", "forms": [{"grammatical_form": "noun/en_singular", "text": "influenza", "is_base_form": true, "ipa": "/ˌɪn.fluˈɛn.zə/", "phonetic": "in-floo-EN-zuh"}]}
+{"guid": "N04_107", "forms": [{"grammatical_form": "noun/en_singular", "text": "diarrhea", "is_base_form": true, "ipa": "/ˌdaɪəˈriːə/", "phonetic": "DY-uh-REE-uh"}]}
+{"guid": "N04_108", "forms": [{"grammatical_form": "noun/en_singular", "text": "dizziness", "is_base_form": true, "ipa": "/ˈdɪzinəs/", "phonetic": "DIZ-ee-nis"}]}
+{"guid": "N04_109", "forms": [{"grammatical_form": "noun/en_singular", "text": "fracture", "is_base_form": true, "ipa": "/ˈfræktʃər/", "phonetic": "FRAK-cher"}]}
+{"guid": "N04_110", "forms": [{"grammatical_form": "noun/en_singular", "text": "dehydration", "is_base_form": true, "ipa": "/ˌdiːhaɪˈdreɪʃən/", "phonetic": "dee-hy-DRAY-shun"}]}

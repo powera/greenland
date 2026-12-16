@@ -81,3 +81,5 @@
 {"guid": "N30_140", "forms": [{"grammatical_form": "noun/en_singular", "text": "attraction", "is_base_form": true, "ipa": "/əˈtrækʃən/", "phonetic": "uh-TRAK-shuhn"}]}
 {"guid": "N30_141", "forms": [{"grammatical_form": "noun/en_singular", "text": "lot", "is_base_form": true, "ipa": "/lɑt/", "phonetic": "LOT"}]}
 {"guid": "N30_142", "forms": [{"grammatical_form": "noun/en_singular", "text": "court", "is_base_form": true, "ipa": "/kɔrt/", "phonetic": "KORT"}]}
+{"guid": "N30_143", "forms": [{"grammatical_form": "noun/en_singular", "text": "campsite", "is_base_form": true, "ipa": "/ˈkæmpˌsaɪt/", "phonetic": "KAMP-site"}]}
+{"guid": "N30_144", "forms": [{"grammatical_form": "noun/en_singular", "text": "spa", "is_base_form": true, "ipa": "/spɑː/", "phonetic": "SPAH"}]}

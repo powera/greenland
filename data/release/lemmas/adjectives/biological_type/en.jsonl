@@ -162,3 +162,6 @@
 {"guid": "A23_163", "forms": [{"grammatical_form": "adjective/en_positive", "text": "gregarious", "is_base_form": true, "ipa": "/ɡrɪˈɡɛriəs/", "phonetic": "grih-GAIR-ee-us"}]}
 {"guid": "A23_164", "forms": [{"grammatical_form": "adjective/en_positive", "text": "human", "is_base_form": true, "ipa": "/ˈhjuːmən/", "phonetic": "HYOO-muhn"}]}
 {"guid": "A23_165", "forms": [{"grammatical_form": "adjective/en_positive", "text": "nervous", "is_base_form": true, "ipa": "/ˈnɝvəs/", "phonetic": "NER-vus"}]}
+{"guid": "A23_166", "forms": [{"grammatical_form": "adjective/en_positive", "text": "floral", "is_base_form": true, "ipa": "/ˈflɔrəl/", "phonetic": "FLOR-uhl"}]}
+{"guid": "A23_167", "forms": [{"grammatical_form": "adjective/en_positive", "text": "venomous", "is_base_form": true, "ipa": "/ˈvɛnəməs/", "phonetic": "VEN-uh-mus"}]}
+{"guid": "A23_168", "forms": [{"grammatical_form": "adjective/en_positive", "text": "hardy", "is_base_form": true, "ipa": "/ˈhɑrdi/", "phonetic": "HAR-dee"}]}

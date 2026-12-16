@@ -368,3 +368,8 @@
 {"guid": "N19_401", "forms": [{"grammatical_form": "noun/en_singular", "text": "nature", "is_base_form": true, "ipa": "/ˈneɪtʃɚ/", "phonetic": "NAY-cher"}]}
 {"guid": "N19_402", "forms": [{"grammatical_form": "noun/en_singular", "text": "strength", "is_base_form": true, "ipa": "/strɛŋθ/", "phonetic": "STRENGTH"}]}
 {"guid": "N19_403", "forms": [{"grammatical_form": "noun/en_singular", "text": "gravity", "is_base_form": true, "ipa": "/ˈɡrævəti/", "phonetic": "GRAV-uh-tee"}]}
+{"guid": "N19_404", "forms": [{"grammatical_form": "noun/en_singular", "text": "bravery", "is_base_form": true, "ipa": "/ˈbreɪvəri/", "phonetic": "BRAY-vuh-ree"}]}
+{"guid": "N19_405", "forms": [{"grammatical_form": "noun/en_singular", "text": "craftsmanship", "is_base_form": true, "ipa": "/ˈkræfts.mənˌʃɪp/", "phonetic": "KRAFTS-muhn-ship"}]}
+{"guid": "N19_406", "forms": [{"grammatical_form": "noun/en_singular", "text": "flaw", "is_base_form": true, "ipa": "/flɔ/", "phonetic": "FLAW"}]}
+{"guid": "N19_407", "forms": [{"grammatical_form": "noun/en_singular", "text": "eyesight", "is_base_form": true, "ipa": "/ˈaɪˌsaɪt/", "phonetic": "EYE-sाइट"}]}
+{"guid": "N19_408", "forms": [{"grammatical_form": "noun/en_singular", "text": "sheen", "is_base_form": true, "ipa": "/ʃiːn/", "phonetic": "SHEEN"}]}

@@ -198,3 +198,6 @@
 {"guid": "N55_214", "forms": [{"grammatical_form": "noun/en_singular", "text": "trust", "is_base_form": true, "ipa": "/trʌst/", "phonetic": "TRUHST"}]}
 {"guid": "N55_215", "forms": [{"grammatical_form": "noun/en_singular", "text": "chain", "is_base_form": true, "ipa": "/tʃeɪn/", "phonetic": "CHAYN"}]}
 {"guid": "N55_216", "forms": [{"grammatical_form": "noun/en_singular", "text": "division", "is_base_form": true, "ipa": "/dɪˈvɪʒən/", "phonetic": "duh-VIZH-uhn"}]}
+{"guid": "N55_217", "forms": [{"grammatical_form": "noun/en_singular", "text": "insurer", "is_base_form": true, "ipa": "/ɪnˈʃʊrər/", "phonetic": "in-SHUR-er"}]}
+{"guid": "N55_218", "forms": [{"grammatical_form": "noun/en_singular", "text": "supplier", "is_base_form": true, "ipa": "/səˈplaɪər/", "phonetic": "suh-PLY-er"}]}
+{"guid": "N55_219", "forms": [{"grammatical_form": "noun/en_singular", "text": "startup", "is_base_form": true, "ipa": "/ˈstɑrtˌʌp/", "phonetic": "START-up"}]}

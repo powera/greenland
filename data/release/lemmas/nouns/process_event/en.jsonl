@@ -823,3 +823,11 @@
 {"guid": "N24_939", "forms": [{"grammatical_form": "noun/en_singular", "text": "selection", "is_base_form": true, "ipa": "/səˈlɛkʃən/", "phonetic": "suh-LEK-shun"}]}
 {"guid": "N24_940", "forms": [{"grammatical_form": "noun/en_singular", "text": "operation", "is_base_form": true, "ipa": "/ˌɑpəˈreɪʃən/", "phonetic": "op-uh-RAY-shun"}]}
 {"guid": "N24_941", "forms": [{"grammatical_form": "noun/en_singular", "text": "service", "is_base_form": true, "ipa": "/ˈsɝvɪs/", "phonetic": "SUR-viss"}]}
+{"guid": "N24_942", "forms": [{"grammatical_form": "noun/en_singular", "text": "commute", "is_base_form": true, "ipa": "/kəˈmjuːt/", "phonetic": "kuh-MYOOT"}]}
+{"guid": "N24_943", "forms": [{"grammatical_form": "noun/en_singular", "text": "buildup", "is_base_form": true, "ipa": "/ˈbɪldˌʌp/", "phonetic": "BILD-up"}]}
+{"guid": "N24_944", "forms": [{"grammatical_form": "noun/en_singular", "text": "evacuation", "is_base_form": true, "ipa": "/ɪˌvækjuˈeɪʃən/", "phonetic": "ih-vak-yoo-AY-shun"}]}
+{"guid": "N24_945", "forms": [{"grammatical_form": "noun/en_singular", "text": "reunion", "is_base_form": true, "ipa": "/riˈjuːnjən/", "phonetic": "ree-YOO-nyun"}]}
+{"guid": "N24_946", "forms": [{"grammatical_form": "noun/en_singular", "text": "ovation", "is_base_form": true, "ipa": "/oʊˈveɪʃən/", "phonetic": "oh-VAY-shun"}]}
+{"guid": "N24_947", "forms": [{"grammatical_form": "noun/en_singular", "text": "outage", "is_base_form": true, "ipa": "/ˈaʊtɪdʒ/", "phonetic": "OW-tij"}]}
+{"guid": "N24_948", "forms": [{"grammatical_form": "noun/en_singular", "text": "audit", "is_base_form": true, "ipa": "/ˈɔːdɪt/", "phonetic": "AW-dit"}]}
+{"guid": "N24_949", "forms": [{"grammatical_form": "noun/en_singular", "text": "fundraiser", "is_base_form": true, "ipa": "/ˈfʌndˌreɪzər/", "phonetic": "FUND-ray-zer"}]}

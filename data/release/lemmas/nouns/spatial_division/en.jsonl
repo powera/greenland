@@ -143,3 +143,6 @@
 {"guid": "N65_149", "forms": [{"grammatical_form": "noun/en_singular", "text": "tip", "is_base_form": true, "ipa": "/tɪp/", "phonetic": "TIP"}]}
 {"guid": "N65_150", "forms": [{"grammatical_form": "noun/en_singular", "text": "front", "is_base_form": true, "ipa": "/frʌnt/", "phonetic": "FRUNT"}]}
 {"guid": "N65_151", "forms": [{"grammatical_form": "noun/en_singular", "text": "sign", "is_base_form": true, "ipa": "/saɪn/", "phonetic": "SINE"}]}
+{"guid": "N65_152", "forms": [{"grammatical_form": "noun/en_singular", "text": "skyline", "is_base_form": true, "ipa": "/ˈskaɪˌlaɪn/", "phonetic": "SKY-line"}]}
+{"guid": "N65_153", "forms": [{"grammatical_form": "noun/en_singular", "text": "roadside", "is_base_form": true, "ipa": "/ˈroʊdˌsaɪd/", "phonetic": "ROHD-syd"}]}
+{"guid": "N65_154", "forms": [{"grammatical_form": "noun/en_singular", "text": "setting", "is_base_form": true, "ipa": "/ˈsɛtɪŋ/", "phonetic": "SET-ing"}]}

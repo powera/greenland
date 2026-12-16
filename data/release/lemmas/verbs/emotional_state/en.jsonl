@@ -135,3 +135,6 @@
 {"guid": "V05_135", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "provoke", "is_base_form": true, "ipa": "/prəˈvoʊk/", "phonetic": "pruh-VOHK"}]}
 {"guid": "V05_136", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "captivate", "is_base_form": true, "ipa": "/ˈkæptɪveɪt/", "phonetic": "KAP-tuh-vayt"}]}
 {"guid": "V05_137", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "move", "is_base_form": true, "ipa": "/muːv/", "phonetic": "MOOV"}]}
+{"guid": "V05_138", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "soothe", "is_base_form": true, "ipa": "/suːð/", "phonetic": "SOOTH"}]}
+{"guid": "V05_139", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "revere", "is_base_form": true, "ipa": "/rɪˈvɪr/", "phonetic": "rih-VEER"}]}
+{"guid": "V05_140", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "grieve", "is_base_form": true, "ipa": "/ɡriːv/", "phonetic": "GREEV"}]}

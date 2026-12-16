@@ -70,3 +70,9 @@
 {"guid": "A29_072", "forms": [{"grammatical_form": "adjective/en_positive", "text": "hilarious", "is_base_form": true, "ipa": "/hɪˈlɛriəs/", "phonetic": "hi-LAIR-ee-us"}]}
 {"guid": "A29_073", "forms": [{"grammatical_form": "adjective/en_positive", "text": "tasty", "is_base_form": true, "ipa": "/ˈteɪsti/", "phonetic": "TAYS-tee"}]}
 {"guid": "A29_074", "forms": [{"grammatical_form": "adjective/en_positive", "text": "bland", "is_base_form": true, "ipa": "/blænd/", "phonetic": "BLAND"}]}
+{"guid": "A29_075", "forms": [{"grammatical_form": "adjective/en_positive", "text": "blurry", "is_base_form": true, "ipa": "/ˈblɝi/", "phonetic": "BLUR-ee"}]}
+{"guid": "A29_076", "forms": [{"grammatical_form": "adjective/en_positive", "text": "spicy", "is_base_form": true, "ipa": "/ˈspaɪsi/", "phonetic": "SPY-see"}]}
+{"guid": "A29_077", "forms": [{"grammatical_form": "adjective/en_positive", "text": "chewy", "is_base_form": true, "ipa": "/ˈtʃuːi/", "phonetic": "CHOO-ee"}]}
+{"guid": "A29_078", "forms": [{"grammatical_form": "adjective/en_positive", "text": "tangy", "is_base_form": true, "ipa": "/ˈtæŋi/", "phonetic": "TANG-ee"}]}
+{"guid": "A29_079", "forms": [{"grammatical_form": "adjective/en_positive", "text": "smoky", "is_base_form": true, "ipa": "/ˈsmoʊki/", "phonetic": "SMOH-kee"}]}
+{"guid": "A29_080", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dazzling", "is_base_form": true, "ipa": "/ˈdæz.lɪŋ/", "phonetic": "DAZ-ling"}]}

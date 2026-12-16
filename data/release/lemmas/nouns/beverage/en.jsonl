@@ -37,3 +37,4 @@
 {"guid": "N42_050", "forms": [{"grammatical_form": "noun/en_singular", "text": "drink", "is_base_form": true, "ipa": "/drɪŋk/", "phonetic": "DRINK"}]}
 {"guid": "N42_051", "forms": [{"grammatical_form": "noun/en_singular", "text": "drop", "is_base_form": true, "ipa": "/drɑp/", "phonetic": "DROP"}]}
 {"guid": "N42_052", "forms": [{"grammatical_form": "noun/en_singular", "text": "pop", "is_base_form": true, "ipa": "/pɑp/", "phonetic": "POP"}]}
+{"guid": "N42_053", "forms": [{"grammatical_form": "noun/en_singular", "text": "rainwater", "is_base_form": true, "ipa": "/ˈreɪnˌwɔtər/", "phonetic": "RAYN-waw-ter"}]}

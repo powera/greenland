@@ -25,3 +25,5 @@
 {"guid": "V19_025", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "managed"}, {"fact_type": "past_participle", "fact_value": "managed"}]}
 {"guid": "V19_026", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "embark", "is_base_form": true, "ipa": "/ɪmˈbɑrk/", "phonetic": "em-BARK"}]}
 {"guid": "V19_027", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "close", "is_base_form": true, "ipa": "/kloʊz/", "phonetic": "KLOHZ"}]}
+{"guid": "V19_028", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "expire", "is_base_form": true, "ipa": "/ɪkˈspaɪɚ/", "phonetic": "ik-SPY-er"}]}
+{"guid": "V19_029", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "suspend", "is_base_form": true, "ipa": "/səˈspɛnd/", "phonetic": "suh-SPEND"}]}

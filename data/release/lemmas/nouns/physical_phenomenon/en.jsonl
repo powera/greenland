@@ -120,3 +120,5 @@
 {"guid": "N80_132", "forms": [{"grammatical_form": "noun/en_singular", "text": "charge", "is_base_form": true, "ipa": "/tʃɑrdʒ/", "phonetic": "CHARJ"}]}
 {"guid": "N80_133", "forms": [{"grammatical_form": "noun/en_singular", "text": "bolt", "is_base_form": true, "ipa": "/boʊlt/", "phonetic": "BOHLT"}]}
 {"guid": "N80_134", "forms": [{"grammatical_form": "noun/en_singular", "text": "shock", "is_base_form": true, "ipa": "/ʃɑk/", "phonetic": "SHAHK"}]}
+{"guid": "N80_135", "forms": [{"grammatical_form": "noun/en_singular", "text": "campfire", "is_base_form": true, "ipa": "/ˈkæmpˌfaɪər/", "phonetic": "KAMP-fy-er"}]}
+{"guid": "N80_136", "forms": [{"grammatical_form": "noun/en_singular", "text": "fume", "is_base_form": true, "ipa": "/fjuːm/", "phonetic": "FYOOM"}]}

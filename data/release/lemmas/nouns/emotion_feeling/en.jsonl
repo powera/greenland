@@ -152,3 +152,6 @@
 {"guid": "N23_165", "forms": [{"grammatical_form": "noun/en_singular", "text": "urge", "is_base_form": true, "ipa": "/ɝdʒ/", "phonetic": "URJ"}]}
 {"guid": "N23_166", "forms": [{"grammatical_form": "noun/en_singular", "text": "attachment", "is_base_form": true, "ipa": "/əˈtætʃmənt/", "phonetic": "uh-TACH-muhnt"}]}
 {"guid": "N23_167", "forms": [{"grammatical_form": "noun/en_singular", "text": "pain", "is_base_form": true, "ipa": "/peɪn/", "phonetic": "PAYN"}]}
+{"guid": "N23_168", "forms": [{"grammatical_form": "noun/en_singular", "text": "morale", "is_base_form": true, "ipa": "/məˈræl/", "phonetic": "muh-RAL"}]}
+{"guid": "N23_169", "forms": [{"grammatical_form": "noun/en_singular", "text": "unease", "is_base_form": true, "ipa": "/ʌnˈiːz/", "phonetic": "un-EEZ"}]}
+{"guid": "N23_170", "forms": [{"grammatical_form": "noun/en_singular", "text": "itching", "is_base_form": true, "ipa": "/ˈɪtʃɪŋ/", "phonetic": "ITCH-ing"}]}

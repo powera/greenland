@@ -271,3 +271,9 @@
 {"guid": "N06_300", "forms": [{"grammatical_form": "noun/en_singular", "text": "morsel", "is_base_form": true, "ipa": "/ˈmɔrsəl/", "phonetic": "MOR-suhl"}]}
 {"guid": "N06_301", "forms": [{"grammatical_form": "noun/en_singular", "text": "leftovers", "is_base_form": true, "ipa": "/ˈlɛftˌoʊvərz/", "phonetic": "LEFT-oh-verz"}]}
 {"guid": "N06_302", "forms": [{"grammatical_form": "noun/en_singular", "text": "dressing", "is_base_form": true, "ipa": "/ˈdrɛsɪŋ/", "phonetic": "DRES-ing"}]}
+{"guid": "N06_303", "forms": [{"grammatical_form": "noun/en_singular", "text": "popcorn", "is_base_form": true, "ipa": "/ˈpɑpˌkɔrn/", "phonetic": "POP-korn"}]}
+{"guid": "N06_304", "forms": [{"grammatical_form": "noun/en_singular", "text": "seafood", "is_base_form": true, "ipa": "/ˈsiˌfud/", "phonetic": "SEE-food"}]}
+{"guid": "N06_305", "forms": [{"grammatical_form": "noun/en_singular", "text": "cranberry", "is_base_form": true, "ipa": "/ˈkrænˌbɛri/", "phonetic": "KRAN-ber-ee"}]}
+{"guid": "N06_306", "forms": [{"grammatical_form": "noun/en_singular", "text": "sweetener", "is_base_form": true, "ipa": "/ˈswitənər/", "phonetic": "SWEET-uh-ner"}]}
+{"guid": "N06_307", "forms": [{"grammatical_form": "noun/en_singular", "text": "couscous", "is_base_form": true, "ipa": "/ˈkʊskʊs/", "phonetic": "KOOS-koos"}]}
+{"guid": "N06_308", "forms": [{"grammatical_form": "noun/en_singular", "text": "cupcake", "is_base_form": true, "ipa": "/ˈkʌpˌkeɪk/", "phonetic": "KUP-kayk"}]}

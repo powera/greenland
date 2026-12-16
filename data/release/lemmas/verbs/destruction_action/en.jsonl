@@ -65,3 +65,4 @@
 {"guid": "V03_065", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "dump", "is_base_form": true, "ipa": "/dʌmp/", "phonetic": "DUMP"}]}
 {"guid": "V03_066", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "poison", "is_base_form": true, "ipa": "/ˈpɔɪzən/", "phonetic": "POY-zuhn"}]}
 {"guid": "V03_067", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "behead", "is_base_form": true, "ipa": "/bɪˈhɛd/", "phonetic": "bih-HED"}]}
+{"guid": "V03_068", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "pollute", "is_base_form": true, "ipa": "/pəˈluːt/", "phonetic": "puh-LOOT"}]}

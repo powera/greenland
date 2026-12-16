@@ -43,3 +43,5 @@
 {"guid": "V16_043", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "gasp", "is_base_form": true, "ipa": "/ɡæsp/", "phonetic": "GASP"}]}
 {"guid": "V16_044", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "choke", "is_base_form": true, "ipa": "/tʃoʊk/", "phonetic": "CHOHK"}]}
 {"guid": "V16_045", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "hiccup", "is_base_form": true, "ipa": "/ˈhɪkʌp/", "phonetic": "HIK-up"}]}
+{"guid": "V16_046", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "inhale", "is_base_form": true, "ipa": "/ɪnˈheɪl/", "phonetic": "in-HALE"}]}
+{"guid": "V16_047", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "chirp", "is_base_form": true, "ipa": "/tʃɝp/", "phonetic": "CHURP"}]}

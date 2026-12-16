@@ -66,3 +66,5 @@
 {"guid": "A01_069", "forms": [{"grammatical_form": "adjective/en_positive", "text": "corpulent", "is_base_form": true, "ipa": "/ˈkɔrpjələnt/", "phonetic": "KOR-pyuh-lent"}]}
 {"guid": "A01_070", "forms": [{"grammatical_form": "adjective/en_positive", "text": "portly", "is_base_form": true, "ipa": "/ˈpɔrtli/", "phonetic": "PORT-lee"}]}
 {"guid": "A01_071", "forms": [{"grammatical_form": "adjective/en_positive", "text": "considerable", "is_base_form": true, "ipa": "/kənˈsɪdərəbəl/", "phonetic": "kuhn-SID-er-uh-buhl"}]}
+{"guid": "A01_072", "forms": [{"grammatical_form": "adjective/en_positive", "text": "spacious", "is_base_form": true, "ipa": "/ˈspeɪʃəs/", "phonetic": "SPAY-shuhs"}]}
+{"guid": "A01_073", "forms": [{"grammatical_form": "adjective/en_positive", "text": "substantial", "is_base_form": true, "ipa": "/səbˈstænʃəl/", "phonetic": "suhb-STAN-shuhl"}]}

@@ -153,3 +153,10 @@
 {"guid": "V06_154", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "overcharge", "is_base_form": true, "ipa": "/ˌoʊvɚˈtʃɑrdʒ/", "phonetic": "oh-ver-CHARJ"}]}
 {"guid": "V06_155", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "deny", "is_base_form": true, "ipa": "/dɪˈnaɪ/", "phonetic": "dih-NYE"}]}
 {"guid": "V06_156", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "leave", "is_base_form": true, "ipa": "/liːv/", "phonetic": "LEEV"}]}
+{"guid": "V06_157", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "deposit", "is_base_form": true, "ipa": "/dɪˈpɑzɪt/", "phonetic": "dih-POZ-it"}]}
+{"guid": "V06_158", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "hand", "is_base_form": true, "ipa": "/hænd/", "phonetic": "HAND"}]}
+{"guid": "V06_159", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "exchange", "is_base_form": true, "ipa": "/ɪksˈtʃeɪndʒ/", "phonetic": "iks-CHAYNJ"}]}
+{"guid": "V06_160", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "trade", "is_base_form": true, "ipa": "/treɪd/", "phonetic": "TRAYD"}]}
+{"guid": "V06_161", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "stock", "is_base_form": true, "ipa": "/stɑk/", "phonetic": "STOK"}]}
+{"guid": "V06_162", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "reimburse", "is_base_form": true, "ipa": "/ˌriːɪmˈbɝːs/", "phonetic": "REE-im-BURS"}]}
+{"guid": "V06_163", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "sublet", "is_base_form": true, "ipa": "/ˌsʌbˈlɛt/", "phonetic": "sub-LET"}]}

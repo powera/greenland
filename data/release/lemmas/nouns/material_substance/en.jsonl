@@ -178,3 +178,6 @@
 {"guid": "N14_218", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N14_219", "forms": [{"grammatical_form": "noun/en_singular", "text": "solution", "is_base_form": true, "ipa": "/səˈluːʃən/", "phonetic": "suh-LOO-shun"}]}
 {"guid": "N14_220", "forms": [{"grammatical_form": "noun/en_singular", "text": "conductor", "is_base_form": true, "ipa": "/kənˈdʌktər/", "phonetic": "kuhn-DUHK-ter"}]}
+{"guid": "N14_221", "forms": [{"grammatical_form": "noun/en_singular", "text": "detergent", "is_base_form": true, "ipa": "/dɪˈtɝːdʒənt/", "phonetic": "di-TUR-jent"}]}
+{"guid": "N14_222", "forms": [{"grammatical_form": "noun/en_singular", "text": "parchment", "is_base_form": true, "ipa": "/ˈpɑrtʃmənt/", "phonetic": "PAR-chment"}]}
+{"guid": "N14_223", "forms": [{"grammatical_form": "noun/en_singular", "text": "vinyl", "is_base_form": true, "ipa": "/ˈvaɪnəl/", "phonetic": "VY-nuhl"}]}

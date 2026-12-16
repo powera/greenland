@@ -26,3 +26,5 @@
 {"guid": "N43_036", "forms": [{"grammatical_form": "noun/en_singular", "text": "garbage disposal", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "garbage disposals"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N43_037", "forms": [{"grammatical_form": "noun/en_singular", "text": "register", "is_base_form": true, "ipa": "/ˈrɛdʒɪstɚ/", "phonetic": "REJ-uh-ster"}]}
 {"guid": "N43_038", "forms": [{"grammatical_form": "noun/en_singular", "text": "range", "is_base_form": true, "ipa": "/reɪndʒ/", "phonetic": "RAYNJ"}]}
+{"guid": "N43_039", "forms": [{"grammatical_form": "noun/en_singular", "text": "appliance", "is_base_form": true, "ipa": "/əˈplaɪəns/", "phonetic": "uh-PLY-uhns"}]}
+{"guid": "N43_040", "forms": [{"grammatical_form": "noun/en_singular", "text": "thermostat", "is_base_form": true, "ipa": "/ˈθɝːməˌstæt/", "phonetic": "THER-muh-stat"}]}

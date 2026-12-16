@@ -75,3 +75,9 @@
 {"guid": "V13_075", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "cower", "is_base_form": true, "ipa": "/ˈkaʊər/", "phonetic": "KOW-er"}]}
 {"guid": "V13_076", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "slump", "is_base_form": true, "ipa": "/slʌmp/", "phonetic": "SLUMP"}]}
 {"guid": "V13_077", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "swarm", "is_base_form": true, "ipa": "/swɔrm/", "phonetic": "SWORM"}]}
+{"guid": "V13_078", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "paddle", "is_base_form": true, "ipa": "/ˈpædəl/", "phonetic": "PAD-uhl"}]}
+{"guid": "V13_079", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "flutter", "is_base_form": true, "ipa": "/ˈflʌtər/", "phonetic": "FLUH-ter"}]}
+{"guid": "V13_080", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "skid", "is_base_form": true, "ipa": "/skɪd/", "phonetic": "SKID"}]}
+{"guid": "V13_081", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "strut", "is_base_form": true, "ipa": "/strʌt/", "phonetic": "STRUT"}]}
+{"guid": "V13_082", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "circle", "is_base_form": true, "ipa": "/ˈsɝːkəl/", "phonetic": "SUR-kuhl"}]}
+{"guid": "V13_083", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "gallop", "is_base_form": true, "ipa": "/ˈɡæləp/", "phonetic": "GAL-up"}]}

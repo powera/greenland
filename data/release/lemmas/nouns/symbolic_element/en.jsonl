@@ -91,3 +91,6 @@
 {"guid": "N18_110", "forms": [{"grammatical_form": "noun/en_singular", "text": "arrow", "is_base_form": true, "ipa": "/ˈæroʊ/", "phonetic": "AR-oh"}]}
 {"guid": "N18_111", "forms": [{"grammatical_form": "noun/en_singular", "text": "period", "is_base_form": true, "ipa": "/ˈpɪriəd/", "phonetic": "PEER-ee-ud"}]}
 {"guid": "N18_112", "forms": [{"grammatical_form": "noun/en_singular", "text": "star", "is_base_form": true, "ipa": "/stɑr/", "phonetic": "STAR"}]}
+{"guid": "N18_113", "forms": [{"grammatical_form": "noun/en_singular", "text": "icon", "is_base_form": true, "ipa": "/ˈaɪkɑːn/", "phonetic": "EYE-kon"}]}
+{"guid": "N18_114", "forms": [{"grammatical_form": "noun/en_singular", "text": "font", "is_base_form": true, "ipa": "/fɑnt/", "phonetic": "FAHNT"}]}
+{"guid": "N18_115", "forms": [{"grammatical_form": "noun/en_singular", "text": "icon", "is_base_form": true, "ipa": "/ˈaɪkɑn/", "phonetic": "EYE-kon"}]}

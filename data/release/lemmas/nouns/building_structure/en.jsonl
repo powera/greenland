@@ -178,3 +178,12 @@
 {"guid": "N07_215", "forms": [{"grammatical_form": "noun/en_singular", "text": "cover", "is_base_form": true, "ipa": "/ˈkʌvər/", "phonetic": "KUH-ver"}]}
 {"guid": "N07_216", "forms": [{"grammatical_form": "noun/en_singular", "text": "plant", "is_base_form": true, "ipa": "/plænt/", "phonetic": "PLANT"}]}
 {"guid": "N07_217", "forms": [{"grammatical_form": "noun/en_singular", "text": "development", "is_base_form": true, "ipa": "/dɪˈvɛləpmənt/", "phonetic": "dih-VEL-up-mint"}]}
+{"guid": "N07_218", "forms": [{"grammatical_form": "noun/en_singular", "text": "bookstore", "is_base_form": true, "ipa": "/ˈbʊkˌstɔr/", "phonetic": "BOOK-stor"}]}
+{"guid": "N07_219", "forms": [{"grammatical_form": "noun/en_singular", "text": "casino", "is_base_form": true, "ipa": "/kəˈsiːnoʊ/", "phonetic": "kuh-SEE-noh"}]}
+{"guid": "N07_220", "forms": [{"grammatical_form": "noun/en_singular", "text": "pub", "is_base_form": true, "ipa": "/pʌb/", "phonetic": "PUB"}]}
+{"guid": "N07_221", "forms": [{"grammatical_form": "noun/en_singular", "text": "lighthouse", "is_base_form": true, "ipa": "/ˈlaɪtˌhaʊs/", "phonetic": "LYTE-house"}]}
+{"guid": "N07_222", "forms": [{"grammatical_form": "noun/en_singular", "text": "lab", "is_base_form": true, "ipa": "/læb/", "phonetic": "LAB"}]}
+{"guid": "N07_223", "forms": [{"grammatical_form": "noun/en_singular", "text": "courthouse", "is_base_form": true, "ipa": "/ˈkɔrtˌhaʊs/", "phonetic": "KORT-hows"}]}
+{"guid": "N07_224", "forms": [{"grammatical_form": "noun/en_singular", "text": "outpost", "is_base_form": true, "ipa": "/ˈaʊtˌpoʊst/", "phonetic": "OWT-post"}]}
+{"guid": "N07_225", "forms": [{"grammatical_form": "noun/en_singular", "text": "refinery", "is_base_form": true, "ipa": "/rɪˈfaɪnəri/", "phonetic": "ri-FY-ner-ee"}]}
+{"guid": "N07_226", "forms": [{"grammatical_form": "noun/en_singular", "text": "observatory", "is_base_form": true, "ipa": "/əbˈzɝːvəˌtɔːri/", "phonetic": "ub-ZER-vuh-tor-ee"}]}

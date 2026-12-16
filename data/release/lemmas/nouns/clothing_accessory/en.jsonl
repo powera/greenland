@@ -90,3 +90,6 @@
 {"guid": "N09_097", "forms": [{"grammatical_form": "noun/en_singular", "text": "thermal underwear", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
 {"guid": "N09_098", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N09_099", "forms": [{"grammatical_form": "noun/en_singular", "text": "crown", "is_base_form": true, "ipa": "/kraʊn/", "phonetic": "KROWN"}]}
+{"guid": "N09_100", "forms": [{"grammatical_form": "noun/en_singular", "text": "blouse", "is_base_form": true, "ipa": "/blaʊs/", "phonetic": "BLOWZ"}]}
+{"guid": "N09_101", "forms": [{"grammatical_form": "noun/en_singular", "text": "pendant", "is_base_form": true, "ipa": "/ˈpɛndənt/", "phonetic": "PEN-duhnt"}]}
+{"guid": "N09_102", "forms": [{"grammatical_form": "noun/en_singular", "text": "badge", "is_base_form": true, "ipa": "/bædʒ/", "phonetic": "BAJ"}]}

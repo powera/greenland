@@ -116,3 +116,9 @@
 {"guid": "V02_116", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "consolidate", "is_base_form": true, "ipa": "/kənˈsɑːləˌdeɪt/", "phonetic": "kuhn-SAH-li-dayt"}]}
 {"guid": "V02_117", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "fabricate", "is_base_form": true, "ipa": "/ˈfæbrɪˌkeɪt/", "phonetic": "FAB-ri-kayt"}]}
 {"guid": "V02_118", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "abridge", "is_base_form": true, "ipa": "/əˈbrɪdʒ/", "phonetic": "uh-BRIJ"}]}
+{"guid": "V02_119", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "stage", "is_base_form": true, "ipa": "/steɪdʒ/", "phonetic": "STAYJ"}]}
+{"guid": "V02_120", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "embroider", "is_base_form": true, "ipa": "/ɪmˈbrɔɪdər/", "phonetic": "im-BROY-der"}]}
+{"guid": "V02_121", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "renovate", "is_base_form": true, "ipa": "/ˈrɛnəˌveɪt/", "phonetic": "REN-uh-vayt"}]}
+{"guid": "V02_122", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "rebuild", "is_base_form": true, "ipa": "/ˌriːˈbɪld/", "phonetic": "ree-BILD"}]}
+{"guid": "V02_123", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "reconstruct", "is_base_form": true, "ipa": "/ˌriːkənˈstrʌkt/", "phonetic": "REE-kuhn-STRUHKT"}]}
+{"guid": "V02_124", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "pave", "is_base_form": true, "ipa": "/peɪv/", "phonetic": "PAYV"}]}

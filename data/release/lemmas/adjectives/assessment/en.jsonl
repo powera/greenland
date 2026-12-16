@@ -201,3 +201,10 @@
 {"guid": "A31_201", "forms": [{"grammatical_form": "adjective/en_positive", "text": "relative", "is_base_form": true, "ipa": "/ˈrɛlətɪv/", "phonetic": "REL-uh-tiv"}]}
 {"guid": "A31_202", "forms": [{"grammatical_form": "adjective/en_positive", "text": "incongruous", "is_base_form": true, "ipa": "/ɪnˈkɑŋɡruəs/", "phonetic": "in-KONG-groo-us"}]}
 {"guid": "A31_203", "forms": [{"grammatical_form": "adjective/en_positive", "text": "right", "is_base_form": true, "ipa": "/raɪt/", "phonetic": "RYTE"}]}
+{"guid": "A31_204", "forms": [{"grammatical_form": "adjective/en_positive", "text": "risky", "is_base_form": true, "ipa": "/ˈrɪski/", "phonetic": "RIS-kee"}]}
+{"guid": "A31_205", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unsure", "is_base_form": true, "ipa": "/ʌnˈʃʊr/", "phonetic": "un-SHOOR"}]}
+{"guid": "A31_206", "forms": [{"grammatical_form": "adjective/en_positive", "text": "avoidable", "is_base_form": true, "ipa": "/əˈvɔɪdəbəl/", "phonetic": "uh-VOY-duh-buhl"}]}
+{"guid": "A31_207", "forms": [{"grammatical_form": "adjective/en_positive", "text": "believable", "is_base_form": true, "ipa": "/bɪˈlivəbəl/", "phonetic": "bih-LEE-vuh-buhl"}]}
+{"guid": "A31_208", "forms": [{"grammatical_form": "adjective/en_positive", "text": "effortless", "is_base_form": true, "ipa": "/ˈɛfərtləs/", "phonetic": "EF-ert-lis"}]}
+{"guid": "A31_209", "forms": [{"grammatical_form": "adjective/en_positive", "text": "impractical", "is_base_form": true, "ipa": "/ɪmˈpræktɪkəl/", "phonetic": "im-PRAK-ti-kuhl"}]}
+{"guid": "A31_210", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unavoidable", "is_base_form": true, "ipa": "/ˌʌnəˈvɔɪdəbəl/", "phonetic": "un-uh-VOY-duh-bul"}]}
