@@ -122,3 +122,4 @@
 {"guid": "N25_137", "forms": [{"grammatical_form": "noun/en_singular", "text": "term", "is_base_form": true, "ipa": "/tɝm/", "phonetic": "TERM"}]}
 {"guid": "N25_138", "forms": [{"grammatical_form": "noun/en_singular", "text": "youth", "is_base_form": true, "ipa": "/juːθ/", "phonetic": "YOOTH"}]}
 {"guid": "N25_139", "forms": [{"grammatical_form": "noun/en_singular", "text": "semester", "is_base_form": true, "ipa": "/səˈmɛstər/", "phonetic": "suh-MES-ter"}]}
+{"guid": "N25_140", "forms": [{"grammatical_form": "noun/en_singular", "text": "grace period", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "grace periods"}, {"fact_type": "plural_status", "fact_value": "override"}]}

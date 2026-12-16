@@ -208,4 +208,6 @@
 {"guid": "A09_217", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dedicated", "is_base_form": true, "ipa": "/ˈdɛdɪˌkeɪtɪd/", "phonetic": "DED-ih-kay-tid"}]}
 {"guid": "A09_218", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dedicated", "is_base_form": true, "ipa": "/ˈdɛdɪˌkeɪtɪd/", "phonetic": "DED-ih-kay-tid"}]}
 {"guid": "A09_219", "forms": [{"grammatical_form": "adjective/en_positive", "text": "military", "is_base_form": true, "ipa": "/ˈmɪləˌtɛri/", "phonetic": "MIL-uh-ter-ee"}]}
+{"guid": "A09_223", "forms": [{"grammatical_form": "adjective/en_positive", "text": "lunar", "is_base_form": true}]}
+{"guid": "A09_228", "forms": [{"grammatical_form": "adjective/en_positive", "text": "civil", "is_base_form": true}]}
 {"guid": "A27_047", "forms": [{"grammatical_form": "adjective/en_positive", "text": "pro bono", "is_base_form": true}]}

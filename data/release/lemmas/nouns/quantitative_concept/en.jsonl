@@ -193,3 +193,5 @@
 {"guid": "N22_231", "forms": [{"grammatical_form": "noun/en_singular", "text": "share", "is_base_form": true, "ipa": "/ʃɛr/", "phonetic": "SHAIR"}]}
 {"guid": "N22_232", "forms": [{"grammatical_form": "noun/en_singular", "text": "share", "is_base_form": true, "ipa": "/ʃɛr/", "phonetic": "SHAIR"}]}
 {"guid": "N22_233", "forms": [{"grammatical_form": "noun/en_singular", "text": "floor area", "is_base_form": true, "ipa": "/ˈflɔr ˌɛriə/", "phonetic": "FLOR AIR-ee-uh"}]}
+{"guid": "N22_237", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N22_238", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

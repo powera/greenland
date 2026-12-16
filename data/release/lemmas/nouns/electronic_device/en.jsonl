@@ -61,3 +61,4 @@
 {"guid": "N57_082", "forms": [{"grammatical_form": "noun/en_singular", "text": "viewer", "is_base_form": true, "ipa": "/ˈvjuːər/", "phonetic": "VYOO-er"}]}
 {"guid": "N57_083", "forms": [{"grammatical_form": "noun/en_singular", "text": "extension", "is_base_form": true, "ipa": "/ɪkˈstɛnʃən/", "phonetic": "ik-STEN-shun"}]}
 {"guid": "N57_084", "forms": [{"grammatical_form": "noun/en_singular", "text": "reader", "is_base_form": true, "ipa": "/ˈriːdər/", "phonetic": "REE-der"}]}
+{"guid": "N57_085", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

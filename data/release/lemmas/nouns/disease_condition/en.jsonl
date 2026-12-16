@@ -79,3 +79,4 @@
 {"guid": "N04_087", "forms": [{"grammatical_form": "noun/en_singular", "text": "addiction", "is_base_form": true, "ipa": "/əˈdɪkʃən/", "phonetic": "uh-DIK-shun"}]}
 {"guid": "N04_088", "forms": [{"grammatical_form": "noun/en_singular", "text": "bleeding", "is_base_form": true, "ipa": "/ˈbliːdɪŋ/", "phonetic": "BLEE-ding"}]}
 {"guid": "N04_089", "forms": [{"grammatical_form": "noun/en_singular", "text": "cut", "is_base_form": true, "ipa": "/kʌt/", "phonetic": "KUT"}]}
+{"guid": "N04_090", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

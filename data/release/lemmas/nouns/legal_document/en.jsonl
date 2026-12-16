@@ -28,3 +28,4 @@
 {"guid": "N58_038", "forms": [{"grammatical_form": "noun/en_singular", "text": "membership", "is_base_form": true, "ipa": "/ˈmɛmbɚˌʃɪp/", "phonetic": "MEM-ber-ship"}]}
 {"guid": "N58_039", "forms": [{"grammatical_form": "noun/en_singular", "text": "pass", "is_base_form": true, "ipa": "/pæs/", "phonetic": "PASS"}]}
 {"guid": "N58_040", "forms": [{"grammatical_form": "noun/en_singular", "text": "passport", "is_base_form": true, "ipa": "/ˈpæsˌpɔrt/", "phonetic": "PASS-port"}]}
+{"guid": "N58_041", "forms": [{"grammatical_form": "noun/en_singular", "text": "ID card", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ID cards"}, {"fact_type": "plural_status", "fact_value": "override"}]}

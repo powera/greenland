@@ -426,3 +426,5 @@
 {"guid": "N41_486", "forms": [{"grammatical_form": "noun/en_singular", "text": "politics", "is_base_form": true, "ipa": "/ˈpɑːlətɪks/", "phonetic": "PAH-luh-tiks"}]}
 {"guid": "N41_487", "forms": [{"grammatical_form": "noun/en_singular", "text": "business", "is_base_form": true, "ipa": "/ˈbɪznəs/", "phonetic": "BIZ-nis"}]}
 {"guid": "N41_488", "forms": [{"grammatical_form": "noun/en_singular", "text": "planning", "is_base_form": true, "ipa": "/ˈplænɪŋ/", "phonetic": "PLAN-ning"}]}
+{"guid": "N41_489", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N41_490", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

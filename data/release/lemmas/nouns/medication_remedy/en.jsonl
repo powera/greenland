@@ -783,3 +783,5 @@
 {"guid": "N16_797", "forms": [{"grammatical_form": "noun/en_singular", "text": "MDMA", "is_base_form": true, "ipa": "/ˌɛm diː ɛm ˈeɪ/", "phonetic": "EM-dee-em-AY"}]}
 {"guid": "N16_798", "forms": [{"grammatical_form": "noun/en_singular", "text": "dope", "is_base_form": true, "ipa": "/doʊp/", "phonetic": "DOHP"}]}
 {"guid": "N16_799", "forms": [{"grammatical_form": "noun/en_singular", "text": "fix", "is_base_form": true, "ipa": "/fɪks/", "phonetic": "FIKS"}]}
+{"guid": "N16_800", "forms": [{"grammatical_form": "noun/en_singular", "text": "dietary supplement", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "dietary supplements"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N16_801", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

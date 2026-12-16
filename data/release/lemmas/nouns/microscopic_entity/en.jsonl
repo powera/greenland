@@ -23,3 +23,11 @@
 {"guid": "N77_030", "forms": [{"grammatical_form": "noun/en_singular", "text": "germ", "is_base_form": true, "ipa": "/dʒɝm/", "phonetic": "JERM"}]}
 {"guid": "N77_031", "forms": [{"grammatical_form": "noun/en_singular", "text": "gene", "is_base_form": true, "ipa": "/dʒin/", "phonetic": "JEEN"}]}
 {"guid": "N77_032", "forms": [{"grammatical_form": "noun/en_singular", "text": "cell", "is_base_form": true, "ipa": "/sɛl/", "phonetic": "SEL"}]}
+{"guid": "N77_033", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N77_034", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N77_035", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N77_036", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N77_037", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N77_038", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N77_039", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N77_040", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

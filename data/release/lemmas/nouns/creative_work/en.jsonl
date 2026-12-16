@@ -94,3 +94,6 @@
 {"guid": "N69_100", "forms": [{"grammatical_form": "noun/en_singular", "text": "single", "is_base_form": true, "ipa": "/ˈsɪŋɡəl/", "phonetic": "SING-guhl"}]}
 {"guid": "N69_101", "forms": [{"grammatical_form": "noun/en_singular", "text": "film", "is_base_form": true, "ipa": "/fɪlm/", "phonetic": "FILM"}]}
 {"guid": "N69_102", "forms": [{"grammatical_form": "noun/en_singular", "text": "clip", "is_base_form": true, "ipa": "/klɪp/", "phonetic": "KLIP"}]}
+{"guid": "N69_103", "forms": [{"grammatical_form": "noun/en_singular", "text": "comic strip", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "comic strips"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N69_104", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N69_105", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

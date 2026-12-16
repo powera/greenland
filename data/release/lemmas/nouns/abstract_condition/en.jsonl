@@ -408,3 +408,6 @@
 {"guid": "N54_454", "forms": [{"grammatical_form": "noun/en_singular", "text": "ruin", "is_base_form": true, "ipa": "/ˈruːɪn/", "phonetic": "ROO-in"}]}
 {"guid": "N54_455", "forms": [{"grammatical_form": "noun/en_singular", "text": "liberty", "is_base_form": true, "ipa": "/ˈlɪbərti/", "phonetic": "LIB-er-tee"}]}
 {"guid": "N54_456", "forms": [{"grammatical_form": "noun/en_singular", "text": "well-being", "is_base_form": true, "ipa": "/ˌwɛl ˈbiːɪŋ/", "phonetic": "wel-BEE-ing"}]}
+{"guid": "N54_457", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N54_458", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N54_459", "forms": [{"grammatical_form": "noun/en_singular", "text": "sleep", "is_base_form": true, "ipa": "/sliːp/", "phonetic": "SLEEP"}]}

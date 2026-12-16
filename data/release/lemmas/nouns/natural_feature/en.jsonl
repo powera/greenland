@@ -118,3 +118,4 @@
 {"guid": "N11_161", "forms": [{"grammatical_form": "noun/en_singular", "text": "gulf", "is_base_form": true, "ipa": "/ɡʌlf/", "phonetic": "GULF"}]}
 {"guid": "N11_162", "forms": [{"grammatical_form": "noun/en_singular", "text": "swamp", "is_base_form": true, "ipa": "/swɑmp/", "phonetic": "SWOMP"}]}
 {"guid": "N11_163", "forms": [{"grammatical_form": "noun/en_singular", "text": "flood", "is_base_form": true, "ipa": "/flʌd/", "phonetic": "FLUD"}]}
+{"guid": "N11_164", "forms": [{"grammatical_form": "noun/en_singular", "text": "mountain pass", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mountain passes"}, {"fact_type": "plural_status", "fact_value": "override"}]}

@@ -174,3 +174,5 @@
 {"guid": "N14_214", "forms": [{"grammatical_form": "noun/en_singular", "text": "mud", "is_base_form": true, "ipa": "/mʌd/", "phonetic": "MUD"}]}
 {"guid": "N14_215", "forms": [{"grammatical_form": "noun/en_singular", "text": "modal", "is_base_form": true, "ipa": "/ˈmoʊdəl/", "phonetic": "MOH-duhl"}]}
 {"guid": "N14_216", "forms": [{"grammatical_form": "noun/en_singular", "text": "tint", "is_base_form": true, "ipa": "/tɪnt/", "phonetic": "TINT"}]}
+{"guid": "N14_217", "forms": [{"grammatical_form": "noun/en_singular", "text": "hair gel", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hair gels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_218", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

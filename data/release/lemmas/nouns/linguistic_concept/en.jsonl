@@ -66,3 +66,4 @@
 {"guid": "N67_080", "forms": [{"grammatical_form": "noun/en_singular", "text": "transcription", "is_base_form": true, "ipa": "/trænˈskrɪpʃən/", "phonetic": "tran-SKRIP-shun"}]}
 {"guid": "N67_081", "forms": [{"grammatical_form": "noun/en_singular", "text": "ending", "is_base_form": true, "ipa": "/ˈɛn.dɪŋ/", "phonetic": "EN-ding"}]}
 {"guid": "N67_082", "forms": [{"grammatical_form": "noun/en_singular", "text": "sense", "is_base_form": true, "ipa": "/sɛns/", "phonetic": "SENS"}]}
+{"guid": "N67_083", "forms": [{"grammatical_form": "noun/en_singular", "text": "modal verb", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "modal verbs"}, {"fact_type": "plural_status", "fact_value": "override"}]}

@@ -92,3 +92,4 @@
 {"guid": "N12_172", "forms": [{"grammatical_form": "noun/en_singular", "text": "scope", "is_base_form": true, "ipa": "/skoʊp/", "phonetic": "SKOHP"}]}
 {"guid": "N12_173", "forms": [{"grammatical_form": "noun/en_singular", "text": "oar", "is_base_form": true, "ipa": "/ɔr/", "phonetic": "OR"}]}
 {"guid": "N12_174", "forms": [{"grammatical_form": "noun/en_singular", "text": "vice", "is_base_form": true, "ipa": "/vaɪs/", "phonetic": "VYS"}]}
+{"guid": "N12_175", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

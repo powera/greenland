@@ -16,3 +16,5 @@
 {"guid": "N74_020", "forms": [{"grammatical_form": "noun/en_singular", "text": "log", "is_base_form": true, "ipa": "/lɔɡ/", "phonetic": "LOG"}]}
 {"guid": "N74_021", "forms": [{"grammatical_form": "noun/en_singular", "text": "flakes", "is_base_form": true, "ipa": "/fleɪks/", "phonetic": "FLAYKS"}]}
 {"guid": "N74_022", "forms": [{"grammatical_form": "noun/en_singular", "text": "diamond", "is_base_form": true, "ipa": "/ˈdaɪmənd/", "phonetic": "DYE-mund"}]}
+{"guid": "N74_023", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N74_024", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

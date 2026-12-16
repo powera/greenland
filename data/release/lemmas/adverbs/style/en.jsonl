@@ -305,3 +305,8 @@
 {"guid": "D01_310", "forms": [{"grammatical_form": "adverb/en_positive", "text": "formally", "is_base_form": true, "ipa": "/ˈfɔrməli/", "phonetic": "FOR-muh-lee"}]}
 {"guid": "D01_311", "forms": [{"grammatical_form": "adverb/en_positive", "text": "physically", "is_base_form": true, "ipa": "/ˈfɪzɪkli/", "phonetic": "FIZ-ih-kuh-lee"}]}
 {"guid": "D01_312", "forms": [{"grammatical_form": "adverb/en_positive", "text": "practically", "is_base_form": true, "ipa": "/ˈpræktɪkli/", "phonetic": "PRAK-tih-klee"}]}
+{"guid": "D01_313", "forms": [{"grammatical_form": "adverb/en_positive", "text": "by default", "is_base_form": true}]}
+{"guid": "D01_314", "forms": [{"grammatical_form": "adverb/en_positive", "text": "ex officio", "is_base_form": true}]}
+{"guid": "D01_315", "forms": [{"grammatical_form": "adverb/en_positive", "text": "in absentia", "is_base_form": true}]}
+{"guid": "D01_316", "forms": [{"grammatical_form": "adverb/en_positive", "text": "solo", "is_base_form": true}]}
+{"guid": "D01_317", "forms": [{"grammatical_form": "adverb/en_positive", "text": "wholesale", "is_base_form": true}]}

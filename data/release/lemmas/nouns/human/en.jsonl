@@ -380,3 +380,19 @@
 {"guid": "N01_493", "forms": [{"grammatical_form": "noun/en_singular", "text": "partner", "is_base_form": true, "ipa": "/ˈpɑːrt.nɚ/", "phonetic": "PART-ner"}]}
 {"guid": "N01_494", "forms": [{"grammatical_form": "noun/en_singular", "text": "netizen", "is_base_form": true, "ipa": "/ˈnɛtɪzən/", "phonetic": "NET-uh-zuhn"}]}
 {"guid": "N01_495", "forms": [{"grammatical_form": "noun/en_singular", "text": "talent", "is_base_form": true, "ipa": "/ˈtælənt/", "phonetic": "TAL-unt"}]}
+{"guid": "N01_496", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N01_497", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N01_498", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N01_499", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N01_500", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N01_501", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N01_502", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N01_503", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N01_504", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N01_505", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N01_506", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N01_507", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N01_508", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N01_509", "forms": [{"grammatical_form": "noun/en_singular", "text": "hostage", "is_base_form": true, "ipa": "/ˈhɑstɪdʒ/", "phonetic": "HOS-tij"}]}
+{"guid": "N01_510", "forms": [{"grammatical_form": "noun/en_singular", "text": "traitor", "is_base_form": true, "ipa": "/ˈtreɪtər/", "phonetic": "TRAY-ter"}]}
+{"guid": "N01_511", "forms": [{"grammatical_form": "noun/en_singular", "text": "assassin", "is_base_form": true, "ipa": "/əˈsæsɪn/", "phonetic": "uh-SASS-in"}]}

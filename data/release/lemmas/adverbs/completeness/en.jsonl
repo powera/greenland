@@ -17,3 +17,4 @@
 {"guid": "D10_020", "forms": [{"grammatical_form": "adverb/en_positive", "text": "substantially", "is_base_form": true, "ipa": "/səbˈstænʃəli/", "phonetic": "suhb-STAN-shuh-lee"}]}
 {"guid": "D10_021", "forms": [{"grammatical_form": "adverb/en_positive", "text": "outright", "is_base_form": true, "ipa": "/ˌaʊtˈraɪt/", "phonetic": "OWT-ryt"}]}
 {"guid": "D10_022", "forms": [{"grammatical_form": "adverb/en_positive", "text": "outright", "is_base_form": true, "ipa": "/ˌaʊtˈraɪt/", "phonetic": "OWT-ryt"}]}
+{"guid": "D10_023", "forms": [{"grammatical_form": "adverb/en_positive", "text": "et cetera", "is_base_form": true}], "variants": [{"kind": "equivalent", "key": "and so forth", "forms": [{"grammatical_form": "adverb/en_positive", "text": "and so forth", "is_base_form": true}]}]}

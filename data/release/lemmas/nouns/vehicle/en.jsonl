@@ -67,3 +67,4 @@
 {"guid": "N40_082", "forms": [{"grammatical_form": "noun/en_singular", "text": "transportation", "is_base_form": true, "ipa": "/ˌtrænspərˈteɪʃən/", "phonetic": "trans-por-TAY-shun"}]}
 {"guid": "N40_083", "forms": [{"grammatical_form": "noun/en_singular", "text": "transportation", "is_base_form": true, "ipa": "/ˌtrænspərˈteɪʃən/", "phonetic": "trans-por-TAY-shun"}]}
 {"guid": "N40_084", "forms": [{"grammatical_form": "noun/en_singular", "text": "chariot", "is_base_form": true, "ipa": "/ˈtʃɛriət/", "phonetic": "CHAIR-ee-uht"}]}
+{"guid": "N40_085", "forms": [{"grammatical_form": "noun/en_singular", "text": "fighter aircraft", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "fighter aircraft"}, {"fact_type": "plural_status", "fact_value": "override"}]}

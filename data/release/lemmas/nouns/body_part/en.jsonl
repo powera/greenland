@@ -172,3 +172,9 @@
 {"guid": "N03_208", "forms": [{"grammatical_form": "noun/en_singular", "text": "crow's feet", "is_base_form": true, "ipa": "/ˈkroʊz fiːt/", "phonetic": "KROHZ FEET"}]}
 {"guid": "N03_209", "forms": [{"grammatical_form": "noun/en_singular", "text": "coiffure", "is_base_form": true, "ipa": "/kwɑːˈfjʊr/", "phonetic": "kwah-FYOOR"}]}
 {"guid": "N03_210", "forms": [{"grammatical_form": "noun/en_singular", "text": "widow's peak", "is_base_form": true, "ipa": "/ˈwɪdoʊz piːk/", "phonetic": "WID-ohz PEEK"}]}
+{"guid": "N03_211", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N03_212", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N03_213", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "flagella"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N03_214", "forms": [{"grammatical_form": "noun/en_singular", "text": "pituitary gland", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pituitary glands"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N03_215", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vertebrae"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N03_216", "forms": [{"grammatical_form": "noun/en_singular", "text": "body hair", "is_base_form": true, "ipa": "/ˈbɑdi hɛr/", "phonetic": "BAH-dee HAIR"}]}

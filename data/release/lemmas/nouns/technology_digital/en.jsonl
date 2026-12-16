@@ -100,3 +100,6 @@
 {"guid": "N52_116", "forms": [{"grammatical_form": "noun/en_singular", "text": "scan", "is_base_form": true, "ipa": "/skæn/", "phonetic": "SKAN"}]}
 {"guid": "N52_117", "forms": [{"grammatical_form": "noun/en_singular", "text": "help", "is_base_form": true, "ipa": "/hɛlp/", "phonetic": "HELP"}]}
 {"guid": "N52_118", "forms": [{"grammatical_form": "noun/en_singular", "text": "web address", "is_base_form": true, "ipa": "/ˈwɛb əˌdrɛs/", "phonetic": "WEB uh-DRESS"}]}
+{"guid": "N52_119", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N52_120", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N52_121", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

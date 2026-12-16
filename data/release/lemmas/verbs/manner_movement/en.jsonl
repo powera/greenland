@@ -45,13 +45,17 @@
 {"guid": "V13_045", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "tread", "is_base_form": true, "ipa": "/trɛd/", "phonetic": "TRED"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "ambitransitive"}, {"fact_type": "past", "fact_value": "trod"}, {"fact_type": "past_participle", "fact_value": "trodden"}]}
 {"guid": "V13_046", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "tread", "is_base_form": true, "ipa": "/trɛd/", "phonetic": "TRED"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "ambitransitive"}, {"fact_type": "past", "fact_value": "trod"}, {"fact_type": "past_participle", "fact_value": "trodden"}]}
 {"guid": "V13_047", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "tread", "is_base_form": true, "ipa": "/trɛd/", "phonetic": "TRED"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "trod"}, {"fact_type": "past_participle", "fact_value": "trodden"}]}
-{"guid": "V13_048", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "flow", "is_base_form": true, "ipa": "/floʊ/", "phonetic": "FLOH"}]}
-{"guid": "V13_049", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "curve", "is_base_form": true, "ipa": "/kɝv/", "phonetic": "KURV"}]}
-{"guid": "V13_050", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "range", "is_base_form": true, "ipa": "/reɪndʒ/", "phonetic": "RAYNJ"}]}
-{"guid": "V13_051", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "bound", "is_base_form": true}]}
-{"guid": "V13_052", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "dive", "is_base_form": true}]}
-{"guid": "V13_053", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "stroll", "is_base_form": true}]}
-{"guid": "V13_054", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "row", "is_base_form": true}]}
-{"guid": "V13_055", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "edge", "is_base_form": true}]}
-{"guid": "V13_056", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "speed", "is_base_form": true}]}
-{"guid": "V13_057", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "spring", "is_base_form": true}]}
+{"guid": "V13_048", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "flow", "is_base_form": true, "ipa": "/floʊ/", "phonetic": "FLOH"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "flowed"}, {"fact_type": "past_participle", "fact_value": "flowed"}]}
+{"guid": "V13_049", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "curve", "is_base_form": true, "ipa": "/kɝv/", "phonetic": "KURV"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "curved"}, {"fact_type": "past_participle", "fact_value": "curved"}]}
+{"guid": "V13_050", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "range", "is_base_form": true, "ipa": "/reɪndʒ/", "phonetic": "RAYNJ"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "ranged"}, {"fact_type": "past_participle", "fact_value": "ranged"}]}
+{"guid": "V13_051", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "bounded"}, {"fact_type": "past_participle", "fact_value": "bounded"}]}
+{"guid": "V13_052", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "dived"}, {"fact_type": "past_participle", "fact_value": "dived"}]}
+{"guid": "V13_053", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "strolled"}, {"fact_type": "past_participle", "fact_value": "strolled"}]}
+{"guid": "V13_054", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "rowed"}, {"fact_type": "past_participle", "fact_value": "rowed"}]}
+{"guid": "V13_055", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "edged"}, {"fact_type": "past_participle", "fact_value": "edged"}]}
+{"guid": "V13_056", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "sped"}, {"fact_type": "past_participle", "fact_value": "sped"}]}
+{"guid": "V13_057", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "sprang"}, {"fact_type": "past_participle", "fact_value": "sprung"}]}
+{"guid": "V13_058", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "curled"}, {"fact_type": "past_participle", "fact_value": "curled"}]}
+{"guid": "V13_059", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "reared"}, {"fact_type": "past_participle", "fact_value": "reared"}]}
+{"guid": "V13_060", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "limp", "is_base_form": true, "ipa": "/lɪmp/", "phonetic": "LIMP"}]}
+{"guid": "V13_061", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "surf", "is_base_form": true, "ipa": "/sɝf/", "phonetic": "SURF"}]}

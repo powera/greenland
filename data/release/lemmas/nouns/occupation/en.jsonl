@@ -254,3 +254,7 @@
 {"guid": "N36_282", "forms": [{"grammatical_form": "noun/en_singular", "text": "line of work", "is_base_form": true, "ipa": "/ˌlaɪn əv ˈwɝk/", "phonetic": "LINE-uhv-WERK"}]}
 {"guid": "N36_283", "forms": [{"grammatical_form": "noun/en_singular", "text": "seller", "is_base_form": true, "ipa": "/ˈsɛlər/", "phonetic": "SEL-er"}], "variants": [{"kind": "equivalent", "key": "salesperson", "forms": [{"grammatical_form": "noun/en_singular", "text": "salesperson", "is_base_form": true}]}, {"kind": "equivalent", "key": "vendor", "forms": [{"grammatical_form": "noun/en_singular", "text": "vendor", "is_base_form": true}]}]}
 {"guid": "N36_284", "forms": [{"grammatical_form": "noun/en_singular", "text": "vocation", "is_base_form": true, "ipa": "/voʊˈkeɪʃən/", "phonetic": "voh-KAY-shun"}]}
+{"guid": "N36_285", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N36_286", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N36_287", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N36_288", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
