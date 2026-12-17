@@ -263,5 +263,5 @@
 {"guid": "N45_266", "forms": [{"grammatical_form": "noun/en_singular", "text": "Latin America", "is_base_form": true}]}
 {"guid": "N45_267", "forms": [{"grammatical_form": "noun/en_singular", "text": "tropics", "is_base_form": true, "ipa": "/ˈtrɑpɪks/", "phonetic": "TROP-iks"}]}
 {"guid": "N45_268", "forms": [{"grammatical_form": "noun/en_singular", "text": "homeland", "is_base_form": true, "ipa": "/ˈhoʊmˌlænd/", "phonetic": "HOME-land"}]}
-{"guid": "N45_269", "forms": [{"grammatical_form": "noun/en_singular", "text": "east", "is_base_form": true, "ipa": "/iːst/", "phonetic": "EEST"}]}
-{"guid": "N45_270", "forms": [{"grammatical_form": "noun/en_singular", "text": "west", "is_base_form": true, "ipa": "/wɛst/", "phonetic": "WEST"}]}
+{"guid": "N45_269", "forms": [{"grammatical_form": "noun/en_singular", "text": "East", "is_base_form": true, "ipa": "/iːst/", "phonetic": "EEST"}]}
+{"guid": "N45_270", "forms": [{"grammatical_form": "noun/en_singular", "text": "West", "is_base_form": true, "ipa": "/wɛst/", "phonetic": "WEST"}]}

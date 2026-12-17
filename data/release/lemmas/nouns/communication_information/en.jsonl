@@ -386,7 +386,7 @@
 {"guid": "N50_482", "forms": [{"grammatical_form": "noun/en_singular", "text": "mass media", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "plurale_tantum"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N50_483", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N50_484", "forms": [{"grammatical_form": "noun/en_singular", "text": "draft", "is_base_form": true, "ipa": "/dræft/", "phonetic": "DRAFT"}]}
-{"guid": "N50_485", "forms": [{"grammatical_form": "noun/en_singular", "text": "Bible", "is_base_form": true, "ipa": "/ˈbaɪbəl/", "phonetic": "BY-buhl"}]}
+{"guid": "N50_485", "forms": [{"grammatical_form": "noun/en_singular", "text": "bible", "is_base_form": true, "ipa": "/ˈbaɪbəl/", "phonetic": "BY-buhl"}]}
 {"guid": "N50_486", "forms": [{"grammatical_form": "noun/en_singular", "text": "slogan", "is_base_form": true, "ipa": "/ˈsloʊɡən/", "phonetic": "SLOH-guhn"}]}
 {"guid": "N50_487", "forms": [{"grammatical_form": "noun/en_singular", "text": "bulletin", "is_base_form": true, "ipa": "/ˈbʊlətɪn/", "phonetic": "BUHL-uh-tin"}]}
 {"guid": "N50_488", "forms": [{"grammatical_form": "noun/en_singular", "text": "bulletin", "is_base_form": true, "ipa": "/ˈbʊlətɪn/", "phonetic": "BUHL-uh-tin"}]}
