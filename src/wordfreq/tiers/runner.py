@@ -120,8 +120,12 @@ def _build_import_caches(session: Session, source: str) -> _ImportCaches:
     """Preload existing rows relevant to ``source`` into in-memory maps."""
     caches = _ImportCaches()
 
-    for token in session.query(WordToken).all():
-        caches.word_token_ids[(token.token, token.language_code)] = token.id
+    # Columns, not ORM objects: after mechanical generation there are hundreds
+    # of thousands of tokens, and hydrating each one cost ~500 MB transiently.
+    for token_text, token_language, token_id in session.query(
+        WordToken.token, WordToken.language_code, WordToken.id
+    ):
+        caches.word_token_ids[(token_text, token_language)] = token_id
 
     annotations = (
         session.query(ExternalLexemeAnnotation)

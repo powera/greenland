@@ -37,9 +37,13 @@ Mechanical generation commits every 100 lemmas; corpus imports use 500-word batc
 
 from __future__ import annotations
 
+import ctypes
+import ctypes.util
+import gc
 import logging
+import sys
 import time
-from typing import TYPE_CHECKING, Any
+from typing import TYPE_CHECKING, Any, Optional
 
 from sqlalchemy.orm import Session, sessionmaker
 
@@ -55,6 +59,26 @@ if TYPE_CHECKING:
     from storage.backend.jsonl.storage import JSONLStorage
 
 logger = logging.getLogger(__name__)
+
+_libc: Optional[ctypes.CDLL] = None
+if sys.platform.startswith("linux"):
+    try:
+        _libc = ctypes.CDLL(ctypes.util.find_library("c") or "libc.so.6")
+    except OSError:
+        _libc = None
+
+
+def _release_memory() -> None:
+    """Hand memory freed by the previous phase back to the OS.
+
+    Each phase allocates heavily and then drops it, but glibc keeps freed heap
+    pages for reuse, so a long-lived hosted process sits at its high-water
+    mark.  ``malloc_trim`` returns them; it exists only in glibc, so elsewhere
+    (macOS, musl) this is just a collection.
+    """
+    gc.collect()
+    if _libc is not None and hasattr(_libc, "malloc_trim"):
+        _libc.malloc_trim(0)
 
 
 def _make_session_for_storage(storage: "JSONLStorage", expire_on_commit: bool = True) -> Session:
@@ -159,6 +183,7 @@ def load_wordfreq_into_storage(storage: "JSONLStorage") -> dict[str, Any]:
     except Exception as e:
         logger.exception("Golden loader: mechanical form generation failed")
         summary["mechanical_forms"] = {"error": str(e)}
+    _release_memory()
 
     session = _make_session_for_storage(storage)
     try:
@@ -166,6 +191,7 @@ def load_wordfreq_into_storage(storage: "JSONLStorage") -> dict[str, Any]:
 
         logger.info("Golden loader: importing wordfreq corpora")
         summary["corpora"] = corpus.load_all_corpora(session)
+        _release_memory()
 
         # Wire DerivativeForms (loaded from JSONL with no word_token_id) to the
         # WordTokens just created by the wordfreq importer. Without this, the
@@ -197,6 +223,7 @@ def load_wordfreq_into_storage(storage: "JSONLStorage") -> dict[str, Any]:
             except Exception as e:
                 logger.exception(f"Golden loader: tier import failed for {importer.source}")
                 summary["tiers"][importer.source] = {"error": str(e)}
+            _release_memory()
 
         logger.info("Golden loader: computing combined ranks")
         try:
@@ -206,6 +233,7 @@ def load_wordfreq_into_storage(storage: "JSONLStorage") -> dict[str, Any]:
             summary["combined_rank"] = {"success": False, "error": str(e)}
     finally:
         session.close()
+    _release_memory()
 
     summary["elapsed_seconds"] = time.monotonic() - started
     logger.info(f"Golden loader: complete in {summary['elapsed_seconds']:.1f}s")
