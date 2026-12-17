@@ -28,6 +28,7 @@ from flask.typing import ResponseReturnValue
 from werkzeug.wrappers import Response
 
 from storage.backend.config import BackendType, DataSourceConfig
+from storage.backend.factory import close_jsonl_storages
 from storage.models.schema import Lemma
 
 if TYPE_CHECKING:
@@ -309,6 +310,13 @@ def initiate_restart() -> ResponseReturnValue:
         print("Graceful restart initiated")
         print("All requests completed, shutting down...")
         print("=" * 50 + "\n")
+
+        # os._exit skips interpreter cleanup, so delete the JSONL backend's
+        # temporary query cache here or every restart leaks a copy of it.
+        try:
+            close_jsonl_storages()
+        except Exception as exc:
+            print(f"Could not remove JSONL query cache: {exc}")
 
         sys.stdout.flush()
         sys.stderr.flush()

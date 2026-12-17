@@ -30,6 +30,7 @@ from barsukas.personas import (
 from workqueue.worker import run_worker, STOP_EVENT
 from barsukas.batch_poller import start_poller_thread as start_batch_poller_thread
 from storage.backend.config import DataSourceConfig
+from storage.backend.factory import close_jsonl_storages
 
 logger = logging.getLogger(__name__)
 
@@ -367,6 +368,13 @@ def main() -> None:
             batch_poller_thread.join(timeout=5.0)
             if batch_poller_thread.is_alive():
                 logger.warning("Batch poller thread did not stop cleanly")
+
+        # Delete the JSONL backend's temporary query cache now rather than
+        # leaving it to interpreter-exit finalizers.
+        try:
+            close_jsonl_storages()
+        except Exception as exc:
+            logger.warning(f"Could not remove JSONL query cache: {exc}")
 
         logger.info("Barsukas shutdown complete")
 

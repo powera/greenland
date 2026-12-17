@@ -1,7 +1,6 @@
 """JSONL session implementation."""
 
 import datetime
-import tempfile
 from pathlib import Path
 from typing import TYPE_CHECKING, Any, Dict, List, Optional, Type, TypeVar
 
@@ -9,6 +8,7 @@ from sqlalchemy.orm import Query as SQLAlchemyQuery
 
 from storage.backend.base import BaseSession
 from storage.backend.jsonl import models
+from storage.backend.jsonl.cache_dir import create_cache_dir
 
 if TYPE_CHECKING:
     from storage.backend.jsonl.storage import JSONLStorage
@@ -106,7 +106,7 @@ class JSONLSession(BaseSession):
             # One database, independent pooled connections and transactions.
             # StaticPool shares a physical connection: closing a reader can
             # roll back a background writer's transaction on that connection.
-            cache_dir = tempfile.TemporaryDirectory(prefix="greenland-jsonl-")
+            cache_dir = create_cache_dir()
             self._storage._sqlite_cache_dir = cache_dir
             cache_path = Path(cache_dir.name) / "cache.sqlite"
             engine = create_engine(

@@ -330,6 +330,19 @@ def create_session(config: Optional[DataSourceConfig] = None, readonly: bool = F
         return factory()
 
 
+def close_jsonl_storages() -> None:
+    """Close every cached JSONL storage, deleting their temporary query caches.
+
+    Call before a process exits through os._exit (which skips the
+    TemporaryDirectory finalizer); a normal exit cleans up on its own.
+    """
+    with _jsonl_storage_lock:
+        storages = list(_jsonl_storage_cache.values())
+        _jsonl_storage_cache.clear()
+    for storage in storages:
+        storage.close()
+
+
 def create_scoped_session_factory(
     config: Optional[DataSourceConfig] = None,
 ) -> Callable[[], "Session"]:

@@ -1313,6 +1313,17 @@ class JSONLStorage(BaseStorage):
         return JSONLSession(self)
 
     def close(self) -> None:
-        """Close the storage backend."""
-        # JSONL backend doesn't need explicit cleanup
-        pass
+        """Close the storage backend, deleting its SQLite query cache.
+
+        TemporaryDirectory would remove the cache on a normal interpreter
+        exit, but not on os._exit (the Barsukas restart path), so long-running
+        callers close the storage explicitly before exiting.
+        """
+        with self._sqlite_engine_lock:
+            if self._cached_sqlite_engine is not None:
+                self._cached_sqlite_engine.dispose()
+                self._cached_sqlite_engine = None
+            self._sqlite_populated = False
+            if self._sqlite_cache_dir is not None:
+                self._sqlite_cache_dir.cleanup()
+                self._sqlite_cache_dir = None
