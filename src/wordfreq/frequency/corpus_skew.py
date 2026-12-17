@@ -127,18 +127,23 @@ def _load_presences(
     session: Session,
     corpus_names: Sequence[str],
     language_code: str,
+    anchor_corpus: Optional[str] = None,
 ) -> Dict[int, Dict[str, CorpusPresence]]:
     """Load every token's per-corpus measurement in one pass.
 
     Returns ``{word_token_id: {corpus_name: CorpusPresence}}``. Done as a
     single query rather than per token because the scoring needs every corpus's
     view of a token before it can score any of them.
+
+    With ``anchor_corpus``, only tokens that corpus attests are loaded.  Skew
+    and exclusive-word scoring discard every other token anyway, and loading
+    all of them meant reading every corpus's annotations on each page view.
     """
     sources = [_wordfreq_source(name) for name in corpus_names]
     if not sources:
         return {}
 
-    rows = (
+    query = (
         session.query(
             ExternalLexemeAnnotation.word_token_id,
             ExternalLexemeAnnotation.source,
@@ -150,8 +155,15 @@ def _load_presences(
             ExternalLexemeAnnotation.source.in_(sources),
             WordToken.language_code == language_code,
         )
-        .all()
     )
+    if anchor_corpus is not None:
+        anchored_token_ids = (
+            session.query(ExternalLexemeAnnotation.word_token_id)
+            .filter(ExternalLexemeAnnotation.source == _wordfreq_source(anchor_corpus))
+            .scalar_subquery()
+        )
+        query = query.filter(ExternalLexemeAnnotation.word_token_id.in_(anchored_token_ids))
+    rows = query.all()
 
     out: Dict[int, Dict[str, CorpusPresence]] = {}
     for token_id, source, rank, frequency in rows:
@@ -222,7 +234,9 @@ def score_corpus_skew(
     else:
         others = [name for name in comparison_corpora if name != corpus_name]
 
-    presences = _load_presences(session, [corpus_name] + list(others), language_code)
+    presences = _load_presences(
+        session, [corpus_name] + list(others), language_code, anchor_corpus=corpus_name
+    )
 
     scored: List[SkewedWord] = []
     for token_id, by_corpus in presences.items():
@@ -322,7 +336,9 @@ def exclusive_words(
     else:
         others = [name for name in comparison_corpora if name != corpus_name]
 
-    presences = _load_presences(session, [corpus_name] + list(others), language_code)
+    presences = _load_presences(
+        session, [corpus_name] + list(others), language_code, anchor_corpus=corpus_name
+    )
 
     found: List[ExclusiveWord] = []
     for token_id, by_corpus in presences.items():
