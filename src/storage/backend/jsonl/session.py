@@ -115,6 +115,18 @@ class JSONLSession(BaseSession):
                 connect_args={"check_same_thread": False, "timeout": 30},
             )
             apply_sqlite_pragmas(engine)
+
+            # This file is a throwaway rebuilt on every start, so a crash costs
+            # nothing; skip the fsyncs, which were half the corpus-load time.
+            # Registered after apply_sqlite_pragmas so it overrides NORMAL.
+            from sqlalchemy import event
+
+            @event.listens_for(engine, "connect")
+            def _skip_fsync(dbapi_conn: Any, connection_record: Any) -> None:
+                cursor = dbapi_conn.cursor()
+                cursor.execute("PRAGMA synchronous=OFF")
+                cursor.close()
+
             Base.metadata.create_all(engine)
 
             # Populate the database using a temporary session
