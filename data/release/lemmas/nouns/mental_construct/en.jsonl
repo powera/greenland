@@ -145,3 +145,9 @@
 {"guid": "N20_169", "forms": [{"grammatical_form": "noun/en_singular", "text": "idea", "is_base_form": true, "ipa": "/aɪˈdiːə/", "phonetic": "eye-DEE-uh"}]}
 {"guid": "N20_170", "forms": [{"grammatical_form": "noun/en_singular", "text": "will", "is_base_form": true, "ipa": "/wɪl/", "phonetic": "WIL"}], "variants": [{"kind": "equivalent", "key": "willpower", "forms": [{"grammatical_form": "noun/en_singular", "text": "willpower", "is_base_form": true}]}]}
 {"guid": "N20_171", "forms": [{"grammatical_form": "noun/en_singular", "text": "nightmare", "is_base_form": true, "ipa": "/ˈnaɪtˌmɛr/", "phonetic": "NYTE-mair"}]}
+{"guid": "N20_172", "forms": [{"grammatical_form": "noun/en_singular", "text": "brainstorm", "is_base_form": true, "ipa": "/ˈbreɪnˌstɔrm/", "phonetic": "BRAYN-storm"}]}
+{"guid": "N20_173", "forms": [{"grammatical_form": "noun/en_singular", "text": "optimism", "is_base_form": true, "ipa": "/ˈɑptəˌmɪzəm/", "phonetic": "OP-tuh-miz-um"}]}
+{"guid": "N20_174", "forms": [{"grammatical_form": "noun/en_singular", "text": "preoccupation", "is_base_form": true, "ipa": "/priˌɑkjəˈpeɪʃən/", "phonetic": "pree-ok-yuh-PAY-shun"}]}
+{"guid": "N20_175", "forms": [{"grammatical_form": "noun/en_singular", "text": "taste", "is_base_form": true, "ipa": "/teɪst/", "phonetic": "TAYST"}]}
+{"guid": "N20_176", "forms": [{"grammatical_form": "noun/en_singular", "text": "heart", "is_base_form": true, "ipa": "/hɑrt/", "phonetic": "HART"}]}
+{"guid": "N20_177", "forms": [{"grammatical_form": "noun/en_singular", "text": "reason", "is_base_form": true, "ipa": "/ˈriːzən/", "phonetic": "REE-zun"}]}

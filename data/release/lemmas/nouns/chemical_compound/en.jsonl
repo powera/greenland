@@ -182,3 +182,4 @@
 {"guid": "N15_197", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N15_198", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N15_199", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N15_200", "forms": [{"grammatical_form": "noun/en_singular", "text": "nicotine", "is_base_form": true, "ipa": "/ˈnɪkətiːn/", "phonetic": "NIK-uh-teen"}]}

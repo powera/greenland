@@ -97,3 +97,12 @@
 {"guid": "N10_131", "forms": [{"grammatical_form": "noun/en_singular", "text": "tattoo", "is_base_form": true, "ipa": "/tæˈtuː/", "phonetic": "ta-TOO"}]}
 {"guid": "N10_132", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N10_133", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N10_134", "forms": [{"grammatical_form": "noun/en_singular", "text": "X-ray", "is_base_form": true, "ipa": "/ˈɛksˌreɪ/", "phonetic": "EKS-ray"}]}
+{"guid": "N10_135", "forms": [{"grammatical_form": "noun/en_singular", "text": "pastel", "is_base_form": true, "ipa": "/pæˈstɛl/", "phonetic": "pas-TEL"}]}
+{"guid": "N10_136", "forms": [{"grammatical_form": "noun/en_singular", "text": "graphics", "is_base_form": true, "ipa": "/ˈɡræfɪks/", "phonetic": "GRA-fiks"}]}
+{"guid": "N10_137", "forms": [{"grammatical_form": "noun/en_singular", "text": "tape", "is_base_form": true, "ipa": "/teɪp/", "phonetic": "TAYP"}]}
+{"guid": "N10_138", "forms": [{"grammatical_form": "noun/en_singular", "text": "instrument", "is_base_form": true, "ipa": "/ˈɪn.strə.mənt/", "phonetic": "IN-struh-muhnt"}]}
+{"guid": "N10_139", "forms": [{"grammatical_form": "noun/en_singular", "text": "note", "is_base_form": true, "ipa": "/noʊt/", "phonetic": "NOHT"}]}
+{"guid": "N10_140", "forms": [{"grammatical_form": "noun/en_singular", "text": "fake", "is_base_form": true, "ipa": "/feɪk/", "phonetic": "FAYK"}]}
+{"guid": "N10_141", "forms": [{"grammatical_form": "noun/en_singular", "text": "palette", "is_base_form": true, "ipa": "/ˈpælət/", "phonetic": "PAL-it"}]}
+{"guid": "N10_142", "forms": [{"grammatical_form": "noun/en_singular", "text": "carving", "is_base_form": true, "ipa": "/ˈkɑrvɪŋ/", "phonetic": "KAR-ving"}]}

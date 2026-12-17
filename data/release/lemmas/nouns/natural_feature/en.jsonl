@@ -119,3 +119,14 @@
 {"guid": "N11_162", "forms": [{"grammatical_form": "noun/en_singular", "text": "swamp", "is_base_form": true, "ipa": "/swɑmp/", "phonetic": "SWOMP"}]}
 {"guid": "N11_163", "forms": [{"grammatical_form": "noun/en_singular", "text": "flood", "is_base_form": true, "ipa": "/flʌd/", "phonetic": "FLUD"}]}
 {"guid": "N11_164", "forms": [{"grammatical_form": "noun/en_singular", "text": "mountain pass", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mountain passes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N11_165", "forms": [{"grammatical_form": "noun/en_singular", "text": "marsh", "is_base_form": true, "ipa": "/mɑrʃ/", "phonetic": "MARSH"}]}
+{"guid": "N11_166", "forms": [{"grammatical_form": "noun/en_singular", "text": "marsh", "is_base_form": true, "ipa": "/mɑrʃ/", "phonetic": "MARSH"}]}
+{"guid": "N11_167", "forms": [{"grammatical_form": "noun/en_singular", "text": "brink", "is_base_form": true, "ipa": "/brɪŋk/", "phonetic": "BRINK"}]}
+{"guid": "N11_168", "forms": [{"grammatical_form": "noun/en_singular", "text": "pole", "is_base_form": true, "ipa": "/poʊl/", "phonetic": "POHL"}]}
+{"guid": "N11_169", "forms": [{"grammatical_form": "noun/en_singular", "text": "front", "is_base_form": true, "ipa": "/frʌnt/", "phonetic": "FRUNT"}]}
+{"guid": "N11_170", "forms": [{"grammatical_form": "noun/en_singular", "text": "hillside", "is_base_form": true, "ipa": "/ˈhɪlˌsaɪd/", "phonetic": "HIL-side"}]}
+{"guid": "N11_171", "forms": [{"grammatical_form": "noun/en_singular", "text": "hilltop", "is_base_form": true, "ipa": "/ˈhɪlˌtɑp/", "phonetic": "HIL-top"}]}
+{"guid": "N11_172", "forms": [{"grammatical_form": "noun/en_singular", "text": "riverbank", "is_base_form": true, "ipa": "/ˈrɪvərˌbæŋk/", "phonetic": "RIV-er-bank"}]}
+{"guid": "N11_173", "forms": [{"grammatical_form": "noun/en_singular", "text": "wetland", "is_base_form": true, "ipa": "/ˈwɛtˌlænd/", "phonetic": "WET-land"}]}
+{"guid": "N11_174", "forms": [{"grammatical_form": "noun/en_singular", "text": "seabed", "is_base_form": true, "ipa": "/ˈsiːˌbɛd/", "phonetic": "SEE-bed"}]}
+{"guid": "N11_175", "forms": [{"grammatical_form": "noun/en_singular", "text": "gust", "is_base_form": true, "ipa": "/ɡʌst/", "phonetic": "GUST"}]}

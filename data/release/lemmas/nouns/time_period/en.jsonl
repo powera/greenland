@@ -123,3 +123,13 @@
 {"guid": "N25_138", "forms": [{"grammatical_form": "noun/en_singular", "text": "youth", "is_base_form": true, "ipa": "/juːθ/", "phonetic": "YOOTH"}]}
 {"guid": "N25_139", "forms": [{"grammatical_form": "noun/en_singular", "text": "semester", "is_base_form": true, "ipa": "/səˈmɛstər/", "phonetic": "suh-MES-ter"}]}
 {"guid": "N25_140", "forms": [{"grammatical_form": "noun/en_singular", "text": "grace period", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "grace periods"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_141", "forms": [{"grammatical_form": "noun/en_singular", "text": "twilight", "is_base_form": true, "ipa": "/ˈtwaɪˌlaɪt/", "phonetic": "TWY-light"}]}
+{"guid": "N25_142", "forms": [{"grammatical_form": "noun/en_singular", "text": "twilight", "is_base_form": true, "ipa": "/ˈtwaɪˌlaɪt/", "phonetic": "TWY-light"}]}
+{"guid": "N25_143", "forms": [{"grammatical_form": "noun/en_singular", "text": "break", "is_base_form": true, "ipa": "/breɪk/", "phonetic": "BRAYK"}]}
+{"guid": "N25_144", "forms": [{"grammatical_form": "noun/en_singular", "text": "leave", "is_base_form": true, "ipa": "/liːv/", "phonetic": "LEEV"}]}
+{"guid": "N25_145", "forms": [{"grammatical_form": "noun/en_singular", "text": "slot", "is_base_form": true, "ipa": "/slɑt/", "phonetic": "SLOT"}]}
+{"guid": "N25_146", "forms": [{"grammatical_form": "noun/en_singular", "text": "age", "is_base_form": true, "ipa": "/eɪdʒ/", "phonetic": "AYJ"}]}
+{"guid": "N25_147", "forms": [{"grammatical_form": "noun/en_singular", "text": "quarter", "is_base_form": true, "ipa": "/ˈkwɔrtər/", "phonetic": "KWOR-ter"}]}
+{"guid": "N25_148", "forms": [{"grammatical_form": "noun/en_singular", "text": "rule", "is_base_form": true, "ipa": "/ruːl/", "phonetic": "ROOL"}]}
+{"guid": "N25_149", "forms": [{"grammatical_form": "noun/en_singular", "text": "service", "is_base_form": true, "ipa": "/ˈsɝvɪs/", "phonetic": "SUR-viss"}]}
+{"guid": "N25_150", "forms": [{"grammatical_form": "noun/en_singular", "text": "nightfall", "is_base_form": true, "ipa": "/ˈnaɪtˌfɔl/", "phonetic": "NITE-fawl"}]}

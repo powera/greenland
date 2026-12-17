@@ -59,3 +59,25 @@
 {"guid": "V13_059", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "reared"}, {"fact_type": "past_participle", "fact_value": "reared"}]}
 {"guid": "V13_060", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "limp", "is_base_form": true, "ipa": "/lɪmp/", "phonetic": "LIMP"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "limped"}, {"fact_type": "past_participle", "fact_value": "limped"}]}
 {"guid": "V13_061", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "surf", "is_base_form": true, "ipa": "/sɝf/", "phonetic": "SURF"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "surfed"}, {"fact_type": "past_participle", "fact_value": "surfed"}]}
+{"guid": "V13_062", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "lounge", "is_base_form": true, "ipa": "/laʊndʒ/", "phonetic": "LOWNJ"}]}
+{"guid": "V13_063", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "trip", "is_base_form": true, "ipa": "/trɪp/", "phonetic": "TRIP"}]}
+{"guid": "V13_064", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "hike", "is_base_form": true, "ipa": "/haɪk/", "phonetic": "HYKE"}]}
+{"guid": "V13_065", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "march", "is_base_form": true, "ipa": "/mɑrtʃ/", "phonetic": "MARCH"}]}
+{"guid": "V13_066", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "crouch", "is_base_form": true, "ipa": "/kraʊtʃ/", "phonetic": "KROWCH"}]}
+{"guid": "V13_067", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "tiptoe", "is_base_form": true, "ipa": "/ˈtɪpˌtoʊ/", "phonetic": "TIP-toh"}]}
+{"guid": "V13_068", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "stride", "is_base_form": true, "ipa": "/straɪd/", "phonetic": "STRYD"}]}
+{"guid": "V13_069", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "stumble", "is_base_form": true, "ipa": "/ˈstʌmbəl/", "phonetic": "STUM-bul"}]}
+{"guid": "V13_070", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "tumble", "is_base_form": true, "ipa": "/ˈtʌmbəl/", "phonetic": "TUM-bul"}]}
+{"guid": "V13_071", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "wriggle", "is_base_form": true, "ipa": "/ˈrɪɡəl/", "phonetic": "RIG-uhl"}]}
+{"guid": "V13_072", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "rock", "is_base_form": true, "ipa": "/rɑk/", "phonetic": "ROK"}]}
+{"guid": "V13_073", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "soar", "is_base_form": true, "ipa": "/sɔr/", "phonetic": "SOR"}]}
+{"guid": "V13_074", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "hover", "is_base_form": true, "ipa": "/ˈhʌvɚ/", "phonetic": "HUH-ver"}]}
+{"guid": "V13_075", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "cower", "is_base_form": true, "ipa": "/ˈkaʊər/", "phonetic": "KOW-er"}]}
+{"guid": "V13_076", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "slump", "is_base_form": true, "ipa": "/slʌmp/", "phonetic": "SLUMP"}]}
+{"guid": "V13_077", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "swarm", "is_base_form": true, "ipa": "/swɔrm/", "phonetic": "SWORM"}]}
+{"guid": "V13_078", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "paddle", "is_base_form": true, "ipa": "/ˈpædəl/", "phonetic": "PAD-uhl"}]}
+{"guid": "V13_079", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "flutter", "is_base_form": true, "ipa": "/ˈflʌtər/", "phonetic": "FLUH-ter"}]}
+{"guid": "V13_080", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "skid", "is_base_form": true, "ipa": "/skɪd/", "phonetic": "SKID"}]}
+{"guid": "V13_081", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "strut", "is_base_form": true, "ipa": "/strʌt/", "phonetic": "STRUT"}]}
+{"guid": "V13_082", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "circle", "is_base_form": true, "ipa": "/ˈsɝːkəl/", "phonetic": "SUR-kuhl"}]}
+{"guid": "V13_083", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "gallop", "is_base_form": true, "ipa": "/ˈɡæləp/", "phonetic": "GAL-up"}]}

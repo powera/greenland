@@ -1656,6 +1656,99 @@ def merge_lemma_synonym(main_guid: str, synonym_guid: str) -> ResponseReturnValu
     )
 
 
+@bp.route("/v1/lemma/<guid>/variants", methods=["POST"])
+@mirrored_facade("/api/v1/lemma/<guid>/variants", "POST")
+def add_lemma_variant(guid: str) -> ResponseReturnValue:
+    """Add a variant ("cheque" on the bank sense of "check") to one lemma.
+
+    The JSON body carries ``variant_text``, ``language_code`` (default "en")
+    and ``variant_kind`` (default "spelling").  This is the API twin of the
+    Barsukas "Add Variant" form and goes through the same
+    ``store_spelling_variants``, which expands an English variant into a full
+    paradigm where the rules are confident.  Gender variants have their own
+    referent-keyed path and are refused here.  ``data["status"]`` is
+    ``created``, or ``already_exists`` when the lemma already holds the
+    variant text in that language.
+    """
+    from storage.models.variant_form import (
+        VARIANT_KIND_GENDER,
+        VARIANT_KIND_SPELLING,
+        VariantForm,
+    )
+    from words.synonyms import store_spelling_variants
+
+    lemma = get_lemma_by_guid(g.db, guid)
+    if lemma is None:
+        return _build_error_response(f"Lemma with GUID '{guid}' not found", 404)
+
+    payload = request.get_json(silent=True) or {}
+    variant_text = str(payload.get("variant_text") or "").strip()
+    language_code = str(payload.get("language_code") or "en").strip()
+    variant_kind = str(payload.get("variant_kind") or VARIANT_KIND_SPELLING).strip()
+    if not variant_text:
+        return _build_error_response("variant_text is required", 400)
+    if variant_kind == VARIANT_KIND_GENDER:
+        return _build_error_response("Gender variants are not added through this endpoint", 400)
+
+    existing_variant = (
+        g.db.query(VariantForm)
+        .filter(
+            VariantForm.lemma_id == lemma.id,
+            VariantForm.language_code == language_code,
+            func.lower(VariantForm.variant_form_text) == variant_text.lower(),
+        )
+        .first()
+    )
+    if existing_variant is not None:
+        return _build_success_response(
+            {
+                "guid": guid,
+                "status": "already_exists",
+                "variant_kind": existing_variant.variant_kind,
+                "variant_text": existing_variant.variant_form_text,
+            }
+        )
+
+    stored = store_spelling_variants(
+        session=g.db,
+        lemma=lemma,
+        language_code=language_code,
+        alternate_spellings=[variant_text],
+        variant_kind=variant_kind,
+        source=Config.OPERATION_LOG_SOURCE,
+    )
+    if not stored:
+        g.db.rollback()
+        return _build_error_response(f"Could not store variant '{variant_text}'", 400)
+
+    try:
+        g.db.commit()
+    except IntegrityError as exc:
+        g.db.rollback()
+        return _build_error_response(
+            f"Variant would violate a database constraint: {exc.orig}", 409
+        )
+
+    stored_forms = (
+        g.db.query(VariantForm)
+        .filter(
+            VariantForm.lemma_id == lemma.id,
+            VariantForm.language_code == language_code,
+            VariantForm.variant_key == variant_text,
+        )
+        .all()
+    )
+    return _build_success_response(
+        {
+            "guid": guid,
+            "status": "created",
+            "variant_kind": variant_kind,
+            "variant_text": variant_text,
+            "forms": {form.grammatical_form: form.variant_form_text for form in stored_forms},
+        }
+    )
+
+
 def _normalized_translation(value: str) -> str:
     """Normalize translation text for conservative exact-match comparisons."""
     return " ".join(value.split()).casefold()

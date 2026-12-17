@@ -186,5 +186,10 @@
 {"guid": "A17_186", "forms": [{"grammatical_form": "adjective/en_positive", "text": "disheveled", "is_base_form": true, "ipa": "/dɪˈʃɛvəld/", "phonetic": "dih-SHEV-uhld"}]}
 {"guid": "A17_187", "forms": [{"grammatical_form": "adjective/en_positive", "text": "bedraggled", "is_base_form": true, "ipa": "/bɪˈdræɡəld/", "phonetic": "bih-DRAG-uhld"}]}
 {"guid": "A17_188", "forms": [{"grammatical_form": "adjective/en_positive", "text": "old", "is_base_form": true, "ipa": "/oʊld/", "phonetic": "OHLD"}]}
+{"guid": "A17_192", "forms": [{"grammatical_form": "adjective/en_positive", "text": "paralyzed", "is_base_form": true, "ipa": "/ˈpɛrəˌlaɪzd/", "phonetic": "PAIR-uh-lyzd"}]}
+{"guid": "A17_193", "forms": [{"grammatical_form": "adjective/en_positive", "text": "muggy", "is_base_form": true, "ipa": "/ˈmʌɡi/", "phonetic": "MUG-ee"}]}
+{"guid": "A17_194", "forms": [{"grammatical_form": "adjective/en_positive", "text": "free", "is_base_form": true, "ipa": "/friː/", "phonetic": "FREE"}]}
+{"guid": "A17_196", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unpaid", "is_base_form": true, "ipa": "/ʌnˈpeɪd/", "phonetic": "un-PAYD"}]}
+{"guid": "A17_197", "forms": [{"grammatical_form": "adjective/en_positive", "text": "faulty", "is_base_form": true, "ipa": "/ˈfɔlti/", "phonetic": "FAWL-tee"}]}
 {"guid": "A27_038", "forms": [{"grammatical_form": "adjective/en_positive", "text": "de facto", "is_base_form": true, "ipa": "/də ˈfæktoʊ/", "phonetic": "duh-FAK-toh"}]}
 {"guid": "A27_042", "forms": [{"grammatical_form": "adjective/en_positive", "text": "de jure", "is_base_form": true}]}

@@ -210,4 +210,9 @@
 {"guid": "A09_219", "forms": [{"grammatical_form": "adjective/en_positive", "text": "military", "is_base_form": true, "ipa": "/ˈmɪləˌtɛri/", "phonetic": "MIL-uh-ter-ee"}]}
 {"guid": "A09_223", "forms": [{"grammatical_form": "adjective/en_positive", "text": "lunar", "is_base_form": true}]}
 {"guid": "A09_228", "forms": [{"grammatical_form": "adjective/en_positive", "text": "civil", "is_base_form": true}]}
+{"guid": "A09_231", "forms": [{"grammatical_form": "adjective/en_positive", "text": "pedestrian", "is_base_form": true, "ipa": "/pəˈdɛstriən/", "phonetic": "puh-DES-tree-un"}]}
+{"guid": "A09_232", "forms": [{"grammatical_form": "adjective/en_positive", "text": "multimedia", "is_base_form": true, "ipa": "/ˌmʌltiˈmidiə/", "phonetic": "mul-tee-MEE-dee-uh"}]}
+{"guid": "A09_233", "forms": [{"grammatical_form": "adjective/en_positive", "text": "agile", "is_base_form": true, "ipa": "/ˈædʒəl/", "phonetic": "AJ-uhl"}]}
+{"guid": "A09_234", "forms": [{"grammatical_form": "adjective/en_positive", "text": "live", "is_base_form": true, "ipa": "/laɪv/", "phonetic": "LYV"}]}
+{"guid": "A09_235", "forms": [{"grammatical_form": "adjective/en_positive", "text": "handmade", "is_base_form": true, "ipa": "/ˌhændˈmeɪd/", "phonetic": "HAND-MAYD"}]}
 {"guid": "A27_047", "forms": [{"grammatical_form": "adjective/en_positive", "text": "pro bono", "is_base_form": true}]}

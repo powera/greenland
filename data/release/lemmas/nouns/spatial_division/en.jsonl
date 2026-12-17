@@ -130,3 +130,19 @@
 {"guid": "N65_136", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N65_137", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N65_138", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N65_139", "forms": [{"grammatical_form": "noun/en_singular", "text": "clearance", "is_base_form": true, "ipa": "/ˈklɪrəns/", "phonetic": "KLEER-uhns"}]}
+{"guid": "N65_140", "forms": [{"grammatical_form": "noun/en_singular", "text": "aisle", "is_base_form": true, "ipa": "/aɪl/", "phonetic": "EYE-ul"}]}
+{"guid": "N65_141", "forms": [{"grammatical_form": "noun/en_singular", "text": "rung", "is_base_form": true, "ipa": "/rʌŋ/", "phonetic": "RUNG"}]}
+{"guid": "N65_142", "forms": [{"grammatical_form": "noun/en_singular", "text": "right wing", "is_base_form": true, "ipa": "/ˌraɪt ˈwɪŋ/", "phonetic": "RYTE-WING"}]}
+{"guid": "N65_143", "forms": [{"grammatical_form": "noun/en_singular", "text": "bracket", "is_base_form": true, "ipa": "/ˈbrækɪt/", "phonetic": "BRAK-it"}]}
+{"guid": "N65_144", "forms": [{"grammatical_form": "noun/en_singular", "text": "crevice", "is_base_form": true, "ipa": "/ˈkrɛvɪs/", "phonetic": "KREV-iss"}]}
+{"guid": "N65_145", "forms": [{"grammatical_form": "noun/en_singular", "text": "left", "is_base_form": true, "ipa": "/lɛft/", "phonetic": "LEFT"}]}
+{"guid": "N65_146", "forms": [{"grammatical_form": "noun/en_singular", "text": "back", "is_base_form": true, "ipa": "/bæk/", "phonetic": "BAK"}]}
+{"guid": "N65_147", "forms": [{"grammatical_form": "noun/en_singular", "text": "course", "is_base_form": true, "ipa": "/kɔrs/", "phonetic": "KORS"}]}
+{"guid": "N65_148", "forms": [{"grammatical_form": "noun/en_singular", "text": "background", "is_base_form": true, "ipa": "/ˈbækˌɡraʊnd/", "phonetic": "BAK-ground"}]}
+{"guid": "N65_149", "forms": [{"grammatical_form": "noun/en_singular", "text": "tip", "is_base_form": true, "ipa": "/tɪp/", "phonetic": "TIP"}]}
+{"guid": "N65_150", "forms": [{"grammatical_form": "noun/en_singular", "text": "front", "is_base_form": true, "ipa": "/frʌnt/", "phonetic": "FRUNT"}]}
+{"guid": "N65_151", "forms": [{"grammatical_form": "noun/en_singular", "text": "sign", "is_base_form": true, "ipa": "/saɪn/", "phonetic": "SINE"}]}
+{"guid": "N65_152", "forms": [{"grammatical_form": "noun/en_singular", "text": "skyline", "is_base_form": true, "ipa": "/ˈskaɪˌlaɪn/", "phonetic": "SKY-line"}]}
+{"guid": "N65_153", "forms": [{"grammatical_form": "noun/en_singular", "text": "roadside", "is_base_form": true, "ipa": "/ˈroʊdˌsaɪd/", "phonetic": "ROHD-syd"}]}
+{"guid": "N65_154", "forms": [{"grammatical_form": "noun/en_singular", "text": "setting", "is_base_form": true, "ipa": "/ˈsɛtɪŋ/", "phonetic": "SET-ing"}]}

@@ -561,4 +561,22 @@
 {"guid": "A05_712", "forms": [{"grammatical_form": "adjective/en_positive", "text": "foreign", "is_base_form": true}]}
 {"guid": "A05_716", "forms": [{"grammatical_form": "adjective/en_positive", "text": "inner", "is_base_form": true}]}
 {"guid": "A05_718", "forms": [{"grammatical_form": "adjective/en_positive", "text": "minor", "is_base_form": true}]}
+{"guid": "A05_723", "forms": [{"grammatical_form": "adjective/en_positive", "text": "pedestrian", "is_base_form": true, "ipa": "/pəˈdɛstriən/", "phonetic": "puh-DES-tree-un"}]}
+{"guid": "A05_724", "forms": [{"grammatical_form": "adjective/en_positive", "text": "enjoyable", "is_base_form": true, "ipa": "/ɪnˈdʒɔɪəbəl/", "phonetic": "en-JOY-uh-bul"}]}
+{"guid": "A05_725", "forms": [{"grammatical_form": "adjective/en_positive", "text": "bland", "is_base_form": true, "ipa": "/blænd/", "phonetic": "BLAND"}]}
+{"guid": "A05_726", "forms": [{"grammatical_form": "adjective/en_positive", "text": "incongruous", "is_base_form": true, "ipa": "/ɪnˈkɑŋɡruəs/", "phonetic": "in-KONG-groo-us"}]}
+{"guid": "A05_727", "forms": [{"grammatical_form": "adjective/en_positive", "text": "just", "is_base_form": true, "ipa": "/dʒʌst/", "phonetic": "JUHST"}]}
+{"guid": "A05_728", "forms": [{"grammatical_form": "adjective/en_positive", "text": "concrete", "is_base_form": true, "ipa": "/ˈkɑn.krit/", "phonetic": "KON-kreet"}]}
+{"guid": "A05_729", "forms": [{"grammatical_form": "adjective/en_positive", "text": "joint", "is_base_form": true, "ipa": "/dʒɔɪnt/", "phonetic": "JOYNT"}]}
+{"guid": "A05_730", "forms": [{"grammatical_form": "adjective/en_positive", "text": "representative", "is_base_form": true, "ipa": "/ˌrɛprɪˈzɛntətɪv/", "phonetic": "rep-ri-ZEN-tuh-tiv"}]}
+{"guid": "A05_731", "forms": [{"grammatical_form": "adjective/en_positive", "text": "wrong", "is_base_form": true, "ipa": "/rɔŋ/", "phonetic": "RAWNG"}]}
+{"guid": "A05_732", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dirty", "is_base_form": true, "ipa": "/ˈdɝːti/", "phonetic": "DER-tee"}]}
+{"guid": "A05_733", "forms": [{"grammatical_form": "adjective/en_positive", "text": "single", "is_base_form": true}]}
+{"guid": "A05_734", "forms": [{"grammatical_form": "adjective/en_positive", "text": "common", "is_base_form": true}]}
+{"guid": "A05_735", "forms": [{"grammatical_form": "adjective/en_positive", "text": "fake", "is_base_form": true, "ipa": "/feɪk/", "phonetic": "FAYK"}]}
+{"guid": "A05_736", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unpopular", "is_base_form": true, "ipa": "/ʌnˈpɑpjələr/", "phonetic": "un-POP-yuh-ler"}]}
+{"guid": "A05_737", "forms": [{"grammatical_form": "adjective/en_positive", "text": "concise", "is_base_form": true, "ipa": "/kənˈsaɪs/", "phonetic": "kuhn-SISE"}]}
+{"guid": "A05_738", "forms": [{"grammatical_form": "adjective/en_positive", "text": "interchangeable", "is_base_form": true, "ipa": "/ˌɪntərˈtʃeɪndʒəbəl/", "phonetic": "in-ter-CHAYN-juh-buhl"}]}
+{"guid": "A05_739", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unreliable", "is_base_form": true, "ipa": "/ˌʌnrɪˈlaɪəbəl/", "phonetic": "un-ri-LY-uh-buhl"}]}
+{"guid": "A05_740", "forms": [{"grammatical_form": "adjective/en_positive", "text": "disruptive", "is_base_form": true, "ipa": "/dɪsˈrʌptɪv/", "phonetic": "dis-RUHP-tiv"}]}
 {"guid": "A27_044", "forms": [{"grammatical_form": "adjective/en_positive", "text": "sui generis", "is_base_form": true}]}

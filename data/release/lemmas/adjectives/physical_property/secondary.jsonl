@@ -1,5 +1,5 @@
 {"guid": "A18_001", "translations": {"ro": "înalt", "pl": "wysoki", "th": "สูง", "ms": "tinggi", "ta": "உயர்ந்த", "kn": "ಎತ್ತರದ", "uk": "високий", "bn": "উচ্চ", "hi": "ऊँचा", "tr": "yüksek", "bs": "visok"}}
-{"guid": "A18_002", "translations": {"ro": "scund", "pl": "niski", "th": "ต่ำ", "ms": "rendah", "ta": "தாழ்ந்த", "kn": "ಕಡಿಮೆ", "uk": "низький", "bn": "নিম্ন", "hi": "निम्न", "tr": "alçak", "bs": "nizak"}}
+{"guid": "A18_002", "translations": {"pl": "niski", "th": "ต่ำ", "ms": "rendah", "ta": "தாழ்ந்த", "uk": "низький", "bn": "নিম্ন", "hi": "निम्न", "tr": "alçak", "bs": "nizak"}}
 {"guid": "A18_003", "translations": {"ro": "lung", "pl": "długi", "th": "ยาว", "ms": "panjang", "ta": "நீளமான", "kn": "ಉದ್ದವಾದ", "uk": "довгий", "bn": "লম্বা", "hi": "लंबा", "tr": "uzun", "bs": "dug"}}
 {"guid": "A18_004", "translations": {"ro": "scurt", "pl": "krótki", "th": "สั้น", "ms": "pendek", "ta": "குட்டையான", "kn": "ಗಿಡ್ಡ", "uk": "короткий", "bn": "ছোট", "hi": "छोटा", "tr": "kısa", "bs": "kratak"}}
 {"guid": "A18_005", "translations": {"ro": "lat", "pl": "szeroki", "th": "กว้าง", "ms": "lebar", "ta": "அகலமான", "kn": "ಅಗಲವಾದ", "uk": "широкий", "bn": "প্রশস্ত", "hi": "चौड़ा", "tr": "geniş", "bs": "širok"}}

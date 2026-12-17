@@ -103,3 +103,10 @@
 {"guid": "N52_119", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N52_120", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N52_121", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N52_122", "forms": [{"grammatical_form": "noun/en_singular", "text": "directory", "is_base_form": true, "ipa": "/dəˈrɛktəri/", "phonetic": "duh-REK-tuh-ree"}]}
+{"guid": "N52_123", "forms": [{"grammatical_form": "noun/en_singular", "text": "multimedia", "is_base_form": true, "ipa": "/ˌmʌltiˈmidiə/", "phonetic": "mul-tee-MEE-dee-uh"}]}
+{"guid": "N52_124", "forms": [{"grammatical_form": "noun/en_singular", "text": "program", "is_base_form": true, "ipa": "/ˈproʊˌɡræm/", "phonetic": "PROH-gram"}]}
+{"guid": "N52_125", "forms": [{"grammatical_form": "noun/en_singular", "text": "site", "is_base_form": true, "ipa": "/saɪt/", "phonetic": "SITE"}]}
+{"guid": "N52_126", "forms": [{"grammatical_form": "noun/en_singular", "text": "worm", "is_base_form": true, "ipa": "/wɝm/", "phonetic": "WURM"}]}
+{"guid": "N52_127", "forms": [{"grammatical_form": "noun/en_singular", "text": "setting", "is_base_form": true, "ipa": "/ˈsɛtɪŋ/", "phonetic": "SET-ing"}]}
+{"guid": "N52_128", "forms": [{"grammatical_form": "noun/en_singular", "text": "spreadsheet", "is_base_form": true, "ipa": "/ˈsprɛdˌʃit/", "phonetic": "SPRED-sheet"}]}

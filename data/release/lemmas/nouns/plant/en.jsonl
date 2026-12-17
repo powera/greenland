@@ -69,3 +69,15 @@
 {"guid": "N05_078", "forms": [{"grammatical_form": "noun/en_singular", "text": "magic mushroom", "is_base_form": true, "ipa": "/ˈmædʒɪk ˌmʌʃˈruːm/", "phonetic": "MAJ-ik MUSH-room"}]}
 {"guid": "N05_079", "forms": [{"grammatical_form": "noun/en_singular", "text": "coca", "is_base_form": true, "ipa": "/ˈkoʊkə/", "phonetic": "KOH-kuh"}]}
 {"guid": "N05_080", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N05_081", "forms": [{"grammatical_form": "noun/en_singular", "text": "houseplant", "is_base_form": true, "ipa": "/ˈhaʊsˌplænt/", "phonetic": "HOWSS-plant"}]}
+{"guid": "N05_082", "forms": [{"grammatical_form": "noun/en_singular", "text": "mold", "is_base_form": true, "ipa": "/moʊld/", "phonetic": "MOHLD"}]}
+{"guid": "N05_083", "forms": [{"grammatical_form": "noun/en_singular", "text": "seagrass", "is_base_form": true, "ipa": "/ˈsiˌɡræs/", "phonetic": "SEE-grass"}]}
+{"guid": "N05_084", "forms": [{"grammatical_form": "noun/en_singular", "text": "undergrowth", "is_base_form": true, "ipa": "/ˈʌndərˌɡroʊθ/", "phonetic": "UN-der-groth"}]}
+{"guid": "N05_085", "forms": [{"grammatical_form": "noun/en_singular", "text": "wildflower", "is_base_form": true, "ipa": "/ˈwaɪldˌflaʊər/", "phonetic": "WYLD-FLOW-er"}]}
+{"guid": "N05_086", "forms": [{"grammatical_form": "noun/en_singular", "text": "orchid", "is_base_form": true, "ipa": "/ˈɔrkɪd/", "phonetic": "OR-kid"}]}
+{"guid": "N05_087", "forms": [{"grammatical_form": "noun/en_singular", "text": "tulip", "is_base_form": true, "ipa": "/ˈtuːlɪp/", "phonetic": "TOO-lip"}]}
+{"guid": "N05_088", "forms": [{"grammatical_form": "noun/en_singular", "text": "jasmine", "is_base_form": true, "ipa": "/ˈdʒæzmɪn/", "phonetic": "JAZ-min"}]}
+{"guid": "N05_089", "forms": [{"grammatical_form": "noun/en_singular", "text": "lotus", "is_base_form": true, "ipa": "/ˈloʊtəs/", "phonetic": "LOH-tuhs"}]}
+{"guid": "N05_090", "forms": [{"grammatical_form": "noun/en_singular", "text": "eucalyptus", "is_base_form": true, "ipa": "/ˌjuːkəˈlɪptəs/", "phonetic": "yoo-kuh-LIP-tuhs"}]}
+{"guid": "N05_091", "forms": [{"grammatical_form": "noun/en_singular", "text": "seedling", "is_base_form": true, "ipa": "/ˈsiːd.lɪŋ/", "phonetic": "SEED-ling"}]}
+{"guid": "N05_092", "forms": [{"grammatical_form": "noun/en_singular", "text": "rosemary", "is_base_form": true, "ipa": "/ˈroʊzˌmɛri/", "phonetic": "ROZ-mair-ee"}]}

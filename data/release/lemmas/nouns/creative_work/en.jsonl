@@ -97,3 +97,19 @@
 {"guid": "N69_103", "forms": [{"grammatical_form": "noun/en_singular", "text": "comic strip", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "comic strips"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N69_104", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N69_105", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N69_106", "forms": [{"grammatical_form": "noun/en_singular", "text": "Bible", "is_base_form": true, "ipa": "/ˈbaɪbəl/", "phonetic": "BY-buhl"}]}
+{"guid": "N69_107", "forms": [{"grammatical_form": "noun/en_singular", "text": "Quran", "is_base_form": true, "ipa": "/kʊˈrɑːn/", "phonetic": "kuh-RAHN"}]}
+{"guid": "N69_108", "forms": [{"grammatical_form": "noun/en_singular", "text": "folk music", "is_base_form": true, "ipa": "/ˈfoʊk ˌmjuzɪk/", "phonetic": "FOHK MYOO-zik"}]}
+{"guid": "N69_109", "forms": [{"grammatical_form": "noun/en_singular", "text": "folk music", "is_base_form": true, "ipa": "/ˈfoʊk ˌmjuzɪk/", "phonetic": "FOHK MYOO-zik"}]}
+{"guid": "N69_110", "forms": [{"grammatical_form": "noun/en_singular", "text": "paper", "is_base_form": true, "ipa": "/ˈpeɪpər/", "phonetic": "PAY-per"}]}
+{"guid": "N69_111", "forms": [{"grammatical_form": "noun/en_singular", "text": "plot", "is_base_form": true, "ipa": "/plɑt/", "phonetic": "PLOT"}]}
+{"guid": "N69_112", "forms": [{"grammatical_form": "noun/en_singular", "text": "program", "is_base_form": true, "ipa": "/ˈproʊˌɡræm/", "phonetic": "PROH-gram"}]}
+{"guid": "N69_113", "forms": [{"grammatical_form": "noun/en_singular", "text": "series", "is_base_form": true, "ipa": "/ˈsɪriz/", "phonetic": "SEER-eez"}]}
+{"guid": "N69_114", "forms": [{"grammatical_form": "noun/en_singular", "text": "paper", "is_base_form": true, "ipa": "/ˈpeɪpər/", "phonetic": "PAY-per"}]}
+{"guid": "N69_115", "forms": [{"grammatical_form": "noun/en_singular", "text": "pop", "is_base_form": true, "ipa": "/pɑp/", "phonetic": "POP"}]}
+{"guid": "N69_117", "forms": [{"grammatical_form": "noun/en_singular", "text": "dissertation", "is_base_form": true, "ipa": "/ˌdɪsərˈteɪʃən/", "phonetic": "dis-er-TAY-shun"}]}
+{"guid": "N69_118", "forms": [{"grammatical_form": "noun/en_singular", "text": "villain", "is_base_form": true, "ipa": "/ˈvɪlən/", "phonetic": "VIL-uhn"}]}
+{"guid": "N69_119", "forms": [{"grammatical_form": "noun/en_singular", "text": "bestseller", "is_base_form": true, "ipa": "/ˌbɛstˈsɛlər/", "phonetic": "BEST-sel-er"}]}
+{"guid": "N69_120", "forms": [{"grammatical_form": "noun/en_singular", "text": "encyclopedia", "is_base_form": true, "ipa": "/ɪnˌsaɪkləˈpiːdiə/", "phonetic": "en-sy-kluh-PEE-dee-uh"}]}
+{"guid": "N69_121", "forms": [{"grammatical_form": "noun/en_singular", "text": "keynote", "is_base_form": true, "ipa": "/ˈkiˌnoʊt/", "phonetic": "KEE-noht"}]}
+{"guid": "N69_122", "forms": [{"grammatical_form": "noun/en_singular", "text": "anthology", "is_base_form": true, "ipa": "/ænˈθɑlədʒi/", "phonetic": "an-THOL-uh-jee"}]}

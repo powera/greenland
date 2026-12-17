@@ -93,3 +93,16 @@
 {"guid": "N47_101", "forms": [{"grammatical_form": "noun/en_singular", "text": "sanctuary", "is_base_form": true, "ipa": "/ˈsæŋk.tʃuˌɛr.i/", "phonetic": "SANK-choo-air-ee"}]}
 {"guid": "N47_102", "forms": [{"grammatical_form": "noun/en_singular", "text": "study", "is_base_form": true, "ipa": "/ˈstʌdi/", "phonetic": "STUH-dee"}]}
 {"guid": "N47_104", "forms": [{"grammatical_form": "noun/en_singular", "text": "facade", "is_base_form": true, "ipa": "/fəˈsɑːd/", "phonetic": "fuh-SOD"}]}
+{"guid": "N47_105", "forms": [{"grammatical_form": "noun/en_singular", "text": "deck", "is_base_form": true, "ipa": "/dɛk/", "phonetic": "DEK"}]}
+{"guid": "N47_106", "forms": [{"grammatical_form": "noun/en_singular", "text": "fixture", "is_base_form": true, "ipa": "/ˈfɪkstʃər/", "phonetic": "FIKS-cher"}]}
+{"guid": "N47_107", "forms": [{"grammatical_form": "noun/en_singular", "text": "lounge", "is_base_form": true, "ipa": "/laʊndʒ/", "phonetic": "LOWNJ"}]}
+{"guid": "N47_108", "forms": [{"grammatical_form": "noun/en_singular", "text": "salon", "is_base_form": true, "ipa": "/səˈlɑn/", "phonetic": "suh-LON"}]}
+{"guid": "N47_109", "forms": [{"grammatical_form": "noun/en_singular", "text": "gutter", "is_base_form": true, "ipa": "/ˈɡʌtər/", "phonetic": "GUH-ter"}]}
+{"guid": "N47_110", "forms": [{"grammatical_form": "noun/en_singular", "text": "hall", "is_base_form": true, "ipa": "/hɔl/", "phonetic": "HAWL"}]}
+{"guid": "N47_111", "forms": [{"grammatical_form": "noun/en_singular", "text": "level", "is_base_form": true, "ipa": "/ˈlɛvəl/", "phonetic": "LEV-uhl"}]}
+{"guid": "N47_112", "forms": [{"grammatical_form": "noun/en_singular", "text": "rooftop", "is_base_form": true, "ipa": "/ˈrufˌtɑp/", "phonetic": "ROOF-top"}]}
+{"guid": "N47_113", "forms": [{"grammatical_form": "noun/en_singular", "text": "windowsill", "is_base_form": true, "ipa": "/ˈwɪndoʊˌsɪl/", "phonetic": "WIN-doh-sil"}]}
+{"guid": "N47_114", "forms": [{"grammatical_form": "noun/en_singular", "text": "courtroom", "is_base_form": true, "ipa": "/ˈkɔrtˌrum/", "phonetic": "KORT-room"}]}
+{"guid": "N47_115", "forms": [{"grammatical_form": "noun/en_singular", "text": "floorboard", "is_base_form": true, "ipa": "/ˈflɔrˌbɔrd/", "phonetic": "FLOOR-bord"}]}
+{"guid": "N47_116", "forms": [{"grammatical_form": "noun/en_singular", "text": "awning", "is_base_form": true, "ipa": "/ˈɔːnɪŋ/", "phonetic": "AW-ning"}]}
+{"guid": "N47_117", "forms": [{"grammatical_form": "noun/en_singular", "text": "countertop", "is_base_form": true, "ipa": "/ˈkaʊntərˌtɑp/", "phonetic": "KOWN-ter-top"}]}

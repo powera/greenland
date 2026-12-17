@@ -129,3 +129,21 @@
 {"guid": "N26_144", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N26_145", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "strata"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N26_146", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N26_147", "forms": [{"grammatical_form": "noun/en_singular", "text": "patrol", "is_base_form": true, "ipa": "/pəˈtroʊl/", "phonetic": "puh-TROHL"}]}
+{"guid": "N26_148", "forms": [{"grammatical_form": "noun/en_singular", "text": "right wing", "is_base_form": true, "ipa": "/ˌraɪt ˈwɪŋ/", "phonetic": "RYTE-WING"}]}
+{"guid": "N26_149", "forms": [{"grammatical_form": "noun/en_singular", "text": "clique", "is_base_form": true, "ipa": "/klik/", "phonetic": "KLEEK"}]}
+{"guid": "N26_150", "forms": [{"grammatical_form": "noun/en_singular", "text": "squad", "is_base_form": true, "ipa": "/skwɑd/", "phonetic": "SKWOD"}]}
+{"guid": "N26_151", "forms": [{"grammatical_form": "noun/en_singular", "text": "squad", "is_base_form": true, "ipa": "/skwɑd/", "phonetic": "SKWOD"}]}
+{"guid": "N26_152", "forms": [{"grammatical_form": "noun/en_singular", "text": "squad", "is_base_form": true, "ipa": "/skwɑd/", "phonetic": "SKWOD"}]}
+{"guid": "N26_153", "forms": [{"grammatical_form": "noun/en_singular", "text": "squad", "is_base_form": true, "ipa": "/skwɑd/", "phonetic": "SKWOD"}]}
+{"guid": "N26_154", "forms": [{"grammatical_form": "noun/en_singular", "text": "squad", "is_base_form": true, "ipa": "/skwɑd/", "phonetic": "SKWOD"}]}
+{"guid": "N26_155", "forms": [{"grammatical_form": "noun/en_singular", "text": "constituency", "is_base_form": true, "ipa": "/kənˈstɪtʃuənsi/", "phonetic": "kuhn-STITCH-oo-uhn-see"}]}
+{"guid": "N26_156", "forms": [{"grammatical_form": "noun/en_singular", "text": "electorate", "is_base_form": true, "ipa": "/ɪˈlɛktərət/", "phonetic": "ih-LEK-tuh-rit"}]}
+{"guid": "N26_157", "forms": [{"grammatical_form": "noun/en_singular", "text": "electorate", "is_base_form": true, "ipa": "/ɪˈlɛktərət/", "phonetic": "ih-LEK-tuh-rit"}]}
+{"guid": "N26_158", "forms": [{"grammatical_form": "noun/en_singular", "text": "movement", "is_base_form": true, "ipa": "/ˈmuːvmənt/", "phonetic": "MOOV-ment"}]}
+{"guid": "N26_159", "forms": [{"grammatical_form": "noun/en_singular", "text": "side", "is_base_form": true, "ipa": "/saɪd/", "phonetic": "SYDE"}]}
+{"guid": "N26_160", "forms": [{"grammatical_form": "noun/en_singular", "text": "court", "is_base_form": true, "ipa": "/kɔrt/", "phonetic": "KORT"}]}
+{"guid": "N26_161", "forms": [{"grammatical_form": "noun/en_singular", "text": "lobby", "is_base_form": true, "ipa": "/ˈlɑːbi/", "phonetic": "LOB-ee"}]}
+{"guid": "N26_162", "forms": [{"grammatical_form": "noun/en_singular", "text": "force", "is_base_form": true, "ipa": "/fɔrs/", "phonetic": "FORS"}]}
+{"guid": "N26_163", "forms": [{"grammatical_form": "noun/en_singular", "text": "class", "is_base_form": true, "ipa": "/klæs/", "phonetic": "KLASS"}]}
+{"guid": "N26_164", "forms": [{"grammatical_form": "noun/en_singular", "text": "race", "is_base_form": true, "ipa": "/reɪs/", "phonetic": "RAYS"}]}

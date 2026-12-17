@@ -18,3 +18,7 @@
 {"guid": "N74_022", "forms": [{"grammatical_form": "noun/en_singular", "text": "diamond", "is_base_form": true, "ipa": "/ˈdaɪmənd/", "phonetic": "DYE-mund"}]}
 {"guid": "N74_023", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N74_024", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N74_025", "forms": [{"grammatical_form": "noun/en_singular", "text": "slab", "is_base_form": true, "ipa": "/slæb/", "phonetic": "SLAB"}]}
+{"guid": "N74_026", "forms": [{"grammatical_form": "noun/en_singular", "text": "well", "is_base_form": true, "ipa": "/wɛl/", "phonetic": "WEL"}]}
+{"guid": "N74_027", "forms": [{"grammatical_form": "noun/en_singular", "text": "deposit", "is_base_form": true, "ipa": "/dɪˈpɑzɪt/", "phonetic": "dih-POZ-it"}]}
+{"guid": "N74_028", "forms": [{"grammatical_form": "noun/en_singular", "text": "droplet", "is_base_form": true, "ipa": "/ˈdrɑplət/", "phonetic": "DROP-lit"}]}

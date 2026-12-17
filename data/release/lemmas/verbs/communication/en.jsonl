@@ -317,3 +317,30 @@
 {"guid": "V09_317", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "flatter", "is_base_form": true, "ipa": "/ˈflætɚ/", "phonetic": "FLA-ter"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "flattered"}, {"fact_type": "past_participle", "fact_value": "flattered"}]}
 {"guid": "V09_318", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "scold", "is_base_form": true, "ipa": "/skoʊld/", "phonetic": "SKOHLD"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "scolded"}, {"fact_type": "past_participle", "fact_value": "scolded"}]}
 {"guid": "V09_319", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "insinuate", "is_base_form": true, "ipa": "/ɪnˈsɪnjuˌeɪt/", "phonetic": "in-SIN-yoo-ayt"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "insinuated"}, {"fact_type": "past_participle", "fact_value": "insinuated"}]}
+{"guid": "V09_320", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "wisecrack", "is_base_form": true, "ipa": "/ˈwaɪzˌkræk/", "phonetic": "WYZ-krak"}]}
+{"guid": "V09_321", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "spell", "is_base_form": true, "ipa": "/spɛl/", "phonetic": "SPEL"}]}
+{"guid": "V09_322", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "ring", "is_base_form": true, "ipa": "/rɪŋ/", "phonetic": "RING"}]}
+{"guid": "V09_323", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "brag", "is_base_form": true, "ipa": "/bræɡ/", "phonetic": "BRAG"}]}
+{"guid": "V09_324", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "abuse", "is_base_form": true, "ipa": "/əˈbjuːz/", "phonetic": "uh-BYOOZ"}]}
+{"guid": "V09_325", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "mutter", "is_base_form": true, "ipa": "/ˈmʌtər/", "phonetic": "MUH-ter"}]}
+{"guid": "V09_326", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "snarl", "is_base_form": true, "ipa": "/snɑrl/", "phonetic": "SNARL"}]}
+{"guid": "V09_327", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "proclaim", "is_base_form": true, "ipa": "/proʊˈkleɪm/", "phonetic": "proh-KLAYM"}]}
+{"guid": "V09_328", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "digress", "is_base_form": true, "ipa": "/daɪˈɡrɛs/", "phonetic": "dye-GRESS"}]}
+{"guid": "V09_329", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "jest", "is_base_form": true, "ipa": "/dʒɛst/", "phonetic": "JEST"}]}
+{"guid": "V09_330", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "denounce", "is_base_form": true, "ipa": "/dɪˈnaʊns/", "phonetic": "dih-NOWNSS"}]}
+{"guid": "V09_331", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "mislead", "is_base_form": true, "ipa": "/ˌmɪsˈliːd/", "phonetic": "mis-LEED"}]}
+{"guid": "V09_332", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "feign", "is_base_form": true, "ipa": "/feɪn/", "phonetic": "FAYN"}]}
+{"guid": "V09_333", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "market", "is_base_form": true, "ipa": "/ˈmɑrkɪt/", "phonetic": "MAR-kit"}]}
+{"guid": "V09_334", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "charge", "is_base_form": true, "ipa": "/tʃɑrdʒ/", "phonetic": "CHARJ"}]}
+{"guid": "V09_335", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "protest", "is_base_form": true, "ipa": "/prəˈtɛst/", "phonetic": "PROH-test"}]}
+{"guid": "V09_336", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "reprimand", "is_base_form": true, "ipa": "/ˈrɛprɪˌmænd/", "phonetic": "REP-ri-mand"}]}
+{"guid": "V09_337", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "unveil", "is_base_form": true, "ipa": "/ʌnˈveɪl/", "phonetic": "un-VALE"}]}
+{"guid": "V09_338", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "email", "is_base_form": true, "ipa": "/ˈiːmeɪl/", "phonetic": "EE-mayl"}]}
+{"guid": "V09_339", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "grill", "is_base_form": true, "ipa": "/ɡrɪl/", "phonetic": "GRIL"}]}
+{"guid": "V09_340", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "dispute", "is_base_form": true, "ipa": "/dɪˈspjuːt/", "phonetic": "dis-PYOOT"}]}
+{"guid": "V09_341", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "interview", "is_base_form": true, "ipa": "/ˈɪntərˌvjuː/", "phonetic": "IN-ter-vyoo"}]}
+{"guid": "V09_342", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "voice", "is_base_form": true, "ipa": "/vɔɪs/", "phonetic": "VOYS"}]}
+{"guid": "V09_343", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "reassure", "is_base_form": true, "ipa": "/ˌriːəˈʃʊr/", "phonetic": "ree-uh-SHOOR"}]}
+{"guid": "V09_344", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "instruct", "is_base_form": true, "ipa": "/ɪnˈstrʌkt/", "phonetic": "in-STRUHKT"}]}
+{"guid": "V09_345", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "forecast", "is_base_form": true, "ipa": "/ˈfɔrˌkæst/", "phonetic": "FOR-kast"}]}
+{"guid": "V09_346", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "recount", "is_base_form": true, "ipa": "/rɪˈkaʊnt/", "phonetic": "ri-KOUNT"}]}

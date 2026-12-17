@@ -64,7 +64,7 @@
 {"guid": "N50_081", "forms": [{"grammatical_form": "noun/en_singular", "text": "defense", "is_base_form": true, "ipa": "/dɪˈfɛns/", "phonetic": "duh-FENS"}]}
 {"guid": "N50_082", "forms": [{"grammatical_form": "noun/en_singular", "text": "assertion", "is_base_form": true, "ipa": "/əˈsɝːʃən/", "phonetic": "uh-SUR-shun"}]}
 {"guid": "N50_083", "forms": [{"grammatical_form": "noun/en_singular", "text": "indication", "is_base_form": true, "ipa": "/ˌɪndəˈkeɪʃən/", "phonetic": "in-di-KAY-shun"}]}
-{"guid": "N50_084", "forms": [{"grammatical_form": "noun/en_singular", "text": "license", "is_base_form": true, "ipa": "/ˈlaɪsəns/", "phonetic": "LIE-sens"}]}
+{"guid": "N50_084", "forms": [{"grammatical_form": "noun/en_singular", "text": "license", "is_base_form": true, "ipa": "/ˈlaɪsəns/", "phonetic": "LIE-sens"}], "variants": [{"kind": "spelling", "key": "licence", "forms": [{"grammatical_form": "noun/en_singular", "text": "licence", "is_base_form": true}]}]}
 {"guid": "N50_085", "forms": [{"grammatical_form": "noun/en_singular", "text": "recommendation", "is_base_form": true, "ipa": "/ˌrɛkəmənˈdeɪʃən/", "phonetic": "rek-uh-men-DAY-shun"}]}
 {"guid": "N50_086", "forms": [{"grammatical_form": "noun/en_singular", "text": "tango", "is_base_form": true, "ipa": "/ˈtæŋɡoʊ/", "phonetic": "TANG-go"}]}
 {"guid": "N50_087", "forms": [{"grammatical_form": "noun/en_singular", "text": "anthem", "is_base_form": true, "ipa": "/ˈænθəm/", "phonetic": "AN-thum"}]}
@@ -385,3 +385,26 @@
 {"guid": "N50_481", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N50_482", "forms": [{"grammatical_form": "noun/en_singular", "text": "mass media", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "plurale_tantum"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N50_483", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N50_484", "forms": [{"grammatical_form": "noun/en_singular", "text": "draft", "is_base_form": true, "ipa": "/dræft/", "phonetic": "DRAFT"}]}
+{"guid": "N50_485", "forms": [{"grammatical_form": "noun/en_singular", "text": "bible", "is_base_form": true, "ipa": "/ˈbaɪbəl/", "phonetic": "BY-buhl"}]}
+{"guid": "N50_486", "forms": [{"grammatical_form": "noun/en_singular", "text": "slogan", "is_base_form": true, "ipa": "/ˈsloʊɡən/", "phonetic": "SLOH-guhn"}]}
+{"guid": "N50_487", "forms": [{"grammatical_form": "noun/en_singular", "text": "bulletin", "is_base_form": true, "ipa": "/ˈbʊlətɪn/", "phonetic": "BUHL-uh-tin"}]}
+{"guid": "N50_488", "forms": [{"grammatical_form": "noun/en_singular", "text": "bulletin", "is_base_form": true, "ipa": "/ˈbʊlətɪn/", "phonetic": "BUHL-uh-tin"}]}
+{"guid": "N50_489", "forms": [{"grammatical_form": "noun/en_singular", "text": "bulletin", "is_base_form": true, "ipa": "/ˈbʊlətɪn/", "phonetic": "BUHL-uh-tin"}]}
+{"guid": "N50_490", "forms": [{"grammatical_form": "noun/en_singular", "text": "directory", "is_base_form": true, "ipa": "/dəˈrɛktəri/", "phonetic": "duh-REK-tuh-ree"}]}
+{"guid": "N50_491", "forms": [{"grammatical_form": "noun/en_singular", "text": "leaflet", "is_base_form": true, "ipa": "/ˈliːflət/", "phonetic": "LEAF-lit"}]}
+{"guid": "N50_492", "forms": [{"grammatical_form": "noun/en_singular", "text": "questionnaire", "is_base_form": true, "ipa": "/ˌkwɛstʃəˈnɛr/", "phonetic": "KWES-chuh-NAIR"}]}
+{"guid": "N50_493", "forms": [{"grammatical_form": "noun/en_singular", "text": "horoscope", "is_base_form": true, "ipa": "/ˈhɔːrəˌskoʊp/", "phonetic": "HOR-uh-skohp"}]}
+{"guid": "N50_494", "forms": [{"grammatical_form": "noun/en_singular", "text": "wisecrack", "is_base_form": true, "ipa": "/ˈwaɪzˌkræk/", "phonetic": "WYZ-krak"}]}
+{"guid": "N50_495", "forms": [{"grammatical_form": "noun/en_singular", "text": "claim", "is_base_form": true, "ipa": "/kleɪm/", "phonetic": "KLAYM"}]}
+{"guid": "N50_496", "forms": [{"grammatical_form": "noun/en_singular", "text": "table", "is_base_form": true, "ipa": "/ˈteɪbəl/", "phonetic": "TAY-buhl"}]}
+{"guid": "N50_497", "forms": [{"grammatical_form": "noun/en_singular", "text": "background", "is_base_form": true, "ipa": "/ˈbækˌɡraʊnd/", "phonetic": "BAK-grownd"}]}
+{"guid": "N50_498", "forms": [{"grammatical_form": "noun/en_singular", "text": "order", "is_base_form": true, "ipa": "/ˈɔɹdɚ/", "phonetic": "OR-der"}]}
+{"guid": "N50_499", "forms": [{"grammatical_form": "noun/en_singular", "text": "record", "is_base_form": true, "ipa": "/ˈrɛkərd/", "phonetic": "REK-erd"}]}
+{"guid": "N50_500", "forms": [{"grammatical_form": "noun/en_singular", "text": "passage", "is_base_form": true, "ipa": "/ˈpæsɪdʒ/", "phonetic": "PASS-ij"}]}
+{"guid": "N50_501", "forms": [{"grammatical_form": "noun/en_singular", "text": "reference", "is_base_form": true, "ipa": "/ˈrɛfərəns/", "phonetic": "REF-er-uhns"}]}
+{"guid": "N50_502", "forms": [{"grammatical_form": "noun/en_singular", "text": "statement", "is_base_form": true, "ipa": "/ˈsteɪtmənt/", "phonetic": "STAYT-muhnt"}]}
+{"guid": "N50_503", "forms": [{"grammatical_form": "noun/en_singular", "text": "tongue", "is_base_form": true, "ipa": "/tʌŋ/", "phonetic": "TUNG"}]}
+{"guid": "N50_504", "forms": [{"grammatical_form": "noun/en_singular", "text": "media", "is_base_form": true, "ipa": "/ˈmiːdiə/", "phonetic": "MEE-dee-uh"}]}
+{"guid": "N50_505", "forms": [{"grammatical_form": "noun/en_singular", "text": "allegation", "is_base_form": true, "ipa": "/ˌælɪˈɡeɪʃən/", "phonetic": "al-uh-GAY-shun"}]}
+{"guid": "N50_506", "forms": [{"grammatical_form": "noun/en_singular", "text": "catalog", "is_base_form": true, "ipa": "/ˈkætəlɔɡ/", "phonetic": "KAT-uh-log"}]}

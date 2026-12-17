@@ -61,3 +61,11 @@
 {"guid": "N72_071", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N72_072", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N72_073", "forms": [{"grammatical_form": "noun/en_singular", "text": "trunk", "is_base_form": true, "ipa": "/trʌŋk/", "phonetic": "TRUNK"}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N72_074", "forms": [{"grammatical_form": "noun/en_singular", "text": "rung", "is_base_form": true, "ipa": "/rʌŋ/", "phonetic": "RUNG"}]}
+{"guid": "N72_075", "forms": [{"grammatical_form": "noun/en_singular", "text": "gas pedal", "is_base_form": true, "ipa": "/ˈɡæs ˌpɛdəl/", "phonetic": "GAS PED-uhl"}]}
+{"guid": "N72_076", "forms": [{"grammatical_form": "noun/en_singular", "text": "joystick", "is_base_form": true, "ipa": "/ˈdʒɔɪˌstɪk/", "phonetic": "JOY-stik"}]}
+{"guid": "N72_077", "forms": [{"grammatical_form": "noun/en_singular", "text": "wing", "is_base_form": true, "ipa": "/wɪŋ/", "phonetic": "WING"}]}
+{"guid": "N72_078", "forms": [{"grammatical_form": "noun/en_singular", "text": "memory", "is_base_form": true, "ipa": "/ˈmɛməri/", "phonetic": "MEM-uh-ree"}]}
+{"guid": "N72_079", "forms": [{"grammatical_form": "noun/en_singular", "text": "faucet", "is_base_form": true, "ipa": "/ˈfɔsɪt/", "phonetic": "FAW-sit"}]}
+{"guid": "N72_080", "forms": [{"grammatical_form": "noun/en_singular", "text": "knob", "is_base_form": true, "ipa": "/nɑb/", "phonetic": "NOB"}]}
+{"guid": "N72_081", "forms": [{"grammatical_form": "noun/en_singular", "text": "headlight", "is_base_form": true, "ipa": "/ˈhɛdˌlaɪt/", "phonetic": "HED-lyt"}]}

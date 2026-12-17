@@ -447,6 +447,31 @@ def patch_lemma_difficulty(guid: str, difficulty_level: Optional[int]) -> Any:
     )
 
 
+@mirrored_route("/api/v1/lemma/<guid>/variants", "POST")
+def add_variant(
+    guid: str,
+    variant_text: str,
+    *,
+    variant_kind: str = "spelling",
+    language_code: str = "en",
+) -> Any:
+    """Add a variant to one lemma: "cheque" (spelling) on the bank sense of "check".
+
+    No LLM call.  ``variant_kind`` is free-form ("spelling", "equivalent",
+    "abbreviation", ...); gender variants are refused.  ``data["status"]`` is
+    ``created`` or ``already_exists``; ``data["forms"]`` maps grammatical form to
+    text for the stored paradigm.
+    """
+    return post_json(
+        f"{API_V1_PREFIX}/lemma/{guid}/variants",
+        {
+            "variant_text": variant_text,
+            "variant_kind": variant_kind,
+            "language_code": language_code,
+        },
+    )
+
+
 @mirrored_route("/api/v1/lemma/<main_guid>/merge-synonym/<synonym_guid>", "POST")
 def merge_synonym(
     main_guid: str,

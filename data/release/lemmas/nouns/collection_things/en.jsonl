@@ -137,3 +137,20 @@
 {"guid": "N28_160", "forms": [{"grammatical_form": "noun/en_singular", "text": "pack", "is_base_form": true, "ipa": "/pæk/", "phonetic": "PAK"}]}
 {"guid": "N28_161", "forms": [{"grammatical_form": "noun/en_singular", "text": "combination", "is_base_form": true, "ipa": "/ˌkɑmbəˈneɪʃən/", "phonetic": "kom-buh-NAY-shun"}]}
 {"guid": "N28_162", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N28_163", "forms": [{"grammatical_form": "noun/en_singular", "text": "garbage", "is_base_form": true, "ipa": "/ˈɡɑrbɪdʒ/", "phonetic": "GAR-bij"}]}
+{"guid": "N28_164", "forms": [{"grammatical_form": "noun/en_singular", "text": "kit", "is_base_form": true, "ipa": "/kɪt/", "phonetic": "KIT"}]}
+{"guid": "N28_165", "forms": [{"grammatical_form": "noun/en_singular", "text": "kit", "is_base_form": true, "ipa": "/kɪt/", "phonetic": "KIT"}]}
+{"guid": "N28_166", "forms": [{"grammatical_form": "noun/en_singular", "text": "kit", "is_base_form": true, "ipa": "/kɪt/", "phonetic": "KIT"}]}
+{"guid": "N28_167", "forms": [{"grammatical_form": "noun/en_singular", "text": "loot", "is_base_form": true, "ipa": "/luːt/", "phonetic": "LOOT"}]}
+{"guid": "N28_168", "forms": [{"grammatical_form": "noun/en_singular", "text": "load", "is_base_form": true, "ipa": "/loʊd/", "phonetic": "LOHD"}]}
+{"guid": "N28_169", "forms": [{"grammatical_form": "noun/en_singular", "text": "housing", "is_base_form": true, "ipa": "/ˈhaʊzɪŋ/", "phonetic": "HOW-zing"}]}
+{"guid": "N28_170", "forms": [{"grammatical_form": "noun/en_singular", "text": "addition", "is_base_form": true, "ipa": "/əˈdɪʃən/", "phonetic": "uh-DISH-un"}]}
+{"guid": "N28_171", "forms": [{"grammatical_form": "noun/en_singular", "text": "selection", "is_base_form": true, "ipa": "/səˈlɛkʃən/", "phonetic": "suh-LEK-shun"}]}
+{"guid": "N28_172", "forms": [{"grammatical_form": "noun/en_singular", "text": "ring", "is_base_form": true, "ipa": "/rɪŋ/", "phonetic": "RING"}]}
+{"guid": "N28_173", "forms": [{"grammatical_form": "noun/en_singular", "text": "stock", "is_base_form": true, "ipa": "/stɑk/", "phonetic": "STOK"}]}
+{"guid": "N28_174", "forms": [{"grammatical_form": "noun/en_singular", "text": "paperwork", "is_base_form": true, "ipa": "/ˈpeɪpərˌwɝk/", "phonetic": "PAY-per-wurk"}]}
+{"guid": "N28_175", "forms": [{"grammatical_form": "noun/en_singular", "text": "playlist", "is_base_form": true, "ipa": "/ˈpleɪˌlɪst/", "phonetic": "PLAY-list"}]}
+{"guid": "N28_176", "forms": [{"grammatical_form": "noun/en_singular", "text": "checklist", "is_base_form": true, "ipa": "/ˈtʃɛkˌlɪst/", "phonetic": "CHEK-list"}]}
+{"guid": "N28_177", "forms": [{"grammatical_form": "noun/en_singular", "text": "wreckage", "is_base_form": true, "ipa": "/ˈrɛkɪdʒ/", "phonetic": "REK-ij"}]}
+{"guid": "N28_178", "forms": [{"grammatical_form": "noun/en_singular", "text": "zodiac", "is_base_form": true, "ipa": "/ˈzoʊ.di.æk/", "phonetic": "ZOH-dee-ak"}]}
+{"guid": "N28_179", "forms": [{"grammatical_form": "noun/en_singular", "text": "shipment", "is_base_form": true, "ipa": "/ˈʃɪpmənt/", "phonetic": "SHIP-muhnt"}]}

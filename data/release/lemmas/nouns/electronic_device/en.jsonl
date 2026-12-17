@@ -62,3 +62,9 @@
 {"guid": "N57_083", "forms": [{"grammatical_form": "noun/en_singular", "text": "extension", "is_base_form": true, "ipa": "/ɪkˈstɛnʃən/", "phonetic": "ik-STEN-shun"}]}
 {"guid": "N57_084", "forms": [{"grammatical_form": "noun/en_singular", "text": "reader", "is_base_form": true, "ipa": "/ˈriːdər/", "phonetic": "REE-der"}]}
 {"guid": "N57_085", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N57_086", "forms": [{"grammatical_form": "noun/en_singular", "text": "detector", "is_base_form": true, "ipa": "/dɪˈtɛktər/", "phonetic": "dih-TEK-ter"}]}
+{"guid": "N57_087", "forms": [{"grammatical_form": "noun/en_singular", "text": "joystick", "is_base_form": true, "ipa": "/ˈdʒɔɪˌstɪk/", "phonetic": "JOY-stik"}]}
+{"guid": "N57_088", "forms": [{"grammatical_form": "noun/en_singular", "text": "outlet", "is_base_form": true, "ipa": "/ˈaʊtˌlɛt/", "phonetic": "OWT-let"}]}
+{"guid": "N57_089", "forms": [{"grammatical_form": "noun/en_singular", "text": "horn", "is_base_form": true, "ipa": "/hɔrn/", "phonetic": "HORN"}]}
+{"guid": "N57_090", "forms": [{"grammatical_form": "noun/en_singular", "text": "mouse", "is_base_form": true, "ipa": "/maʊs/", "phonetic": "MOWSS"}]}
+{"guid": "N57_091", "forms": [{"grammatical_form": "noun/en_singular", "text": "timer", "is_base_form": true, "ipa": "/ˈtaɪmər/", "phonetic": "TY-mer"}]}

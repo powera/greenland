@@ -51,6 +51,7 @@
 {"guid": "N59_058", "forms": [{"grammatical_form": "noun/en_singular", "text": "status", "is_base_form": true}]}
 {"guid": "N59_060", "variants": [{"kind": "equivalent", "key": "provision", "forms": [{"grammatical_form": "noun/en_singular", "text": "provision", "is_base_form": true}]}]}
 {"guid": "N59_062", "variants": [{"kind": "spelling", "key": "judgement", "forms": [{"grammatical_form": "noun/en_singular", "text": "judgement", "is_base_form": true}]}]}
+{"guid": "N59_070", "variants": [{"kind": "spelling", "key": "licence", "forms": [{"grammatical_form": "noun/en_singular", "text": "licence", "is_base_form": true}]}]}
 {"guid": "N59_071", "forms": [{"grammatical_form": "noun/en_singular", "text": "ballot measure", "is_base_form": true}], "variants": [{"kind": "equivalent", "key": "proposition", "forms": [{"grammatical_form": "noun/en_singular", "text": "proposition", "is_base_form": true}]}]}
 {"guid": "N59_072", "forms": [{"grammatical_form": "noun/en_singular", "text": "right to privacy", "is_base_form": true}]}
 {"guid": "N59_074", "forms": [{"grammatical_form": "noun/en_singular", "text": "legal immunity", "is_base_form": true}]}
@@ -93,3 +94,5 @@
 {"guid": "N59_134", "forms": [{"grammatical_form": "noun/en_singular", "text": "contempt of court", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
 {"guid": "N59_135", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N59_136", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N59_137", "forms": [{"grammatical_form": "noun/en_singular", "text": "charge", "is_base_form": true, "ipa": "/tʃɑrdʒ/", "phonetic": "CHARJ"}]}
+{"guid": "N59_138", "forms": [{"grammatical_form": "noun/en_singular", "text": "action", "is_base_form": true, "ipa": "/ˈækʃən/", "phonetic": "AK-shun"}]}

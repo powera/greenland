@@ -100,3 +100,5 @@
 {"guid": "N63_101", "forms": [{"grammatical_form": "noun/en_singular", "text": "senator", "is_base_form": true, "ipa": "/ˈsɛnətɚ/", "phonetic": "SEN-uh-ter"}], "variants": [{"kind": "spelling", "key": "Senator", "forms": [{"grammatical_form": "noun/en_singular", "text": "Senator", "is_base_form": true}]}]}
 {"guid": "N63_102", "forms": [{"grammatical_form": "noun/en_singular", "text": "reserve", "is_base_form": true, "ipa": "/rɪˈzɝv/", "phonetic": "ri-ZURV"}]}
 {"guid": "N63_103", "forms": [{"grammatical_form": "noun/en_singular", "text": "other party", "is_base_form": true, "ipa": "/ˈʌðɚ ˈpɑrti/", "phonetic": "UH-ther PAR-tee"}]}
+{"guid": "N63_104", "forms": [{"grammatical_form": "noun/en_singular", "text": "delegate", "is_base_form": true, "ipa": "/ˈdɛləɡət/", "phonetic": "DEL-uh-git"}]}
+{"guid": "N63_105", "forms": [{"grammatical_form": "noun/en_singular", "text": "demonstrator", "is_base_form": true, "ipa": "/ˈdɛmənˌstreɪtɚ/", "phonetic": "DEM-un-stray-ter"}]}

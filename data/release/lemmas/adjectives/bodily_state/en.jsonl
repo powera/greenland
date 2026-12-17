@@ -59,3 +59,11 @@
 {"guid": "A30_059", "forms": [{"grammatical_form": "adjective/en_positive", "text": "stoned", "is_base_form": true, "ipa": "/stoʊnd/", "phonetic": "STOHND"}]}
 {"guid": "A30_060", "forms": [{"grammatical_form": "adjective/en_positive", "text": "intoxicated", "is_base_form": true, "ipa": "/ɪnˈtɑːksɪˌkeɪtɪd/", "phonetic": "in-TOK-si-kay-tid"}]}
 {"guid": "A30_061", "forms": [{"grammatical_form": "adjective/en_positive", "text": "full", "is_base_form": true, "ipa": "/fʊl/", "phonetic": "FUL"}]}
+{"guid": "A30_062", "forms": [{"grammatical_form": "adjective/en_positive", "text": "paralyzed", "is_base_form": true, "ipa": "/ˈpɛrəˌlaɪzd/", "phonetic": "PAIR-uh-lyzd"}]}
+{"guid": "A30_063", "forms": [{"grammatical_form": "adjective/en_positive", "text": "addicted", "is_base_form": true, "ipa": "/əˈdɪktɪd/", "phonetic": "uh-DIK-tid"}]}
+{"guid": "A30_064", "forms": [{"grammatical_form": "adjective/en_positive", "text": "color-blind", "is_base_form": true, "ipa": "/ˈkʌlərˌblaɪnd/", "phonetic": "KUL-er-BLYND"}]}
+{"guid": "A30_065", "forms": [{"grammatical_form": "adjective/en_positive", "text": "well", "is_base_form": true, "ipa": "/wɛl/", "phonetic": "WEL"}]}
+{"guid": "A30_066", "forms": [{"grammatical_form": "adjective/en_positive", "text": "terminal", "is_base_form": true, "ipa": "/ˈtɝː.mə.nəl/", "phonetic": "TER-muh-nuhl"}]}
+{"guid": "A30_067", "forms": [{"grammatical_form": "adjective/en_positive", "text": "sleepless", "is_base_form": true, "ipa": "/ˈsliːpləs/", "phonetic": "SLEEP-luhs"}]}
+{"guid": "A30_068", "forms": [{"grammatical_form": "adjective/en_positive", "text": "drowsy", "is_base_form": true, "ipa": "/ˈdraʊzi/", "phonetic": "DROW-zee"}]}
+{"guid": "A30_069", "forms": [{"grammatical_form": "adjective/en_positive", "text": "numb", "is_base_form": true, "ipa": "/nʌm/", "phonetic": "NUM"}]}

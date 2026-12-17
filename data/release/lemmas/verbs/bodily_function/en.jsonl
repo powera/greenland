@@ -32,3 +32,16 @@
 {"guid": "V16_032", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "starved"}, {"fact_type": "past_participle", "fact_value": "starved"}]}
 {"guid": "V16_033", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "cough", "is_base_form": true, "ipa": "/kɔf/", "phonetic": "KAWF"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "coughed"}, {"fact_type": "past_participle", "fact_value": "coughed"}]}
 {"guid": "V16_034", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "drown", "is_base_form": true, "ipa": "/draʊn/", "phonetic": "DROWN"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "ambitransitive"}, {"fact_type": "past", "fact_value": "drowned"}, {"fact_type": "past_participle", "fact_value": "drowned"}]}
+{"guid": "V16_035", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "grimace", "is_base_form": true, "ipa": "/ˈɡrɪməs/", "phonetic": "grim-ACE"}]}
+{"guid": "V16_036", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "nap", "is_base_form": true, "ipa": "/næp/", "phonetic": "NAP"}]}
+{"guid": "V16_037", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "yawn", "is_base_form": true, "ipa": "/jɔn/", "phonetic": "YAWN"}]}
+{"guid": "V16_038", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "shiver", "is_base_form": true, "ipa": "/ˈʃɪvər/", "phonetic": "SHIV-er"}]}
+{"guid": "V16_039", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "bark", "is_base_form": true, "ipa": "/bɑrk/", "phonetic": "BARK"}]}
+{"guid": "V16_040", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "sniff", "is_base_form": true, "ipa": "/snɪf/", "phonetic": "SNIF"}]}
+{"guid": "V16_041", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "shrug", "is_base_form": true, "ipa": "/ʃrʌɡ/", "phonetic": "SHRUG"}]}
+{"guid": "V16_042", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "twitch", "is_base_form": true, "ipa": "/twɪtʃ/", "phonetic": "TWICH"}]}
+{"guid": "V16_043", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "gasp", "is_base_form": true, "ipa": "/ɡæsp/", "phonetic": "GASP"}]}
+{"guid": "V16_044", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "choke", "is_base_form": true, "ipa": "/tʃoʊk/", "phonetic": "CHOHK"}]}
+{"guid": "V16_045", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "hiccup", "is_base_form": true, "ipa": "/ˈhɪkʌp/", "phonetic": "HIK-up"}]}
+{"guid": "V16_046", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "inhale", "is_base_form": true, "ipa": "/ɪnˈheɪl/", "phonetic": "in-HALE"}]}
+{"guid": "V16_047", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "chirp", "is_base_form": true, "ipa": "/tʃɝp/", "phonetic": "CHURP"}]}

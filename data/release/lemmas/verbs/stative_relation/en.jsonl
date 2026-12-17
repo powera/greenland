@@ -106,3 +106,11 @@
 {"guid": "V18_106", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "count", "is_base_form": true, "ipa": "/kaʊnt/", "phonetic": "KOWNT"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "counted"}, {"fact_type": "past_participle", "fact_value": "counted"}]}
 {"guid": "V18_107", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "served"}, {"fact_type": "past_participle", "fact_value": "served"}]}
 {"guid": "V18_108", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "constrained"}, {"fact_type": "past_participle", "fact_value": "constrained"}]}
+{"guid": "V18_109", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "clash", "is_base_form": true, "ipa": "/klæʃ/", "phonetic": "KLASH"}]}
+{"guid": "V18_110", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "suit", "is_base_form": true, "ipa": "/suːt/", "phonetic": "SOOT"}]}
+{"guid": "V18_111", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "match", "is_base_form": true, "ipa": "/mætʃ/", "phonetic": "MACH"}]}
+{"guid": "V18_112", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "precede", "is_base_form": true, "ipa": "/prɪˈsiːd/", "phonetic": "prih-SEED"}]}
+{"guid": "V18_113", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "look", "is_base_form": true, "ipa": "/lʊk/", "phonetic": "LOOK"}]}
+{"guid": "V18_114", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "run", "is_base_form": true, "ipa": "/rʌn/", "phonetic": "RUN"}]}
+{"guid": "V18_115", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "recognize", "is_base_form": true, "ipa": "/ˈrɛkəɡˌnaɪz/", "phonetic": "REK-ug-nyze"}]}
+{"guid": "V18_116", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "top", "is_base_form": true, "ipa": "/tɑp/", "phonetic": "TOP"}]}

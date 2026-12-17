@@ -106,3 +106,4 @@
 {"guid": "A20_106", "forms": [{"grammatical_form": "adjective/en_positive", "text": "underground", "is_base_form": true, "ipa": "/ˈʌndərˌɡraʊnd/", "phonetic": "UN-der-ground"}]}
 {"guid": "A20_107", "forms": [{"grammatical_form": "adjective/en_positive", "text": "absent", "is_base_form": true, "ipa": "/ˈæbsənt/", "phonetic": "AB-sent"}]}
 {"guid": "A20_108", "forms": [{"grammatical_form": "adjective/en_positive", "text": "public", "is_base_form": true, "ipa": "/ˈpʌblɪk/", "phonetic": "PUB-lik"}], "variants": [{"kind": "spelling", "key": "Public", "forms": [{"grammatical_form": "adjective/en_positive", "text": "Public", "is_base_form": true}]}]}
+{"guid": "A20_109", "forms": [{"grammatical_form": "adjective/en_positive", "text": "backstage", "is_base_form": true, "ipa": "/ˌbækˈsteɪdʒ/", "phonetic": "BAK-stayj"}]}

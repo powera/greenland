@@ -70,3 +70,6 @@
 {"guid": "N56_091", "forms": [{"grammatical_form": "noun/en_singular", "text": "democracy", "is_base_form": true, "ipa": "/dɪˈmɑːkrəsi/", "phonetic": "duh-MOK-ruh-see"}]}
 {"guid": "N56_092", "forms": [{"grammatical_form": "noun/en_singular", "text": "strip", "is_base_form": true, "ipa": "/strɪp/", "phonetic": "STRIP"}]}
 {"guid": "N56_093", "forms": [{"grammatical_form": "noun/en_singular", "text": "block", "is_base_form": true, "ipa": "/blɑk/", "phonetic": "BLOK"}]}
+{"guid": "N56_094", "forms": [{"grammatical_form": "noun/en_singular", "text": "constituency", "is_base_form": true, "ipa": "/kənˈstɪtʃuənsi/", "phonetic": "kuhn-STITCH-oo-uhn-see"}]}
+{"guid": "N56_095", "forms": [{"grammatical_form": "noun/en_singular", "text": "country", "is_base_form": true, "ipa": "/ˈkʌntri/", "phonetic": "KUN-tree"}]}
+{"guid": "N56_096", "forms": [{"grammatical_form": "noun/en_singular", "text": "plaza", "is_base_form": true, "ipa": "/ˈplɑːzə/", "phonetic": "PLAH-zuh"}]}

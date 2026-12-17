@@ -48,3 +48,5 @@
 {"guid": "N38_052", "forms": [{"grammatical_form": "noun/en_singular", "text": "tobacco", "is_base_form": true, "ipa": "/təˈbækoʊ/", "phonetic": "tuh-BAK-oh"}]}
 {"guid": "N38_053", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N38_054", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N38_055", "forms": [{"grammatical_form": "noun/en_singular", "text": "peel", "is_base_form": true, "ipa": "/piːl/", "phonetic": "PEEL"}]}
+{"guid": "N38_056", "forms": [{"grammatical_form": "noun/en_singular", "text": "bulb", "is_base_form": true, "ipa": "/bʌlb/", "phonetic": "BULB"}]}

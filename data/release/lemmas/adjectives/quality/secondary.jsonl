@@ -54,7 +54,7 @@
 {"guid": "A05_109", "translations": {"ro": "proaspăt", "pl": "świeży", "th": "สด", "ms": "segar", "ta": "تازா", "kn": "ತಾಜಾ", "uk": "свіжий", "bn": "তাজা", "hi": "ताज़ा", "tr": "taze"}}
 {"guid": "A05_110", "translations": {"ro": "nebunesc", "pl": "szalony", "th": "บ้า", "ms": "gila", "ta": "பைத்தியக்கார", "kn": "ಬೆಳ್ಳರವಿರುವ", "uk": "божевільний", "bn": "পাগল", "hi": "पागल", "tr": "çılgın", "bs": "lud"}}
 {"guid": "A05_111", "translations": {"ro": "special", "pl": "specjalny", "th": "พิเศษ", "ms": "istimewa", "ta": "சிறப்பு", "kn": "ವಿಶેષ", "uk": "особливий", "bn": "বিশেষ", "hi": "विशेष", "tr": "özel", "bs": "poseban"}}
-{"guid": "A05_112", "translations": {"ro": "comun", "pl": "powszechny", "th": "ทั่วไป", "ms": "umum", "ta": "சாதாரண", "kn": "ಸಾಮಾನ್ಯ", "uk": "спільний", "bn": "সাধারণ", "hi": "आम", "tr": "yaygın", "bs": "uobičajen"}}
+{"guid": "A05_112", "translations": {"ro": "comun", "pl": "powszechny", "th": "ทั่วไป", "ms": "umum", "ta": "சாதாரண", "kn": "ಸಾಮಾನ್ಯ", "uk": "поширений", "bn": "সাধারণ", "hi": "आम", "tr": "yaygın", "bs": "uobičajen"}}
 {"guid": "A05_115", "translations": {"ro": "mic", "pl": "niewielki", "th": "เล็กน้อย", "ms": "sedikit", "ta": "இிறுசிறு", "kn": "ಸಣ್ಣ", "uk": "незначний", "bn": "স্বল্প", "hi": "छोटा", "tr": "hafif", "bs": "blag"}}
 {"guid": "A05_116", "translations": {"ro": "speriat", "pl": "przestraszony", "th": "หวาดกลัว", "ms": "ketakutan", "ta": "பயந்த", "kn": "ಭಯಗೊಂಡ", "uk": "наляканий", "bn": "ভয়ায়িত", "hi": "डरा", "tr": "korkmuş", "bs": "uplašen"}}
 {"guid": "A05_119", "translations": {"ro": "adecvat", "pl": "odpowiedni", "th": "เหมาะสม", "ms": "sejati", "ta": "சரியான", "kn": "ಯೋಗ್ಯ", "uk": "відповідний", "bn": "উপযুক্ত", "hi": "उचित", "tr": "gerçek"}}
@@ -247,4 +247,5 @@
 {"guid": "A05_341", "translations": {"ms": "menarik", "hi": "दिलचस्प", "tr": "ilginç"}}
 {"guid": "A05_342", "translations": {"ms": "tidak kemas", "hi": "अस्त-व्यस्त", "tr": "dağınık"}}
 {"guid": "A05_343", "translations": {"ms": "luar biasa", "hi": "असामान्य", "tr": "alışılmadık"}}
+{"guid": "A05_734", "translations": {"uk": "спільний"}}
 {"guid": "A27_044", "translations": {"ms": "unik", "hi": "अद्वितीय", "tr": "kendine özgü"}}

@@ -190,3 +190,17 @@
 {"guid": "V04_201", "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "mined"}, {"fact_type": "past_participle", "fact_value": "mined"}]}
 {"guid": "V04_202", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "reason", "is_base_form": true, "ipa": "/ˈriːzən/", "phonetic": "REE-zuhn"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "reasoned"}, {"fact_type": "past_participle", "fact_value": "reasoned"}]}
 {"guid": "V04_203", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "obsess", "is_base_form": true, "ipa": "/əbˈsɛs/", "phonetic": "uhb-SESS"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "obsessed"}, {"fact_type": "past_participle", "fact_value": "obsessed"}]}
+{"guid": "V04_204", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "plot", "is_base_form": true, "ipa": "/plɑt/", "phonetic": "PLOT"}]}
+{"guid": "V04_205", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "speculate", "is_base_form": true, "ipa": "/ˈspɛkjəˌleɪt/", "phonetic": "SPEK-yuh-layt"}]}
+{"guid": "V04_206", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "evoke", "is_base_form": true, "ipa": "/ɪˈvoʊk/", "phonetic": "ih-VOHK"}]}
+{"guid": "V04_207", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "stereotype", "is_base_form": true, "ipa": "/ˈstɛriəˌtaɪp/", "phonetic": "STAIR-ee-uh-type"}]}
+{"guid": "V04_208", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "mastermind", "is_base_form": true, "ipa": "/ˈmæstərˌmaɪnd/", "phonetic": "MAS-ter-mynd"}]}
+{"guid": "V04_209", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "hypnotize", "is_base_form": true, "ipa": "/ˈhɪp.nə.taɪz/", "phonetic": "HIP-nuh-tize"}]}
+{"guid": "V04_210", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "stand", "is_base_form": true, "ipa": "/stænd/", "phonetic": "STAND"}]}
+{"guid": "V04_211", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "see", "is_base_form": true, "ipa": "/siː/", "phonetic": "SEE"}]}
+{"guid": "V04_212", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "price", "is_base_form": true, "ipa": "/praɪs/", "phonetic": "PRYSS"}]}
+{"guid": "V04_213", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "waver", "is_base_form": true, "ipa": "/ˈweɪvər/", "phonetic": "WAY-ver"}]}
+{"guid": "V04_214", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "judge", "is_base_form": true, "ipa": "/dʒʌdʒ/", "phonetic": "JUJ"}]}
+{"guid": "V04_215", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "underestimate", "is_base_form": true, "ipa": "/ˌʌndərˈɛstəˌmeɪt/", "phonetic": "UN-der-ES-tuh-mayt"}]}
+{"guid": "V04_216", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "judge", "is_base_form": true, "ipa": "/dʒʌdʒ/", "phonetic": "JUHJ"}]}
+{"guid": "V04_217", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "meditate", "is_base_form": true, "ipa": "/ˈmɛdɪˌteɪt/", "phonetic": "MED-uh-tayt"}]}

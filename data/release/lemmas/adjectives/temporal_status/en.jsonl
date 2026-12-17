@@ -111,3 +111,8 @@
 {"guid": "A25_112", "forms": [{"grammatical_form": "adjective/en_positive", "text": "primitive", "is_base_form": true, "ipa": "/ˈprɪmɪtɪv/", "phonetic": "PRIM-uh-tiv"}]}
 {"guid": "A25_113", "forms": [{"grammatical_form": "adjective/en_positive", "text": "nominal", "is_base_form": true, "ipa": "/ˈnɑmənəl/", "phonetic": "NOM-uh-nuhl"}]}
 {"guid": "A25_114", "forms": [{"grammatical_form": "adjective/en_positive", "text": "teenage", "is_base_form": true, "ipa": "/ˈtiːneɪdʒ/", "phonetic": "TEEN-ayj"}]}
+{"guid": "A25_115", "forms": [{"grammatical_form": "adjective/en_positive", "text": "late", "is_base_form": true, "ipa": "/leɪt/", "phonetic": "LAYT"}]}
+{"guid": "A25_116", "forms": [{"grammatical_form": "adjective/en_positive", "text": "current", "is_base_form": true, "ipa": "/ˈkɝːənt/", "phonetic": "KUR-uhnt"}]}
+{"guid": "A25_117", "forms": [{"grammatical_form": "adjective/en_positive", "text": "upcoming", "is_base_form": true, "ipa": "/ˈʌpˌkʌmɪŋ/", "phonetic": "UP-kuhm-ing"}]}
+{"guid": "A25_118", "forms": [{"grammatical_form": "adjective/en_positive", "text": "vintage", "is_base_form": true, "ipa": "/ˈvɪntɪdʒ/", "phonetic": "VIN-tij"}]}
+{"guid": "A25_119", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unresolved", "is_base_form": true, "ipa": "/ˌʌn.rɪˈzɑlvd/", "phonetic": "un-ri-ZOLVD"}]}
