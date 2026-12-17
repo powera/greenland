@@ -171,6 +171,7 @@ def load_wordfreq_into_storage(storage: "JSONLStorage") -> dict[str, Any]:
         "corpora": {},
         "tiers": {},
         "derivative_form_links": 0,
+        "token_combined_rank": None,
         "combined_rank": None,
         "elapsed_seconds": 0.0,
     }
@@ -224,6 +225,16 @@ def load_wordfreq_into_storage(storage: "JSONLStorage") -> dict[str, Any]:
                 logger.exception(f"Golden loader: tier import failed for {importer.source}")
                 summary["tiers"][importer.source] = {"error": str(e)}
             _release_memory()
+
+        # Token ranks drive /word-tokens/unlinked, which drops NULL-ranked
+        # tokens; without this pass that page is always empty here.
+        logger.info("Golden loader: computing token combined ranks")
+        try:
+            summary["token_combined_rank"] = combined_rank.calculate_token_combined_ranks(session)
+        except Exception as e:
+            logger.exception("Golden loader: token combined-rank computation failed")
+            summary["token_combined_rank"] = {"success": False, "error": str(e)}
+        _release_memory()
 
         logger.info("Golden loader: computing combined ranks")
         try:
