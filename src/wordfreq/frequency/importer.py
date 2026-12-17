@@ -8,7 +8,7 @@ import os
 import re
 from typing import Any, Dict, List, Literal, Optional, Tuple, Union
 
-from sqlalchemy.orm import Session
+from sqlalchemy.orm import Session, class_mapper
 
 from storage.models.schema import (
     ExternalLexemeAnnotation,
@@ -129,7 +129,7 @@ def _link_wordfreq_annotations_to_lemmas(
     session: Session,
     source_name: str,
     language_code: str,
-    tokens: List[WordToken],
+    token_text_by_id: Dict[int, str],
 ) -> int:
     """Ensure ExternalLexemeAnnotationLemma rows exist for every (annotation, lemma)
     where ``lemma.lemma_text == word_token.token``.
@@ -138,55 +138,54 @@ def _link_wordfreq_annotations_to_lemmas(
     finance), so each annotation links to *every* lemma whose surface form matches
     the token. Consumers rely on the tier_name/ordinal_rank to estimate commonness
     rather than picking a specific sense.
+
+    Takes and reads plain ids and strings, never ORM objects: the caller commits
+    between batches, and every committed object then reloads with its own
+    SELECT on first access -- which was most of a corpus load's time.
     """
-    if not tokens:
+    if not token_text_by_id:
         return 0
 
-    token_ids = [t.id for t in tokens]
-    annotations = (
-        session.query(ExternalLexemeAnnotation)
+    annotation_rows = (
+        session.query(ExternalLexemeAnnotation.id, ExternalLexemeAnnotation.word_token_id)
         .filter(
             ExternalLexemeAnnotation.source == source_name,
-            ExternalLexemeAnnotation.word_token_id.in_(token_ids),
+            ExternalLexemeAnnotation.word_token_id.in_(list(token_text_by_id)),
         )
         .all()
     )
-    if not annotations:
+    if not annotation_rows:
         return 0
 
-    token_text_by_id = {t.id: t.token for t in tokens}
-    surface_forms = sorted({token_text_by_id[a.word_token_id] for a in annotations})
+    surface_forms = sorted({token_text_by_id[token_id] for _, token_id in annotation_rows})
 
-    matching_lemmas = session.query(Lemma).filter(Lemma.lemma_text.in_(surface_forms)).all()
     lemmas_by_text: Dict[str, List[int]] = {}
-    for lemma in matching_lemmas:
-        lemmas_by_text.setdefault(lemma.lemma_text, []).append(lemma.id)
+    for lemma_id, lemma_text in session.query(Lemma.id, Lemma.lemma_text).filter(
+        Lemma.lemma_text.in_(surface_forms)
+    ):
+        lemmas_by_text.setdefault(lemma_text, []).append(lemma_id)
 
-    annotation_ids = [a.id for a in annotations]
-    existing_links = (
-        session.query(ExternalLexemeAnnotationLemma)
-        .filter(ExternalLexemeAnnotationLemma.annotation_id.in_(annotation_ids))
-        .all()
-    )
-    existing_pairs = {(link.annotation_id, link.lemma_id) for link in existing_links}
+    annotation_ids = [annotation_id for annotation_id, _ in annotation_rows]
+    existing_pairs = {
+        (link_annotation_id, link_lemma_id)
+        for link_annotation_id, link_lemma_id in session.query(
+            ExternalLexemeAnnotationLemma.annotation_id,
+            ExternalLexemeAnnotationLemma.lemma_id,
+        ).filter(ExternalLexemeAnnotationLemma.annotation_id.in_(annotation_ids))
+    }
 
-    new_links: List[ExternalLexemeAnnotationLemma] = []
-    for annotation in annotations:
-        surface = token_text_by_id.get(annotation.word_token_id)
+    new_links: List[Dict[str, int]] = []
+    for annotation_id, token_id in annotation_rows:
+        surface = token_text_by_id.get(token_id)
         if surface is None:
             continue
         for lemma_id in lemmas_by_text.get(surface, ()):
-            if (annotation.id, lemma_id) in existing_pairs:
+            if (annotation_id, lemma_id) in existing_pairs:
                 continue
-            new_links.append(
-                ExternalLexemeAnnotationLemma(
-                    annotation_id=annotation.id,
-                    lemma_id=lemma_id,
-                )
-            )
+            new_links.append({"annotation_id": annotation_id, "lemma_id": lemma_id})
 
     if new_links:
-        session.bulk_save_objects(new_links)
+        session.bulk_insert_mappings(class_mapper(ExternalLexemeAnnotationLemma), new_links)
         session.commit()
     return len(new_links)
 
@@ -312,32 +311,29 @@ def import_frequency_as_annotations(
             batch = words_to_import[start : start + 500]
             word_texts = [w[0] for w in batch]
 
-            existing_tokens = (
-                session.query(WordToken)
-                .filter(WordToken.token.in_(word_texts), WordToken.language_code == language_code)
-                .all()
-            )
-            token_map: Dict[str, WordToken] = {t.token: t for t in existing_tokens}
+            # Plain {text: id}, not WordToken objects: the commits below expire
+            # every loaded object, and each then reloads with its own SELECT.
+            token_map: Dict[str, int] = {
+                token_text: token_id
+                for token_text, token_id in session.query(WordToken.token, WordToken.id).filter(
+                    WordToken.token.in_(word_texts), WordToken.language_code == language_code
+                )
+            }
 
             new_token_texts = [t for t in word_texts if t not in token_map]
             if new_token_texts:
-                new_tokens = [
-                    WordToken(token=t, language_code=language_code) for t in new_token_texts
-                ]
-                session.bulk_save_objects(new_tokens, return_defaults=True)
-                session.commit()
-                newly_created = (
-                    session.query(WordToken)
-                    .filter(
-                        WordToken.token.in_(new_token_texts),
-                        WordToken.language_code == language_code,
-                    )
-                    .all()
+                session.bulk_insert_mappings(
+                    class_mapper(WordToken),
+                    [dict(token=t, language_code=language_code) for t in new_token_texts],
                 )
-                for t in newly_created:
-                    token_map[t.token] = t
+                session.commit()
+                for token_text, token_id in session.query(WordToken.token, WordToken.id).filter(
+                    WordToken.token.in_(new_token_texts),
+                    WordToken.language_code == language_code,
+                ):
+                    token_map[token_text] = token_id
 
-            token_ids = [token_map[w].id for w, _ in batch if w in token_map]
+            token_ids = [token_map[w] for w, _ in batch if w in token_map]
             existing_annotations = (
                 session.query(ExternalLexemeAnnotation)
                 .filter(
@@ -352,11 +348,11 @@ def import_frequency_as_annotations(
                 a.word_token_id: a for a in existing_annotations
             }
 
-            new_rows: List[ExternalLexemeAnnotation] = []
+            new_rows: List[Dict[str, Any]] = []
 
             for word_text, data in batch:
-                token = token_map.get(word_text)
-                if token is None:
+                word_token_id = token_map.get(word_text)
+                if word_token_id is None:
                     logger.warning(f"Token missing after batch create: {word_text}")
                     continue
                 rank_value = data.get("rank")
@@ -367,11 +363,11 @@ def import_frequency_as_annotations(
                 )
                 tier_name = rank_to_wordfreq_tier_name(ordinal_rank)
 
-                existing = annotation_map.get(token.id)
+                existing = annotation_map.get(word_token_id)
                 if existing is None:
                     new_rows.append(
-                        ExternalLexemeAnnotation(
-                            word_token_id=token.id,
+                        dict(
+                            word_token_id=word_token_id,
                             source=source_name,
                             tier_name=tier_name,
                             ordinal_rank=ordinal_rank,
@@ -387,7 +383,7 @@ def import_frequency_as_annotations(
                     update_count += 1
 
             if new_rows:
-                session.bulk_save_objects(new_rows)
+                session.bulk_insert_mappings(class_mapper(ExternalLexemeAnnotation), new_rows)
             session.commit()
 
             inserted_count += len(new_rows)
@@ -396,7 +392,9 @@ def import_frequency_as_annotations(
                 session=session,
                 source_name=source_name,
                 language_code=language_code,
-                tokens=list(token_map.values()),
+                token_text_by_id={
+                    token_id: token_text for token_text, token_id in token_map.items()
+                },
             )
             session.commit()
 
