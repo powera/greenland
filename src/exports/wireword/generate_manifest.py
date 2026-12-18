@@ -265,11 +265,15 @@ def generate_manifest(
         )
         manifest["source_language"] = source_lang_name
         manifest["source_language_code"] = source_language
-    config: Dict[str, Any] = {
-        "audio_prefix": audio_prefix,
-        "available_voices": available_voices,
-        "default_voice": default_voice,
-    }
+    config: Dict[str, Any] = {"audio_prefix": audio_prefix}
+    # A storage dialect's audio is uploaded under its own code
+    # (staging/es-419/...), but the client defaults the audio path segment to
+    # the *language's* code -- "es" for the "spanish" named above.  Name the
+    # dialect's code explicitly so es-419 words don't fetch Spain's recordings.
+    if variant_of is not None:
+        config["audio_language_code"] = language
+    config["available_voices"] = available_voices
+    config["default_voice"] = default_voice
     if cdn_base:
         config["cdn_base"] = cdn_base
     manifest["config"] = config
