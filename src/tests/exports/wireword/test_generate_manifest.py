@@ -114,6 +114,31 @@ def test_generate_manifest_gives_es_419_the_ustedes_second_person_plural(
     assert conjugation["person_labels"]["3p"] == "ellos/ellas"
 
 
+def test_generate_manifest_names_the_audio_language_code_for_a_dialect(
+    tmp_path: Path,
+) -> None:
+    """es-419 audio lives under staging/es-419/, not the client's default "es"."""
+    _write_level_file(tmp_path)
+
+    success, manifest_path = generate_manifest(str(tmp_path), "es-419", source_language="zh")
+
+    assert success
+    config = _load_manifest(manifest_path)["config"]
+    assert config["audio_language_code"] == "es-419"
+    assert list(config)[:2] == ["audio_prefix", "audio_language_code"]
+
+
+def test_generate_manifest_omits_audio_language_code_for_a_base_language(
+    tmp_path: Path,
+) -> None:
+    _write_level_file(tmp_path)
+
+    success, manifest_path = generate_manifest(str(tmp_path), "es")
+
+    assert success
+    assert "audio_language_code" not in _load_manifest(manifest_path)["config"]
+
+
 def test_generate_manifest_omits_conjugation_tense_metadata_for_other_languages(
     tmp_path: Path,
 ) -> None:
