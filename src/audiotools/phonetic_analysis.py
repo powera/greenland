@@ -1,10 +1,6 @@
-"""On-demand phonetic reports from the optional audio research submodule."""
+"""On-demand phonetic reports for Barsukas, from audiotools.phonetics."""
 
-import importlib
-import importlib.util
-import inspect
 import io
-import sys
 import tempfile
 from pathlib import Path
 from threading import Lock
@@ -17,12 +13,12 @@ _render_lock = Lock()
 
 def analyze_clip(data: bytes, language_code: str, *, word: str = "") -> tuple[str, str]:
     """Return estimated IPA and a standalone waveform report for a short clip."""
+    # librosa, scipy and soundfile are the optional [audio] extra; import lazily.
+    import librosa
     import soundfile as sf
 
-    audio_root = str(Path(__file__).resolve().parents[2] / "audio")
-    if audio_root not in sys.path:
-        sys.path.append(audio_root)
-    segmenter = importlib.import_module("qualityreview.phonetic_segmenter")
+    from audiotools.phonetics import phonetic_segmenter as segmenter
+    from audiotools.phonetics.word_flags import word_flags
 
     language = normalize_language_code(language_code)
     supported = {code for code, _ in segmenter.VOWEL_TEMPLATES}
@@ -42,22 +38,15 @@ def analyze_clip(data: bytes, language_code: str, *, word: str = "") -> tuple[st
     with tempfile.TemporaryDirectory() as folder:
         path = str(Path(folder) / "clip.wav")
         sf.write(path, samples, rate, subtype="FLOAT")
-        # The German release detector is optional on older audio checkouts.
-        options = {}
-        if language == "de" and "recover_b" in inspect.signature(segmenter.analyze).parameters:
-            options["recover_b"] = True
-        result = segmenter.analyze(path, language=language, **options)
-        if word and importlib.util.find_spec("qualityreview.word_flags") is not None:
-            filters = importlib.import_module("qualityreview.word_flags")
-            flags = filters.word_flags(result.segments, language, word)
+        result = segmenter.analyze(path, language=language, recover_b=language == "de")
+        if word:
+            flags = word_flags(result.segments, language, word)
             result.artifact_notes.extend(flags.values())
-        waveform, sr = segmenter.librosa.load(path, sr=segmenter.SAMPLE_RATE)
+        # librosa resamples to the requested rate, so the rate is SAMPLE_RATE.
+        waveform, _ = librosa.load(path, sr=segmenter.SAMPLE_RATE)
         with _render_lock:
-            # Older submodule checkouts only expose the standalone renderer.
-            renderer = segmenter.format_html
-            if "include_player" in inspect.signature(renderer).parameters:
-                report = renderer(result, waveform, sr, include_player=False)
-            else:
-                report = renderer(result, waveform, sr)
+            report = segmenter.format_html(
+                result, waveform, segmenter.SAMPLE_RATE, include_player=False
+            )
     parts = [" " if s.label in ("SIL", "QUIET") else s.ipa or "" for s in result.segments]
     return " ".join("".join(parts).split()), report
