@@ -3,27 +3,43 @@
 Audio generation tools for Greenland Mint. Generates TTS audio (OpenAI,
 OuteTTS) for language-learning flashcards and uploads the artifacts to S3.
 
-This is the production audio-generation pipeline. The acoustic-analysis and
-segmenter-research tooling (`qualityreview/`, `stirna.py`, the `gen_*_samples.py`
-calibration generators, and `do-automation/`) remains in the separate
-`audio/` submodule (github.com/powera/audiotools).
+This is the production audio pipeline, and the home of all live audio code,
+including the phonetic segmenter (`phonetics/`). The `audio/` submodule
+(github.com/powera/audiotools) now holds only test data, evaluation and
+calibration harnesses, and obsolete code; it imports from here, never the
+reverse.
 
 Run these as ordinary modules with the project's `PYTHONPATH`:
 
     PYTHONPATH=src python src/audiotools/gen_lithuanian_word_audio.py --help
+
+## `phonetics/`
+
+Audio-to-IPA from waveform and FFT measurements (no ML models). Entry point
+`phonetics.phonetic_segmenter.analyze(path, language=...)`; that module's
+docstring maps the other modules. `consonant_profiles.json` is fitted by
+`audio/qualityreview/profile_calibration.py`. Needs the optional `[audio]`
+extra (librosa, scipy, soundfile, matplotlib for the HTML report).
+
+    PYTHONPATH=src python -m audiotools.phonetics.phonetic_segmenter clip.wav --language es
+
+Accuracy is measured with the harnesses in `audio/qualityreview/`, run with
+`PYTHONPATH=src:audio`:
+
+    GREENLAND_TEST_MODE=1 PYTHONPATH=src:audio python -m qualityreview.ipa_eval
 
 ## Top-level Python files
 
 ### `phonetic_analysis.py`
 Barsukas calls `analyze_clip(data, language_code)` for on-demand IPA and
 an HTML report. For single words, the optional `word=` argument enables
-review hints from `qualityreview.word_flags` when installed with `espeak-ng`.
+review hints from `phonetics.word_flags` when installed with `espeak-ng`.
 The hints use estimated pronunciations independently of stored IPA.
-It loads the optional `audio/qualityreview` segmenter lazily.
+The segmenter's dependencies are imported lazily.
 The temporary mono WAV uses floating-point samples so quiet intervals keep
 the same energy as the decoded recording. German analysis enables experimental
-prevoiced /b/ recovery when the installed segmenter supports it. These
-estimates do not update stored IPA or audio approval status.
+prevoiced /b/ recovery. These estimates do not update stored IPA or audio
+approval status.
 
 ### `audio_checker.py`
 LLM-based audio content checker. Sends WAV/MP3 files to an OpenAI
