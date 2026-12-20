@@ -15,6 +15,26 @@ by the Trakaido language-learning app.
 - `helpers.py`, `readings.py`, `text_rendering.py`, `data_models.py` —
   formatting, pronunciation/reading data, and transfer objects
 
+## Vocabulary group names
+
+Each exported word carries its subtype as `group_id`. Match on the pair
+`(word_type, group_id)` because subtypes such as `shape` occur in multiple
+parts of speech. For example, a verb with `group_id` equal to
+`emotional_state` has the English label “Feelings (verbs)” at
+`config.groups.verb.emotional_state.name.en` in the v2 manifest.
+The manifest includes only groups found in the exported level files.
+The existing `group`, `tags` and `word_files[].groups` fields stay unchanged.
+
+Edit [group_labels/en.py](group_labels/en.py) for English. To translate,
+add a sibling module with the same keys and register its `GROUP_LABELS`
+in [group_labels/__init__.py](group_labels/__init__.py). Translate the
+complete label, including any parenthetical examples. Omit untranslated
+entries. Use the requested language when available, then English, then
+the word's legacy `group` for older bundles.
+
+Regenerate level files once to add `group_id`. After that, edits to labels
+alone only require rebuilding the manifest from the existing level files.
+
 ## Similar meanings
 
 The optional `similar_meaning_guids` array lists other senses to avoid as

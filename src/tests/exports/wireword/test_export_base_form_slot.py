@@ -102,6 +102,8 @@ def test_base_row_is_exported_under_its_slot_name(engine: Engine, tmp_path: Path
     )
 
     word = _export(engine, tmp_path, "es")["A01_001"]
+    assert word["group_id"] == word["tags"][0] == "test"
+    assert word["group"] == "Test"
     forms = word["grammatical_forms"]
 
     assert set(forms) == {
@@ -182,6 +184,8 @@ def test_verb_exports_its_infinitive_and_its_base_slot(engine: Engine, tmp_path:
     )
 
     word = _export(engine, tmp_path, "lt", verbs=True)["V01_001"]
+    assert word["group_id"] == word["tags"][0] == "test"
+    assert word["group"] == "Test"
     forms = word["grammatical_forms"]
 
     assert forms["1s_present"]["target"] == "vaikštau"
