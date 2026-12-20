@@ -100,37 +100,6 @@ def _measured_span(
     )
 
 
-def _italian_laterals(segments: List[Segment], y: np.ndarray, sr: int) -> None:
-    """Recover intervocalic /l/ when a low F1 alone suggested a nasal."""
-    for left, seg, right in zip(segments, segments[1:], segments[2:]):
-        if not (
-            left.label == right.label == "VOWEL"
-            and seg.ipa == "n"
-            and seg.label == "NASAL"
-            and seg.duration_ms() >= 40
-            and seg.f1_hz >= 230
-            and 1300 <= seg.f2_hz <= 2100
-        ):
-            continue
-        # Measure the steady centre to avoid borrowing high harmonics
-        # from the neighbouring vowels. In these Italian voices, /n/
-        # attenuates the upper formants more strongly than clear /l/.
-        centre = round((seg.start_s + seg.end_s) * sr / 2)
-        radius = round(0.020 * sr)
-        samples = y[centre - radius : centre + radius]
-        if len(samples) != 2 * radius:
-            continue
-        power = np.abs(np.fft.rfft(samples * np.hanning(len(samples)))) ** 2
-        freq = np.fft.rfftfreq(len(samples), 1 / sr)
-        total = float(power.sum())
-        if total <= 0:
-            continue
-        upper = float(power[(freq >= 3000) & (freq < 4500)].sum()) / total
-        if upper > 1e-4:  # above -40 dB relative to total power
-            seg.label, seg.place, seg.ipa = "APPROXIMANT", "alveolar", "l"
-            seg.cue_values["upper_formant_db"] = float(10 * np.log10(upper))
-
-
 def _italian_stop_releases(
     segments: List[Segment], frames: List[FrameFeatures], sr: int
 ) -> List[Segment]:

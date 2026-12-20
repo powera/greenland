@@ -59,6 +59,7 @@ from typing import Optional, Tuple
 
 import numpy as np
 
+from audiotools.phonetics.ipa_symbols import has_low_f3
 from audiotools.phonetics.segment_types import Segment
 
 
@@ -363,7 +364,7 @@ def place_for_approximant(f2: float, f3: float = 0.0) -> str:
 
     # /ɹ/ is the only approximant with a depressed F3, so check that first
     # whenever F3 is available and convincingly low.
-    if 0 < f3 < 1900 and f2 < 2200:
+    if has_low_f3(f2, f3):
         return "post-alveolar"
 
     if f2 < 1000:

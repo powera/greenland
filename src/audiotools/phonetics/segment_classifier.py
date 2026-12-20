@@ -23,7 +23,7 @@ from audiotools.phonetics.ipa_symbols import (
     CLASS_DESCRIPTIONS,
     LANGUAGE_RHOTIC,
     NON_PHONEMIC_FRICATIVES,
-    RHOTIC_F3_MAX_HZ,
+    has_low_f3,
     SOUND_CLASSES,
     VOICED_STOP_SYMBOL,
 )
@@ -431,7 +431,7 @@ def _language_symbols(segments: List[Segment], language: str) -> None:
     fricatives = NON_PHONEMIC_FRICATIVES.get(language, {})
     for s in segments:
         if s.ipa == "ɹ" and s.label == "APPROXIMANT":
-            if 0 < s.f3_hz < RHOTIC_F3_MAX_HZ:
+            if has_low_f3(s.f2_hz, s.f3_hz):
                 s.sound_class = ""
                 continue
             s.ipa, s.sound_class = rhotic, "rhotic"
@@ -732,12 +732,20 @@ def murmur_features(seg: Segment, y: np.ndarray, sr: int) -> List[float]:
     return [*levels, seg.duration_ms(), seg.rms_db] if levels else []
 
 
-# Log-likelihood margin the manner profile needs to relabel a NASAL. At 2,
-# Spanish initial nasals recover (es_calibration 18 -> 23 of 31) and held-out
-# nasals rise 39.9% -> 41.6%, but /l/ falls 17.5% -> 8.3%: most /l/ is
-# reached by relabelling segments the classifier called NASAL. 0 (always
-# relabel) scored 0.2 points higher on broad accuracy.
-NASAL_KEEP_MARGIN = 2.0
+def _sonorant_cues(segments: List[Segment]) -> None:
+    """Measure F3 lowering relative to the vowels in this recording.
+
+    Reduced F3 and a narrow F3-F2 gap can support an approximant rhotic.
+    Neither identifies a trill or tap. Omit unavailable measurements.
+    """
+    vowels = [s.f3_hz for s in segments if s.label == "VOWEL" and 0 < s.f2_hz < s.f3_hz]
+    baseline = float(np.median(vowels)) if vowels else None
+    for seg in segments:
+        if seg.label not in ("NASAL", "APPROXIMANT") or not 0 < seg.f2_hz < seg.f3_hz:
+            continue
+        seg.cue_values["f3_f2_gap_hz"] = seg.f3_hz - seg.f2_hz
+        if baseline is not None:
+            seg.cue_values["f3_drop_hz"] = baseline - seg.f3_hz
 
 
 def _apply_manner_profile(
@@ -762,12 +770,8 @@ def _apply_manner_profile(
             continue
         scores = profiles.sonorant_manner.scores(values)
         manner = max(scores, key=scores.__getitem__)
-        # A segment the classifier called NASAL stays nasal unless the
-        # profile is confident: unconditional relabelling turned clear
-        # Spanish /m n/ into approximants (es_calibration initial nasals
-        # 25 -> 18 of 31).
-        if s.label == "NASAL" and scores[manner] - scores["nasal"] < NASAL_KEEP_MARGIN:
-            manner = "nasal"
+        # Retain the signed evidence for nasal murmur even on close calls.
+        s.cue_values["nasal_log_margin"] = scores["nasal"] - max(scores["lateral"], scores["other"])
         s.cue_values["manner_profile"] = float(profiles.sonorant_manner.classes.index(manner))
         if manner == "nasal":
             s.label = "NASAL"
@@ -1022,5 +1026,136 @@ def _absorb_vowel_fragments(segments: List[Segment]) -> List[Segment]:
             merged.voicing = longer.voicing
             out[i : i + 2] = [merged]
             continue
+        i += 1
+    return out
+
+
+# One analysis hop. Nothing but a stop release is this short: a lone frame
+# between two other segments is a piece of one of them that a flickering
+# cue (voicing, level) split off, and it would print a symbol of its own.
+FRAGMENT_MAX_MS = HOP_MS + 1.0
+_SPEECH_NEIGHBOURS = ("VOWEL", "NASAL", "APPROXIMANT", "FRICATIVE", "STOP-BURST")
+
+
+def _absorb_frame_fragments(segments: List[Segment]) -> List[Segment]:
+    """Fold one-frame sonorant or fricative pieces into a neighbouring segment.
+
+    A fragment joins the adjacent speech segment it is acoustically closest
+    to; the neighbour keeps its own label and measurements, and only its span
+    grows. A fragment with no adjacent speech neighbour is not a sound at
+    all and becomes QUIET. Stop releases are left alone: a real burst can
+    last a single frame.
+    """
+    out = list(segments)
+    i = 0
+    while i < len(out):
+        seg = out[i]
+        if seg.label in ("SIL", "QUIET", "STOP-BURST") or seg.duration_ms() > FRAGMENT_MAX_MS:
+            i += 1
+            continue
+        prev = out[i - 1] if i > 0 else None
+        nxt = out[i + 1] if i + 1 < len(out) else None
+        if seg.label == "FRICATIVE" and _sonorant_follows(out, i):
+            # A weak onset (/h/ mostly under the quiet floor): keep it.
+            i += 1
+            continue
+        options: List[Tuple[float, int]] = []
+        if (
+            prev is not None
+            and prev.label in _SPEECH_NEIGHBOURS
+            and seg.start_s - prev.end_s < _ADJACENT_S
+        ):
+            options.append((_acoustic_distance(prev, seg), i - 1))
+        if (
+            nxt is not None
+            and nxt.label in _SPEECH_NEIGHBOURS
+            and nxt.start_s - seg.end_s < _ADJACENT_S
+        ):
+            options.append((_acoustic_distance(seg, nxt), i + 1))
+        if not options:
+            out[i] = replace(seg, label="QUIET", ipa=None, voicing="", place="")
+            i += 1
+            continue
+        _, target = min(options)
+        host = out[target]
+        if target < i:
+            out[target] = replace(host, end_s=seg.end_s)
+        else:
+            out[target] = replace(host, start_s=seg.start_s)
+        del out[i]
+        i = max(0, i - 1)
+    return out
+
+
+_SONORANTS = ("VOWEL", "APPROXIMANT", "NASAL")
+
+
+def _sonorant_follows(segments: List[Segment], index: int) -> bool:
+    """True when a sonorant starts right after segments[index].
+
+    A QUIET piece of at most one frame in between does not count as a gap:
+    the level of a weak onset can dip under the quiet floor for a frame.
+    """
+    end = segments[index].end_s
+    for nxt in segments[index + 1 : index + 3]:
+        if nxt.start_s - end >= _ADJACENT_S:
+            return False
+        if nxt.label in _SONORANTS:
+            return True
+        if nxt.label != "QUIET" or nxt.duration_ms() > FRAGMENT_MAX_MS:
+            return False
+        end = nxt.end_s
+    return False
+
+
+def _drop_misplaced_h(segments: List[Segment], language: str) -> List[Segment]:
+    """Keep /h/ only where it can occur: straight before a sonorant.
+
+    Breath noise at a vowel's offset before a closure, and the noise tail of
+    a final stop release, read as glottal frication and printed as /h/ ("hut"
+    as ɔht, "yak" as jæth). In every measured language with /h/ it is a
+    syllable onset, so an /h/ with no sonorant right after it is a release
+    tail (joined to the stop or fricative before it) or offset breath (QUIET).
+    An /h/ right after a stop release and before a sonorant is that stop's
+    aspiration and joins the release. Languages that rename the glottal
+    fricative to another sound (French, Portuguese: /ʁ/) are left alone,
+    since that sound may end a word.
+    """
+    if "h" in NON_PHONEMIC_FRICATIVES.get(language, {}):
+        return segments
+    out = list(segments)
+    i = 0
+    while i < len(out):
+        seg = out[i]
+        if seg.label != "FRICATIVE" or seg.ipa != "h":
+            i += 1
+            continue
+        prev = out[i - 1] if i > 0 else None
+        nxt = out[i + 1] if i + 1 < len(out) else None
+        if (
+            nxt is not None
+            and nxt.label == "FRICATIVE"
+            and not nxt.ipa
+            and nxt.start_s - seg.end_s < _ADJACENT_S
+        ):
+            # One /h/ split by a stray voiced frame: the second piece has
+            # mixed voicing and so no symbol. Join it and look again.
+            out[i] = replace(seg, end_s=nxt.end_s)
+            del out[i + 1]
+            continue
+        prev_adjacent = prev is not None and seg.start_s - prev.end_s < _ADJACENT_S
+        before_sonorant = _sonorant_follows(out, i)
+        if prev is not None and prev_adjacent and prev.label == "STOP-BURST":
+            out[i - 1] = replace(prev, end_s=seg.end_s)
+            del out[i]
+            continue
+        if before_sonorant:
+            i += 1
+            continue
+        if prev is not None and prev_adjacent and prev.label == "FRICATIVE":
+            out[i - 1] = replace(prev, end_s=seg.end_s)
+            del out[i]
+            continue
+        out[i] = replace(seg, label="QUIET", ipa=None, voicing="", place="", sound_class="")
         i += 1
     return out
