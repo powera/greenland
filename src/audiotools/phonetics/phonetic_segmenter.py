@@ -105,6 +105,7 @@ from audiotools.phonetics.place_detection import (
 )
 from audiotools.phonetics.segment_classifier import (
     MEASURED_LANGUAGES,
+    _absorb_vowel_fragments,
     _apply_manner_profile,
     _apply_stop_place_profile,
     _coalesce_nonspeech,
@@ -440,6 +441,7 @@ def analyze(
     segments = _populate_voicing_and_place(segments)
     if language == "de":
         segments = _german_nasal_boundaries(segments, frames, sr)
+    segments = _absorb_vowel_fragments(segments)
 
     voiced_f0s = [f.f0_hz for f in frames if f.voiced and f.f0_hz > 0]
     mean_f0 = float(np.mean(voiced_f0s)) if voiced_f0s else 0.0

@@ -13,6 +13,7 @@ from audiotools.phonetics.onset_features import initial_stop
 from audiotools.phonetics.onset_recovery import _release_segment
 from audiotools.phonetics.segment_classifier import (
     CONSONANT_IPA,
+    PLACE_RULE_CUE,
     _estimate_consonant_ipa,
 )
 from audiotools.phonetics.segment_types import FrameFeatures, HOP_MS, Segment
@@ -212,6 +213,7 @@ def _italian_stop_releases(
         stop.voicing = voice
         stop.ipa = CONSONANT_IPA[(stop.label, voice, place)]
         stop.cue_values["release_centroid_hz"] = release.centroid
+        stop.cue_values[PLACE_RULE_CUE] = 1.0
         out[-1:] = [stop, trim_vowel(vowel, j + 1, round(vowel.end_s * sr / hop))]
     return out
 
@@ -300,6 +302,7 @@ def _german_nasal_boundaries(
         # A compact mid-frequency release favors a velar over a dental.
         if stop.ipa == "t" and stop.cue_values.get("ratio_2_4_vs_4_8", 0) > 2:
             stop.place, stop.ipa = "velar", "k"
+            stop.cue_values[PLACE_RULE_CUE] = 1.0
         if stop.place not in ("velar", "alveolar", "bilabial"):
             continue
         for a, b, label in ((start, split, "VOWEL"), (split, end, "NASAL")):
@@ -390,6 +393,7 @@ def _recover_prevoiced_b(segments: List[Segment], y: np.ndarray, sr: int) -> Lis
         return segments
     burst.place, burst.voicing, burst.ipa = place, "voiced", "b"
     burst.cue_values.update(cues, prevoice_peak_hz=peak)
+    burst.cue_values[PLACE_RULE_CUE] = 1.0
     return [
         *segments[: first - 1],
         replace(segments[first - 1], end_s=start),
