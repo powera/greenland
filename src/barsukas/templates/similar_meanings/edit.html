@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Similar meaning group{% endblock %}
+{% macro rows(lemmas, selected) %}
+<div class="list-group mb-3">
+    {% for item in lemmas %}
+    <label class="list-group-item">
+        <input class="form-check-input me-2" type="checkbox" name="members" value="{{ item.id }}" {% if selected %}checked{% endif %}>
+        <strong>{{ item.lemma_text }}</strong> · {{ item.guid }} · {{ item.pos_subtype }}
+        <span class="text-muted d-block ms-4">{{ item.definition_text }}</span>
+    </label>
+    {% endfor %}
+</div>
+{% endmacro %}
+{% block content %}
+<a href="{{ url_for('similar_meanings.index') }}">All similar meanings</a>
+<h2 class="mt-3">{{ 'Similar meaning group' if group else 'New similar meaning group' }}</h2>
+<form method="post">
+    <fieldset {% if config.READONLY %}disabled{% endif %}>
+        <div class="row mb-3">
+            <label class="col">Group name<input class="form-control" name="label" value="{{ label }}"></label>
+            <label class="col">Part of speech
+                <select class="form-select" name="pos">
+                    {% for item in choices if not (members or group) or item == pos %}
+                    <option {% if item == pos %}selected{% endif %}>{{ item }}</option>
+                    {% endfor %}
+                </select>
+            </label>
+        </div>
+        <label class="d-block mb-3">Editorial notes<textarea name="notes" class="form-control">{{ notes }}</textarea></label>
+        <h5>Members</h5>
+        <p>Select at least two lemmas. Uncheck a member to remove it. Changes take effect when you save.</p>
+        {{ rows(members, true) }}
+        {% if not config.READONLY %}
+        <div class="input-group mb-3">
+            <input class="form-control" type="search" name="q" value="{{ search }}" placeholder="English lemma or GUID" aria-label="Find members">
+            <button class="btn btn-outline-primary" name="action" value="search">Search</button>
+        </div>
+        {% if search %}
+        <h5>Matching lemmas</h5>
+        {% if not candidates %}<p>No additional matches.</p>{% endif %}
+        {{ rows(candidates, false) }}
+        {% endif %}
+        <button class="btn btn-primary" name="action" value="save">Save group</button>
+        {% endif %}
+    </fieldset>
+</form>
+{% endblock %}

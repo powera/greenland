@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Similar meanings{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>Similar meanings</h2>
+    {% if not config.READONLY %}
+    <a class="btn btn-primary" href="{{ url_for('similar_meanings.edit', add=add) }}">New group</a>
+    {% endif %}
+</div>
+<p>Members share a part of speech and are close enough to avoid as multiple-choice decoys. They needn't be synonyms.</p>
+<form class="row g-2 mb-4" method="get">
+    {% if add %}<input type="hidden" name="add" value="{{ add }}">{% endif %}
+    <div class="col-auto">
+        <select name="pos" class="form-select" aria-label="Part of speech">
+            <option value="">All parts of speech</option>
+            {% for item in choices %}<option {% if item == pos %}selected{% endif %}>{{ item }}</option>{% endfor %}
+        </select>
+    </div>
+    <div class="col"><input class="form-control" name="q" value="{{ search }}" placeholder="Group name" aria-label="Group name"></div>
+    <div class="col-auto"><button class="btn btn-outline-primary">Filter</button></div>
+</form>
+<table class="table align-middle">
+    <thead><tr><th>Group</th><th>Part of speech</th><th>Members</th><th></th></tr></thead>
+    <tbody>
+    {% for group in groups %}
+        <tr>
+            <td>{{ group.concept_label }}</td>
+            <td>{{ group.members[0].lemma.pos_type if group.members else '—' }}</td>
+            <td>({{ group.members|length }}) {{ group.members|map(attribute='lemma.lemma_text')|sort|join(', ') }}</td>
+            <td><a href="{{ url_for('similar_meanings.edit', group_id=group.id, add=add) }}">{{ 'View' if config.READONLY else ('Add here' if add else 'Edit') }}</a></td>
+        </tr>
+    {% else %}<tr><td colspan="4">No matching groups.</td></tr>{% endfor %}
+    </tbody>
+</table>
+{% endblock %}

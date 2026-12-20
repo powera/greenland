@@ -7,6 +7,23 @@
 
 {% include 'lemmas/sections/details.html' %}
 
+<section class="card mb-4">
+    <div class="card-header"><a href="{{ url_for('similar_meanings.index', pos=lemma.pos_type) }}">Similar meanings</a></div>
+    <div class="card-body">
+        {% for group in similar_groups|sort(attribute='concept_label') %}
+        <p><a class="fw-bold me-2" href="{{ url_for('similar_meanings.edit', group_id=group.id) }}">{{ group.concept_label }}</a>
+            {% for member in group.members if member.lemma_id != lemma.id %}
+            <a href="{{ url_for('lemmas.view_lemma', lemma_id=member.lemma_id) }}" title="{{ member.lemma.definition_text }}">{{ member.lemma.lemma_text }}</a>{{ ' · ' if not loop.last }}
+            {% endfor %}
+        </p>
+        {% else %}<p>No similar meanings recorded.</p>{% endfor %}
+        {% if lemma.guid and not config.READONLY %}
+        <a class="btn btn-sm btn-outline-primary" href="{{ url_for('similar_meanings.index', pos=lemma.pos_type, add=lemma.id) }}">Add to existing group</a>
+        <a class="btn btn-sm btn-outline-secondary" href="{{ url_for('similar_meanings.edit', add=lemma.id) }}">Create group</a>
+        {% endif %}
+    </div>
+</section>
+
 {% include 'lemmas/sections/translations.html' %}
 
 {% include 'lemmas/sections/coverage.html' %}

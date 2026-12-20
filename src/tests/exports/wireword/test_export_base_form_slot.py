@@ -227,3 +227,28 @@ def test_base_grammatical_form_by_language(
     language: str, pos_type: str, expected: Optional[str]
 ) -> None:
     assert get_base_grammatical_form(language, pos_type) == expected
+
+
+@pytest.mark.parametrize("pos", ["noun", "verb"])
+def test_similar_meaning_peers(engine: Engine, tmp_path: Path, pos: str) -> None:
+    from storage.crud.lemma_relation import save_similar_meaning
+
+    for number, text in enumerate(("one", "two", "three"), start=1):
+        _add_word(
+            engine,
+            guid=f"T{number}",
+            lemma_text=text,
+            pos_type=pos,
+            language="lt",
+            translation=text,
+            forms=[],
+            level=number,
+        )
+    with Session(engine) as db:
+        ids = [item.id for item in db.query(Lemma).filter(Lemma.guid != "T3")]
+        save_similar_meaning(db, "test", ids)
+        db.commit()
+    words = _export(engine, tmp_path, "lt", verbs=pos == "verb")
+    assert words["T1"]["similar_meaning_guids"] == ["T2"]
+    assert words["T2"]["similar_meaning_guids"] == ["T1"]
+    assert "similar_meaning_guids" not in words["T3"]

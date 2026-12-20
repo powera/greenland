@@ -1,6 +1,6 @@
 """CRUD for lemma relation groups (``storage.models.lemma_relation``).
 
-A lemma belongs to at most one group of a given ``relation_type``.  The model
+Except for named similar meaning groups, a lemma belongs to at most one group of a given ``relation_type``.  The model
 leaves that to application logic, and :func:`link_lemmas` is where it is kept:
 linking lemmas that already sit in two different groups is reported as a
 conflict and changes nothing, because merging word families is a call for a
@@ -16,7 +16,12 @@ from typing import List, Optional, Sequence
 
 from sqlalchemy.orm import Session
 
-from storage.models.lemma_relation import LemmaRelationGroup, LemmaRelationMember
+from storage.models.lemma_relation import (
+    RELATION_TYPE_SIMILAR_MEANING,
+    LemmaRelationGroup,
+    LemmaRelationMember,
+)
+from storage.models.schema import Lemma
 
 
 @dataclass
@@ -44,7 +49,7 @@ class LinkResult:
 def get_relation_group(
     session: Session, lemma_id: int, relation_type: str
 ) -> Optional[LemmaRelationGroup]:
-    """The group of ``relation_type`` that ``lemma_id`` belongs to, if any."""
+    """Return the first matching group. Similar meanings can have more than one."""
     return (
         session.query(LemmaRelationGroup)
         .join(LemmaRelationMember, LemmaRelationMember.group_id == LemmaRelationGroup.id)
@@ -77,6 +82,9 @@ def link_lemmas(
 ) -> LinkResult:
     """Put ``lemma_ids`` in one group of ``relation_type``.
 
+    Similar meanings use the exact group label, allowing overlaps.
+    For other types:
+
     * None of them in a group: a new group labelled ``concept_label``.
     * Some in exactly one group: the others join it (its label is kept).
     * Some in two or more different groups: nothing changes, and the result
@@ -95,6 +103,9 @@ def link_lemmas(
     distinct_ids = list(dict.fromkeys(lemma_ids))
     if len(distinct_ids) < 2:
         raise ValueError("A relation group needs at least two distinct lemmas")
+
+    if relation_type == RELATION_TYPE_SIMILAR_MEANING:
+        return save_similar_meaning(session, concept_label, distinct_ids, notes, extend=True)
 
     existing_rows = (
         session.query(LemmaRelationMember.lemma_id, LemmaRelationMember.group_id)
@@ -131,3 +142,81 @@ def link_lemmas(
         added.append(lemma_id)
     session.flush()
     return LinkResult(group=group, created=created, added_lemma_ids=added)
+
+
+def validate_similar_meaning(lemmas: Sequence[Lemma]) -> str:
+    """Return the shared POS or reject a group that cannot round-trip."""
+    if len({item.guid for item in lemmas}) < 2 or any(not item.guid for item in lemmas):
+        raise ValueError("Select at least two distinct lemmas with GUIDs.")
+    pos = lemmas[0].pos_type
+    if not pos or any(item.pos_type != pos for item in lemmas):
+        raise ValueError("All members must have the same part of speech.")
+    return pos
+
+
+def save_similar_meaning(
+    session: Session,
+    label: str,
+    lemma_ids: Sequence[int],
+    notes: Optional[str] = None,
+    *,
+    group_id: Optional[int] = None,
+    extend: bool = False,
+) -> LinkResult:
+    """Create or edit a named group. Only explicit extension joins by label."""
+    label = label.strip()
+    if not label or "|" in label:
+        raise ValueError("Enter a group name without the release separator |.")
+    groups = session.query(LemmaRelationGroup).filter_by(
+        relation_type=RELATION_TYPE_SIMILAR_MEANING
+    )
+    named = groups.filter_by(concept_label=label).one_or_none()
+    group = groups.filter_by(id=group_id).one_or_none() if group_id is not None else None
+    if group_id is not None and group is None:
+        raise ValueError("Similar meaning group not found.")
+    if extend and group_id is None:
+        group = named
+    if named is not None and named != group:
+        raise ValueError("This group name is already in use.")
+    previous = {member.lemma_id for member in group.members} if group else set()
+    desired = set(lemma_ids)
+    if extend:
+        desired.update(previous)
+    lemmas = session.query(Lemma).filter(Lemma.id.in_(desired)).all()
+    if len(lemmas) != len(desired):
+        raise ValueError("Unknown lemma in group.")
+    pos = validate_similar_meaning(lemmas)
+    created = group is None
+    if group is None:
+        group = LemmaRelationGroup(relation_type=RELATION_TYPE_SIMILAR_MEANING)
+        session.add(group)
+    elif any(member.lemma.pos_type != pos for member in group.members):
+        raise ValueError("Cannot change a group's part of speech.")
+    group.concept_label = label
+    if not extend or notes is not None:
+        group.notes = notes
+    added = sorted(desired - previous)
+    group.members = [member for member in group.members if member.lemma_id in desired]
+    group.members.extend(LemmaRelationMember(lemma_id=item_id) for item_id in added)
+    session.flush()
+    return LinkResult(group=group, created=created, added_lemma_ids=added)
+
+
+def similar_meaning_guids(session: Session) -> dict[str, list[str]]:
+    """Expand each group independently, including peers from other export levels."""
+    rows = (
+        session.query(LemmaRelationMember.group_id, Lemma.guid, Lemma.pos_type)
+        .join(Lemma, Lemma.id == LemmaRelationMember.lemma_id)
+        .join(LemmaRelationGroup, LemmaRelationGroup.id == LemmaRelationMember.group_id)
+        .filter(LemmaRelationGroup.relation_type == RELATION_TYPE_SIMILAR_MEANING)
+    )
+    groups: dict[tuple[int, str], set[str]] = {}
+    for group_id, guid, pos in rows:
+        if guid:
+            groups.setdefault((group_id, pos), set()).add(guid)
+    peers: dict[str, set[str]] = {}
+    for members in groups.values():
+        if len(members) > 1:
+            for member in members:
+                peers.setdefault(member, set()).update(members - {member})
+    return {key: sorted(values) for key, values in peers.items()}

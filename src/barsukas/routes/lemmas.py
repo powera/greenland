@@ -451,6 +451,7 @@ def view_lemma(lemma_id: int) -> ResponseReturnValue:
     """Lemma overview: details, translations, and per-language coverage summary."""
     from barsukas.helpers.lemma_display import build_language_coverage_rows
     from storage.crud.concept import get_link_for_lemma
+    from storage.models.lemma_relation import RELATION_TYPE_SIMILAR_MEANING
 
     context = _get_lemma_page_context(lemma_id)
     if context is None:
@@ -477,6 +478,11 @@ def view_lemma(lemma_id: int) -> ResponseReturnValue:
     return render_template(
         "lemmas/view.html",
         active_tab="overview",
+        similar_groups=[
+            member.group
+            for member in context["lemma"].relation_memberships
+            if member.group.relation_type == RELATION_TYPE_SIMILAR_MEANING
+        ],
         concept_link=concept_link,
         coverage_rows=coverage_rows,
         queued_tasks=queued_tasks,
