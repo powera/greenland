@@ -1,7 +1,7 @@
 # phonetics/
 
-Audio-to-IPA for TTS review, from waveform and FFT measurements only (no ML
-models). Moved here from the `audio/` submodule's `qualityreview/`; the
+Audio-to-IPA for TTS review, from waveform measurements, rules and fitted
+acoustic profiles. Moved here from the `audio/` submodule's `qualityreview/`; the
 evaluation and calibration harnesses and their data stayed there and import
 this package (run them with `PYTHONPATH=src:audio`).
 
@@ -25,10 +25,7 @@ PYTHONPATH=src python -m audiotools.phonetics.phonetic_segmenter clip.wav --lang
 
 For Italian, the segmenter checks vowel onsets for releases following
 /s/ and a closure, and for voiced closures ending in a brief broadband
-release between vowels. For ambiguous intervocalic /n/ segments it also
-checks the first two formants and the relative energy from 3 to 4.5 kHz
-in the central 40 ms for evidence of /l/. These rules use the waveform
-without the spelling.
+release between vowels.
 Pitch-jump warnings compare adjacent active voiced frames. Internal silence
 warnings exclude leading and trailing padding.
 
@@ -44,6 +41,31 @@ GREENLAND_TEST_MODE=1 PYTHONPATH=src python -m audiotools.phonetics.phonetic_seg
 Omit `--recover-b` to compare the same clip without the experimental
 prevoicing detector. The detector can confuse other voiced stops with /b/.
 Neither the filename nor the expected word is used for classification.
+
+## Internal closures
+
+Even when voicing continues, a consonant can sit between two vowel
+nuclei. Before classification, `_voiced_valleys` brackets local RMS dips
+of at least 8 dB inside speech, leaving at least 60 ms on each side.
+The normal classifier labels all three spans. A dip alone does not
+determine which consonant was spoken.
+
+`medial_recovery.py` revisits short quiet intervals inside speech. Between
+two vowels, or after a nasal or fricative before a vowel, it looks for a
+high-frequency attack that precedes the return of low-frequency energy.
+The search uses 3 ms windows at approximately 1 ms steps. A pause alone
+does not trigger an insertion. The recovered stop carries `high_rise_db`,
+`hf_lead_ms`, `closure_drop_db` and the release time. The normal stop-place
+profile runs on the new burst.
+
+For long voiceless stops after a closure and before a vowel, the same pass
+checks for sustained high-frequency noise after the burst. Four consecutive
+10 ms windows must have at least 5 dB more power above 3.5 kHz than below.
+The earliest qualifying window after the first 20 ms estimates the split.
+`frication_start_ms` marks it on the stop and `frication_balance_db` on the
+fricative describes the tail. This is an estimated acoustic transition,
+not a claim that every affricate represents two phonemes. Word-initial
+clusters and final release noise are outside this pass.
 
 ## `onset_features.py`
 
@@ -94,6 +116,22 @@ A recording can have multiple rows.
 ```sh
 PYTHONPATH=src python -m audiotools.phonetics.word_flags words.tsv --only possible_english
 ```
+
+## Sonorant evidence
+
+For languages with a fitted profile, the shared nasal, lateral and other
+approximant scores decide the manner. The segment's `nasal_log_margin`
+is the nasal log score minus the better of the two alternatives. Positive
+values favor nasal murmur. This does not measure vowel nasalization.
+
+For nasals and approximants with ordered formants, `f3_f2_gap_hz` measures
+F3 minus F2. When vowels have valid measurements, `f3_drop_hz` measures
+median vowel F3 in this clip minus the segment's F3. Positive values mean
+lowered F3. Both are diagnostics. A low F3 can support /ɹ/ but does not
+identify all rhotics. Missing measurements are omitted.
+
+Run the [sound evaluation](../../../audio/qualityreview/eval/README.md)
+to compare their separation on held-out words.
 
 ## Other modules
 

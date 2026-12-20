@@ -69,6 +69,12 @@ NON_PHONEMIC_FRICATIVES: dict[str, dict[str, str]] = {
 # English /ɹ/ has a depressed F3; see place_detection.place_for_approximant.
 RHOTIC_F3_MAX_HZ = 1900.0
 
+
+def has_low_f3(f2: float, f3: float) -> bool:
+    """Require ordered formants before treating a low F3 as rhotic evidence."""
+    return 0 < f2 < f3 < RHOTIC_F3_MAX_HZ
+
+
 _DROP = set("ˈˌːˑ.‿͡ʲʰˠˤ-")
 _REPLACE = {"ɡ": "g", "ɚ": "ər", "ɝ": "ɜr", "ɐ̃": "ɐ", "ʦ": "ts", "ʧ": "tʃ", "ʤ": "dʒ"}
 

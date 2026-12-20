@@ -201,6 +201,47 @@ def compute_frame_features(y: np.ndarray, sr: int) -> List[FrameFeatures]:
     return out
 
 
+# Spectral flatness below this is phonation, not noise. Creaky voice (vocal
+# fry) at word ends has irregular periods that both pitch trackers reject,
+# but its spectrum keeps the vowel's harmonics and formants. On the Dec 2026
+# English eval clips, creak and the breathy-creaky offsets before a closure
+# sat at 0.001-0.006 (the vowels themselves at 0.0005-0.008), while word-
+# initial /h/ sat at 0.015-0.22, aspiration at 0.012-0.27 and /s/ near 0.05.
+CREAK_MAX_FLATNESS = 0.006
+
+
+def _recover_creaky_voicing(frames: List[FrameFeatures], quiet_floor_db: float) -> int:
+    """Mark tonal frames the pitch trackers missed as voiced; return how many.
+
+    Without this, creak inside or at the end of a sonorant flips the voicing
+    flag, which forces a boundary and leaves a "voiceless" piece that the
+    classifier calls /h/ or a fricative. A frame is recovered only when it
+    is above the quiet floor, tonal by flatness, and connected through other
+    such frames to a frame that is already voiced. F0 stays 0: the period
+    is not measurable, and F0 statistics only use frames with F0 > 0.
+    """
+    n = len(frames)
+    candidate = [
+        not f.voiced and f.rms_db >= quiet_floor_db and f.flatness < CREAK_MAX_FLATNESS
+        for f in frames
+    ]
+    recovered = [False] * n
+    for step in (1, -1):
+        order = range(n) if step == 1 else range(n - 1, -1, -1)
+        reachable = False
+        for i in order:
+            if frames[i].voiced:
+                reachable = True
+            elif candidate[i] and reachable:
+                recovered[i] = True
+            else:
+                reachable = False
+    for i, f in enumerate(frames):
+        if recovered[i]:
+            f.voiced = True
+    return sum(recovered)
+
+
 # ---------- step 3: segmentation by spectral novelty ----------
 
 
@@ -380,6 +421,35 @@ def _f1_jump_boundaries(
             continue
         added.append(i)
     return sorted(set(existing) | set(added))
+
+
+def _voiced_valleys(
+    frames: List[FrameFeatures], boundaries: List[int], quiet_floor_db: float
+) -> List[int]:
+    """Bracket a short constriction inside a continuous voiced interval.
+
+    Look for two nuclei separated by a local dip even when the whole run
+    stays above the quiet floor. Use the half-prominence crossings as the
+    two edges. The ordinary classifier decides what fills the interval.
+    """
+    flank = round(60 / HOP_MS)
+    added: List[int] = []
+    for a, b in zip(boundaries, boundaries[1:]):
+        # find_boundaries already split every crossing of the quiet floor.
+        if b - a < 2 * flank + 2 or frames[a].rms_db < quiet_floor_db:
+            continue
+        levels = np.array([f.rms_db for f in frames[a:b]])
+        _, shape = find_peaks(-levels, prominence=8, width=(1.5, 9))
+        last = a
+        for left, right in zip(shape["left_ips"], shape["right_ips"]):
+            start, end = a + int(np.ceil(left)), a + int(np.ceil(right))
+            if start - last < flank or b - end < flank or end - start < 2:
+                continue
+            if not all(f.voiced for f in frames[start - 3 : end + 3]):
+                continue
+            added.extend((start, end))
+            last = end
+    return sorted(boundaries + added)
 
 
 def _split_aspirated_bursts(frames: List[FrameFeatures], boundaries: List[int]) -> List[int]:

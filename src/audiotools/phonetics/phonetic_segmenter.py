@@ -10,7 +10,7 @@ Takes a WAV file, produces a timeline of phone-like segments:
     0.288s - 0.402s   APPROXIMANT  (voiced, formant transition)
     ...
 
-Method (no ML, all FFT/DSP):
+Method (signal processing, rules and fitted acoustic profiles):
 
 1. STFT with 25 ms window, 10 ms hop.
 2. Per-frame features derived from the magnitude spectrum:
@@ -41,6 +41,7 @@ This module holds the pipeline order (analyze) and the CLI. The steps live in:
     segment_classifier  step 4: rule classifier, relabel and merge passes
     vowel_templates     vowel formant templates and the vowel classifier
     onset_recovery      word-initial consonants folded into the first vowel
+    medial_recovery     weak releases and sustained frication after internal closures
     language_rules      English, Italian, German, Dutch, Portuguese refinements
     segmenter_report    HTML and text output
 
@@ -72,8 +73,10 @@ from audiotools.phonetics.frame_features import (
     _artifact_notes,
     _estimate_syllable_rate,
     _f1_jump_boundaries,
+    _recover_creaky_voicing,
     _segment_stats,
     _split_aspirated_bursts,
+    _voiced_valleys,
     compute_frame_features,
     find_boundaries,
 )
@@ -81,12 +84,12 @@ from audiotools.phonetics.language_rules import (
     _german_nasal_boundaries,
     _german_secondary_release,
     _german_transitions,
-    _italian_laterals,
     _italian_stop_releases,
     _opening_fragments,
     _recover_prevoiced_b,
     _refine_word_edges,
 )
+from audiotools.phonetics.medial_recovery import recover_medial_releases
 from audiotools.phonetics.onset_features import SAMPLE_RATE as ONSET_SR
 from audiotools.phonetics.onset_features import (
     StopPlace,
@@ -105,8 +108,11 @@ from audiotools.phonetics.place_detection import (
 )
 from audiotools.phonetics.segment_classifier import (
     MEASURED_LANGUAGES,
+    _absorb_frame_fragments,
     _absorb_vowel_fragments,
+    _drop_misplaced_h,
     _apply_manner_profile,
+    _sonorant_cues,
     _apply_stop_place_profile,
     _coalesce_nonspeech,
     _demote_noise_floor_bursts,
@@ -368,10 +374,12 @@ def analyze(
     silence_floor = noise_floor + 6.0
     # Quiet floor: 20 dB below peak, but always above silence_floor.
     quiet_floor = max(silence_floor + 3.0, -22.0)
+    _recover_creaky_voicing(frames, quiet_floor)
 
     boundaries = find_boundaries(frames, quiet_floor_db=quiet_floor)
     boundaries = _split_aspirated_bursts(frames, boundaries)
     boundaries = _f1_jump_boundaries(y, sr, frames, boundaries)
+    boundaries = _voiced_valleys(frames, boundaries, quiet_floor)
 
     segments: List[Segment] = []
     hop_samples = int(round(HOP_MS * sr / 1000))
@@ -438,6 +446,7 @@ def analyze(
     segments = _apply_manner_profile(segments, y, sr, profiles, language)
     if stop is not None:
         segments = _anchor_mandarin_stop(segments, y, sr, stop[1])
+    segments = _absorb_frame_fragments(segments)
     segments = _populate_voicing_and_place(segments)
     if language == "de":
         segments = _german_nasal_boundaries(segments, frames, sr)
@@ -462,8 +471,11 @@ def analyze(
         _refine_word_edges(segments, language)
     if language == "it":
         segments = _italian_stop_releases(segments, frames, sr)
-        _italian_laterals(segments, y, sr)
+    segments = recover_medial_releases(segments, y, sr)
+    segments = _drop_misplaced_h(segments, language)
+    segments = _coalesce_nonspeech(segments)
     _apply_stop_place_profile(segments, y, sr, profiles, language)
+    _sonorant_cues(segments)
     _language_symbols(segments, language)
     f0_std = float(np.std(voiced_f0s)) if voiced_f0s else 0.0
     syll_rate = _estimate_syllable_rate(frames, duration_s)
