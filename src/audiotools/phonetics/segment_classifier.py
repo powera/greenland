@@ -781,6 +781,12 @@ def _apply_manner_profile(
 
 _STOP_PAIRS = {"bilabial": ("p", "b"), "alveolar": ("t", "d"), "velar": ("k", "g")}
 
+# Set (to 1.0) in a stop's cue_values by a language rule that decided its
+# place: the Italian /p/-/t/ release after /s/, the German t -> k before a
+# nasal, the German prevoiced /b/ recovery. _apply_stop_place_profile keeps
+# those places instead of re-deciding them.
+PLACE_RULE_CUE = "place_rule"
+
 
 def _apply_stop_place_profile(
     segments: List[Segment],
@@ -791,12 +797,16 @@ def _apply_stop_place_profile(
 ) -> None:
     """Replace each released stop's place with the burst profile's choice.
 
-    Voicing is kept. Voice bars written D have no release to measure.
+    Voicing is kept. Voice bars written D have no release to measure. A stop
+    whose place a language rule decided (PLACE_RULE_CUE) keeps it: this pass
+    runs last, and before the cue existed it silently undid those rules.
     """
     if profiles is None or language not in profiles.languages:
         return
     for s in segments:
         if s.label != "STOP-BURST" or s.ipa not in ("p", "t", "k", "b", "d", "g"):
+            continue
+        if s.cue_values.get(PLACE_RULE_CUE):
             continue
         values = burst_features(s, y, sr)
         if not values:
@@ -980,3 +990,37 @@ def _merge_micro_segments(segments: List[Segment]) -> List[Segment]:
                     continue
             i += 1
     return merged
+
+
+# A VOWEL segment this short next to another VOWEL is a fragment of the same
+# vowel: boundary detection split it, and it would print a second symbol
+# ("oo", "ae"). On the Dec 2026 eval set (all languages, both splits) about
+# 450 such fragments aligned to no reference symbol. Merging fragments up to
+# 50 ms on either side cut broad error from ~0.71 to ~0.69 on held-out words
+# in every language; 40 and 60 ms scored about the same.
+VOWEL_FRAGMENT_MAX_MS = 50.0
+_ADJACENT_S = 0.011  # one hop of slack between neighbouring segments
+
+
+def _absorb_vowel_fragments(segments: List[Segment]) -> List[Segment]:
+    """Merge a short VOWEL fragment into the VOWEL segment beside it.
+
+    Runs before vowel labelling, so the merged span is labelled from its
+    whole formant track. Voicing follows the longer side.
+    """
+    out = list(segments)
+    i = 0
+    while i < len(out) - 1:
+        left, right = out[i], out[i + 1]
+        if (
+            left.label == right.label == "VOWEL"
+            and right.start_s - left.end_s < _ADJACENT_S
+            and min(left.duration_ms(), right.duration_ms()) <= VOWEL_FRAGMENT_MAX_MS
+        ):
+            longer = left if left.duration_ms() >= right.duration_ms() else right
+            merged = _merge_pair(left, right)
+            merged.voicing = longer.voicing
+            out[i : i + 2] = [merged]
+            continue
+        i += 1
+    return out
