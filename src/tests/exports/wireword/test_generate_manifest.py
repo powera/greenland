@@ -455,3 +455,39 @@ def test_generate_manifest_adds_median_frequency_rank(tmp_path: Path) -> None:
         {"level": 120, "name": {"en": "Food 2"}, "freq_rank": 300},
         {"level": 130, "name": {"en": "Unranked"}},
     ]
+
+
+def test_english_group_labels_cover_all_subtypes() -> None:
+    from exports.wireword.group_labels.en import GROUP_LABELS
+    from storage.models.guid_prefixes import SUBTYPE_DEFS
+
+    assert GROUP_LABELS.keys() == SUBTYPE_DEFS.keys()
+    for pos, definitions in SUBTYPE_DEFS.items():
+        assert GROUP_LABELS[pos].keys() == definitions.keys()
+        assert all(label.strip() for label in GROUP_LABELS[pos].values())
+
+
+def test_manifest_groups_are_scoped_to_shipped_words_and_part_of_speech(tmp_path: Path) -> None:
+    _write_json_file(
+        _write_level_file(tmp_path),
+        json.dumps(
+            [
+                {"word_type": "noun", "group_id": "shape", "group": "Shape"},
+                {"word_type": "verb", "group_id": "emotional_state", "group": "Emotional State"},
+                {"word_type": "noun", "group": "Legacy"},
+            ]
+        ),
+    )
+    _write_json_file(
+        _write_level_file(tmp_path, 6, 10),
+        json.dumps([{"word_type": "adjective", "group_id": "shape", "group": "Shape"}]),
+    )
+    success, path = generate_manifest(str(tmp_path), "es")
+    assert success
+    manifest = _load_manifest(path)
+    assert manifest["config"]["groups"] == {
+        "noun": {"shape": {"name": {"en": "Shapes"}}},
+        "adjective": {"shape": {"name": {"en": "Describing shapes"}}},
+        "verb": {"emotional_state": {"name": {"en": "Feelings (verbs)"}}},
+    }
+    assert manifest["word_files"][0]["groups"] == ["Emotional State", "Legacy", "Shape"]

@@ -794,6 +794,7 @@ class WirewordExporter:
                 wireword.update(
                     {
                         "corpus": decoy_pool_name(entry["trakaido_level"], is_verb=False),
+                        "group_id": entry["subtype"],
                         "group": resolve_group_label(
                             entry["subtype"], self.source_language, session
                         ),
@@ -889,7 +890,7 @@ class WirewordExporter:
                         wireword["emoji_all"] = lemma_emoji_values
 
                 # Add tags based on subtype and level
-                tags = [entry["subtype"], f"level_{entry['trakaido_level']}"]
+                tags = [wireword["group_id"], f"level_{entry['trakaido_level']}"]
                 if lemma.verified:
                     tags.append("verified")
                 wireword["tags"] = tags
@@ -1694,12 +1695,12 @@ class WirewordExporter:
                     if self.debug:
                         wireword["cognate_score"] = verb_cognate_result.score
                         wireword["cognate_reason_codes"] = list(verb_cognate_result.reasons)
+                group_id = lemma.pos_subtype or "action"
                 wireword.update(
                     {
                         "corpus": decoy_pool_name(effective_lemma_level, is_verb=True),
-                        "group": resolve_group_label(
-                            lemma.pos_subtype or "action", self.source_language, session
-                        ),
+                        "group_id": group_id,
+                        "group": resolve_group_label(group_id, self.source_language, session),
                         "level": effective_lemma_level,
                         "word_type": "verb",
                     }
@@ -1776,7 +1777,7 @@ class WirewordExporter:
                         wireword["emoji_all"] = lemma_emoji_values
 
                 # Add tags
-                tags = [lemma.pos_subtype or "action", f"level_{effective_lemma_level}"]
+                tags = [group_id, f"level_{effective_lemma_level}"]
                 if lemma.verified:
                     tags.append("verified")
                 wireword["tags"] = tags

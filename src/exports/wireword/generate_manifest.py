@@ -29,6 +29,7 @@ from storage.backend.config import DataSourceConfig
 from storage.backend.factory import create_session
 from storage.crud.curriculum_level import list_curriculum_levels, manifest_entries
 from storage.translation_helpers import LANGUAGE_NAMES
+from exports.wireword.group_labels import build_manifest_groups
 from exports.wireword.readings import get_manifest_reading_config
 
 # Configure logging
@@ -76,6 +77,7 @@ def get_word_file_stats(filepath: str) -> Dict[str, Any]:
 
         levels: set[int] = set()
         groups: set[str] = set()
+        identities: set[tuple[str, str]] = set()
         frequency_ranks: Dict[int, List[int]] = {}
 
         for item in data:
@@ -87,11 +89,21 @@ def get_word_file_stats(filepath: str) -> Dict[str, Any]:
                         frequency_ranks.setdefault(item["level"], []).append(rank)
                 if "group" in item and item["group"]:
                     groups.add(item["group"])
+                word_type = item.get("word_type")
+                group_id = item.get("group_id")
+                if (
+                    isinstance(word_type, str)
+                    and word_type
+                    and isinstance(group_id, str)
+                    and group_id
+                ):
+                    identities.add((word_type, group_id))
 
         return {
             "count": len(data),
             "levels": sorted(levels),
             "groups": sorted(groups),
+            "group_identities": sorted(identities),
             "frequency_ranks": frequency_ranks,
         }
     except (json.JSONDecodeError, IOError):
@@ -300,6 +312,7 @@ def generate_manifest(
 
     level_files = sorted(glob.glob(level_file_pattern), key=_level_sort_key)
     shipped_levels: Set[int] = set()
+    shipped_groups: set[tuple[str, str]] = set()
     frequency_ranks: Dict[int, List[int]] = {}
 
     for filepath in level_files:
@@ -320,6 +333,7 @@ def generate_manifest(
 
         file_stats = get_word_file_stats(filepath)
         shipped_levels.update(file_stats.get("levels", []))
+        shipped_groups.update(file_stats.get("group_identities", []))
         for rank_level, ranks in file_stats.get("frequency_ranks", {}).items():
             frequency_ranks.setdefault(rank_level, []).extend(ranks)
         file_entry: Dict[str, Any] = {
@@ -337,6 +351,9 @@ def generate_manifest(
             file_entry["groups"] = file_stats["groups"]
 
         manifest["word_files"].append(file_entry)
+
+    if shipped_groups:
+        manifest["config"]["groups"] = build_manifest_groups(shipped_groups)
 
     if level_metadata:
         manifest_levels = build_manifest_levels(
