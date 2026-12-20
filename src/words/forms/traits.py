@@ -140,7 +140,7 @@ _ARTICLE_GENDER_MAP: Dict[str, List[Tuple[str, Optional[str]]]] = {
         ("de ", "common"),
     ],
     # No fr/es entries: their translations are stored without articles, and
-    # their noun gender comes from lape (words.grammar_fact_tasks).
+    # their noun gender comes from lape2 (agents.lape2).
     "pt": [
         ("o ", "masculine"),
         ("a ", "feminine"),

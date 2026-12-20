@@ -7,7 +7,7 @@ from typing import Literal
 
 from storage.config.grammar_fact_registry import GRAMMAR_FACT_DEFINITIONS
 from storage.config.lemma_fact_registry import LEMMA_FACT_DEFINITIONS
-from words.grammar_fact_tasks.systems import AUXILIARY_SYSTEMS, GENDER_SYSTEMS, REFLEXIVITY_SYSTEMS
+from words.grammar_fact_systems import AUXILIARY_SYSTEMS, GENDER_SYSTEMS, REFLEXIVITY_SYSTEMS
 
 Kind = Literal["classification", "principal_part", "override", "concept"]
 
@@ -161,3 +161,19 @@ SPECS: tuple[FactSpec, ...] = (
 )
 
 CATALOG = {spec.fact_type: spec for spec in SPECS}
+
+
+def supported_languages() -> list[str]:
+    """Every language some per-language fact covers; the default request scope."""
+    return sorted(
+        {language for spec in SPECS if spec.kind != "concept" for language in spec.languages()}
+    )
+
+
+def applies_to_pos(pos_type: str) -> bool:
+    """Whether any fact, per-language or concept, can be asked for this part of speech."""
+    return any(
+        spec.applies(pos_type, language)
+        for spec in SPECS
+        for language in ((None,) if spec.kind == "concept" else spec.languages())
+    )

@@ -8,7 +8,15 @@ from typing import Any
 
 from sqlalchemy.orm import Session
 
-from agents.lape2.planner import Question, RequestPlan, question_key, source_snapshot, stored_values
+from agents.lape2.catalog import CATALOG
+from agents.lape2.planner import (
+    COPY_FROM,
+    Question,
+    RequestPlan,
+    question_key,
+    source_snapshot,
+    stored_values,
+)
 from langtools.inflection import inflect
 from langtools.zh.measure_words import format_measure_word_list
 from storage.crud.operation_log import log_entity_operation
@@ -30,6 +38,7 @@ class ApplyReport:
     written: int = 0
     rejected: int = 0
     skipped: int = 0
+    copied: int = 0
     errors: dict[str, str] = field(default_factory=dict)
 
 
@@ -288,4 +297,56 @@ def apply_answers(
         else:
             report.rejected += 1
             report.errors[question.key] = "Below confidence threshold"
+    copy_main_variety_facts(session, lemma, plan, current, report)
     return report
+
+
+def copy_main_variety_facts(
+    session: Session,
+    lemma: Lemma,
+    plan: RequestPlan,
+    current: dict[str, str],
+    report: ApplyReport,
+) -> None:
+    """Copy the main variety's value into each planned copy (same word, see COPY_FROM).
+
+    Runs after the answers land, so a main-variety value asked in this same
+    request is the one copied.  Where the main variety has no value (its
+    answer was rejected or uncertain), nothing is copied and the variety stays
+    missing until a later run.
+    """
+    for copy_key in plan.copies:
+        language_code, fact_type = copy_key.split("__", 1)
+        main = COPY_FROM[language_code]
+        spec = CATALOG[fact_type]
+        completion_key = question_key(spec.completion_type, language_code)
+        if completion_key in current:
+            report.skipped += 1
+            continue
+        completion = current.get(question_key(spec.completion_type, main))
+        if not completion or completion == "unconfirmed":
+            report.errors[copy_key] = f"Not copied: {main} has no confident value"
+            continue
+        notes = f"Copied from {main} (same word)"
+        value = completion
+        if spec.kind == "override" and completion == "override":
+            value = current[question_key(fact_type, main)]
+            _put_grammar(session, lemma.id, language_code, fact_type, value, notes)
+            current[copy_key] = value
+        _put_grammar(session, lemma.id, language_code, spec.completion_type, completion, notes)
+        current[completion_key] = completion
+        log_entity_operation(
+            session,
+            source="agents/lape2",
+            operation_type="grammar_fact_generated",
+            entity_guid=lemma.guid,
+            lemma_id=lemma.id,
+            fact={
+                "fact_type": fact_type,
+                "language_code": language_code,
+                "value": value,
+                "completion": completion,
+                "copied_from": main,
+            },
+        )
+        report.copied += 1

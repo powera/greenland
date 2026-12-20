@@ -1,4 +1,11 @@
-"""Coverage, exact request previews, and population without task presets."""
+"""Coverage, exact request previews, and population without task presets.
+
+``populate`` asks each actionable lemma's missing facts in one request.  By
+default each lemma runs locally through ``do_populate_grammar_facts``,
+``--throttle`` seconds apart; ``--use-workqueue`` enqueues
+``words.grammar_facts`` tasks for the Barsukas worker instead, and ``--batch``
+sends OpenAI batches.  All three run ``LAPE2_JOB``.
+"""
 
 from __future__ import annotations
 
@@ -7,9 +14,10 @@ import json
 import logging
 import math
 import sys
+import time
 from collections import Counter
 from pathlib import Path
-from typing import Any
+from typing import Any, Sequence
 
 from sqlalchemy.orm import Session
 
@@ -20,7 +28,7 @@ from agents.common.common_args import (
     add_pos_type_args,
     get_data_source_config,
 )
-from agents.lape2.catalog import CATALOG
+from agents.lape2.catalog import CATALOG, supported_languages
 from agents.lape2.planner import RequestPlan, plan_request
 from agents.lape2.query import build_query
 from clients.unified_client import UnifiedLLMClient
@@ -29,8 +37,13 @@ from constants import DEFAULT_MODEL
 from storage.backend import create_session
 from storage.backend.config import BackendType
 from words.lemma_selection import get_lemmas_for_agent
-from workqueue.handlers.words.lape2 import LAPE2_JOB
-from workqueue.llm_batch import DEFAULT_ITEMS_PER_BATCH, run_inline
+from workqueue.handlers.words.lape2 import (
+    LAPE2_JOB,
+    do_populate_grammar_facts,
+    grammar_facts_state,
+)
+from workqueue.llm_batch import DEFAULT_ITEMS_PER_BATCH
+from workqueue.task_queue import EnqueueSummary, TaskRequest, TaskType, enqueue_tasks
 
 
 def get_argument_parser() -> argparse.ArgumentParser:
@@ -44,14 +57,7 @@ def get_argument_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--languages",
         nargs="+",
-        choices=sorted(
-            {
-                language
-                for spec in CATALOG.values()
-                if spec.kind != "concept"
-                for language in spec.languages()
-            }
-        ),
+        choices=supported_languages(),
         help="Default: all supported languages with existing translations",
     )
     parser.add_argument(
@@ -71,6 +77,12 @@ def get_argument_parser() -> argparse.ArgumentParser:
     add_backend_args(parser)
     parser.add_argument("--db-path", help="SQLite database override")
     parser.add_argument("--model", default=DEFAULT_MODEL)
+    parser.add_argument(
+        "--throttle",
+        type=float,
+        default=1.0,
+        help="Seconds between LLM calls for a local populate (default: 1.0)",
+    )
     parser.add_argument("--min-confidence", type=float, default=0.7)
     parser.add_argument(
         "--retry-uncertain", action="store_true", help="Include previously low-confidence questions"
@@ -80,6 +92,11 @@ def get_argument_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument("--yes", "-y", action="store_true", help="Confirm batch submission")
     parser.add_argument("--debug", action="store_true")
+    parser.add_argument(
+        "--use-workqueue",
+        action="store_true",
+        help="With populate: enqueue words.grammar_facts tasks for the barsukas worker",
+    )
     parser.add_argument(
         "--batch",
         action="store_true",
@@ -94,29 +111,52 @@ def get_argument_parser() -> argparse.ArgumentParser:
     return parser
 
 
+def enqueue_grammar_fact_work(
+    session: Session,
+    states: Sequence[dict[str, Any]],
+    dry_run: bool = False,
+) -> EnqueueSummary:
+    """Enqueue one ``words.grammar_facts`` task per lemma state."""
+    requests = [
+        TaskRequest(
+            task_type=TaskType.WORDS_GRAMMAR_FACTS,
+            target_type="lemma",
+            target_id=state["lemma_id"],
+            payload={
+                "schema_version": 1,
+                **state,
+                "source_component": "agents.lape2",
+            },
+            # One task per lemma, like LAPE2_JOB's item key: overlapping
+            # language/fact filters must not spend twice on the same questions.
+            dedup_key=f"{TaskType.WORDS_GRAMMAR_FACTS}:{state['lemma_id']}",
+        )
+        for state in states
+    ]
+    return enqueue_tasks(session, requests, dry_run=dry_run)
+
+
 def select_plans(session: Session, args: argparse.Namespace) -> list[RequestPlan]:
     """Apply the limit to actionable lemmas, rather than the initial candidate pool."""
     selection_args = argparse.Namespace(**{**vars(args), "limit": None})
-    languages = args.languages or sorted(
-        {
-            language
-            for spec in CATALOG.values()
-            if spec.kind != "concept"
-            for language in spec.languages()
-        }
-    )
+    languages = args.languages or supported_languages()
     limit = args.limit if args.limit is not None else (1 if args.command == "preview" else None)
     plans: list[RequestPlan] = []
     for lemma in get_lemmas_for_agent(session, selection_args):
         plan = plan_request(
             session, lemma, languages, facts=args.facts, retry_uncertain=args.retry_uncertain
         )
-        if not plan.questions and not plan.uncertain:
+        if not plan.questions and not plan.uncertain and not plan.copies:
             continue
         plans.append(plan)
-        if limit is not None and sum(bool(item.questions) for item in plans) >= limit:
+        if limit is not None and sum(is_actionable(item) for item in plans) >= limit:
             break
     return plans
+
+
+def is_actionable(plan: RequestPlan) -> bool:
+    """A plan with a question to ask or a main-variety value to copy."""
+    return bool(plan.questions or plan.copies)
 
 
 def main() -> int:
@@ -130,6 +170,12 @@ def main() -> int:
     args.populate = args.command == "populate"
     if args.batch and not args.populate:
         parser.error("--batch requires the populate command")
+    if args.use_workqueue and not args.populate:
+        parser.error("--use-workqueue requires the populate command")
+    if args.use_workqueue and args.batch:
+        parser.error("--use-workqueue and --batch are mutually exclusive")
+    if not math.isfinite(args.throttle) or args.throttle < 0:
+        parser.error("--throttle must not be negative")
     check_batch_args(parser, args)
     config = get_data_source_config(args)
     if config.backend_type == BackendType.JSONL:
@@ -144,11 +190,14 @@ def main() -> int:
     try:
         plans = select_plans(session, args)
         counts = Counter(question.key for plan in plans for question in plan.questions)
+        copy_counts = Counter(key for plan in plans for key in plan.copies)
         print(
-            f"Actionable lemmas: {sum(bool(plan.questions) for plan in plans)}; questions: {sum(counts.values())}; previously uncertain: {sum(len(plan.uncertain) for plan in plans)}"
+            f"Actionable lemmas: {sum(is_actionable(plan) for plan in plans)}; questions: {sum(counts.values())}; copies: {sum(copy_counts.values())}; previously uncertain: {sum(len(plan.uncertain) for plan in plans)}"
         )
         for identifier, count in sorted(counts.items()):
             print(f"  {identifier}: {count} pending")
+        for identifier, count in sorted(copy_counts.items()):
+            print(f"  {identifier}: {count} to copy (same word as the main variety)")
         if args.command == "preview":
             for plan in plans:
                 if plan.questions:
@@ -166,31 +215,53 @@ def main() -> int:
                         )
                     )
             return 0
-        if args.command == "coverage" or args.dry_run or not counts:
+        actionable = [plan for plan in plans if is_actionable(plan)]
+        if args.command == "coverage" or not actionable:
+            return 0
+        # The requested languages, not the plan's: a plan also carries a main
+        # variety added only to serve a copy, which must not widen the request.
+        languages = args.languages or supported_languages()
+        states: list[dict[str, Any]] = [
+            grammar_facts_state(
+                plan.lemma_id, languages, args.facts, args.retry_uncertain, args.min_confidence
+            )
+            for plan in actionable
+        ]
+        if args.dry_run and not args.use_workqueue:
             return 0
         session.close()
         session = create_session(config)
-        states: list[dict[str, Any]] = [
-            {
-                "lemma_id": plan.lemma_id,
-                "languages": list(plan.source["translations"]),
-                "facts": args.facts,
-                "retry_uncertain": args.retry_uncertain,
-                "min_confidence": args.min_confidence,
-            }
-            for plan in plans
-            if plan.questions
-        ]
-        failed = 0
+        if args.use_workqueue:
+            summary = enqueue_grammar_fact_work(session, states, dry_run=args.dry_run)
+            print(f"Enqueued: {summary['enqueued']}")
+            print(f"Skipped (already queued): {summary['skipped']}")
+            if summary["dry_run"]:
+                print("DRY RUN - no work items were enqueued")
+            return 0
         if args.batch:
             run_batch_populate(LAPE2_JOB, states, args, session, "LAPE2 — BUNDLED GRAMMAR")
-        else:
-            client = UnifiedLLMClient.from_config(config)
-            for state in states:
-                outcome = run_inline(session, LAPE2_JOB, [state], client, args.model)[0]
-                print(f"{state['lemma_id']}: {outcome.status}: {outcome.detail}")
-                if outcome.status == "failed":
-                    failed += 1
+            return 0
+        client = UnifiedLLMClient.from_config(config)
+        failed = 0
+        for index, state in enumerate(states):
+            if index and args.throttle > 0:
+                time.sleep(args.throttle)
+            try:
+                result = do_populate_grammar_facts(
+                    session,
+                    state["lemma_id"],
+                    languages=state["languages"],
+                    facts=state["facts"],
+                    retry_uncertain=state["retry_uncertain"],
+                    min_confidence=state["min_confidence"],
+                    model=args.model,
+                    client=client,
+                )
+            except RuntimeError as exc:
+                print(f"{state['lemma_id']}: failed: {exc}")
+                failed += 1
+                continue
+            print(f"{state['lemma_id']}: {result}")
         return 1 if failed else 0
     finally:
         session.close()

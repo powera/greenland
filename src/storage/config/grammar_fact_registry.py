@@ -64,7 +64,7 @@ missing from both, appears in both, or lands in the empty quadrant.
 from __future__ import annotations
 
 from dataclasses import dataclass, replace
-from typing import Any, Dict, Iterable, Mapping, Tuple
+from typing import Dict, Iterable, Mapping, Tuple
 
 from storage.models.variant_form import GENDER_VARIANT_STATUS_FACT
 from storage.translation_helpers import LANGUAGE_FIELDS, TIER_1_LANGUAGES, TIER_2_LANGUAGES
@@ -441,7 +441,7 @@ EXPORTED_FACT_TYPES: Tuple[str, ...] = (
     "1s_present",  # it
     "1s_past",  # it
     "1s_future",  # it
-    # English principal parts are generated once by Lape and then consumed by
+    # English principal parts are generated once by lape2 and then consumed by
     # the mechanical form builder. They are stored for regular verbs too: the
     # database, not a spelling guess, is the durable input to conjugation.
     "past",
@@ -525,18 +525,6 @@ def get_generatable_fact_definitions() -> Dict[str, GrammarFactDefinition]:
         fact_type: definition
         for fact_type, definition in GRAMMAR_FACT_DEFINITIONS.items()
         if definition.generatable
-    }
-
-
-def legacy_supported_fact_types() -> Dict[str, Dict[str, Any]]:
-    """Return the historical dict shape consumed by Lape and workqueue code."""
-    return {
-        fact_type: {
-            "languages": list(definition.languages),
-            "required_pos": list(definition.required_pos),
-            "description": definition.description,
-        }
-        for fact_type, definition in get_generatable_fact_definitions().items()
     }
 
 

@@ -63,7 +63,7 @@ arguments.
 | papuga | Parrot | Pronunciation (IPA, simplified phonetic) |
 | zvirblis | Sparrow | Finds sentence translation work |
 | buivolas | Water Buffalo | Finds pattern/LLM sentence generation work |
-| lape | Fox | Grammar facts generator |
+| lape2 | Fox | Grammar and concept facts, one request per lemma |
 | sarka | Magpie | Plans vocabulary-driven conversation work |
 | strazdas | Thrush | Local TTS audio (eSpeak-NG, Qwen3-TTS) |
 | vieversys | Lark | Cloud TTS audio (OpenAI, Polly, Azure, Google, Gemini) |

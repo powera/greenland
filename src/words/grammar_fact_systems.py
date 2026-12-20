@@ -1,7 +1,7 @@
 """Per-language value sets for the grammar facts that depend on the language.
 
-Read by the task modules' prepare functions and exposed on GrammarFactService
-under the same names for its existing callers.
+Read by lape2's catalog (``agents.lape2.catalog``) for the allowed answers to
+gender, auxiliary and reflexivity questions.
 """
 
 from typing import Any, Dict

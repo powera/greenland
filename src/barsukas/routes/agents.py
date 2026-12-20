@@ -647,40 +647,20 @@ def generate_sentences(lemma_id: int) -> ResponseReturnValue:
     return redirect(url_for("lemmas.view_lemma", lemma_id=lemma_id))
 
 
-@bp.route("/generate-grammar-fact/<lemma:lemma_id>", methods=["POST"])
-def generate_grammar_fact(lemma_id: int) -> ResponseReturnValue:
-    """Generate a grammar fact for a lemma using the LAPE agent (queued via task worker)."""
-    from words.grammar_fact_generation import SUPPORTED_FACT_TYPES, validate_grammar_fact_request
-    from storage.crud.grammar_fact import get_grammar_fact_value
+@bp.route("/generate-grammar-facts/<lemma:lemma_id>", methods=["POST"])
+def generate_grammar_facts(lemma_id: int) -> ResponseReturnValue:
+    """Queue every missing grammar fact for a lemma (lape2, run by the task worker)."""
+    from agents.lape2.catalog import applies_to_pos
 
-    lemma = g.db.query(Lemma).get(lemma_id)
+    lemma = g.db.get(Lemma, lemma_id)
     if not lemma:
         flash("Lemma not found", "error")
         return redirect(url_for("lemmas.list_lemmas"))
-
-    # Get parameters from form
-    fact_type = request.form.get("fact_type", "measure_words")
-    language_code = request.form.get("language_code", "zh")
+    if not applies_to_pos(lemma.pos_type):
+        flash(f"No grammar facts are generated for {lemma.pos_type} lemmas", "warning")
+        return redirect(url_for("lemmas.view_lemma_forms", lemma_id=lemma_id))
 
     try:
-        # Validate fact type is supported
-        if fact_type not in SUPPORTED_FACT_TYPES:
-            flash(f"Unsupported fact type: {fact_type}", "error")
-            return redirect(url_for("lemmas.view_lemma", lemma_id=lemma_id))
-
-        # Check if fact already exists
-        existing_fact = get_grammar_fact_value(g.db, lemma_id, language_code, fact_type)
-        if existing_fact:
-            flash(f"This lemma already has {fact_type}: {existing_fact}", "info")
-            return redirect(url_for("lemmas.view_lemma", lemma_id=lemma_id))
-
-        # Validate request (POS type, language support, translation exists)
-        is_valid, error, _ = validate_grammar_fact_request(lemma, fact_type, language_code, g.db)
-        if not is_valid:
-            flash(error or "Validation failed", "warning")
-            return redirect(url_for("lemmas.view_lemma", lemma_id=lemma_id))
-
-        # Enqueue grammar fact generation task
         result = enqueue_task(
             g.db,
             task_type=TaskType.WORDS_GRAMMAR_FACTS,
@@ -689,29 +669,25 @@ def generate_grammar_fact(lemma_id: int) -> ResponseReturnValue:
             payload={
                 "schema_version": 1,
                 "lemma_id": lemma_id,
-                "fact_type": fact_type,
-                "language_code": language_code,
                 "source_component": "barsukas",
             },
-            dedup_key=f"{TaskType.WORDS_GRAMMAR_FACTS}:{lemma_id}:{language_code}:{fact_type}",
+            dedup_key=f"{TaskType.WORDS_GRAMMAR_FACTS}:{lemma_id}",
         )
 
         if result.created:
             flash(
-                f"Queued {fact_type} generation for {language_code}. A worker will process it shortly.",
+                "Queued generation of all missing grammar facts. "
+                "A worker will process it shortly.",
                 "info",
             )
         else:
-            flash(
-                f"Grammar fact generation already in progress for this lemma.",
-                "warning",
-            )
+            flash("Grammar fact generation is already queued for this lemma.", "warning")
 
     except Exception as e:
         g.db.rollback()
         log_and_flash_error(e, "queuing grammar fact generation")
 
-    return redirect(url_for("lemmas.view_lemma", lemma_id=lemma_id))
+    return redirect(url_for("lemmas.view_lemma_forms", lemma_id=lemma_id))
 
 
 @bp.route("/add-grammar-fact/<lemma:lemma_id>", methods=["POST"])

@@ -39,7 +39,6 @@ from workqueue.handlers.words import (
     handle_words_derivations,
     handle_words_embeddings,
     handle_words_forms,
-    handle_words_grammar_facts,
     handle_words_pronunciations,
     handle_words_synonyms,
     handle_words_translations,
@@ -53,8 +52,7 @@ from workqueue.handlers.words.derivations import VARLE_JOB
 from workqueue.handlers.words.forms import FORMS_JOB
 from workqueue.handlers.words.gender_variant_forms import GENDER_VARIANT_FORMS_JOB
 from workqueue.handlers.words.gender_variants import GENDER_VARIANTS_JOB
-from workqueue.handlers.words.grammar_facts import GRAMMAR_FACT_JOB
-from workqueue.handlers.words.lape2 import LAPE2_JOB
+from workqueue.handlers.words.lape2 import LAPE2_JOB, handle_words_grammar_facts
 from workqueue.handlers.words.pronunciations import PRONUNCIATIONS_JOB
 from workqueue.handlers.words.translations import TRANSLATIONS_JOB
 from workqueue.llm_batch import Job
@@ -126,7 +124,6 @@ LLM_JOBS: Dict[str, Job] = {
     FORMS_JOB.name: FORMS_JOB,
     GENDER_VARIANT_FORMS_JOB.name: GENDER_VARIANT_FORMS_JOB,
     GENDER_VARIANTS_JOB.name: GENDER_VARIANTS_JOB,
-    GRAMMAR_FACT_JOB.name: GRAMMAR_FACT_JOB,
     JONVABALIS_JOB.name: JONVABALIS_JOB,
     PRONUNCIATIONS_JOB.name: PRONUNCIATIONS_JOB,
     SENTENCE_TRANSLATION_JOB.name: SENTENCE_TRANSLATION_JOB,

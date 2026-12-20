@@ -574,8 +574,7 @@ def test_direct_runner_uses_one_call_and_persists_results(session: Session) -> N
         "fr__countability": "countable",
     }
     assert get_llm_job("lape2") is LAPE2_JOB
-    old_job = get_llm_job("lape")
-    assert old_job is not None and old_job.name == "lape"  # old job still intact
+    assert get_llm_job("lape") is None  # lape was retired in favour of lape2
 
 
 def test_disabled_llm_error_propagates(session: Session) -> None:
@@ -875,3 +874,99 @@ def test_prompt_is_canonical_without_mutating_manifest(session: Session) -> None
     assert all(not line.startswith(" ") for line in query.prompt.splitlines())
     assert '"guid"' not in query.prompt
     assert original.source["guid"] == word.guid
+
+
+# --- es-419 through es when both use the same word (planner.COPY_FROM) ---
+
+NOUN_FACTS = ["grammatical_gender", "countability"]
+
+
+def test_same_word_asks_only_es_and_copies_the_answer(session: Session) -> None:
+    word = lemma(session, "dog", es="perro", **{"es-419": "perro"})
+    plan = plan_request(session, word, ["es", "es-419"], facts=NOUN_FACTS)
+    keys = {question.key for question in plan.questions}
+    assert keys == {"es__grammatical_gender", "es__countability"}
+    assert set(plan.copies) == {"es-419__grammatical_gender", "es-419__countability"}
+    report = save(
+        session,
+        plan,
+        {"es__grammatical_gender": answer("masculine"), "es__countability": answer("countable")},
+    )
+    assert (report.written, report.copied) == (2, 2)
+    values = stored_values(session, word.id)
+    assert values["es-419__grammatical_gender"] == "masculine"
+    assert values["es-419__countability"] == "countable"
+    copied = (
+        session.query(GrammarFact)
+        .filter_by(lemma_id=word.id, language_code="es-419", fact_type="grammatical_gender")
+        .one()
+    )
+    assert copied.notes == "Copied from es (same word)"
+
+
+def test_different_words_ask_both_varieties(session: Session) -> None:
+    word = lemma(session, "car", es="coche", **{"es-419": "carro"})
+    plan = plan_request(session, word, ["es", "es-419"], facts=NOUN_FACTS)
+    keys = {question.key for question in plan.questions}
+    assert {"es__grammatical_gender", "es-419__grammatical_gender"} <= keys
+    assert plan.copies == ()
+
+
+def test_es_419_alone_asks_es_only_for_the_facts_it_copies(session: Session) -> None:
+    word = lemma(session, "dog", es="perro", **{"es-419": "perro"})
+    plan = plan_request(session, word, ["es-419"])
+    keys = {question.key for question in plan.questions}
+    es_keys = {key for key in keys if key.startswith("es__")}
+    assert es_keys == {"es__grammatical_gender", "es__countability"}
+    assert not any(key.startswith("es-419__") for key in keys)
+    assert "es__plural" not in keys  # es was not requested, and es-419 has no plural
+
+
+def test_stored_es_value_is_copied_without_a_model_call(session: Session) -> None:
+    word = lemma(session, "dog", es="perro", **{"es-419": "perro"})
+    session.add(
+        GrammarFact(
+            lemma_id=word.id,
+            language_code="es",
+            fact_type="grammatical_gender",
+            fact_value="masculine",
+        )
+    )
+    session.commit()
+    state = {
+        "lemma_id": word.id,
+        "languages": ["es-419"],
+        "facts": ["grammatical_gender"],
+        "min_confidence": 0.7,
+    }
+    client = Mock()
+    outcomes = run_inline(session, LAPE2_JOB, [state], client, "fake-model")
+    assert outcomes[0].status == "written"
+    assert client.generate_chat.call_count == 0
+    assert stored_values(session, word.id)["es-419__grammatical_gender"] == "masculine"
+
+
+def test_regional_gender_word_is_asked_in_both_varieties(session: Session) -> None:
+    word = lemma(session, "radio", es="radio", **{"es-419": "radio"})
+    plan = plan_request(session, word, ["es", "es-419"], facts=NOUN_FACTS)
+    keys = {question.key for question in plan.questions}
+    assert {"es__grammatical_gender", "es-419__grammatical_gender"} <= keys
+    assert plan.copies == ("es-419__countability",)
+
+
+def test_rejected_es_answer_copies_nothing(session: Session) -> None:
+    word = lemma(session, "dog", es="perro", **{"es-419": "perro"})
+    plan = plan_request(session, word, ["es", "es-419"], facts=["countability"])
+    report = save(session, plan, {"es__countability": answer("countable", confidence=0.2)})
+    assert report.copied == 0
+    assert "es-419__countability" in report.errors
+    assert "es-419__countability" not in stored_values(session, word.id)
+
+
+def test_version_two_manifests_read_with_no_copies(session: Session) -> None:
+    word = lemma(session)
+    plan = plan_request(session, word, ["en"], facts=["countability"])
+    data = plan.to_dict()
+    data["version"] = 2
+    del data["copies"]
+    assert RequestPlan.from_dict(json.loads(json.dumps(data))) == plan
