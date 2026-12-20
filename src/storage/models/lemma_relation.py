@@ -15,6 +15,9 @@ This is a relation rather than a form row because neither word belongs to the
 other.  An alternate spelling is the opposite case — one lemma written another
 way — and belongs in ``variant_forms`` instead.
 
+**similar_meaning** — same-POS concepts close enough to avoid as quiz
+decoys. Groups may overlap. Release files use POS instead of subtype.
+
 Out of scope:  Antonyms (big/small), semantic relations (wood/tree).
 
 Release files live in data/release/lemma_relations/{relation_type}/{subtype}.jsonl,
@@ -46,6 +49,8 @@ RELATION_TYPE_DERIVATIONAL: str = "derivational"
 # ``variant_forms``.  See ``storage.models.variant_form``, which also records
 # why some near-synonym pairs (couch/sofa) may end up as variants instead.
 RELATION_TYPE_SYNONYM: str = "synonym"
+
+RELATION_TYPE_SIMILAR_MEANING: str = "similar_meaning"
 
 # ``relation_type`` doubles as the release subdirectory name
 # (``data/release/lemma_relations/{relation_type}/{subtype}.jsonl``), so a new
@@ -97,10 +102,8 @@ class LemmaRelationGroup(Base):
 class LemmaRelationMember(Base):
     """Membership of a lemma in a relation group.
 
-    Each row links one lemma to one group.  A lemma may belong to at most
-    one group of a given relation_type (enforced by application logic, not
-    by a DB constraint, since a lemma could theoretically appear in both
-    a derivational group and a future synonym group).
+    Similar meaning groups may overlap. Application logic limits other
+    relation types to one group per lemma per type.
     """
 
     __tablename__ = "lemma_relation_members"

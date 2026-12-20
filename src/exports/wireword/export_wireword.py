@@ -23,6 +23,7 @@ import constants
 from storage.backend.config import BackendType, DataSourceConfig
 from storage.backend.factory import create_session
 from storage.crud.difficulty_override import bulk_get_effective_difficulty_levels
+from storage.crud.lemma_relation import similar_meaning_guids
 from storage.crud.grammar_fact import bulk_get_effective_grammar_facts
 from storage.models.lemma_fact import LemmaFact
 from storage.models.variant_form import ACCEPTED_ANSWER_VARIANT_KINDS, VariantForm
@@ -544,6 +545,7 @@ class WirewordExporter:
             # variant_forms rather than derivative_forms, so the loop below has
             # to read them separately or they reach no consumer at all -- see
             # storage.models.variant_form for why they are a table of their own.
+            similar_by_guid = similar_meaning_guids(session)
             variant_base_forms_by_lemma = self._bulk_fetch_variant_base_forms(session, lemma_ids)
             gender_variants_by_lemma = bulk_gender_variants(
                 session, lemma_ids, [self.language, self.source_language]
@@ -904,6 +906,8 @@ class WirewordExporter:
                     if gendered_forms[0].get("audio"):
                         wireword["audio"] = gendered_forms[0]["audio"]
 
+                if wireword["guid"] in similar_by_guid:
+                    wireword["similar_meaning_guids"] = similar_by_guid[wireword["guid"]]
                 wireword_data.append(wireword)
 
             # Calculate stats from the original export_data (before transformation)
@@ -1434,6 +1438,7 @@ class WirewordExporter:
 
             # Verbs have variants too ("realise" for "realize"), and they are
             # accepted answers here for the same reason they are for nouns.
+            similar_by_guid = similar_meaning_guids(session)
             variant_base_forms_by_lemma = self._bulk_fetch_variant_base_forms(session, lemma_ids)
 
             # Build English translation lookup for derivative forms
@@ -1776,6 +1781,8 @@ class WirewordExporter:
                     tags.append("verified")
                 wireword["tags"] = tags
 
+                if wireword["guid"] in similar_by_guid:
+                    wireword["similar_meaning_guids"] = similar_by_guid[wireword["guid"]]
                 wireword_data.append(wireword)
 
             if missing_english_forms:

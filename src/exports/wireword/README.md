@@ -15,6 +15,28 @@ by the Trakaido language-learning app.
 - `helpers.py`, `readings.py`, `text_rendering.py`, `data_models.py` —
   formatting, pronunciation/reading data, and transfer objects
 
+## Similar meanings
+
+The optional `similar_meaning_guids` array lists other senses to avoid as
+multiple-choice decoys. For example, mug (`N71_020`) has
+`["N08_388", "N71_018"]` for drinking glass and cup. This gives no additional
+accepted answers. The client can intersect these GUIDs with its candidate pool
+and handle identical translations separately.
+
+Curate groups in Barsukas under **Similar meanings** or from a lemma overview.
+Choose words close enough that any two members would make poor alternatives.
+Chair, stool and bench work, as do shoe, sandal and slipper. Sharing a category
+alone is insufficient. Orange and lemon, or helmet and visor, are distinct
+enough to quiz together. Select the specific senses, all with the same part
+of speech. Subtypes may differ.
+
+Only `similar_meaning` groups contribute. The exporter takes the sorted union
+of direct peers across groups, removes the word itself and omits empty lists.
+Overlaps do not propagate. Peers may appear in other levels or be absent from
+a particular language export. Release sync writes concept names and sorted
+member GUIDs to `lemma_relations/similar_meaning/<pos>.jsonl`. Editorial notes
+stay in the database.
+
 ## Usage
 
 Exports are normally run through `exports.wireword.cli` or workqueue handlers.

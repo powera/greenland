@@ -75,6 +75,7 @@ from barsukas.routes import (
     guids,
     idioms,
     lemmas,
+    similar_meanings,
     levels,
     llm_api,
     names,
@@ -370,6 +371,7 @@ def create_app(
     # blueprint that uses it adds its rules.
     register_lemma_url_converter(app)
     app.register_blueprint(lemmas.bp)
+    app.register_blueprint(similar_meanings.bp)
     app.register_blueprint(sentences.bp)
     app.register_blueprint(sentence_rapid_review.bp)
     app.register_blueprint(sentence_stats.bp)

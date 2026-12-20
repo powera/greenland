@@ -152,3 +152,41 @@ def test_derivation_scan_record_round_trip(session: Session) -> None:
     entry = session.query(OperationLog).filter_by(operation_type=DERIVATION_SCAN_OPERATION).one()
     # An empty scan is still recorded, with its empty lists.
     assert json.loads(entry.fact) == {"linked": [], "staged": []}
+
+
+def test_similar_meaning_overlap_and_edit(session: Session) -> None:
+    from storage.crud.lemma_relation import save_similar_meaning, similar_meaning_guids
+    from storage.models.lemma_relation import RELATION_TYPE_SIMILAR_MEANING
+
+    boat, ship, ferry, yacht = [
+        _lemma(session, text) for text in ("boat", "ship", "ferry", "yacht")
+    ]
+    boat.guid, ship.guid, ferry.guid, yacht.guid = "N4", "N3", "N2", "N1"
+    first = link_lemmas(session, [boat.id, ship.id], RELATION_TYPE_SIMILAR_MEANING, "boats")
+    assert first.group is not None
+    link_lemmas(session, [boat.id, yacht.id], RELATION_TYPE_SIMILAR_MEANING, "boats")
+    link_lemmas(session, [ship.id, ferry.id, yacht.id], RELATION_TYPE_SIMILAR_MEANING, "ships")
+    link_lemmas(session, [boat.id, ferry.id], RELATION_TYPE_SYNONYM, "unrelated")
+    assert similar_meaning_guids(session) == {
+        "N4": ["N1", "N3"],
+        "N3": ["N1", "N2", "N4"],
+        "N2": ["N1", "N3"],
+        "N1": ["N2", "N3", "N4"],
+    }
+    save_similar_meaning(session, "boats", [boat.id, ship.id], group_id=first.group.id)
+    assert similar_meaning_guids(session)["N4"] == ["N3"]
+    with pytest.raises(ValueError, match="already"):
+        save_similar_meaning(session, "ships", [boat.id, ship.id])
+
+
+def test_invalid_similar_meaning(session: Session) -> None:
+    from storage.crud.lemma_relation import save_similar_meaning
+
+    noun = _lemma(session, "cap")
+    verb = _lemma(session, "cover", "verb")
+    noun.guid, verb.guid = "N1", "V1"
+    with pytest.raises(ValueError, match="part of speech"):
+        save_similar_meaning(session, "covers", [noun.id, verb.id])
+    with pytest.raises(ValueError, match="two distinct"):
+        save_similar_meaning(session, "covers", [noun.id, noun.id])
+    assert session.query(LemmaRelationGroup).count() == 0

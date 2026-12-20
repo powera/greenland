@@ -17,7 +17,12 @@ import constants
 from barsukas.routes.sync.actions import is_readonly
 from storage.release import io as release_io
 from storage.crud.operation_log import log_operation
-from storage.models.lemma_relation import LemmaRelationGroup, LemmaRelationMember
+from storage.crud.lemma_relation import save_similar_meaning, validate_similar_meaning
+from storage.models.lemma_relation import (
+    RELATION_TYPE_SIMILAR_MEANING,
+    LemmaRelationGroup,
+    LemmaRelationMember,
+)
 from storage.models.schema import Lemma
 
 logger = logging.getLogger(__name__)
@@ -107,11 +112,13 @@ def _get_member_guids(group: LemmaRelationGroup) -> List[str]:
     return sorted(guids)
 
 
-def _resolve_subtype(lemmas: List[Lemma]) -> str:
+def _resolve_subtype(lemmas: List[Lemma], relation_type: str) -> str:
     """Resolve the subtype for a group based on its member lemmas.
 
     Priority: verb's pos_subtype > noun's pos_subtype > "other".
     """
+    if relation_type == RELATION_TYPE_SIMILAR_MEANING:
+        return validate_similar_meaning(lemmas)
     for lemma in lemmas:
         if lemma.pos_type == "verb" and lemma.pos_subtype:
             return lemma.pos_subtype
@@ -273,20 +280,25 @@ def apply_additions() -> ResponseReturnValue:
             continue
 
         try:
-            group = LemmaRelationGroup(
-                relation_type=relation_type,
-                concept_label=concept,
-            )
-            g.db.add(group)
-            g.db.flush()
-
-            for guid in member_guids:
-                lemma_id = lemma_guid_to_id[guid]
-                member = LemmaRelationMember(
-                    group_id=group.id,
-                    lemma_id=lemma_id,
+            if relation_type == RELATION_TYPE_SIMILAR_MEANING:
+                save_similar_meaning(
+                    g.db, concept, [lemma_guid_to_id[item] for item in member_guids]
                 )
-                g.db.add(member)
+            else:
+                group = LemmaRelationGroup(
+                    relation_type=relation_type,
+                    concept_label=concept,
+                )
+                g.db.add(group)
+                g.db.flush()
+
+                for guid in member_guids:
+                    lemma_id = lemma_guid_to_id[guid]
+                    member = LemmaRelationMember(
+                        group_id=group.id,
+                        lemma_id=lemma_id,
+                    )
+                    g.db.add(member)
 
             log_operation(
                 session=g.db,
@@ -563,19 +575,28 @@ def apply_differences() -> ResponseReturnValue:
                     error_count += 1
                     continue
 
-                # Remove existing members
-                for member in list(group.members):
-                    g.db.delete(member)
-                g.db.flush()
-
-                # Add new members from release
-                for guid in new_member_guids:
-                    lemma_id = lemma_guid_to_id[guid]
-                    member = LemmaRelationMember(
+                if group.relation_type == RELATION_TYPE_SIMILAR_MEANING:
+                    save_similar_meaning(
+                        g.db,
+                        group.concept_label,
+                        [lemma_guid_to_id[item] for item in new_member_guids],
+                        group.notes,
                         group_id=group.id,
-                        lemma_id=lemma_id,
                     )
-                    g.db.add(member)
+                else:
+                    # Remove existing members
+                    for member in list(group.members):
+                        g.db.delete(member)
+                    g.db.flush()
+
+                    # Add new members from release
+                    for guid in new_member_guids:
+                        lemma_id = lemma_guid_to_id[guid]
+                        member = LemmaRelationMember(
+                            group_id=group.id,
+                            lemma_id=lemma_id,
+                        )
+                        g.db.add(member)
 
                 updated_db_count += 1
                 logger.info(f"Updated DB members for group {group_key}")
@@ -583,13 +604,13 @@ def apply_differences() -> ResponseReturnValue:
             elif action == "use_db":
                 # Update release file with DB members
                 db_member_guids = _get_member_guids(group)
-                if release_data:
+                if release_data and group.relation_type != RELATION_TYPE_SIMILAR_MEANING:
                     subtype = release_data.get("_subtype", "other")
                     relation_type = release_data.get("_relation_type", group.relation_type)
                 else:
                     # Resolve subtype from DB members
                     member_lemmas = [m.lemma for m in group.members if m.lemma]
-                    subtype = _resolve_subtype(member_lemmas)
+                    subtype = _resolve_subtype(member_lemmas, group.relation_type)
                     relation_type = group.relation_type
 
                 file_key = (relation_type, subtype)
@@ -683,7 +704,11 @@ def export_to_jsonl() -> ResponseReturnValue:
     for key, group in db_groups.items():
         record = _group_to_release_record(group)
         member_lemmas = [m.lemma for m in group.members if m.lemma]
-        subtype = _resolve_subtype(member_lemmas)
+        try:
+            subtype = _resolve_subtype(member_lemmas, group.relation_type)
+        except ValueError as error:
+            flash(f"Cannot export {group.concept_label}: {error}", "error")
+            return redirect(url_for("sync_relation_release.index"))
         file_key = (group.relation_type, subtype)
         records_by_file[file_key].append(record)
 

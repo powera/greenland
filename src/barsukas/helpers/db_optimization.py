@@ -17,7 +17,11 @@ from storage.crud.guid_tombstone import get_tombstones_by_lemma_id
 from storage.models.emoji import EMOJI_STATUS_ASSIGNED, Emoji
 from storage.models.grammar_fact import GrammarFact
 from storage.models.idiom import Idiom
-from storage.models.lemma_relation import LemmaRelationGroup, LemmaRelationMember
+from storage.models.lemma_relation import (
+    RELATION_TYPE_SIMILAR_MEANING,
+    LemmaRelationGroup,
+    LemmaRelationMember,
+)
 from storage.models.name_entity import Name
 from storage.models.schema import (
     AudioQualityReview,
@@ -420,6 +424,7 @@ def get_lemma_view_data(session: Session, lemma_id: int) -> Dict[str, Any]:
             session.query(LemmaRelationMember, LemmaRelationGroup.concept_label)
             .join(LemmaRelationGroup, LemmaRelationMember.group_id == LemmaRelationGroup.id)
             .filter(
+                LemmaRelationGroup.relation_type != RELATION_TYPE_SIMILAR_MEANING,
                 LemmaRelationMember.group_id.in_(group_ids),
                 LemmaRelationMember.lemma_id != lemma_id,
             )
