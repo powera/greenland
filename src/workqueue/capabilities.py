@@ -325,13 +325,13 @@ WORD_CAPABILITIES: Tuple[CapabilityDescriptor, ...] = (
     ),
     CapabilityDescriptor(
         task_type="words.grammar_facts",
-        summary="Generate a grammar fact or an atomic fact bundle for one lemma and language.",
+        summary="Ask every missing grammar fact for one lemma, across languages, in one request.",
         target_kind="lemma",
-        required_payload=("lemma_id", "language_code", "fact_type"),
-        optional_payload=("model",),
+        required_payload=("lemma_id",),
+        optional_payload=("languages", "facts", "retry_uncertain", "min_confidence", "model"),
         writes=True,
-        produces=("one grammar fact, or a paired principal-parts bundle",),
-        preconditions=("the lemma matches the grammar fact's part of speech",),
+        produces=("grammar and concept facts for the lemma, plus mechanical forms they unlock",),
+        preconditions=("the lemma has a translation in at least one requested language",),
     ),
     CapabilityDescriptor(
         task_type="words.derivations",

@@ -113,7 +113,7 @@ prompt note. `langtools/dialect_overrides.py` defines both.
  corpora, CEFR/YLE tiers ─┐
  curated wordlists        ├─► pending imports ─► Lemma ─► translations (voras)  ─► Barsukas  ─► data/release (JSONL, git)
  documents (genys)        │   (dramblys,              forms (vilkas, langtools)    review     ─► WireWord export ─► Trakaido
- sentence decomposition  ─┘    jonvabalis)             grammar facts (lape)         pages      ─► audio ─► S3 / Spaces
+ sentence decomposition  ─┘    jonvabalis)             grammar facts (lape2)        pages      ─► audio ─► S3 / Spaces
                                                        pronunciation (papuga)
                                                        synonyms (sernas)
                                                        sentences (sentences/)

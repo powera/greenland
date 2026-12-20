@@ -7,8 +7,8 @@ from workqueue.handlers.words.embeddings import (
     handle_words_embeddings,
 )
 from workqueue.handlers.words.forms import do_generate_forms, handle_words_forms
-from workqueue.handlers.words.grammar_facts import (
-    do_generate_grammar_fact,
+from workqueue.handlers.words.lape2 import (
+    do_populate_grammar_facts,
     handle_words_grammar_facts,
 )
 from workqueue.handlers.words.pronunciations import (
@@ -28,10 +28,10 @@ __all__ = [
     "do_rebuild_embeddings",
     "do_refresh_embedding",
     "do_generate_forms",
-    "do_generate_grammar_fact",
     "do_generate_missing_translations",
     "do_generate_pronunciations",
     "do_generate_synonyms",
+    "do_populate_grammar_facts",
     "do_regenerate_translations",
     "do_scan_derivations",
     "handle_words_derivations",

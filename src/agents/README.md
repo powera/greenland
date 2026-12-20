@@ -33,7 +33,7 @@ can launch or that back a Barsukas page.
 | **ezys** | hedgehog | Native definitions for lemma translations (each language's word defined in that language) | inline, batch | no | yes |
 | **papuga** | parrot | Pronunciations (IPA, simplified phonetic) | queue, batch | yes | yes |
 | **sernas** | boar | Synonyms, abbreviations, expanded forms | queue | yes | yes |
-| **lape** | fox | Grammar facts (measure words, gender, declension class, ...) | queue, batch | yes | yes |
+| **lape2** | fox | Grammar and concept facts: every missing fact for a lemma, across languages, in one request | inline, queue, batch | yes | yes |
 | **varle** | frog | Derivational families per sense (speculation/speculate): link senses, stage missing relatives | inline, queue, batch | no | yes |
 | **gegute** | cuckoo | Idioms: generate, populate equivalents, audit equivalents | queue | yes | yes |
 | **zvirblis** | sparrow | Translate existing sentences linked to lemmas | shim → `sentences/`, queue, batch | yes | yes |
@@ -58,7 +58,7 @@ jobs submitted by any agent's `--batch` path.
 seskas (multi-local-model verb-conjugation consensus) was removed after this
 review, along with its only output, `langtools/de/generated_conjugations.py`.
 
-**Core, actively used.**  voras, vilkas, papuga, lape, sernas, gegute and
+**Core, actively used.**  voras, vilkas, papuga, lape2, sernas, gegute and
 zvirblis are the lemma/sentence enrichment pipeline: all are launched from
 Barsukas, enqueue capability-named tasks, and (except sernas and gegute) have
 a `--batch` path.  dramblys owns the pending-import queue that Barsukas review
@@ -361,19 +361,28 @@ varle.py populate --use-workqueue --limit 500    # words.derivations tasks
 varle.py populate --batch --limit 500            # OpenAI batches
 ```
 
-### lape (Grammar Facts)
+### lape2 (Grammar Facts)
+
+One request per lemma sense asks every missing grammar fact in every requested
+language, plus the language-independent concept facts (concreteness,
+individuation).  Answers that unlock a mechanical paradigm also add its forms.
 
 ```bash
-lape.py --fact-type measure_words --languages zh --populate --use-workqueue
-lape.py --fact-type grammatical_gender --languages de --populate
-lape.py --fact-type declension_class --languages lt --coverage
-lape.py --task verbs --languages en fr --populate --use-workqueue
-lape.py --task nouns --languages fr de --populate --batch      # OpenAI batches, half price
+lape2.py coverage                                   # Read-only: pending questions per fact
+lape2.py preview --guid N08_001                     # The exact request, no model call
+lape2.py populate --languages fr de --limit 20      # Local, --throttle seconds apart
+lape2.py populate --use-workqueue --level 1-20      # words.grammar_facts tasks
+lape2.py populate --batch                           # OpenAI batches, half price
 ```
 
-`--batch` sends every fact type except `english_principal_parts` through the
-OpenAI Batch API; results are written as each batch completes (see "Batching
-an agent" below).
+All three populate paths run `LAPE2_JOB`
+(`workqueue/handlers/words/lape2.py`): locally through
+`do_populate_grammar_facts`, from the queue through
+`handle_words_grammar_facts`, and as OpenAI batches.  The Barsukas lemma
+page's "Generate All Grammar Facts" button and the workflow page queue the
+same task.  lape2 replaced lape in December 2026; lape's `fanciful_collective`
+was dropped, and lt `declension_class` is derived by `decline_noun`, not
+asked.
 
 Lemma task payloads use `lemma_id` as their target identifier. A task acting on
 one language uses `language_code`; a task acting on a language set uses
@@ -625,10 +634,10 @@ the batch-tracking database.
 To batch an agent:
 
 1. Split its LLM step into prepare/apply functions in the domain module
-   (`words/grammar_fact_tasks/` is the example), keeping its live path working
+   (`words/derivations/scan.py` is the example), keeping its live path working
    on top of the same functions.
 2. Declare a `Job` beside the agent's workqueue handler
-   (`workqueue/handlers/words/grammar_facts.py`: `GRAMMAR_FACT_JOB`) and add it
+   (`workqueue/handlers/words/derivations.py`: `VARLE_JOB`) and add it
    to `LLM_JOBS` in `workqueue/registry.py`.  The Barsukas batch poller and
    `python -m agents.common.batch complete` find it there; no dispatcher edits.
 3. Add a `--batch` path to the CLI that builds item states and calls
@@ -644,7 +653,7 @@ Batched today, all through `workqueue/llm_batch.py`:
 
 - jonvabalis (pending-import review; a verdict whose head word gained a lemma
   after its prompt was built is left queued for the next run);
-- lape (grammar facts);
+- lape2 (grammar and concept facts);
 - vilkas (forms);
 - papuga (pronunciations, two stages: forms, then the translation from the
   filled base form);
@@ -660,8 +669,8 @@ left in flight.
 
 Next candidates, best first:
 
-1. lape lemma facts and `english_principal_parts`; sernas; sense prominence;
-   dramblys's pending-import classification: one call per item each.
+1. sernas; sense prominence; dramblys's pending-import classification: one
+   call per item each.
 2. A lemma-review job (all of a lemma's data, "what's wrong?"), which would
    also absorb lokys's checks; it needs a findings table to write to first.
 

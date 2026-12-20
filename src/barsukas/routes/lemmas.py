@@ -508,7 +508,7 @@ def edit_lemma_translations(lemma_id: int) -> ResponseReturnValue:
 @bp.route("/<lemma:lemma_id>/forms")
 def view_lemma_forms(lemma_id: int) -> ResponseReturnValue:
     """Grammatical forms, pronunciations, and grammar facts for a lemma."""
-    from storage.config.grammar_fact_registry import get_generatable_fact_definitions
+    from agents.lape2.catalog import applies_to_pos
 
     context = _get_lemma_page_context(lemma_id)
     if context is None:
@@ -518,16 +518,7 @@ def view_lemma_forms(lemma_id: int) -> ResponseReturnValue:
     pronunciation_languages = get_pronunciation_languages(
         context["derivative_forms"], context["translations"]
     )
-    generatable_grammar_fact_defs = [
-        {
-            "fact_type": definition.fact_type,
-            "languages": list(definition.languages),
-            "display_label": definition.display_label,
-            "description": definition.description,
-        }
-        for definition in get_generatable_fact_definitions().values()
-        if context["lemma"].pos_type in definition.required_pos
-    ]
+    can_generate_grammar_facts = applies_to_pos(context["lemma"].pos_type)
 
     lemma_fact_defs = [
         definition
@@ -543,7 +534,7 @@ def view_lemma_forms(lemma_id: int) -> ResponseReturnValue:
         "lemmas/forms.html",
         active_tab="forms",
         pronunciation_languages=pronunciation_languages,
-        generatable_grammar_fact_defs=generatable_grammar_fact_defs,
+        can_generate_grammar_facts=can_generate_grammar_facts,
         lemma_facts=get_lemma_facts(g.db, lemma_id),
         lemma_fact_defs=lemma_fact_defs,
         lemma_fact_values=lemma_fact_values,

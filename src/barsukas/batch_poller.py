@@ -6,7 +6,7 @@ thread). Every 5 minutes it:
 1. Scans the batch-tracking DB for ``BatchQueue`` rows submitted by the
    sentence translate/decompose agents, the ``voras`` lemma-populate
    agent (``words.translation_batch``), or a staged job registered in
-   ``workqueue.registry.LLM_JOBS`` (``lape``) that are still in flight
+   ``workqueue.registry.LLM_JOBS`` (``lape2``) that are still in flight
    (``submitted`` / ``processing``).
 2. For each unique ``batch_id``, calls ``BatchQueueManager.check_batch_status``
    so the local state mirrors OpenAI.

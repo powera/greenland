@@ -160,15 +160,6 @@ AGENTS = [
         "use_dynamic_form": True,
     },
     {
-        "name": "LAPE",
-        "display_name": "Lape",
-        "subtitle": "Grammar Facts Generator",
-        "description": "Generates language-specific grammar facts (measure words, gender, etc.) for lemmas.",
-        "script": "lape.py",
-        "icon": "bi-tag",
-        "use_dynamic_form": True,
-    },
-    {
         "name": "VIEVERSYS",
         "display_name": "Vieversys",
         "subtitle": "OpenAI Audio Generation",
@@ -250,14 +241,6 @@ PIPELINE = [
     },
     {
         "step": 6,
-        "agent_name": "LAPE",
-        "display_name": "Generate Grammar Facts",
-        "description": "Generate language-specific grammar facts (measure words, gender, etc.)",
-        "icon": "bi-tag",
-        "typical_args": "--fact-type measure_words --language zh",
-    },
-    {
-        "step": 7,
         "agent_name": "BUIVOLAS",
         "display_name": "Generate Example Sentences",
         "description": "Generate example sentences for vocabulary words",
@@ -265,7 +248,7 @@ PIPELINE = [
         "typical_args": "--task generate-sentences --mode llm",
     },
     {
-        "step": 8,
+        "step": 7,
         "agent_name": "ZVIRBLIS",
         "display_name": "Translate Sentences",
         "description": "Translate sentences linked to lemmas into target languages",
@@ -273,7 +256,7 @@ PIPELINE = [
         "typical_args": "--guid N06_001 --languages lt zh",
     },
     {
-        "step": 9,
+        "step": 8,
         "agent_name": "VIEVERSYS",
         "display_name": "Generate Audio (OpenAI)",
         "description": "Generate high-quality audio files using OpenAI TTS",
@@ -281,7 +264,7 @@ PIPELINE = [
         "typical_args": "--mode populate-only --language lt",
     },
     {
-        "step": 10,
+        "step": 9,
         "agent_name": "BEBRAS",
         "display_name": "Final Integrity Check",
         "description": "Verify all data is properly structured and complete",

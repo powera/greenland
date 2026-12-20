@@ -13,11 +13,14 @@ _STRESSED_FINAL_SYLLABLE_VERBS: Set[str] = {
     "commit",
     "compel",
     "concur",
+    "confer",
     "control",
     "defer",
+    "deter",
     "emit",
     "equip",
     "excel",
+    "forbid",
     "forget",
     "incur",
     "infer",
@@ -35,6 +38,17 @@ _STRESSED_FINAL_SYLLABLE_VERBS: Set[str] = {
     "transfer",
     "transmit",
     "upset",
+}
+
+# Verbs that double without final stress.  Most are compounds that keep the
+# doubling of their last element ("put" -> "putting", so "input" -> "inputting");
+# "format" is a plain exception.
+_UNSTRESSED_DOUBLING_VERBS: Set[str] = {
+    "format",
+    "input",
+    "offset",
+    "output",
+    "overlap",
 }
 
 _VOWELS = "aeiou"
@@ -117,7 +131,8 @@ def should_double_final_consonant(verb: str) -> bool:
     the final syllable carries the stress. Monosyllables are always stressed
     ("plan" -> "planned"); polysyllables double only when listed in
     :data:`_STRESSED_FINAL_SYLLABLE_VERBS` ("prefer" -> "preferred", but
-    "remember" -> "remembered", not "rememberred").
+    "remember" -> "remembered", not "rememberred").  The exceptions that double
+    without final stress are in :data:`_UNSTRESSED_DOUBLING_VERBS`.
     """
     if len(verb) < 2:
         return False
@@ -134,7 +149,8 @@ def should_double_final_consonant(verb: str) -> bool:
     if _count_syllable_groups(verb) <= 1:
         return True
 
-    return verb.lower() in _STRESSED_FINAL_SYLLABLE_VERBS
+    lowered = verb.lower()
+    return lowered in _STRESSED_FINAL_SYLLABLE_VERBS or lowered in _UNSTRESSED_DOUBLING_VERBS
 
 
 def strip_subject_pronoun(text: str) -> str:
