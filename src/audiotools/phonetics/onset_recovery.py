@@ -11,6 +11,7 @@ from scipy.signal import butter, sosfiltfilt
 
 from audiotools.phonetics.formants import _formant_track
 from audiotools.phonetics.segment_classifier import MEASURED_LANGUAGES
+from audiotools.phonetics.segment_merging import _absorb_vowel_fragments
 from audiotools.phonetics.segment_types import FRAME_MS, HOP_MS, Segment
 
 # Word-initial consonant lost before the first vowel (outside English).
@@ -48,6 +49,7 @@ def onset_cues(y: np.ndarray, sr: int) -> Optional[Dict[str, float]]:
     onset_ms: first 1 ms frame within ONSET_LEVEL_DB of the peak.
     hf_lead_ms: how far the high band reaches 20 dB below its local max
       before the low band does.
+    hf_attack_lead_ms: the same lead at 10 dB below each peak.
     hf_minus_lf_db: high band minus low band, peak to peak, first 15 ms.
     lf_rise_ms: time from the onset until the low band is within 6 dB of
       its maximum over the next 150 ms.
@@ -78,6 +80,7 @@ def onset_cues(y: np.ndarray, sr: int) -> Optional[Dict[str, float]]:
     return {
         "onset_ms": float(onset),
         "hf_lead_ms": float(first_above(low_w, 20) - first_above(high_w, 20)),
+        "hf_attack_lead_ms": float(first_above(low_w, 10) - first_above(high_w, 10)),
         "hf_minus_lf_db": float(early_high - early_low),
         "lf_rise_ms": float(first_above(low_w[onset - lo :], 6)),
     }
@@ -101,8 +104,16 @@ def _recover_initial_onset(
     cues = onset_cues(y, sr)
     if cues is None:
         return segments
+    # A weak low-frequency precursor can shorten the measured lead by
+    # one envelope hop. For a stop-sized attack, accept that borderline
+    # case only if the stronger high band leads by a full attack window.
+    short_release = (
+        cues["hf_lead_ms"] >= ONSET_HF_LEAD_MIN_MS - 1
+        and cues["hf_attack_lead_ms"] >= 15
+        and cues["lf_rise_ms"] <= ONSET_BURST_MAX_MS
+    )
     voiceless = (
-        cues["hf_lead_ms"] >= ONSET_HF_LEAD_MIN_MS
+        (cues["hf_lead_ms"] >= ONSET_HF_LEAD_MIN_MS or short_release)
         and cues["lf_rise_ms"] >= ONSET_VOICELESS_RISE_MIN_MS
         and cues["hf_minus_lf_db"] >= ONSET_VOICELESS_HF_MIN_DB
     )
@@ -115,7 +126,17 @@ def _recover_initial_onset(
     vowel = segments[first]
     start = min(cues["onset_ms"] / 1000, vowel.start_s)
     end = cues["onset_ms"] / 1000 + cues["lf_rise_ms"] / 1000
-    if end <= vowel.start_s or end > vowel.end_s - ONSET_VOWEL_MIN_MS / 1000:
+    minimum_end = end + ONSET_VOWEL_MIN_MS / 1000
+    after = first + 1
+    # A burst and the beginning of voicing can occupy a short fragment
+    # of the same vowel. Count its neighbour only if the ordinary vowel
+    # merge would join them. Leave all other boundaries alone.
+    if voiceless and vowel.end_s < minimum_end and after < len(segments):
+        pair = _absorb_vowel_fragments(segments[first : after + 1])
+        if len(pair) == 1:
+            vowel = pair[0]
+            after += 1
+    if end <= vowel.start_s or vowel.end_s < minimum_end:
         return segments
     lead = _release_segment(y, sr, start, end)
     if lead is None:
@@ -135,7 +156,7 @@ def _recover_initial_onset(
             lead.f3_hz = float(np.median(valid[:, 2]))
     # Lead-in silence ends where the consonant starts; the vowel starts after it.
     before = [replace(s, end_s=min(s.end_s, start)) for s in segments[:first] if s.start_s < start]
-    return [*before, lead, replace(vowel, start_s=end), *segments[first + 1 :]]
+    return [*before, lead, replace(vowel, start_s=end), *segments[after:]]
 
 
 def _recover_initial_release(

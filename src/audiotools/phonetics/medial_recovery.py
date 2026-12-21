@@ -3,14 +3,20 @@
 from __future__ import annotations
 
 from dataclasses import replace
+from typing import List
 
 import numpy as np
 from scipy.signal import butter, sosfiltfilt
 
 from audiotools.phonetics.onset_recovery import _envelope_db, _release_segment
 from audiotools.phonetics.place_detection import place_for_stop
-from audiotools.phonetics.segment_classifier import _estimate_consonant_ipa
-from audiotools.phonetics.segment_types import Segment
+from audiotools.phonetics.segment_classifier import (
+    CONSONANT_IPA,
+    PLACE_RULE_CUE,
+    _estimate_consonant_ipa,
+    _measured_span,
+)
+from audiotools.phonetics.segment_types import FrameFeatures, HOP_MS, Segment
 
 
 def _quiet_release(gap: Segment, vowel: Segment, y: np.ndarray, sr: int) -> Segment | None:
@@ -121,4 +127,91 @@ def recover_medial_releases(segments: list[Segment], y: np.ndarray, sr: int) -> 
                 out.extend(split)
                 continue
         out.append(current)
+    return out
+
+
+def _split_vowel_releases(
+    segments: List[Segment], frames: List[FrameFeatures], sr: int
+) -> List[Segment]:
+    """Split a short release that was grouped into the following vowel."""
+    hop = round(HOP_MS * sr / 1000)
+
+    def trim_vowel(seg: Segment, a: int, b: int) -> Segment:
+        # Retain the original formant estimate and vowel identity.
+        trimmed = _measured_span(
+            seg,
+            frames[a:b],
+            "VOWEL",
+            "",
+            frames[a].t,
+            frames[b].t if b < len(frames) else seg.end_s,
+        )
+        return replace(trimmed, ipa=seg.ipa, f1_hz=seg.f1_hz, f2_hz=seg.f2_hz, f3_hz=seg.f3_hz)
+
+    out: List[Segment] = []
+    for vowel in segments:
+        out.append(vowel)
+        if vowel.label != "VOWEL" or len(out) < 3 or vowel.duration_ms() < 19:
+            continue
+        before, prev = out[-3:-1]
+        j = round(vowel.start_s * sr / hop)
+        if j < 6 or j + 1 >= len(frames):
+            continue
+        release, onset = frames[j : j + 2]
+        if release.rms_db > -10 or onset.rms_db - release.rms_db < 6:
+            continue
+        start = j
+        if (
+            before.ipa == "s"
+            and prev.label in ("QUIET", "SIL")
+            and 35 <= prev.duration_ms() <= 125
+            and release.flatness >= 0.008
+        ):
+            # A diffuse, lower-frequency release after /s/ favours /p/.
+            # A stronger high-frequency transient favours /t/.
+            if release.centroid < 3200 and release.e_4_8k < 0.05:
+                place = "bilabial"
+            elif release.centroid > 3200 and release.e_4_8k > 0.06:
+                place = "alveolar"
+            else:
+                continue
+            voice = "voiceless"
+        elif (
+            prev.label in ("VOWEL", "NASAL")
+            and release.centroid > 2000
+            and release.flatness > 0.015
+            and release.e_4_8k > 0.01
+            and onset.voiced
+        ):
+            # Intervocalic /d/ can retain a voice bar through closure,
+            # sometimes segmented as an independent short nasal.
+            while start > max(0, j - 8) and frames[start - 1].t >= prev.start_s - 0.001:
+                f = frames[start - 1]
+                # The analysis window just before release can already
+                # contain some broadband energy from the burst.
+                if not f.voiced or f.rms_db > -10 or (f.centroid > 1500 and start != j):
+                    break
+                start -= 1
+            if sum(f.centroid < 800 for f in frames[start:j]) < 3:
+                continue
+            if prev.label == "NASAL":
+                if before.label != "VOWEL" or prev.duration_ms() > 90:
+                    continue
+                start = round(prev.start_s * sr / hop)
+                del out[-2]
+            else:
+                if frames[start].t - prev.start_s < 0.04:
+                    continue
+                out[-2] = trim_vowel(prev, round(prev.start_s * sr / hop), start)
+            place, voice = "alveolar", "voiced"
+        else:
+            continue
+        stop = _measured_span(
+            vowel, frames[start : j + 1], "STOP-BURST", place, frames[start].t, onset.t
+        )
+        stop.voicing = voice
+        stop.ipa = CONSONANT_IPA[(stop.label, voice, place)]
+        stop.cue_values["release_centroid_hz"] = release.centroid
+        stop.cue_values[PLACE_RULE_CUE] = 1.0
+        out[-1:] = [stop, trim_vowel(vowel, j + 1, round(vowel.end_s * sr / hop))]
     return out
