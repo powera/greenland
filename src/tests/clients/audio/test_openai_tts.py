@@ -474,8 +474,11 @@ class TestRealtimeTTS(unittest.TestCase):
     def test_kill_switch(self, mock_connect: MagicMock) -> None:
         from clients.lib import LLMCallsDisabledError
 
-        with self.assertRaises(LLMCallsDisabledError):
-            OpenAITTSClient(api_key="fake").generate_audio("labas")
+        for switch in ("GREENLAND_DISABLE_LLM", "GREENLAND_TEST_MODE"):
+            off = {"GREENLAND_DISABLE_LLM": "0", "GREENLAND_TEST_MODE": "0"}
+            with self.subTest(switch=switch), patch.dict("os.environ", {**off, switch: "1"}):
+                with self.assertRaises(LLMCallsDisabledError):
+                    OpenAITTSClient(api_key="fake").generate_audio("labas")
         mock_connect.assert_not_called()
 
     @patch("clients.audio.openai_tts.subprocess.run")
