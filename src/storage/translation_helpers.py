@@ -75,7 +75,6 @@ TIER_3_LANGUAGES = [
     "bn",
     "sw",
     "hi",
-    "pa",
     "pt-br",
     "zh-tw",
 ]
@@ -104,6 +103,7 @@ TIER_4_LANGUAGES = [
     "so",
     "xh",
     "sn",
+    "pa",
     "ps",
     "fa",
     "ka",
