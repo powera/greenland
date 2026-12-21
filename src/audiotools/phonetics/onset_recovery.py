@@ -7,12 +7,12 @@ from typing import Dict, List, Optional
 
 import librosa
 import numpy as np
-from scipy.signal import butter, sosfiltfilt
 
 from audiotools.phonetics.formants import _formant_track
 from audiotools.phonetics.segment_classifier import MEASURED_LANGUAGES
 from audiotools.phonetics.segment_merging import _absorb_vowel_fragments
 from audiotools.phonetics.segment_types import FRAME_MS, HOP_MS, Segment
+from audiotools.phonetics.spectral import attack_envelopes_db, envelope_db, power_spectra
 
 # Word-initial consonant lost before the first vowel (outside English).
 # After digital silence, an unaspirated /p t k/ starts with a click whose
@@ -33,16 +33,6 @@ ONSET_BURST_MAX_MS = 40.0
 ONSET_VOWEL_MIN_MS = 40.0  # vowel left after the lead-in is carved off
 
 
-def _envelope_db(x: np.ndarray, sr: int) -> np.ndarray:
-    """Energy in 3 ms windows every 1 ms, in dB."""
-    hop, win = max(1, sr // 1000), max(1, 3 * sr // 1000)
-    if len(x) <= win:
-        return np.zeros(0)
-    energy = np.convolve(x**2, np.ones(win) / win, mode="valid")[::hop]
-    levels: np.ndarray = 10 * np.log10(energy + 1e-14)
-    return levels
-
-
 def onset_cues(y: np.ndarray, sr: int) -> Optional[Dict[str, float]]:
     """Timing and band balance of the clip's first sound, in ms and dB.
 
@@ -55,17 +45,14 @@ def onset_cues(y: np.ndarray, sr: int) -> Optional[Dict[str, float]]:
       its maximum over the next 150 ms.
     """
     x = y.astype(np.float64)
-    full = _envelope_db(x, sr)
+    full = envelope_db(x, sr)
     if not len(full):
         return None
     above = np.where(full > full.max() + ONSET_LEVEL_DB)[0]
     if not len(above):
         return None
     onset = int(above[0])
-    high_pass = butter(4, 2500, "high", fs=sr, output="sos")
-    low_pass = butter(4, 1000, "low", fs=sr, output="sos")
-    high = _envelope_db(sosfiltfilt(high_pass, x), sr)
-    low = _envelope_db(sosfiltfilt(low_pass, x), sr)
+    high, low = attack_envelopes_db(x, sr)
     lo, hi = max(0, onset - 30), onset + 150
     high_w, low_w = high[lo:hi], low[lo:hi]
     if len(high_w) < 120:
@@ -192,11 +179,12 @@ def _recover_initial_release(
 def _release_segment(y: np.ndarray, sr: int, start: float, end: float) -> Optional[Segment]:
     """Represent the measured release interval without rounding to STFT frames."""
     samples = y[int(start * sr) : int(end * sr)]
-    spectrum = np.abs(np.fft.rfft(samples * np.hanning(len(samples))))
+    measured = power_spectra(samples)
+    spectrum = np.sqrt(measured)
     freqs = np.fft.rfftfreq(len(samples), 1 / sr)
     if not spectrum.sum():
         return None
-    power = spectrum**2 + 1e-18
+    power = measured + 1e-18
     window = int(round(FRAME_MS * sr / 1000))
     reference_power = max(
         1e-16,

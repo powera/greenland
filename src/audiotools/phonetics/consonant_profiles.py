@@ -37,19 +37,6 @@ BURST_MS = 15.0
 MURMUR_EDGES = (60, 400, 1000, 2000, 3500, 8000)
 
 
-def band_levels(samples: np.ndarray, sr: int, edges: Sequence[float]) -> list[float]:
-    """Energy per band in dB relative to the window's total energy."""
-    if len(samples) < 32:
-        return []
-    spectrum = np.abs(np.fft.rfft(samples * np.hanning(len(samples)))) ** 2
-    freqs = np.fft.rfftfreq(len(samples), 1 / sr)
-    total = spectrum.sum() + 1e-20
-    return [
-        float(10 * np.log10(spectrum[(freqs >= lo) & (freqs < hi)].sum() / total + 1e-20))
-        for lo, hi in zip(edges[:-1], edges[1:])
-    ]
-
-
 @dataclass
 class GaussianProfile:
     """Quadratic discriminant over named features."""

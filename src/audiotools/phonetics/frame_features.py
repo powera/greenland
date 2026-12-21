@@ -19,6 +19,7 @@ from audiotools.phonetics.segment_types import (
     BoundaryCandidate,
     FrameFeatures,
 )
+from audiotools.phonetics.spectral import autocorrelation, resample
 
 # ---------- step 1 & 2: STFT + per-frame features ----------
 
@@ -85,15 +86,9 @@ def _autocorr_pitch(
     """
     if len(frame) < 64:
         return 0.0, 0.0
-    x = frame - frame.mean()
-    # Full autocorrelation via FFT.
-    n = 1 << (2 * len(x) - 1).bit_length()
-    X = np.fft.rfft(x, n=n)
-    ac = np.fft.irfft(np.abs(X) ** 2)[: len(x)]
-    ac0 = ac[0]
-    if ac0 <= 0:
+    ac = autocorrelation(frame)
+    if ac is None:
         return 0.0, 0.0
-    ac = ac / ac0
     lag_min = max(2, int(sr / fmax))
     lag_max = min(len(ac) - 1, int(sr / fmin))
     if lag_max <= lag_min:
@@ -390,7 +385,7 @@ def _f1_jump_boundaries(
     k = F1_JUMP_SIDE_FRAMES
     if n_frames < 2 * k + 1:
         return boundaries
-    y10 = librosa.resample(y.astype(np.float64), orig_sr=sr, target_sr=LPC_SR)
+    y10 = resample(y, sr, LPC_SR)
     half = int(round(FRAME_MS * LPC_SR / 2000))
     f1 = np.full(n_frames, np.nan)
     for i, fr in enumerate(frames):

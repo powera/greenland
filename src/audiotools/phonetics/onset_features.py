@@ -12,6 +12,8 @@ import numpy as np
 from numpy.typing import NDArray
 from scipy.ndimage import gaussian_filter1d  # type: ignore[import-untyped]
 
+from audiotools.phonetics.spectral import power_spectra
+
 SAMPLE_RATE = 16000
 SAMPLES_PER_MS = SAMPLE_RATE // 1000
 CONTEXT_BOUNDARIES_MS = (-20, -10, 0, 10, 20, 30, 40, 60, 80, 110, 140)
@@ -53,11 +55,6 @@ def _frames(samples: FloatArray, window_ms: int) -> FloatArray:
     return np.lib.stride_tricks.sliding_window_view(padded, window)[::SAMPLES_PER_MS]
 
 
-def _power(frames: FloatArray, fft_size: int) -> FloatArray:
-    tapered = frames * np.hanning(frames.shape[1])
-    return cast(FloatArray, np.abs(np.fft.rfft(tapered, n=fft_size)) ** 2)
-
-
 def _first_sustained(mask: NDArray[np.bool_], length: int) -> int | None:
     if len(mask) < length:
         return None
@@ -88,7 +85,7 @@ def _mel_filters(fft_size: int) -> FloatArray:
 
 
 def _spectral_track(samples: FloatArray, window_ms: int, fft_size: int) -> FloatArray:
-    power = _power(_frames(samples, window_ms), fft_size)
+    power = power_spectra(_frames(samples, window_ms), fft_size)
     bands = power @ _mel_filters(fft_size).T
     reference = np.max(np.sum(bands, axis=1))
     return cast(FloatArray, 10 * np.log10(np.maximum(bands / max(reference, 1e-12), 1e-6)))
@@ -135,7 +132,7 @@ def locate_samples(samples: FloatArray) -> _Opening:
     if activity is None:
         raise ValueError("No sustained activity in waveform")
 
-    high_power = np.sum(_power(fast_frames, 128)[:, 10:], axis=1)
+    high_power = np.sum(power_spectra(fast_frames, 128)[:, 10:], axis=1)
     activity = _confirm_activity(activity, power, high_power)
     # Crop once the opening is confirmed. A soft lead-in can be hundreds of
     # milliseconds long, so the first RMS crossing alone cannot set the crop.
@@ -226,7 +223,7 @@ def _stop_burst(opening: _Opening) -> tuple[int, FloatArray, FloatArray]:
     # The broad-band activity landmark can fall on prevoicing or on weak
     # noise. Check for the first sustained high-band attack separately.
     frames = _frames(opening.samples, window_ms=6)
-    powers = _power(frames[: opening.activity + 215], fft_size)
+    powers = power_spectra(frames[: opening.activity + 215], fft_size)
     release = _check_stop_release(powers, frequencies, opening.activity, opening.release)
     centers = np.minimum(release + np.arange(0, 9, 2), len(powers) - 1)
     # Smooth fine resonances before comparing the gross shape of the burst.
@@ -288,7 +285,7 @@ def _mandarin_release(
     pos = release - start
     if pos < 3 or len(frames) < pos + 50 or "vot_ms" not in cues:
         return fallback
-    power = _power(frames, 512)
+    power = power_spectra(frames, 512)
     high = power[:, frequencies >= 1800].sum(axis=1)
     low = power[:, frequencies < 1000].sum(axis=1)
 
@@ -370,7 +367,7 @@ def initial_stop(
     # a high-frequency transient that decays before periodic energy takes over.
     attack = _frames(opening.samples, 5)[release : release + 15]
     if len(attack) == 15:
-        bands = _power(attack, 512)
+        bands = power_spectra(attack, 512)
         high = bands[:, frequencies >= 1800].sum(axis=1)
         low = bands[:, frequencies < 1000].sum(axis=1)
         peak = float(high[:5].max())
@@ -381,7 +378,7 @@ def initial_stop(
     # a short-lag stop. Ignore the transient itself.
     frames = _frames(opening.samples, 12)[release + 12 : release + 52 : 4]
     if len(frames):
-        power = _power(frames, 512).mean(axis=0)
+        power = power_spectra(frames, 512).mean(axis=0)
         cues["aspiration_db"] = float(
             10 * np.log10((power[frequencies >= 3500].sum() + 1e-15) / (power.sum() + 1e-15))
         )
@@ -398,7 +395,7 @@ def frication_cues(noise: FloatArray, vowel: FloatArray, sr: int) -> dict[str, f
         return {}
     frames = np.lib.stride_tricks.sliding_window_view(noise, width)[:: max(1, width // 4)]
     size = max(1024, 1 << (width - 1).bit_length())
-    power = _power(frames, size).mean(axis=0)
+    power = power_spectra(frames, size).mean(axis=0)
     frequency = np.fft.rfftfreq(size, 1 / sr)
     mask = (frequency >= 1000) & (frequency <= 10000)
     energy = power[mask].sum()

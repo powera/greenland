@@ -15,6 +15,7 @@ in a German word is worth flagging.
 from __future__ import annotations
 
 import unicodedata
+from functools import lru_cache
 
 SOUND_CLASSES: dict[str, tuple[str, ...]] = {
     "voiced_stop": ("b", "d", "g"),
@@ -80,7 +81,7 @@ _REPLACE = {"ɡ": "g", "ɚ": "ər", "ɝ": "ɜr", "ɐ̃": "ɐ", "ʦ": "ts", "ʧ":
 
 VOWELS = set("aeiouyɑɐʊʌɛæɪɨəɤʉʏøœɔɒɜɵɯɶɞɘ")
 
-# Broad vowel classes: neighbours the evaluation treats as near misses.
+# Blurry vowel classes: neighbours counted as near misses.
 _VOWEL_CLASSES: dict[str, str] = {}
 for _name, _members in {
     "I": "iɪɨ",
@@ -102,6 +103,12 @@ def class_of(symbol: str) -> str:
     return _CONSONANT_CLASSES.get(symbol, "")
 
 
+# NFD splits the letter ç into c + cedilla, but the cedilla is part of the
+# symbol: dropping it with the diacritics turned /ç/ into the stop /c/.
+_CEDILLA = "̧"
+
+
+@lru_cache(maxsize=4096)
 def normalize(ipa: str) -> str:
     """Strip stress, length, syllable and secondary marks; unify spellings.
 
@@ -112,18 +119,20 @@ def normalize(ipa: str) -> str:
         ipa = ipa.replace(old, new)
     decomposed = unicodedata.normalize("NFD", ipa)
     kept = [
-        c for c in decomposed if not unicodedata.combining(c) and c not in _DROP and not c.isspace()
+        c
+        for c in decomposed
+        if (c == _CEDILLA or not unicodedata.combining(c)) and c not in _DROP and not c.isspace()
     ]
     return unicodedata.normalize("NFC", "".join(kept))
 
 
-# Classes whose members are separate phonemes: broad scoring must not let
+# Classes whose members are separate phonemes: blurry matching must not let
 # b match g just because both are voiced stops.  Only a placeholder matches.
 _DISTINCT_CLASSES = {"voiced_stop"}
 
 
-def broad(symbol: str) -> str:
-    """Class label used for broad scoring: rhotics match each other, etc."""
+def blurry_class(symbol: str) -> str:
+    """Class label used for blurry matching: rhotics match each other, etc."""
     if symbol in _VOWEL_CLASSES:
         return _VOWEL_CLASSES[symbol]
     name = _CONSONANT_CLASSES.get(symbol)
@@ -132,8 +141,24 @@ def broad(symbol: str) -> str:
     return name.upper()
 
 
-def broad_match(reference: str, detected: str) -> bool:
-    """True when detected counts as reference at the broad level."""
-    if reference == detected or broad(reference) == broad(detected):
-        return True
-    return reference in PLACEHOLDERS.get(detected, ())
+def exact_match(reference: str, detected: str) -> bool:
+    """True when both are the same sounds, ignoring marks normalize() drops.
+
+    ç and x differ here, as do r and ʁ.
+    """
+    return normalize(reference) == normalize(detected)
+
+
+def blurry_match(reference: str, detected: str) -> bool:
+    """True when every sound matches or is a near miss of the same class.
+
+    ç matches x, any rhotic matches any other, and neighbouring vowels such
+    as e/ɛ match.  A placeholder in detected (D) matches its members.  Takes
+    single sounds or whole transcriptions; sounds are compared in order, so
+    transcriptions of different lengths never match.
+    """
+    expected, heard = normalize(reference), normalize(detected)
+    return len(expected) == len(heard) and all(
+        blurry_class(a) == blurry_class(b) or a in PLACEHOLDERS.get(b, ())
+        for a, b in zip(expected, heard)
+    )

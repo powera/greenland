@@ -6,9 +6,8 @@ from dataclasses import replace
 from typing import List
 
 import numpy as np
-from scipy.signal import butter, sosfiltfilt
 
-from audiotools.phonetics.onset_recovery import _envelope_db, _release_segment
+from audiotools.phonetics.onset_recovery import _release_segment
 from audiotools.phonetics.place_detection import place_for_stop
 from audiotools.phonetics.segment_classifier import (
     CONSONANT_IPA,
@@ -17,6 +16,7 @@ from audiotools.phonetics.segment_classifier import (
     _measured_span,
 )
 from audiotools.phonetics.segment_types import FrameFeatures, HOP_MS, Segment
+from audiotools.phonetics.spectral import attack_envelopes_db, power_spectra
 
 
 def _quiet_release(gap: Segment, vowel: Segment, y: np.ndarray, sr: int) -> Segment | None:
@@ -30,8 +30,7 @@ def _quiet_release(gap: Segment, vowel: Segment, y: np.ndarray, sr: int) -> Segm
     samples = y[round(start * sr) : round(end * sr)].astype(float)
     if len(samples) < 0.03 * sr:
         return None
-    high = _envelope_db(sosfiltfilt(butter(4, 2500, "high", fs=sr, output="sos"), samples), sr)
-    low = _envelope_db(sosfiltfilt(butter(4, 1000, "low", fs=sr, output="sos"), samples), sr)
+    high, low = attack_envelopes_db(samples, sr)
     boundary = round((vowel.start_s - start) * 1000)
     high_peak = float(high[: boundary + 10].max())
     rise = high_peak - float(np.median(high[:8]))
@@ -74,7 +73,7 @@ def _fricated_release(stop: Segment, y: np.ndarray, sr: int) -> tuple[Segment, S
     if len(samples) < 6 * step:
         return None
     windows = samples[: len(samples) // step * step].reshape(-1, step)
-    power = np.abs(np.fft.rfft(windows * np.hanning(step), axis=1)) ** 2
+    power = power_spectra(windows)
     high = np.fft.rfftfreq(step, 1 / sr) >= 3500
     balance = 10 * np.log10(
         (power[:, high].sum(axis=1) + 1e-15) / (power[:, ~high].sum(axis=1) + 1e-15)

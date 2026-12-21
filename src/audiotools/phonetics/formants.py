@@ -10,6 +10,9 @@ import numpy as np
 from scipy.signal import lfilter
 
 from audiotools.phonetics.segment_types import FRAME_MS, HOP_MS
+from audiotools.phonetics.spectral import autocorrelation, resample
+
+LPC_SR = 10000
 
 
 @dataclass
@@ -30,45 +33,42 @@ class FormantEstimate:
     amp3: float
 
 
-def _lpc_formants(
-    frame: np.ndarray,
-    sr: int,
-    order: Optional[int] = None,
-    target_sr: int = 10000,
-) -> FormantEstimate:
+def fit_lpc(frame: np.ndarray, sr: int, target_sr: int) -> Optional[Tuple[np.ndarray, int]]:
+    """LPC coefficients of one frame and the sample rate they describe.
+
+    Downsamples to target_sr before LPC so formants up to target_sr/2
+    dominate the pole budget. Standard Praat/ESPS practice: at higher sample
+    rates LPC spends poles on high-frequency detail and misses F1. Order is
+    2 + kHz (12 at 10 kHz). Praat's order 10 scored lower on the calibration
+    clips; the bandwidth filter in _lpc_formants discards the spare poles.
+
+    None when the frame is too short or the fit fails.
+    """
+    if len(frame) < 64:
+        return None
+    work_sr = min(sr, target_sr)
+    x = resample(frame, sr, work_sr) if sr > work_sr else frame.astype(np.float64)
+    order = 2 + work_sr // 1000
+    if len(x) < order + 2:
+        return None
+    # Pre-emphasis flattens the spectral tilt.
+    x = lfilter([1.0, -0.97], [1.0], (x - x.mean()) * np.hanning(len(x)))
+    try:
+        return librosa.lpc(x, order=order), work_sr
+    except (FloatingPointError, librosa.ParameterError):
+        return None
+
+
+def _lpc_formants(frame: np.ndarray, sr: int, target_sr: int = LPC_SR) -> FormantEstimate:
     """Estimate F1, F2, F3 from LPC roots, plus bandwidths and envelope amps.
 
-    Downsamples to target_sr (default ~10 kHz) before LPC so formants up to
-    target_sr/2 dominate the pole budget. Standard Praat/ESPS practice: at
-    higher sample rates LPC spends poles on high-frequency detail and misses
-    F1. Order defaults to 2 + target_sr/1000 (~12 for a 10 kHz target).
-
-    Returns zeros if estimation fails.
+    See fit_lpc for the analysis rate. Returns zeros if estimation fails.
     """
     null = FormantEstimate(0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)
-    if len(frame) < 64:
+    fit = fit_lpc(frame, sr, target_sr)
+    if fit is None:
         return null
-
-    if sr > target_sr:
-        x = librosa.resample(frame.astype(np.float64), orig_sr=sr, target_sr=target_sr)
-        work_sr = target_sr
-    else:
-        x = frame.astype(np.float64)
-        work_sr = sr
-
-    if order is None:
-        order = 2 + work_sr // 1000
-
-    if len(x) < order + 2:
-        return null
-    x = x - x.mean()
-    x = x * np.hanning(len(x))
-    # Pre-emphasis to flatten the spectral tilt.
-    x = lfilter([1.0, -0.97], [1.0], x)
-    try:
-        a = librosa.lpc(x, order=order)
-    except Exception:
-        return null
+    a, work_sr = fit
     roots = np.roots(a)
     roots = roots[np.imag(roots) > 0]
     if len(roots) == 0:
@@ -122,24 +122,30 @@ def _lpc_formants(
     )
 
 
-LPC_SR = 10000
-
-
 # Vowel formant ceilings follow Praat's defaults: 5000 Hz for men and
-# 5500 Hz for women (shorter vocal tract, higher formants). Order stays at
-# the 2 + kHz rule (13 at 11 kHz): Praat's order 10 scored lower here, with
-# the bandwidth filter in _lpc_formants discarding the spare poles.
-# On 120 served Spanish clips the female ceiling moved maria 94 -> 103/147.
-TRACK_LPC_ORDER: Optional[int] = None
+# 5500 Hz for women (shorter vocal tract, higher formants). On 1,058 eval
+# clips either value used for every voice scored worse than this pair.
 TRACK_CEILING_HZ = {"male": 5000, "female": 5500}
 
+# Median vowel F0 below this selects the male vowel templates and ceiling.
+# The served voices fall in two groups, with medians of 99-109 Hz and
+# 150-184 Hz. The earlier cutoff of 165 Hz ran through the second group, so
+# one speaker's clips were split between the two template sets.
+MALE_F0_CEILING_HZ = 140.0
 
-def _formant_track(
-    seg: np.ndarray,
-    sr: int,
-    ceiling_hz: int = LPC_SR // 2,
-    order: Optional[int] = None,
-) -> np.ndarray:
+
+def voice_type(base_f0: float) -> str:
+    """ "male" or "female" vowel space for a clip, from its median vowel F0.
+
+    The only place this is decided. Measurements taken before the vowels are
+    known (coarse labels, onset and transition cues) use LPC_SR for every
+    voice, and their thresholds were set that way. A clip with no measured
+    pitch counts as "female".
+    """
+    return "male" if 0 < base_f0 < MALE_F0_CEILING_HZ else "female"
+
+
+def _formant_track(seg: np.ndarray, sr: int, ceiling_hz: int = LPC_SR // 2) -> np.ndarray:
     """Per-frame (F1, F2, F3) over a segment, on FRAME_MS frames every HOP_MS.
 
     Rows with no usable F1/F2 are NaN; F3 is 0 where LPC found no third
@@ -147,15 +153,12 @@ def _formant_track(
     then each frame gets its own LPC fit.
     """
     work_sr = min(sr, 2 * ceiling_hz)
-    if sr > work_sr:
-        x = librosa.resample(seg.astype(np.float64), orig_sr=sr, target_sr=work_sr)
-    else:
-        x = seg.astype(np.float64)
+    x = resample(seg, sr, work_sr) if sr > work_sr else seg.astype(np.float64)
     n = int(round(FRAME_MS * work_sr / 1000))
     hop = int(round(HOP_MS * work_sr / 1000))
     rows: List[Tuple[float, float, float]] = []
     for start in range(0, max(1, len(x) - n + 1), hop):
-        fe = _lpc_formants(x[start : start + n], work_sr, order=order, target_sr=work_sr)
+        fe = _lpc_formants(x[start : start + n], work_sr, target_sr=work_sr)
         if fe.f1 > 0 and fe.f2 > 0:
             rows.append((fe.f1, fe.f2, fe.f3))
         else:
@@ -163,20 +166,27 @@ def _formant_track(
     return np.array(rows, dtype=float).reshape(-1, 3)
 
 
-def _track_point(track: np.ndarray, frac: float, half_width: float = 0.1) -> Tuple[float, float]:
-    """Median (F1, F2) of the frames within +/- half_width of frac."""
-    n = len(track)
-    if n == 0:
-        return 0.0, 0.0
-    track = track[:, :2]
-    centers = (np.arange(n) + 0.5) / n
-    sel = track[np.abs(centers - frac) <= half_width]
-    sel = sel[~np.isnan(sel).any(axis=1)]
+def _track_point(
+    track: np.ndarray, frac: float, half_width: float = 0.1
+) -> Tuple[float, float, float]:
+    """Median (F1, F2, F3) of the frames within +/- half_width of frac.
+
+    Falls back to the whole track when no frame there has F1 and F2, and
+    returns zeros when none does. F3 is the median of the frames that have
+    one, or 0.
+    """
+    measured = ~np.isnan(track[:, :2]).any(axis=1)
+    centers = (np.arange(len(track)) + 0.5) / max(1, len(track))
+    near = measured & (np.abs(centers - frac) <= half_width)
+    sel = track[near if near.any() else measured]
     if len(sel) == 0:
-        sel = track[~np.isnan(track).any(axis=1)]
-    if len(sel) == 0:
-        return 0.0, 0.0
-    return float(np.median(sel[:, 0])), float(np.median(sel[:, 1]))
+        return 0.0, 0.0, 0.0
+    thirds = sel[sel[:, 2] > 0, 2]
+    return (
+        float(np.median(sel[:, 0])),
+        float(np.median(sel[:, 1])),
+        float(np.median(thirds)) if len(thirds) else 0.0,
+    )
 
 
 def _acf_periodicity(seg: np.ndarray, sr: int) -> Tuple[float, float]:
@@ -198,23 +208,12 @@ def _acf_periodicity(seg: np.ndarray, sr: int) -> Tuple[float, float]:
     """
     if len(seg) < sr // 50:
         return 0.0, 0.0
-    x = seg.astype(np.float64)
-    x = x - x.mean()
-    if np.max(np.abs(x)) < 1e-8:
+    acf = autocorrelation(seg.astype(np.float64))
+    if acf is None:
         return 0.0, 0.0
-
-    n = len(x)
-    n_fft = 1
-    while n_fft < 2 * n:
-        n_fft *= 2
-    spec = np.fft.rfft(x, n=n_fft)
-    acf_full = np.fft.irfft(spec * np.conj(spec), n=n_fft)[:n]
-    if acf_full[0] <= 0:
-        return 0.0, 0.0
-    acf = acf_full / acf_full[0]
 
     lag_min = max(2, int(round(sr / 500.0)))
-    lag_max = min(n - 2, int(round(sr / 60.0)))
+    lag_max = min(len(acf) - 2, int(round(sr / 60.0)))
     if lag_max <= lag_min:
         return 0.0, 0.0
 

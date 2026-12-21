@@ -59,6 +59,7 @@ from typing import Optional, Tuple
 
 import numpy as np
 
+from audiotools.phonetics.formants import LPC_SR, fit_lpc
 from audiotools.phonetics.ipa_symbols import has_low_f3
 from audiotools.phonetics.segment_types import Segment
 
@@ -227,43 +228,10 @@ def detect_nasal_antiformant(frame: np.ndarray, sr: int, f1_hint: float = 300.0)
     otherwise. f1_hint is used to set the lower search bound so we don't
     pick up the post-F1 dip that every voiced sound has.
     """
-    if len(frame) < 64:
+    fit = fit_lpc(frame, sr, LPC_SR)
+    if fit is None:
         return 0.0
-
-    # Downsample to 10 kHz to match _lpc_formants conventions.
-    target_sr = 10000
-    if sr > target_sr:
-        try:
-            import librosa
-
-            x = librosa.resample(frame.astype(np.float64), orig_sr=sr, target_sr=target_sr)
-        except Exception:
-            return 0.0
-        work_sr = target_sr
-    else:
-        x = frame.astype(np.float64)
-        work_sr = sr
-
-    if len(x) < 64:
-        return 0.0
-
-    order = 2 + work_sr // 1000  # ~12
-    if len(x) < order + 2:
-        return 0.0
-
-    x = x - x.mean()
-    x = x * np.hanning(len(x))
-    # Pre-emphasis to flatten tilt so notches in the mid band are visible.
-    from scipy.signal import lfilter
-
-    x = lfilter([1.0, -0.97], [1.0], x)
-
-    try:
-        import librosa
-
-        a = librosa.lpc(x, order=order)
-    except Exception:
-        return 0.0
+    a, work_sr = fit
 
     # Evaluate envelope on a fine grid.
     n_grid = 1024

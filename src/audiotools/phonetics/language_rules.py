@@ -2,20 +2,11 @@
 
 from __future__ import annotations
 
-from dataclasses import replace
 from typing import List
 
-import librosa
 import numpy as np
 
-from audiotools.phonetics.onset_features import SAMPLE_RATE as ONSET_SR
-from audiotools.phonetics.onset_features import initial_stop
-from audiotools.phonetics.onset_recovery import _release_segment
-from audiotools.phonetics.segment_classifier import (
-    PLACE_RULE_CUE,
-    _estimate_consonant_ipa,
-    _measured_span,
-)
+from audiotools.phonetics.segment_classifier import _estimate_consonant_ipa, _measured_span
 from audiotools.phonetics.segment_types import FrameFeatures, HOP_MS, Segment
 
 
@@ -69,86 +60,6 @@ def _german_transitions(
             _measured_span(seg, frames[cut:end], "VOWEL", "", frames[cut].t, seg.end_s),
         ]
     return out
-
-
-def _recover_prevoiced_b(segments: List[Segment], y: np.ndarray, sr: int) -> List[Segment]:
-    """Recover a German word-initial bilabial release after a low voice bar.
-
-    The 25 ms frames can absorb a short release into the first vowel.
-    The preceding closure may be quiet or look like a separate sonorant.
-    Require corroborating evidence from *both* the closure and the attack.
-    """
-    first = next((i for i, s in enumerate(segments) if s.label not in ("SIL", "QUIET")), None)
-    if (
-        first is None
-        or first == 0
-        or segments[first].label not in ("VOWEL", "NASAL", "APPROXIMANT")
-    ):
-        return segments
-    samples = librosa.resample(y.astype(np.float64), orig_sr=sr, target_sr=ONSET_SR)
-    try:
-        place, cues = initial_stop(samples)
-    except ValueError:
-        return segments
-    release = cues["release_ms"] / 1000
-    if not (
-        place == "bilabial"
-        and release >= 0.085
-        and 0 <= cues.get("vot_ms", -1) < 55
-        and -25 <= cues.get("attack_tilt_db", 0) <= -4
-        and cues.get("aspiration_db", 0) < -16
-    ):
-        return segments
-
-    # Inspect the closure away from the release and its spectral leakage.
-    stop_sample = round(release * ONSET_SR)
-    bar = samples[stop_sample - round(0.085 * ONSET_SR) : stop_sample - round(0.015 * ONSET_SR)]
-    if np.mean(bar**2) < np.max(samples**2) * 10 ** (-42 / 10):
-        return segments
-    power = np.abs(np.fft.rfft(bar * np.hanning(len(bar)))) ** 2
-    frequencies = np.fft.rfftfreq(len(bar), 1 / ONSET_SR)
-    peak = float(frequencies[np.argmax(power)])
-    if not 70 <= peak <= 300:
-        return segments
-    # A voice bar should put at least 99% of its energy below 400 Hz.
-    for cutoff, limit in ((400, -20), (1000, -42), (2000, -45)):
-        if power[frequencies > cutoff].sum() > power.sum() * 10 ** (limit / 10):
-            return segments
-
-    # Only replace the lead-in. Never overwrite a detected fricative,
-    # a stop or a preceding vowel, or invent a boundary mid-vowel.
-    following = first
-    while following < len(segments) and segments[following].end_s < release + 0.005:
-        if segments[following].label not in ("QUIET", "SIL", "NASAL", "APPROXIMANT"):
-            return segments
-        following += 1
-    if following < len(segments) and segments[following].label in ("QUIET", "SIL"):
-        following += 1
-    if following >= len(segments):
-        return segments
-    target = segments[following]
-    if (
-        target.label not in ("VOWEL", "APPROXIMANT", "NASAL")
-        or abs(target.start_s - release) > 0.015
-    ):
-        return segments
-    end = max(target.start_s, release + 0.005)
-    start = min(segments[first].start_s, release - 0.005)
-    if end >= target.end_s or start <= segments[first - 1].start_s:
-        return segments
-    burst = _release_segment(y, sr, start, end)
-    if burst is None:
-        return segments
-    burst.place, burst.voicing, burst.ipa = place, "voiced", "b"
-    burst.cue_values.update(cues, prevoice_peak_hz=peak)
-    burst.cue_values[PLACE_RULE_CUE] = 1.0
-    return [
-        *segments[: first - 1],
-        replace(segments[first - 1], end_s=start),
-        burst,
-        replace(target, start_s=end),
-        *segments[following + 1 :],
-    ]
 
 
 def _refine_word_edges(segments: List[Segment], language: str) -> None:
