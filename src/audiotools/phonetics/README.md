@@ -34,15 +34,8 @@ Pitch-jump warnings compare adjacent active voiced frames. Internal silence
 warnings exclude leading and trailing padding.
 
 For German, the segmenter checks for breath noise after nasals and multiple release spikes in
-a single aspiration interval. To reproduce the German Barsukas settings, run
-
-```sh
-GREENLAND_TEST_MODE=1 PYTHONPATH=src python -m audiotools.phonetics.phonetic_segmenter clip.wav --language de --recover-b --format html
-```
-
-Omit `--recover-b` to compare the same clip without the experimental
-prevoicing detector. The detector can confuse other voiced stops with /b/.
-Neither the filename nor the expected word is used for classification.
+a single aspiration interval. Neither the filename nor the expected word is
+used for classification.
 
 ## Shared boundary rules
 
@@ -200,6 +193,10 @@ to compare their separation on held-out words.
 * `consonant_profiles.py` / `consonant_profiles.json`: Gaussian stop-place and
   sonorant-manner profiles, fitted by `audio/qualityreview/profile_calibration.py`
   on the eval development split.
-* `ipa_symbols.py`: sound classes, normalization and broad matching, shared
-  with the IPA evaluation.
+* `ipa_symbols.py`: sound classes, normalization, `exact_match` and
+  `blurry_match` (ç and x match only blurrily), shared with the IPA
+  evaluation, whose reports call blurry scores "broad".
+* `spectral.py`: resampling, power spectra, band levels, autocorrelation and
+  attack envelopes. LPC fits are in `formants.fit_lpc`. Add measurements
+  here instead of repeating them in a detector.
 * `place_detection.py`: place-of-articulation rules.

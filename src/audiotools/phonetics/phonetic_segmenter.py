@@ -36,6 +36,7 @@ Method (signal processing, rules and fitted acoustic profiles):
 This module holds the pipeline order (analyze) and the CLI. The steps live in:
 
     segment_types       Segment, FrameFeatures, ClipAnalysis, frame constants
+    spectral            shared spectra, band levels, autocorrelation, envelopes
     frame_features      steps 1-3 and 5: STFT features, boundaries, clip stats
     formants            LPC formants, formant tracks, periodicity
     segment_classifier  step 4: rule classifier, voicing and place
@@ -67,9 +68,9 @@ import numpy as np
 from audiotools.phonetics.consonant_profiles import load_profiles
 from audiotools.phonetics.formants import (
     TRACK_CEILING_HZ,
-    TRACK_LPC_ORDER,
     _formant_track,
     _track_point,
+    voice_type,
 )
 from audiotools.phonetics.frame_features import (
     _artifact_notes,
@@ -85,7 +86,6 @@ from audiotools.phonetics.frame_features import (
 from audiotools.phonetics.language_rules import (
     _german_secondary_release,
     _german_transitions,
-    _recover_prevoiced_b,
     _refine_word_edges,
 )
 from audiotools.phonetics.medial_recovery import _split_vowel_releases, recover_medial_releases
@@ -146,6 +146,7 @@ from audiotools.phonetics.segmenter_report import (
     format_text,
 )
 from audiotools.phonetics.ipa_symbols import VOICED_STOP_SYMBOL
+from audiotools.phonetics.spectral import resample
 from audiotools.phonetics.vowel_boundaries import (
     _split_glide_onsets,
     _split_internal_nasals,
@@ -154,7 +155,6 @@ from audiotools.phonetics.vowel_boundaries import (
 from audiotools.phonetics.vowel_templates import (
     _PROVISIONAL_VOWELS,
     AFTER_SIBILANT_ONLY,
-    MALE_F0_CEILING_HZ,
     VOWEL_OFFSET_FRAC,
     VOWEL_ONSET_FRAC,
     VOWEL_TEMPLATES,
@@ -187,15 +187,15 @@ def _label_vowels(
     y: np.ndarray,
     sr: int,
     language: str,
-    mean_f0: float,
+    base_f0: float,
     vowel_profile: Optional[VowelProfile] = None,
     frames: Optional[List[FrameFeatures]] = None,
 ) -> List[Segment]:
     """Final vowel labeling, after every merge pass.
 
     Tracks formants across each VOWEL segment, samples them at 20% and 80%,
-    and picks the nearest template for the language and voice type (male
-    or female set, chosen by F0). F1/F2 on the segment become the 50% point.
+    and picks the nearest template for the language and voice_type(base_f0).
+    F1/F2/F3 on the segment become the 50% point.
 
     Lobanov speaker normalization was tried (z-score templates derived from
     the Hillenbrand per-talker data) and scored worse on the calibration
@@ -204,13 +204,14 @@ def _label_vowels(
     """
     if vowel_profile is not None and (language != "en" or not vowel_profile):
         raise ValueError("Expected a nonempty English vowel profile for English analysis")
-    sex = "male" if 0 < mean_f0 < MALE_F0_CEILING_HZ else "female"
-    templates = VOWEL_TEMPLATES.get((language, sex)) or VOWEL_TEMPLATES.get((language, "male"))
+    voice = voice_type(base_f0)
+    ceiling_hz = TRACK_CEILING_HZ[voice]
+    templates = VOWEL_TEMPLATES.get((language, voice))
     if templates is None:
         raise ValueError(f"No vowel templates for language {language!r}")
-    segments = _split_glide_onsets(segments, y, sr, TRACK_CEILING_HZ[sex])
+    segments = _split_glide_onsets(segments, y, sr, ceiling_hz)
     if frames is not None:
-        segments = _split_internal_nasals(segments, frames, y, sr, TRACK_CEILING_HZ[sex])
+        segments = _split_internal_nasals(segments, frames, y, sr, ceiling_hz)
     if language == "de" and frames is not None:
         segments = _german_transitions(segments, frames, sr)
     restricted = AFTER_SIBILANT_ONLY.get(language, set())
@@ -223,14 +224,15 @@ def _label_vowels(
             allowed = {k: v for k, v in templates.items() if k not in restricted}
         a = max(0, int(s.start_s * sr))
         b = min(len(y), int(s.end_s * sr))
-        track = _formant_track(y[a:b], sr, ceiling_hz=TRACK_CEILING_HZ[sex], order=TRACK_LPC_ORDER)
-        p20 = _track_point(track, VOWEL_ONSET_FRAC)
-        p50 = _track_point(track, 0.5)
-        p80 = _track_point(track, VOWEL_OFFSET_FRAC)
+        track = _formant_track(y[a:b], sr, ceiling_hz=ceiling_hz)
+        p20 = _track_point(track, VOWEL_ONSET_FRAC)[:2]
+        p80 = _track_point(track, VOWEL_OFFSET_FRAC)[:2]
         if min(p20 + p80) <= 0:
             continue
         s.ipa = _classify_vowel_trajectory(p20, p80, vowel_profile or allowed.items())
-        s.f1_hz, s.f2_hz = p50
+        # One track for all three: an F3 kept from the coarse estimate can
+        # sit below this F2.
+        s.f1_hz, s.f2_hz, s.f3_hz = _track_point(track, 0.5)
         s.cue_values = dict(s.cue_values or {})
         s.cue_values.update({"f1_20": p20[0], "f2_20": p20[1], "f1_80": p80[0], "f2_80": p80[1]})
     return segments
@@ -254,7 +256,7 @@ def _refine_consonants(
             or (language == "en" and first > 0 and segments[first].label == "VOWEL")
         )
     ):
-        opening = librosa.resample(y.astype(np.float64), orig_sr=sr, target_sr=ONSET_SR)
+        opening = resample(y, sr, ONSET_SR)
         try:
             stop = initial_stop(opening)
         except ValueError:
@@ -283,7 +285,7 @@ def _refine_consonants(
             nucleus = y[int(vowel.start_s * sr) : int(min(vowel.end_s, vowel.start_s + 0.10) * sr)]
         cues = seg.cue_values
         if len(nucleus) >= 0.065 * sr and seg.label != "FRICATIVE":
-            cues.update(transition_cues(_formant_track(nucleus, sr, order=TRACK_LPC_ORDER)))
+            cues.update(transition_cues(_formant_track(nucleus, sr)))
         if seg.label == "STOP-BURST" and initial:
             if stop is None:
                 continue
@@ -346,7 +348,6 @@ def analyze(
     language: str = "en",
     *,
     vowel_profile: Optional[VowelProfile] = None,
-    recover_b: bool = False,
     use_consonant_profiles: bool = True,
 ) -> ClipAnalysis:
     """Segment and label a clip.
@@ -363,7 +364,7 @@ def analyze(
     # Search the waveform even when the coarse segmenter would see only a vowel.
     stop = None
     if language == "zh":
-        samples = librosa.resample(y.astype(np.float64), orig_sr=sr, target_sr=ONSET_SR)
+        samples = resample(y, sr, ONSET_SR)
         try:
             stop = initial_stop(samples, mandarin=True)
         except ValueError:
@@ -471,8 +472,6 @@ def analyze(
     segments = _refine_consonants(segments, y, sr, language, stop)
     if language == "de":
         _german_secondary_release(segments)
-    if recover_b and language == "de":
-        segments = _recover_prevoiced_b(segments, y, sr)
     if language in _PROVISIONAL_VOWELS:
         _refine_word_edges(segments, language)
     segments = _split_vowel_releases(segments, frames, sr)
@@ -505,9 +504,8 @@ def _write_html_for(
     out_dir: Path,
     vowel_profile: Optional[VowelProfile] = None,
     language: str = "en",
-    recover_b: bool = False,
 ) -> Tuple[Path, ClipAnalysis]:
-    res = analyze(str(path), language=language, vowel_profile=vowel_profile, recover_b=recover_b)
+    res = analyze(str(path), language=language, vowel_profile=vowel_profile)
     sr = SAMPLE_RATE
     y, _ = librosa.load(str(path), sr=sr)
     html_text = format_html(res, y, sr)
@@ -534,14 +532,7 @@ def main() -> None:
         type=Path,
         help="English vowel exemplar JSON (restricts output to the supplied inventory)",
     )
-    p.add_argument(
-        "--recover-b",
-        action="store_true",
-        help="Experimental German prevoiced /b/ recovery",
-    )
     args = p.parse_args()
-    if args.recover_b and args.language != "de":
-        p.error("--recover-b requires --language de")
     if args.vowel_profile and args.language != "en":
         p.error("--vowel-profile requires English")
     profile = load_vowel_profile(args.vowel_profile) if args.vowel_profile else None
@@ -557,7 +548,7 @@ def main() -> None:
         out_dir.mkdir(parents=True, exist_ok=True)
         entries = []
         for pp in paths:
-            out_path, res = _write_html_for(pp, out_dir, profile, args.language, args.recover_b)
+            out_path, res = _write_html_for(pp, out_dir, profile, args.language)
             print(f"wrote {out_path}", file=sys.stderr)
             entries.append((out_path, res))
         if args.batch or len(entries) > 1:
@@ -565,15 +556,7 @@ def main() -> None:
             print(f"wrote {idx}", file=sys.stderr)
         return
 
-    results = [
-        analyze(
-            str(pp),
-            language=args.language,
-            vowel_profile=profile,
-            recover_b=args.recover_b,
-        )
-        for pp in paths
-    ]
+    results = [analyze(str(pp), language=args.language, vowel_profile=profile) for pp in paths]
     if args.format == "json":
         print(
             json.dumps(

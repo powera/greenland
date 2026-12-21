@@ -117,7 +117,7 @@ def main() -> None:
         for row in rows:
             language = row["language"].lower().split("-")[0]
             word = row["word"].strip()
-            result = analyze(row["path"], language=language, recover_b=language == "de")
+            result = analyze(row["path"], language=language)
             for code, detail in word_flags(result.segments, language, word).items():
                 if not args.only or args.only == code:
                     writer.writerow([row["path"], row["language"], word, code, detail])

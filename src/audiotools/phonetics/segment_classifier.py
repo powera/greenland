@@ -12,7 +12,6 @@ from audiotools.phonetics.consonant_profiles import (
     BURST_EDGES,
     MURMUR_EDGES,
     ConsonantProfiles,
-    band_levels,
 )
 from audiotools.phonetics.formants import (
     _acf_periodicity,
@@ -34,6 +33,7 @@ from audiotools.phonetics.place_detection import (
     place_for_stop,
 )
 from audiotools.phonetics.segment_types import FrameFeatures, Segment
+from audiotools.phonetics.spectral import band_levels
 from audiotools.phonetics.vowel_templates import _nearest_vowel
 
 # Nasal murmur has a lower F1 than a liquid: 180-245 Hz for /m n/ on the
@@ -628,13 +628,6 @@ def _sibilant_voicing(seg: Segment, noise: np.ndarray, sr: int) -> str:
     return "voiced" if voiced else "voiceless"
 
 
-def _band_db(samples: np.ndarray, sr: int, low: float, high: float) -> float:
-    spectrum = np.abs(np.fft.rfft(samples * np.hanning(len(samples)))) ** 2
-    freqs = np.fft.rfftfreq(len(samples), 1 / sr)
-    power = spectrum[(freqs >= low) & (freqs < high)].sum() / len(samples)
-    return float(10 * np.log10(power + 1e-20))
-
-
 def _relabel_prevoicing(
     segments: List[Segment], y: np.ndarray, sr: int, language: str
 ) -> List[Segment]:
@@ -651,9 +644,10 @@ def _relabel_prevoicing(
         if s.label != "NASAL" or s.duration_ms() >= PREVOICE_MAX_MS or s.rms_db >= PREVOICE_MAX_DB:
             continue
         body = y[int(s.start_s * sr) : int(s.end_s * sr)].astype(np.float64)
-        if len(body) < 32:
+        levels = band_levels(body, sr, (60, 400, 2500, 8000))
+        if not levels:
             continue
-        high_low = _band_db(body, sr, 2500, 8000) - _band_db(body, sr, 60, 400)
+        high_low = levels[2] - levels[0]
         if high_low >= PREVOICE_MAX_HIGH_LOW_DB:
             continue
         s.label, s.ipa, s.sound_class = "STOP-BURST", None, "voiced_stop"
@@ -730,7 +724,7 @@ def _apply_manner_profile(
 _STOP_PAIRS = {"bilabial": ("p", "b"), "alveolar": ("t", "d"), "velar": ("k", "g")}
 
 # A release rule with its own place evidence takes precedence over the
-# fitted burst profile (e.g. a release after /s/ or German prevoiced /b/).
+# fitted burst profile (e.g. a release after /s/).
 PLACE_RULE_CUE = "place_rule"
 
 

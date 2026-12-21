@@ -221,9 +221,6 @@ for _language in _PROVISIONAL_VOWELS:
 # STOP-BURST, the latter covering affricates), not the text.
 AFTER_SIBILANT_ONLY: Dict[str, set] = {"zh": {"ɿ", "ʅ"}}
 
-# Mean F0 below this is treated as a male voice when picking templates.
-MALE_F0_CEILING_HZ = 165.0
-
 # Where in a vowel segment the onset and offset points are read. The
 # templates are Hillenbrand's 20%/80% values, but his /hVd/ words have
 # almost no onset transition; in real words stops and nasals pull F1 down

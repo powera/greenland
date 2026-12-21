@@ -12,10 +12,10 @@ from audiotools.phonetics.onset_features import (
     SAMPLES_PER_MS,
     _frames,
     _periodicity,
-    _power,
     _stop_burst,
     locate_samples,
 )
+from audiotools.phonetics.spectral import power_spectra
 
 # 5 ms sampling preserves short release transients. The longer channels
 # describe the subsequent murmur, liquid and transition into the vowel.
@@ -53,7 +53,7 @@ def _attack_db(samples: np.ndarray, left: int) -> np.ndarray:
     signal = np.pad(
         samples[max(0, left - before) : left + 90 * SAMPLES_PER_MS], (max(0, before - left), 0)
     )
-    power = _power(_frames(signal, 5)[:120], 128)
+    power = power_spectra(_frames(signal, 5)[:120], 128)
     bands = np.add.reduceat(power, [1, 5, 10, 20, 32], axis=1)
     levels = 10 * np.log10(bands / max(bands.sum(axis=1).max(), 1e-16) + 1e-7)
     return np.asarray(levels[26:42].max(axis=0) - levels[:20].mean(axis=0))
@@ -61,7 +61,7 @@ def _attack_db(samples: np.ndarray, left: int) -> np.ndarray:
 
 def _band_levels(signal: np.ndarray, window_ms: int) -> np.ndarray:
     """Power in eight bands at 2 ms intervals, relative to the local peak."""
-    spectrum = _power(_frames(signal, window_ms)[::2], 256)
+    spectrum = power_spectra(_frames(signal, window_ms)[::2], 256)
     # 62.5 Hz bins. Split the low harmonics more finely than the upper bands.
     bands = np.add.reduceat(spectrum, [1, 7, 12, 18, 26, 38, 56, 80], axis=1)
     return np.asarray(10 * np.log10(bands / max(bands.sum(axis=1).max(), 1e-16) + 1e-7))
@@ -135,7 +135,7 @@ def onset_track(samples: np.ndarray) -> OnsetTrack:
     # Edge extension avoids treating a missing tail as a measured closure.
     signal = samples[left : left + SPAN_MS * SAMPLES_PER_MS]
     take = slice(0, len(signal) // SAMPLES_PER_MS, STEP_MS)
-    power = _power(_frames(signal, 15)[take], 256)
+    power = power_spectra(_frames(signal, 15)[take], 256)
     frequencies = np.fft.rfftfreq(256, 1 / SAMPLE_RATE)
     bands = np.column_stack(
         [
@@ -146,7 +146,7 @@ def onset_track(samples: np.ndarray) -> OnsetTrack:
     reference = max(float(bands.sum(axis=1).max()), 1e-16)
     levels = 10 * np.log10(bands / reference + 1e-6)
     periodicity = _periodicity(_frames(signal, 26)[take])
-    fast = _power(_frames(signal, 5)[take], 128)[:, 20:].sum(axis=1)
+    fast = power_spectra(_frames(signal, 5)[take], 128)[:, 20:].sum(axis=1)
     transient = 10 * np.log10(fast / reference + 1e-6)
     formants = _formant_track(signal, SAMPLE_RATE)
     # Missing resonances are neutral rather than evidence of low F3.

@@ -38,7 +38,7 @@ def analyze_clip(data: bytes, language_code: str, *, word: str = "") -> tuple[st
     with tempfile.TemporaryDirectory() as folder:
         path = str(Path(folder) / "clip.wav")
         sf.write(path, samples, rate, subtype="FLOAT")
-        result = segmenter.analyze(path, language=language, recover_b=language == "de")
+        result = segmenter.analyze(path, language=language)
         if word:
             flags = word_flags(result.segments, language, word)
             result.artifact_notes.extend(flags.values())
