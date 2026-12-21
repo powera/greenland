@@ -10,6 +10,7 @@ success.
 from typing import Any
 from unittest.mock import MagicMock, patch
 
+import pytest
 from flask import Flask
 from flask.testing import FlaskClient
 from sqlalchemy import create_engine
@@ -68,14 +69,25 @@ def test_generate_post_creates_audio_for_selected_lemmas(
 
 
 def test_generate_post_dispatches_gemini_38_tts(
-    client: FlaskClient, app: Flask, db_path: str, tmp_path: Any
+    client: FlaskClient,
+    app: Flask,
+    db_path: str,
+    tmp_path: Any,
+    monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    """Gemini engine voices reach the Gemini TTS client and review storage."""
+    """Gemini engine voices reach the Gemini TTS client, S3 staging and review storage."""
+    # Test mode turns staging off; the uploader below is a double either way.
+    monkeypatch.delenv("GREENLAND_TEST_MODE", raising=False)
     app.config["AUDIO_BASE_DIR"] = str(tmp_path / "audio")
     gemini_client = MagicMock()
     gemini_client.generate_audio.side_effect = _fake_audio
+    uploader = MagicMock()
+    uploader.upload_to_staging.return_value = (True, "staged.mp3", "staged.manifest", "md5")
 
-    with patch("agents.vieversys.GeminiTTSClient", return_value=gemini_client):
+    with (
+        patch("agents.vieversys.GeminiTTSClient", return_value=gemini_client),
+        patch("agents.vieversys.S3AudioUploader", return_value=uploader),
+    ):
         response = client.post(
             "/audio/generate",
             data={
@@ -96,6 +108,8 @@ def test_generate_post_dispatches_gemini_38_tts(
     rows = _review_rows(db_path)
     assert len(rows) == 1
     assert rows[0].voice_name == "kore"
+    uploader.upload_to_staging.assert_called_once()
+    assert rows[0].s3_staging_url == "staged.mp3"
 
 
 def test_generate_post_reports_when_no_lemmas_match(
