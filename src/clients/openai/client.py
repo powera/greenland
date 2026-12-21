@@ -57,6 +57,12 @@ _DEFAULT_VALID_EFFORTS = frozenset(["minimal", "low", "medium", "high"])
 _DISALLOWED_EFFORTS = frozenset(["xhigh", "max"])
 
 
+# Full-size models we use for hard retries, not bulk work.  Their API default
+# effort spent most of a short translation answer's output tokens on reasoning,
+# so they run at "low", the lowest level these models accept.
+_LOW_EFFORT_MODEL_PREFIXES = ("gpt-6.2-sol", "gpt-6.1-terra")
+
+
 def _uses_gpt54_effort_scale(model: str) -> bool:
     """Return whether the model uses the gpt-5.4-style effort scale (supports "none")."""
     return model.startswith(("gpt-5.4", "gpt-5.6-luna", "gpt-6-luna"))
@@ -163,6 +169,8 @@ def build_responses_request(
         # Only set text verbosity if not overridden by JSON schema below
         if not json_schema:
             request_kwargs["text"] = {"verbosity": "low"}
+    elif model.startswith(_LOW_EFFORT_MODEL_PREFIXES):
+        request_kwargs["reasoning"] = {"effort": reasoning_effort_for_model(model, "low")}
 
     # If JSON schema provided, configure for structured response
     if json_schema:

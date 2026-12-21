@@ -7,7 +7,11 @@ import unittest
 
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../..")))
 
-from clients.openai.client import is_gpt5_nano_or_mini_model, reasoning_effort_for_model
+from clients.openai.client import (
+    build_responses_request,
+    is_gpt5_nano_or_mini_model,
+    reasoning_effort_for_model,
+)
 
 
 class ReasoningEffortTestCase(unittest.TestCase):
@@ -93,6 +97,23 @@ class IsGpt5NanoOrMiniTestCase(unittest.TestCase):
 
     def test_gpt4o(self) -> None:
         self.assertFalse(is_gpt5_nano_or_mini_model("gpt-4o"))
+
+
+class SolRequestTestCase(unittest.TestCase):
+    """gpt-6.2-sol and gpt-6.1-terra run at low reasoning effort with no temperature."""
+
+    def test_sol_request_uses_low_effort(self) -> None:
+        built = build_responses_request("gpt-6.2-sol", "Translate.")
+        self.assertEqual(built["reasoning"], {"effort": "low"})
+        self.assertNotIn("temperature", built)
+
+    def test_terra_request_uses_low_effort(self) -> None:
+        built = build_responses_request("gpt-6.1-terra", "Translate.")
+        self.assertEqual(built["reasoning"], {"effort": "low"})
+        self.assertNotIn("temperature", built)
+
+    def test_full_size_gpt5_sends_no_reasoning(self) -> None:
+        self.assertNotIn("reasoning", build_responses_request("gpt-5", "Translate."))
 
 
 if __name__ == "__main__":
