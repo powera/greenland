@@ -5,6 +5,13 @@ acoustic profiles. Moved here from the `audio/` submodule's `qualityreview/`; th
 evaluation and calibration harnesses and their data stayed there and import
 this package (run them with `PYTHONPATH=src:audio`).
 
+## Compound onsets
+
+`compound_onsets.py` experimentally ranks singles and stop–liquid clusters
+over a shared time window. It runs independently of the segmenter.
+See the [BL evaluation](../../../audio/qualityreview/COMPOUND_ONSETS.md)
+for offline commands, results and limitations.
+
 ## The segmenter
 
 `phonetic_segmenter.analyze(path, language=...)` runs STFT (25 ms window,
