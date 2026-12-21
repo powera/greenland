@@ -38,11 +38,13 @@ This module holds the pipeline order (analyze) and the CLI. The steps live in:
     segment_types       Segment, FrameFeatures, ClipAnalysis, frame constants
     frame_features      steps 1-3 and 5: STFT features, boundaries, clip stats
     formants            LPC formants, formant tracks, periodicity
-    segment_classifier  step 4: rule classifier, relabel and merge passes
+    segment_classifier  step 4: rule classifier, voicing and place
+    segment_merging     fragment merging and word-edge cleanup
+    vowel_boundaries    glides and nasal murmurs inside vowels
     vowel_templates     vowel formant templates and the vowel classifier
     onset_recovery      word-initial consonants folded into the first vowel
     medial_recovery     weak releases and sustained frication after internal closures
-    language_rules      English, Italian, German, Dutch, Portuguese refinements
+    language_rules      German, Dutch, Portuguese refinements
     segmenter_report    HTML and text output
 
 CLI:
@@ -81,15 +83,12 @@ from audiotools.phonetics.frame_features import (
     find_boundaries,
 )
 from audiotools.phonetics.language_rules import (
-    _german_nasal_boundaries,
     _german_secondary_release,
     _german_transitions,
-    _italian_stop_releases,
-    _opening_fragments,
     _recover_prevoiced_b,
     _refine_word_edges,
 )
-from audiotools.phonetics.medial_recovery import recover_medial_releases
+from audiotools.phonetics.medial_recovery import _split_vowel_releases, recover_medial_releases
 from audiotools.phonetics.onset_features import SAMPLE_RATE as ONSET_SR
 from audiotools.phonetics.onset_features import (
     StopPlace,
@@ -108,18 +107,12 @@ from audiotools.phonetics.place_detection import (
 )
 from audiotools.phonetics.segment_classifier import (
     MEASURED_LANGUAGES,
-    _absorb_frame_fragments,
-    _absorb_vowel_fragments,
-    _drop_misplaced_h,
     _apply_manner_profile,
     _sonorant_cues,
     _apply_stop_place_profile,
-    _coalesce_nonspeech,
     _demote_noise_floor_bursts,
     _estimate_consonant_ipa,
     _language_symbols,
-    _merge_adjacent_sil,
-    _merge_micro_segments,
     _populate_voicing_and_place,
     _refine_stop_vs_fricative,
     _refine_voiced_releases,
@@ -127,10 +120,18 @@ from audiotools.phonetics.segment_classifier import (
     _relabel_prevoicing,
     _relabel_voice_bars,
     _sibilant_voicing,
-    _split_glide_onsets,
     burst_features,
     classify_segment,
     murmur_features,
+)
+from audiotools.phonetics.segment_merging import (
+    _absorb_frame_fragments,
+    _absorb_vowel_fragments,
+    _coalesce_nonspeech,
+    _drop_misplaced_h,
+    _merge_adjacent_sil,
+    _merge_micro_segments,
+    _opening_fragments,
 )
 from audiotools.phonetics.segment_types import (
     HOP_MS,
@@ -145,6 +146,11 @@ from audiotools.phonetics.segmenter_report import (
     format_text,
 )
 from audiotools.phonetics.ipa_symbols import VOICED_STOP_SYMBOL
+from audiotools.phonetics.vowel_boundaries import (
+    _split_glide_onsets,
+    _split_internal_nasals,
+    _split_pre_stop_nasals,
+)
 from audiotools.phonetics.vowel_templates import (
     _PROVISIONAL_VOWELS,
     AFTER_SIBILANT_ONLY,
@@ -203,6 +209,8 @@ def _label_vowels(
     if templates is None:
         raise ValueError(f"No vowel templates for language {language!r}")
     segments = _split_glide_onsets(segments, y, sr, TRACK_CEILING_HZ[sex])
+    if frames is not None:
+        segments = _split_internal_nasals(segments, frames, y, sr, TRACK_CEILING_HZ[sex])
     if language == "de" and frames is not None:
         segments = _german_transitions(segments, frames, sr)
     restricted = AFTER_SIBILANT_ONLY.get(language, set())
@@ -236,8 +244,7 @@ def _refine_consonants(
     stop: Optional[Tuple[StopPlace, Dict[str, float]]] = None,
 ) -> List[Segment]:
     """Use waveform evidence after glide splitting and final vowel boundaries."""
-    if language == "en":
-        segments = _opening_fragments(segments)
+    segments = _opening_fragments(segments)
     first = next((i for i, s in enumerate(segments) if s.label not in ("SIL", "QUIET")), -1)
     if (
         language != "zh"
@@ -448,8 +455,7 @@ def analyze(
         segments = _anchor_mandarin_stop(segments, y, sr, stop[1])
     segments = _absorb_frame_fragments(segments)
     segments = _populate_voicing_and_place(segments)
-    if language == "de":
-        segments = _german_nasal_boundaries(segments, frames, sr)
+    segments = _split_pre_stop_nasals(segments, frames, sr)
     segments = _absorb_vowel_fragments(segments)
 
     voiced_f0s = [f.f0_hz for f in frames if f.voiced and f.f0_hz > 0]
@@ -469,8 +475,7 @@ def analyze(
         segments = _recover_prevoiced_b(segments, y, sr)
     if language in _PROVISIONAL_VOWELS:
         _refine_word_edges(segments, language)
-    if language == "it":
-        segments = _italian_stop_releases(segments, frames, sr)
+    segments = _split_vowel_releases(segments, frames, sr)
     segments = recover_medial_releases(segments, y, sr)
     segments = _drop_misplaced_h(segments, language)
     segments = _coalesce_nonspeech(segments)

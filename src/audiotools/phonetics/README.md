@@ -30,15 +30,10 @@ the step modules; `analyze` holds the order of the passes.
 PYTHONPATH=src python -m audiotools.phonetics.phonetic_segmenter clip.wav --language es
 ```
 
-For Italian, the segmenter checks vowel onsets for releases following
-/s/ and a closure, and for voiced closures ending in a brief broadband
-release between vowels.
 Pitch-jump warnings compare adjacent active voiced frames. Internal silence
 warnings exclude leading and trailing padding.
 
-For German, the segmenter checks for a sustained shift toward low-frequency
-energy before stop closures, then estimates nasal place from the release.
-It also checks for breath noise after nasals and multiple release spikes in
+For German, the segmenter checks for breath noise after nasals and multiple release spikes in
 a single aspiration interval. To reproduce the German Barsukas settings, run
 
 ```sh
@@ -48,6 +43,66 @@ GREENLAND_TEST_MODE=1 PYTHONPATH=src python -m audiotools.phonetics.phonetic_seg
 Omit `--recover-b` to compare the same clip without the experimental
 prevoicing detector. The detector can confuse other voiced stops with /b/.
 Neither the filename nor the expected word is used for classification.
+
+## Shared boundary rules
+
+Three passes previously ran only for the language where the problem was
+first observed. They now use the same acoustic checks in every language.
+
+* `vowel_boundaries.py` looks for a sustained shift toward low-frequency
+  energy before a stop closure. It estimates nasal place from the stop.
+  This can overstate nasal consonants when a vowel itself is nasalized.
+* `segment_merging.py` folds a brief false attack into the following
+  sonorant or hiss. It preserves independently recovered releases.
+* `medial_recovery.py` checks vowel onsets for releases after /s/ and a
+  closure, and for voiced closures ending in a brief broadband release
+  between vowels. A diffuse release after /s/ can confuse /p/ and /t/.
+
+Compare runs on the same recordings. Sum the IPA evaluator's broad edit
+counts over all recordings of each (language, word) pair and count each
+pair once. Lower totals mean closer transcriptions. Equal totals include
+changed predictions at the same distance and offsets between voices.
+
+The cached December 2026 comparison used 4,260 recordings in nine
+languages, after the short-onset and internal-nasal changes below.
+Each isolated run added one pass outside its original language.
+
+| Pass | Words closer | Words farther | Held-out closer | Held-out farther |
+| --- | ---: | ---: | ---: | ---: |
+| Nasal before stop (German) | 30 | 4 | 8 | 4 |
+| Opening fragments (English) | 13 | 1 | 5 | 0 |
+| Medial releases (Italian) | 19 | 7 | 7 | 3 |
+| All three together | 61 | 11 | 20 | 7 |
+
+In the combined run, 1,990 of 2,089 words had identical output and 27
+changed without a net distance change. The held-out split contains 594
+words. It has been inspected during development. Mandarin is outside
+this benchmark. The separate English quiet-span release search stayed
+English-only because extending it with voiceless stops moved two held-out
+words closer and five farther.
+
+## Short onsets and internal nasals
+
+For languages using the shared initial onset detector, a release can
+straddle a short vowel fragment. The detector checks the adjacent pair
+with the existing vowel merge rule before rejecting a release that would
+leave less than 40 ms of vowel. A 4 ms high-band lead at −20 dB is
+borderline. It requires a lead of at least 15 ms at −10 dB and a rise
+within the stop window. The ordinary 5 ms lead still suffices.
+
+After glide splitting, the shared nasal pass looks inside each vowel for
+at least 50 ms of voiced, low-frequency energy with brighter speech on
+both sides. It checks F1, estimates nasal place from F2, and measures the
+two remaining vowels separately. It can mistake liquids and high vowels
+for nasals. It does not resolve adjacent taps.
+
+On the cached nine-language evaluation (1,202 held-out clips), the
+baseline had 4,861 exact edits. Onset recovery alone gave 4,863 edits
+and both passes gave 4,836. Only five held-out clips changed in the
+onset-only comparison. Adding nasal recovery raised exact nasal matches
+from 146 to 169 of 631, with 21 more nasal predictions aligned to a
+non-nasal or a gap. These are reference alignments, not hand-timed
+boundaries. The eight non-English manifests use eSpeak references.
 
 ## Internal closures
 

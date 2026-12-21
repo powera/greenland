@@ -3,7 +3,7 @@
 from dataclasses import replace
 
 from audiotools.phonetics.frame_features import _recover_creaky_voicing
-from audiotools.phonetics.segment_classifier import (
+from audiotools.phonetics.segment_merging import (
     _absorb_frame_fragments,
     _drop_misplaced_h,
 )
