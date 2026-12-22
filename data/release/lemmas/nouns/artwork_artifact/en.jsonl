@@ -68,8 +68,8 @@
 {"guid": "N10_095", "forms": [{"grammatical_form": "noun/en_singular", "text": "medal", "is_base_form": true, "ipa": "/ˈmɛdəl/", "phonetic": "MED-uhl"}]}
 {"guid": "N10_096", "forms": [{"grammatical_form": "noun/en_singular", "text": "piano", "is_base_form": true, "ipa": "/piˈænoʊ/", "phonetic": "pee-AN-oh"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural", "fact_value": "pianos"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N10_097", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
-{"guid": "N10_098", "forms": [{"grammatical_form": "noun/en_singular", "text": "musical instrument", "is_base_form": true}]}
-{"guid": "N10_100", "variants": [{"kind": "equivalent", "key": "composition", "forms": [{"grammatical_form": "noun/en_singular", "text": "composition", "is_base_form": true}]}]}
+{"guid": "N10_098", "forms": [{"grammatical_form": "noun/en_singular", "text": "musical instrument", "is_base_form": true}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural", "fact_value": "musical instruments"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N10_100", "variants": [{"kind": "equivalent", "key": "composition", "forms": [{"grammatical_form": "noun/en_singular", "text": "composition", "is_base_form": true}]}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N10_102", "variants": [{"kind": "equivalent", "key": "performance", "forms": [{"grammatical_form": "noun/en_singular", "text": "performance", "is_base_form": true}]}]}
 {"guid": "N10_104", "forms": [{"grammatical_form": "noun/en_singular", "text": "calligraphic style", "is_base_form": true}]}
 {"guid": "N10_105", "forms": [{"grammatical_form": "noun/en_singular", "text": "soundtrack album", "is_base_form": true}]}
@@ -94,13 +94,13 @@
 {"guid": "N10_128", "forms": [{"grammatical_form": "noun/en_singular", "text": "illustration", "is_base_form": true, "ipa": "/ˌɪləˈstreɪʃən/", "phonetic": "il-uh-STRAY-shun"}]}
 {"guid": "N10_129", "forms": [{"grammatical_form": "noun/en_singular", "text": "exhibit", "is_base_form": true, "ipa": "/ˈɪɡzɪbɪt/", "phonetic": "IG-zib-it"}]}
 {"guid": "N10_130", "forms": [{"grammatical_form": "noun/en_singular", "text": "organ", "is_base_form": true, "ipa": "/ˈɔrɡən/", "phonetic": "OR-gun"}]}
-{"guid": "N10_131", "forms": [{"grammatical_form": "noun/en_singular", "text": "tattoo", "is_base_form": true, "ipa": "/tæˈtuː/", "phonetic": "ta-TOO"}]}
+{"guid": "N10_131", "forms": [{"grammatical_form": "noun/en_singular", "text": "tattoo", "is_base_form": true, "ipa": "/tæˈtuː/", "phonetic": "ta-TOO"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N10_132", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N10_133", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N10_134", "forms": [{"grammatical_form": "noun/en_singular", "text": "X-ray", "is_base_form": true, "ipa": "/ˈɛksˌreɪ/", "phonetic": "EKS-ray"}]}
 {"guid": "N10_135", "forms": [{"grammatical_form": "noun/en_singular", "text": "pastel", "is_base_form": true, "ipa": "/pæˈstɛl/", "phonetic": "pas-TEL"}]}
 {"guid": "N10_136", "forms": [{"grammatical_form": "noun/en_singular", "text": "graphics", "is_base_form": true, "ipa": "/ˈɡræfɪks/", "phonetic": "GRA-fiks"}]}
-{"guid": "N10_137", "forms": [{"grammatical_form": "noun/en_singular", "text": "tape", "is_base_form": true, "ipa": "/teɪp/", "phonetic": "TAYP"}]}
+{"guid": "N10_137", "forms": [{"grammatical_form": "noun/en_singular", "text": "tape", "is_base_form": true, "ipa": "/teɪp/", "phonetic": "TAYP"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N10_138", "forms": [{"grammatical_form": "noun/en_singular", "text": "instrument", "is_base_form": true, "ipa": "/ˈɪn.strə.mənt/", "phonetic": "IN-struh-muhnt"}]}
 {"guid": "N10_139", "forms": [{"grammatical_form": "noun/en_singular", "text": "note", "is_base_form": true, "ipa": "/noʊt/", "phonetic": "NOHT"}]}
 {"guid": "N10_140", "forms": [{"grammatical_form": "noun/en_singular", "text": "fake", "is_base_form": true, "ipa": "/feɪk/", "phonetic": "FAYK"}]}

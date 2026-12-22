@@ -48,3 +48,7 @@
 {"guid": "N35_100", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kinderen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N35_101", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kleinkinderen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N35_102", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "grootouders"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N35_110", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N35_112", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N35_119", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N35_121", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}

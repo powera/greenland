@@ -1,0 +1,28 @@
+{"guid": "N63_001", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_002", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_003", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_004", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_005", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_006", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_007", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_008", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_009", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_010", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_011", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_012", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_013", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_014", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_015", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_081", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_085", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "roller"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N63_086", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "roller"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N63_087", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_088", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ordförande"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N63_093", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "roller"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N63_096", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_100", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_101", "variants": [{"kind": "gender", "key": "female", "forms": [{"grammatical_form": "noun/sv_singular", "text": "senator", "is_base_form": true}], "grammatical_gender": "feminine"}, {"kind": "gender", "key": "male", "forms": [{"grammatical_form": "noun/sv_singular", "text": "senator", "is_base_form": true}], "grammatical_gender": "masculine"}], "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "pair"}]}
+{"guid": "N63_102", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N63_103", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "motparter"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N63_104", "variants": [{"kind": "gender", "key": "female", "forms": [{"grammatical_form": "noun/sv_singular", "text": "delegat", "is_base_form": true}], "grammatical_gender": "feminine"}, {"kind": "gender", "key": "male", "forms": [{"grammatical_form": "noun/sv_singular", "text": "delegat", "is_base_form": true}], "grammatical_gender": "masculine"}], "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "pair"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "delegater"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N63_105", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "demonstranter"}, {"fact_type": "plural_status", "fact_value": "override"}]}

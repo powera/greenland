@@ -1,0 +1,36 @@
+{"guid": "N80_008", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "gravitationer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_009", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "oväsen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_010", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "strålar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_011", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "rytmer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_012", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ljud"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_013", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vågor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_014", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "rökar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_015", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "eldar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_016", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "lågor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_017", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N80_018", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vågor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_019", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "slag"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_020", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "blixtar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_021", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "knackningar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_022", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "krafter"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_023", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "värmen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_024", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "effekter"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_025", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tryck"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_026", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "strålningar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_035", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "joniserande strålningar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_043", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bubblor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_044", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "glanser"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_074", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "våldsamheter"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_091", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ljud"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_092", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "dagsljus"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_094", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "skratt"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_095", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "blixtar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_096", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N80_097", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tidvatten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_101", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "skrik"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_102", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "soluppgångar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_105", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "solljus"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_107", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pelare"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_108", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "avtryck"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_131", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mörker"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_135", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "lägereldar"}, {"fact_type": "plural_status", "fact_value": "override"}]}

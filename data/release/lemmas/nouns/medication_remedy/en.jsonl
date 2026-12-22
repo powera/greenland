@@ -1,10 +1,12 @@
 {"guid": "N16_001", "forms": [{"grammatical_form": "noun/en_singular", "text": "aspirin", "is_base_form": true, "ipa": "/əˈspaɪ.ri.n̩/", "phonetic": "uh-SPYE-ree-nim"}]}
+{"guid": "N16_006", "grammar_facts": [{"fact_type": "countability", "fact_value": "both"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N16_007", "grammar_facts": [{"fact_type": "countability", "fact_value": "both"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N16_012", "forms": [{"grammatical_form": "noun/en_singular", "text": "eye drops", "is_base_form": true}]}
-{"guid": "N16_015", "forms": [{"grammatical_form": "noun/en_singular", "text": "dose", "is_base_form": true, "ipa": "/doʊs/", "phonetic": "DOHSS"}]}
+{"guid": "N16_015", "forms": [{"grammatical_form": "noun/en_singular", "text": "dose", "is_base_form": true, "ipa": "/doʊs/", "phonetic": "DOHSS"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N16_016", "forms": [{"grammatical_form": "noun/en_singular", "text": "tonic", "is_base_form": true, "ipa": "/ˈtɑːnɪk/", "phonetic": "TON-ik"}]}
 {"guid": "N16_017", "forms": [{"grammatical_form": "noun/en_singular", "text": "injection", "is_base_form": true, "ipa": "/ɪnˈdʒɛkʃən/", "phonetic": "in-JEK-shun"}]}
 {"guid": "N16_018", "forms": [{"grammatical_form": "noun/en_singular", "text": "remedy", "is_base_form": true, "ipa": "/ˈrɛm ə di/", "phonetic": "REM-uh-dee"}]}
-{"guid": "N16_019", "forms": [{"grammatical_form": "noun/en_singular", "text": "prescription", "is_base_form": true, "ipa": "/prɪˈskrɪpʃən/", "phonetic": "pruh-SKRIP-shun"}]}
+{"guid": "N16_019", "forms": [{"grammatical_form": "noun/en_singular", "text": "prescription", "is_base_form": true, "ipa": "/prɪˈskrɪpʃən/", "phonetic": "pruh-SKRIP-shun"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "both"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N16_020", "forms": [{"grammatical_form": "noun/en_singular", "text": "toothpaste", "is_base_form": true, "ipa": "/ˈtuːθpeɪst/", "phonetic": "TOOTH-payst"}]}
 {"guid": "N16_021", "forms": [{"grammatical_form": "noun/en_singular", "text": "insulin", "is_base_form": true, "ipa": "/ˈɪn.sə.lɪn/", "phonetic": "IN-suh-lin"}]}
 {"guid": "N16_022", "forms": [{"grammatical_form": "noun/en_singular", "text": "morphine", "is_base_form": true, "ipa": "/ˈmɔɹfiːn/", "phonetic": "MOR-feen"}]}
@@ -790,4 +792,4 @@
 {"guid": "N16_804", "forms": [{"grammatical_form": "noun/en_singular", "text": "dressing", "is_base_form": true, "ipa": "/ˈdrɛsɪŋ/", "phonetic": "DRES-ing"}]}
 {"guid": "N16_805", "forms": [{"grammatical_form": "noun/en_singular", "text": "grass", "is_base_form": true, "ipa": "/ɡræs/", "phonetic": "GRASS"}]}
 {"guid": "N16_806", "forms": [{"grammatical_form": "noun/en_singular", "text": "speed", "is_base_form": true, "ipa": "/spid/", "phonetic": "SPEED"}]}
-{"guid": "N16_807", "forms": [{"grammatical_form": "noun/en_singular", "text": "lotion", "is_base_form": true, "ipa": "/ˈloʊʃən/", "phonetic": "LOH-shun"}]}
+{"guid": "N16_807", "forms": [{"grammatical_form": "noun/en_singular", "text": "lotion", "is_base_form": true, "ipa": "/ˈloʊʃən/", "phonetic": "LOH-shun"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "both"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

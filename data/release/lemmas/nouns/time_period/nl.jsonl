@@ -3,6 +3,7 @@
 {"guid": "N25_003", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "nachten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N25_004", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ochtenden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N25_005", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "avonden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_006", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "decennia"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N25_007", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "jaren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N25_008", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "maanden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N25_009", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "weken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
@@ -17,10 +18,64 @@
 {"guid": "N25_024", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zomers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N25_025", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "lentes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N25_026", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "herfsten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_027", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "seizoenen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N25_028", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "eeuwen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N25_029", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "periodes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N25_030", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "seconden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N25_031", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "middagen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N25_032", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "weekenden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N25_033", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "middernachten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_034", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "middagen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N25_036", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "datums"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_037", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "schooljaren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_038", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "spreekuren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_039", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "spitsuren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_040", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vrije dagen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_041", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "schrikkeljaren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_042", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "halfuurs"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_043", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "middelbare leeftijden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_044", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ouderdommen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_045", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "rusten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_046", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "regeringen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_047", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ballingschappen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_056", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "verjaardagen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_057", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "feestdagen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_058", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kalenders"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_059", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "middagen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_073", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "verjaardagen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_074", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "studietijden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_080", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "deadlines"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_081", "grammar_facts": [{"fact_type": "number_type", "fact_value": "plurale_tantum"}, {"fact_type": "plural", "fact_value": "openingstijden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_082", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "diensten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_083", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N25_099", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "afwezigheden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_100", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "diensten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_101", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tijdperken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_105", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "daglichten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_106", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N25_107", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pauzes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_109", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "eeuwigheden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_110", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "eeuwigheden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_112", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "veertien dagen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_113", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zonsopgangen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_114", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vakanties"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_117", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "aankomsttijden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_118", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kindertijden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_120", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "onderbrekingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_121", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tussenperioden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_122", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ogenblikken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_123", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ogenblikken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_132", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tijdsintervallen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_133", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pauzes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_135", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "keren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_136", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pozen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_137", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "termijnen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_138", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "jeugden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_139", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "semesters"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_141", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "schemeringen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_143", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pauzes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_144", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "verloven"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_145", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tijdslots"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_146", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tijdperken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_147", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kwartalen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N25_150", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "avondschemeringen"}, {"fact_type": "plural_status", "fact_value": "override"}]}

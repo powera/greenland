@@ -1,8 +1,30 @@
+{"guid": "V18_001", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "prevenido"}]}
+{"guid": "V18_002", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "limitado"}]}
+{"guid": "V18_003", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "funcionado"}]}
+{"guid": "V18_005", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "indicado"}]}
+{"guid": "V18_007", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "sumado"}]}
+{"guid": "V18_008", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "provocado"}]}
+{"guid": "V18_009", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "combinado"}]}
+{"guid": "V18_012", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "relacionado"}]}
+{"guid": "V18_014", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "clasificado"}]}
+{"guid": "V18_015", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "aplicado"}]}
+{"guid": "V18_016", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "derivado"}]}
+{"guid": "V18_018", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "constituido"}]}
+{"guid": "V18_019", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "contribuido"}]}
+{"guid": "V18_020", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "soportado"}]}
+{"guid": "V18_023", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "enlazado"}]}
+{"guid": "V18_025", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "dado"}]}
+{"guid": "V18_026", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "rodeado"}]}
+{"guid": "V18_027", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "permitido"}]}
+{"guid": "V18_029", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "referido"}]}
+{"guid": "V18_031", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "consistido"}]}
+{"guid": "V18_032", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "consistido"}]}
 {"guid": "V18_033", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "conservado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V18_034", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "encajado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V18_035", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "conectado"}]}
 {"guid": "V18_036", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "merecido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V18_037", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "merecido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V18_039", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "obtenido"}]}
 {"guid": "V18_040", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "evocado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V18_041", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "abarcado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V18_042", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "bastado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -20,6 +42,9 @@
 {"guid": "V18_054", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "importado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V18_056", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "persistido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V18_057", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "determinado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V18_058", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "dependido"}]}
+{"guid": "V18_059", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "dependido"}]}
+{"guid": "V18_060", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "dependido"}]}
 {"guid": "V18_061", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "diferido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V18_062", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "afectado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V18_063", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "dado testimonio"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -41,3 +66,10 @@
 {"guid": "V18_081", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "confiado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V18_082", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "estado lleno de"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V18_083", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "flanqueado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V18_084", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "parecido"}]}
+{"guid": "V18_105", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "encabezado"}]}
+{"guid": "V18_106", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "contado"}]}
+{"guid": "V18_107", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "servido"}]}
+{"guid": "V18_110", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "convenido"}]}
+{"guid": "V18_111", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "combinado"}]}
+{"guid": "V18_113", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "parecido"}]}

@@ -78,7 +78,7 @@
 {"guid": "A23_078", "forms": [{"grammatical_form": "adjective/en_positive", "text": "white-tailed", "is_base_form": true, "ipa": "/ˈwaɪtˌteɪld/", "phonetic": "WYTE-tayld"}]}
 {"guid": "A23_080", "forms": [{"grammatical_form": "adjective/en_positive", "text": "sexual", "is_base_form": true, "ipa": "/ˈsɛkʃuəl/", "phonetic": "SEK-shoo-uhl"}]}
 {"guid": "A23_081", "forms": [{"grammatical_form": "adjective/en_positive", "text": "sexual", "is_base_form": true, "ipa": "/ˈsɛkʃuəl/", "phonetic": "SEK-shoo-uhl"}]}
-{"guid": "A23_082", "forms": [{"grammatical_form": "adjective/en_positive", "text": "contagious", "is_base_form": true, "ipa": "/kənˈteɪdʒəs/", "phonetic": "kuhn-TAY-juhs"}]}
+{"guid": "A23_082", "forms": [{"grammatical_form": "adjective/en_positive", "text": "contagious", "is_base_form": true, "ipa": "/kənˈteɪdʒəs/", "phonetic": "kuhn-TAY-juhs"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A23_083", "forms": [{"grammatical_form": "adjective/en_positive", "text": "seeded", "is_base_form": true, "ipa": "/ˈsiːdɪd/", "phonetic": "SEE-did"}]}
 {"guid": "A23_084", "forms": [{"grammatical_form": "adjective/en_positive", "text": "seeded", "is_base_form": true, "ipa": "/ˈsiːdɪd/", "phonetic": "SEE-did"}]}
 {"guid": "A23_085", "forms": [{"grammatical_form": "adjective/en_positive", "text": "in vitro", "is_base_form": true, "ipa": "/ɪn ˈviːtroʊ/", "phonetic": "in VEE-troh"}]}
@@ -157,7 +157,7 @@
 {"guid": "A23_158", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dental", "is_base_form": true, "ipa": "/ˈdɛntəl/", "phonetic": "DEN-tuhl"}]}
 {"guid": "A23_159", "forms": [{"grammatical_form": "adjective/en_positive", "text": "morphological", "is_base_form": true, "ipa": "/ˌmɔrfəˈlɑdʒɪkəl/", "phonetic": "mor-fuh-LOJ-ih-kul"}]}
 {"guid": "A23_160", "forms": [{"grammatical_form": "adjective/en_positive", "text": "addictive", "is_base_form": true, "ipa": "/əˈdɪktɪv/", "phonetic": "uh-DIK-tiv"}]}
-{"guid": "A23_161", "forms": [{"grammatical_form": "adjective/en_positive", "text": "teenage", "is_base_form": true, "ipa": "/ˈtiːneɪdʒ/", "phonetic": "TEE-NAYJ"}]}
+{"guid": "A23_161", "forms": [{"grammatical_form": "adjective/en_positive", "text": "teenage", "is_base_form": true, "ipa": "/ˈtiːneɪdʒ/", "phonetic": "TEE-NAYJ"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A23_162", "forms": [{"grammatical_form": "adjective/en_positive", "text": "feminine", "is_base_form": true, "ipa": "/ˈfɛmənɪn/", "phonetic": "FEM-uh-nin"}]}
 {"guid": "A23_163", "forms": [{"grammatical_form": "adjective/en_positive", "text": "gregarious", "is_base_form": true, "ipa": "/ɡrɪˈɡɛriəs/", "phonetic": "grih-GAIR-ee-us"}]}
 {"guid": "A23_164", "forms": [{"grammatical_form": "adjective/en_positive", "text": "human", "is_base_form": true, "ipa": "/ˈhjuːmən/", "phonetic": "HYOO-muhn"}]}

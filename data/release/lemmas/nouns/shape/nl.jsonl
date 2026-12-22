@@ -12,3 +12,5 @@
 {"guid": "N37_012", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vijfhoeken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N37_013", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "achthoeken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N37_018", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sterren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N37_037", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "figuren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N37_038", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ruiten"}, {"fact_type": "plural_status", "fact_value": "override"}]}

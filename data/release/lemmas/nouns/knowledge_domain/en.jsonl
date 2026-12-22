@@ -130,7 +130,7 @@
 {"guid": "N21_173", "forms": [{"grammatical_form": "noun/en_singular", "text": "geometry", "is_base_form": true, "ipa": "/dʒiˈɑmətri/", "phonetic": "jee-OM-uh-tree"}]}
 {"guid": "N21_174", "forms": [{"grammatical_form": "noun/en_singular", "text": "methodology", "is_base_form": true, "ipa": "/ˌmɛθəˈdɑlədʒi/", "phonetic": "meth-uh-DAH-luh-jee"}]}
 {"guid": "N21_175", "forms": [{"grammatical_form": "noun/en_singular", "text": "module", "is_base_form": true, "ipa": "/ˈmɑdʒuːl/", "phonetic": "MOJ-ool"}]}
-{"guid": "N21_176", "forms": [{"grammatical_form": "noun/en_singular", "text": "telecommunications", "is_base_form": true, "ipa": "/ˌtɛləkəˌmjunəˈkeɪʃənz/", "phonetic": "TEL-uh-kuh-myoo-nuh-KAY-shunz"}]}
+{"guid": "N21_176", "forms": [{"grammatical_form": "noun/en_singular", "text": "telecommunications", "is_base_form": true, "ipa": "/ˌtɛləkəˌmjunəˈkeɪʃənz/", "phonetic": "TEL-uh-kuh-myoo-nuh-KAY-shunz"}, {"grammatical_form": "noun/en_possessive_singular", "text": "telecommunications's", "is_base_form": false}], "grammar_facts": [{"fact_type": "countability", "fact_value": "both"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural", "fact_value": "telecommunications"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N21_177", "forms": [{"grammatical_form": "noun/en_singular", "text": "astronomy", "is_base_form": true, "ipa": "/əˈstrɑnəmi/", "phonetic": "uh-STRON-uh-mee"}]}
 {"guid": "N21_178", "forms": [{"grammatical_form": "noun/en_singular", "text": "economics", "is_base_form": true, "ipa": "/ˌɛkəˈnɑmɪks/", "phonetic": "ee-kuh-NAH-miks"}]}
 {"guid": "N21_179", "forms": [{"grammatical_form": "noun/en_singular", "text": "department", "is_base_form": true, "ipa": "/dɪˈpɑrtmənt/", "phonetic": "duh-PART-ment"}]}
@@ -143,9 +143,9 @@
 {"guid": "N21_186", "forms": [{"grammatical_form": "noun/en_singular", "text": "lore", "is_base_form": true, "ipa": "/lɔr/", "phonetic": "LOR"}]}
 {"guid": "N21_187", "forms": [{"grammatical_form": "noun/en_singular", "text": "study", "is_base_form": true, "ipa": "/ˈstʌdi/", "phonetic": "STUH-dee"}]}
 {"guid": "N21_188", "forms": [{"grammatical_form": "noun/en_singular", "text": "understanding", "is_base_form": true, "ipa": "/ˌʌndərˈstændɪŋ/", "phonetic": "un-der-STAN-ding"}]}
-{"guid": "N21_189", "forms": [{"grammatical_form": "noun/en_singular", "text": "major", "is_base_form": true, "ipa": "/ˈmeɪdʒər/", "phonetic": "MAY-jer"}]}
+{"guid": "N21_189", "forms": [{"grammatical_form": "noun/en_singular", "text": "major", "is_base_form": true, "ipa": "/ˈmeɪdʒər/", "phonetic": "MAY-jer"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N21_190", "forms": [{"grammatical_form": "noun/en_singular", "text": "medicine", "is_base_form": true, "ipa": "/ˈmɛdɪsɪn/", "phonetic": "MED-uh-sin"}]}
 {"guid": "N21_191", "forms": [{"grammatical_form": "noun/en_singular", "text": "subject", "is_base_form": true, "ipa": "/ˈsʌbdʒɪkt/", "phonetic": "SUHB-jikt"}]}
 {"guid": "N21_192", "forms": [{"grammatical_form": "noun/en_singular", "text": "forestry", "is_base_form": true, "ipa": "/ˈfɔrɪstri/", "phonetic": "FOR-uh-stree"}]}
 {"guid": "N21_193", "forms": [{"grammatical_form": "noun/en_singular", "text": "law", "is_base_form": true, "ipa": "/lɔ/", "phonetic": "LAW"}]}
-{"guid": "N21_194", "forms": [{"grammatical_form": "noun/en_singular", "text": "basics", "is_base_form": true, "ipa": "/ˈbeɪsɪks/", "phonetic": "BAY-siks"}]}
+{"guid": "N21_194", "forms": [{"grammatical_form": "noun/en_singular", "text": "basics", "is_base_form": true, "ipa": "/ˈbeɪsɪks/", "phonetic": "BAY-siks"}, {"grammatical_form": "noun/en_possessive_singular", "text": "basics's", "is_base_form": false}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "plurale_tantum"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

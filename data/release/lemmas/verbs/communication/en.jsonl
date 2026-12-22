@@ -318,8 +318,8 @@
 {"guid": "V09_318", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "scold", "is_base_form": true, "ipa": "/skoʊld/", "phonetic": "SKOHLD"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "scolded"}, {"fact_type": "past_participle", "fact_value": "scolded"}]}
 {"guid": "V09_319", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "insinuate", "is_base_form": true, "ipa": "/ɪnˈsɪnjuˌeɪt/", "phonetic": "in-SIN-yoo-ayt"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "insinuated"}, {"fact_type": "past_participle", "fact_value": "insinuated"}]}
 {"guid": "V09_320", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "wisecrack", "is_base_form": true, "ipa": "/ˈwaɪzˌkræk/", "phonetic": "WYZ-krak"}]}
-{"guid": "V09_321", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "spell", "is_base_form": true, "ipa": "/spɛl/", "phonetic": "SPEL"}]}
-{"guid": "V09_322", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "ring", "is_base_form": true, "ipa": "/rɪŋ/", "phonetic": "RING"}]}
+{"guid": "V09_321", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "spell", "is_base_form": true, "ipa": "/spɛl/", "phonetic": "SPEL"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "spelled"}, {"fact_type": "past_participle", "fact_value": "spelled"}]}
+{"guid": "V09_322", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "ring", "is_base_form": true, "ipa": "/rɪŋ/", "phonetic": "RING"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "rang"}, {"fact_type": "past_participle", "fact_value": "rung"}]}
 {"guid": "V09_323", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "brag", "is_base_form": true, "ipa": "/bræɡ/", "phonetic": "BRAG"}]}
 {"guid": "V09_324", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "abuse", "is_base_form": true, "ipa": "/əˈbjuːz/", "phonetic": "uh-BYOOZ"}]}
 {"guid": "V09_325", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "mutter", "is_base_form": true, "ipa": "/ˈmʌtər/", "phonetic": "MUH-ter"}]}
@@ -332,7 +332,7 @@
 {"guid": "V09_332", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "feign", "is_base_form": true, "ipa": "/feɪn/", "phonetic": "FAYN"}]}
 {"guid": "V09_333", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "market", "is_base_form": true, "ipa": "/ˈmɑrkɪt/", "phonetic": "MAR-kit"}]}
 {"guid": "V09_334", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "charge", "is_base_form": true, "ipa": "/tʃɑrdʒ/", "phonetic": "CHARJ"}]}
-{"guid": "V09_335", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "protest", "is_base_form": true, "ipa": "/prəˈtɛst/", "phonetic": "PROH-test"}]}
+{"guid": "V09_335", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "protest", "is_base_form": true, "ipa": "/prəˈtɛst/", "phonetic": "PROH-test"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "ambitransitive"}, {"fact_type": "past", "fact_value": "protested"}, {"fact_type": "past_participle", "fact_value": "protested"}]}
 {"guid": "V09_336", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "reprimand", "is_base_form": true, "ipa": "/ˈrɛprɪˌmænd/", "phonetic": "REP-ri-mand"}]}
 {"guid": "V09_337", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "unveil", "is_base_form": true, "ipa": "/ʌnˈveɪl/", "phonetic": "un-VALE"}]}
 {"guid": "V09_338", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "email", "is_base_form": true, "ipa": "/ˈiːmeɪl/", "phonetic": "EE-mayl"}]}

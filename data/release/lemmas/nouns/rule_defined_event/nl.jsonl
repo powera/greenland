@@ -1,0 +1,4 @@
+{"guid": "N60_252", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "debatten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N60_255", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "feesten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N60_257", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "examens"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N60_265", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "diploma-uitreikingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}

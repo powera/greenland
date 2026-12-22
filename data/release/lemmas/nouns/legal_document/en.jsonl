@@ -11,8 +11,8 @@
 {"guid": "N58_020", "forms": [{"grammatical_form": "noun/en_singular", "text": "habeas corpus", "is_base_form": true}]}
 {"guid": "N58_021", "forms": [{"grammatical_form": "noun/en_singular", "text": "release form", "is_base_form": true}]}
 {"guid": "N58_023", "forms": [{"grammatical_form": "noun/en_singular", "text": "article", "is_base_form": true, "ipa": "/ˈɑrtɪkəl/", "phonetic": "AR-ti-kuhl"}]}
-{"guid": "N58_024", "forms": [{"grammatical_form": "noun/en_singular", "text": "guarantee", "is_base_form": true, "ipa": "/ˌɡærənˈti/", "phonetic": "GAIR-un-tee"}]}
-{"guid": "N58_025", "forms": [{"grammatical_form": "noun/en_singular", "text": "warranty", "is_base_form": true, "ipa": "/ˈwɔr.ən.ti/", "phonetic": "WOR-uhn-tee"}]}
+{"guid": "N58_024", "forms": [{"grammatical_form": "noun/en_singular", "text": "guarantee", "is_base_form": true, "ipa": "/ˌɡærənˈti/", "phonetic": "GAIR-un-tee"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N58_025", "forms": [{"grammatical_form": "noun/en_singular", "text": "warranty", "is_base_form": true, "ipa": "/ˈwɔr.ən.ti/", "phonetic": "WOR-uhn-tee"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N58_026", "forms": [{"grammatical_form": "noun/en_singular", "text": "deed", "is_base_form": true, "ipa": "/did/", "phonetic": "DEED"}]}
 {"guid": "N58_027", "forms": [{"grammatical_form": "noun/en_singular", "text": "rider", "is_base_form": true, "ipa": "/ˈraɪdər/", "phonetic": "RY-der"}]}
 {"guid": "N58_028", "forms": [{"grammatical_form": "noun/en_singular", "text": "mortgage", "is_base_form": true, "ipa": "/ˈmɔrɡɪdʒ/", "phonetic": "MOR-gij"}]}
@@ -29,6 +29,6 @@
 {"guid": "N58_039", "forms": [{"grammatical_form": "noun/en_singular", "text": "pass", "is_base_form": true, "ipa": "/pæs/", "phonetic": "PASS"}]}
 {"guid": "N58_040", "forms": [{"grammatical_form": "noun/en_singular", "text": "passport", "is_base_form": true, "ipa": "/ˈpæsˌpɔrt/", "phonetic": "PASS-port"}]}
 {"guid": "N58_041", "forms": [{"grammatical_form": "noun/en_singular", "text": "ID card", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ID cards"}, {"fact_type": "plural_status", "fact_value": "override"}]}
-{"guid": "N58_042", "forms": [{"grammatical_form": "noun/en_singular", "text": "ticket", "is_base_form": true, "ipa": "/ˈtɪkɪt/", "phonetic": "TIK-it"}]}
+{"guid": "N58_042", "forms": [{"grammatical_form": "noun/en_singular", "text": "ticket", "is_base_form": true, "ipa": "/ˈtɪkɪt/", "phonetic": "TIK-it"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N58_043", "forms": [{"grammatical_form": "noun/en_singular", "text": "return", "is_base_form": true, "ipa": "/rɪˈtɝn/", "phonetic": "ri-TURN"}]}
 {"guid": "N58_044", "forms": [{"grammatical_form": "noun/en_singular", "text": "visa", "is_base_form": true, "ipa": "/ˈviːzə/", "phonetic": "VEE-zuh"}]}

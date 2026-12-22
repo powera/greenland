@@ -1,0 +1,10 @@
+{"guid": "N26_060", "grammar_facts": [{"fact_type": "number_type", "fact_value": "plurale_tantum"}, {"fact_type": "plural", "fact_value": "människor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N26_063", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "köer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N26_064", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N26_065", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "arbetskrafter"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N26_097", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ledningar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N26_140", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "minoriteter"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N26_142", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "folk"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N26_147", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "patruller"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N26_148", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "högerflyglar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N26_158", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "rörelser"}, {"fact_type": "plural_status", "fact_value": "override"}]}

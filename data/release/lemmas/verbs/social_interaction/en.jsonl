@@ -161,7 +161,7 @@
 {"guid": "V20_162", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "snub", "is_base_form": true, "ipa": "/snʌb/", "phonetic": "SNUB"}]}
 {"guid": "V20_163", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "blackmail", "is_base_form": true, "ipa": "/ˈblækˌmeɪl/", "phonetic": "BLAK-mayl"}]}
 {"guid": "V20_164", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "crusade", "is_base_form": true, "ipa": "/kruːˈseɪd/", "phonetic": "kroo-SAYD"}]}
-{"guid": "V20_165", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "kiss", "is_base_form": true, "ipa": "/kɪs/", "phonetic": "KIS"}]}
+{"guid": "V20_165", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "kiss", "is_base_form": true, "ipa": "/kɪs/", "phonetic": "KIS"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "kissed"}, {"fact_type": "past_participle", "fact_value": "kissed"}]}
 {"guid": "V20_166", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "tease", "is_base_form": true, "ipa": "/tiːz/", "phonetic": "TEEZ"}]}
 {"guid": "V20_167", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "harass", "is_base_form": true, "ipa": "/həˈræs/", "phonetic": "huh-RASS"}]}
 {"guid": "V20_168", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "mistreat", "is_base_form": true, "ipa": "/ˌmɪsˈtriːt/", "phonetic": "mis-TREET"}]}
@@ -173,11 +173,11 @@
 {"guid": "V20_174", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "extort", "is_base_form": true, "ipa": "/ɪkˈstɔrt/", "phonetic": "ik-STORT"}]}
 {"guid": "V20_175", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "applaud", "is_base_form": true, "ipa": "/əˈplɔd/", "phonetic": "uh-PLAWD"}]}
 {"guid": "V20_176", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "coerce", "is_base_form": true, "ipa": "/koʊˈɝs/", "phonetic": "koh-ERS"}]}
-{"guid": "V20_177", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "run", "is_base_form": true, "ipa": "/rʌn/", "phonetic": "RUN"}]}
+{"guid": "V20_177", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "run", "is_base_form": true, "ipa": "/rʌn/", "phonetic": "RUN"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "ran"}, {"fact_type": "past_participle", "fact_value": "run"}]}
 {"guid": "V20_178", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "see", "is_base_form": true, "ipa": "/siː/", "phonetic": "SEE"}]}
 {"guid": "V20_179", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "defend", "is_base_form": true, "ipa": "/dɪˈfɛnd/", "phonetic": "dih-FEND"}]}
-{"guid": "V20_180", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "campaign", "is_base_form": true, "ipa": "/kæmˈpeɪn/", "phonetic": "kam-PAYN"}]}
-{"guid": "V20_181", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "back", "is_base_form": true, "ipa": "/bæk/", "phonetic": "BAK"}]}
+{"guid": "V20_180", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "campaign", "is_base_form": true, "ipa": "/kæmˈpeɪn/", "phonetic": "kam-PAYN"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "intransitive"}, {"fact_type": "past", "fact_value": "campaigned"}, {"fact_type": "past_participle", "fact_value": "campaigned"}]}
+{"guid": "V20_181", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "back", "is_base_form": true, "ipa": "/bæk/", "phonetic": "BAK"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "ambitransitive"}, {"fact_type": "past", "fact_value": "backed"}, {"fact_type": "past_participle", "fact_value": "backed"}]}
 {"guid": "V20_182", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "nurse", "is_base_form": true, "ipa": "/nɝs/", "phonetic": "NURS"}]}
 {"guid": "V20_183", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "mediate", "is_base_form": true, "ipa": "/ˈmiːdiˌeɪt/", "phonetic": "MEE-dee-ayt"}]}
 {"guid": "V20_184", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "preside", "is_base_form": true, "ipa": "/prɪˈzaɪd/", "phonetic": "prih-ZYD"}]}

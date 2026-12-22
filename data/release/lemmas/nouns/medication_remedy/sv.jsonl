@@ -1,0 +1,5 @@
+{"guid": "N16_006", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mediciner"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N16_007", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vitaminer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N16_015", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "doser"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N16_019", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "recept"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N16_807", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "lotioner"}, {"fact_type": "plural_status", "fact_value": "override"}]}

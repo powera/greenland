@@ -1,0 +1,5 @@
+{"guid": "N78_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Koninkrijken van God"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N78_003", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "godinnen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N78_008", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zielen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N78_011", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "engelen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N78_013", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hemels"}, {"fact_type": "plural_status", "fact_value": "override"}]}

@@ -1,0 +1,6 @@
+{"guid": "D12_001", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
+{"guid": "D12_002", "grammar_facts": [{"fact_type": "comparative", "fact_value": "mais frequentemente"}, {"fact_type": "comparative_status", "fact_value": "override"}, {"fact_type": "superlative", "fact_value": "mais frequentemente"}, {"fact_type": "superlative_status", "fact_value": "override"}]}
+{"guid": "D12_003", "grammar_facts": [{"fact_type": "comparative", "fact_value": "mais regularmente"}, {"fact_type": "comparative_status", "fact_value": "override"}, {"fact_type": "superlative", "fact_value": "o mais regularmente"}, {"fact_type": "superlative_status", "fact_value": "override"}]}
+{"guid": "D12_009", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
+{"guid": "D12_011", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
+{"guid": "D12_012", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}

@@ -1,0 +1,4 @@
+{"guid": "N59_064", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "avtal"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N59_098", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ersättningsanspråk"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N59_118", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "optioner"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N59_132", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "fall"}, {"fact_type": "plural_status", "fact_value": "override"}]}

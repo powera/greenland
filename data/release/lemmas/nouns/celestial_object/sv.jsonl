@@ -1,1 +1,9 @@
+{"guid": "N64_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "solar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N64_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "månar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N64_004", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stjärnor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N64_006", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "jordar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N64_008", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "solsystem"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N64_098", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stjärnbilder"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N64_099", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "månfasar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N64_100", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stjärnfall"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N64_104", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "jordar"}, {"fact_type": "plural_status", "fact_value": "override"}]}

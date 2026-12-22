@@ -1,0 +1,4 @@
+{"guid": "N69_101", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "films"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N69_102", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "clips"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N69_106", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Bijbels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N69_107", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Korans"}, {"fact_type": "plural_status", "fact_value": "override"}]}

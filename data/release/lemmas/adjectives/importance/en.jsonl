@@ -11,11 +11,11 @@
 {"guid": "A07_011", "forms": [{"grammatical_form": "adjective/en_positive", "text": "pre-eminent", "is_base_form": true, "ipa": "/ˌpriːˈɛmənənt/", "phonetic": "pree-EM-uh-nunt"}]}
 {"guid": "A07_012", "forms": [{"grammatical_form": "adjective/en_positive", "text": "world-famous", "is_base_form": true, "ipa": "/ˌwɝːld ˈfeɪməs/", "phonetic": "WORLD-FAY-muhs"}]}
 {"guid": "A07_013", "forms": [{"grammatical_form": "adjective/en_positive", "text": "world-renowned", "is_base_form": true, "ipa": "/ˌwɝːld rɪˈnaʊnd/", "phonetic": "WORLD-rih-NOWND"}]}
-{"guid": "A07_014", "forms": [{"grammatical_form": "adjective/en_positive", "text": "central", "is_base_form": true, "ipa": "/ˈsɛntrəl/", "phonetic": "SEN-truhl"}]}
+{"guid": "A07_014", "forms": [{"grammatical_form": "adjective/en_positive", "text": "central", "is_base_form": true, "ipa": "/ˈsɛntrəl/", "phonetic": "SEN-truhl"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A07_015", "forms": [{"grammatical_form": "adjective/en_positive", "text": "historical", "is_base_form": true, "ipa": "/hɪˈstɔrɪkəl/", "phonetic": "hi-STAWR-ih-kuhl"}]}
-{"guid": "A07_016", "forms": [{"grammatical_form": "adjective/en_positive", "text": "essential", "is_base_form": true, "ipa": "/ɪˈsɛnʃəl/", "phonetic": "ih-SEN-shuhl"}]}
-{"guid": "A07_017", "forms": [{"grammatical_form": "adjective/en_positive", "text": "urgent", "is_base_form": true, "ipa": "/ˈɝːdʒənt/", "phonetic": "UR-jent"}]}
-{"guid": "A07_018", "forms": [{"grammatical_form": "adjective/en_positive", "text": "desperate", "is_base_form": true, "ipa": "/ˈdɛspərət/", "phonetic": "DES-puh-ruht"}]}
+{"guid": "A07_016", "forms": [{"grammatical_form": "adjective/en_positive", "text": "essential", "is_base_form": true, "ipa": "/ɪˈsɛnʃəl/", "phonetic": "ih-SEN-shuhl"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
+{"guid": "A07_017", "forms": [{"grammatical_form": "adjective/en_positive", "text": "urgent", "is_base_form": true, "ipa": "/ˈɝːdʒənt/", "phonetic": "UR-jent"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
+{"guid": "A07_018", "forms": [{"grammatical_form": "adjective/en_positive", "text": "desperate", "is_base_form": true, "ipa": "/ˈdɛspərət/", "phonetic": "DES-puh-ruht"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A07_019", "forms": [{"grammatical_form": "adjective/en_positive", "text": "cardinal", "is_base_form": true, "ipa": "/ˈkɑrdənəl/", "phonetic": "KAR-duh-nuhl"}]}
 {"guid": "A07_020", "forms": [{"grammatical_form": "adjective/en_positive", "text": "immaterial", "is_base_form": true, "ipa": "/ˌɪməˈtɪriəl/", "phonetic": "im-muh-TEER-ee-uhl"}]}
 {"guid": "A07_021", "forms": [{"grammatical_form": "adjective/en_positive", "text": "foremost", "is_base_form": true, "ipa": "/ˈfɔrˌmoʊst/", "phonetic": "FOR-mohst"}]}
@@ -30,7 +30,7 @@
 {"guid": "A07_030", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dominant", "is_base_form": true, "ipa": "/ˈdɑmənənt/", "phonetic": "DOM-uh-nunt"}]}
 {"guid": "A07_031", "forms": [{"grammatical_form": "adjective/en_positive", "text": "fundamental", "is_base_form": true, "ipa": "/ˌfʌndəˈmɛntəl/", "phonetic": "fun-duh-MEN-tul"}]}
 {"guid": "A07_032", "forms": [{"grammatical_form": "adjective/en_positive", "text": "fundamental", "is_base_form": true, "ipa": "/ˌfʌndəˈmɛntəl/", "phonetic": "fun-duh-MEN-tul"}]}
-{"guid": "A07_033", "forms": [{"grammatical_form": "adjective/en_positive", "text": "minor", "is_base_form": true, "ipa": "/ˈmaɪnər/", "phonetic": "MY-ner"}]}
+{"guid": "A07_033", "forms": [{"grammatical_form": "adjective/en_positive", "text": "minor", "is_base_form": true, "ipa": "/ˈmaɪnər/", "phonetic": "MY-ner"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A07_034", "forms": [{"grammatical_form": "adjective/en_positive", "text": "notable", "is_base_form": true, "ipa": "/ˈnoʊtəbəl/", "phonetic": "NOH-tuh-buhl"}]}
 {"guid": "A07_035", "forms": [{"grammatical_form": "adjective/en_positive", "text": "notable", "is_base_form": true, "ipa": "/ˈnoʊtəbəl/", "phonetic": "NOH-tuh-buhl"}]}
 {"guid": "A07_036", "forms": [{"grammatical_form": "adjective/en_positive", "text": "principal", "is_base_form": true, "ipa": "/ˈprɪnsəpəl/", "phonetic": "PRIN-suh-puhl"}]}
@@ -47,7 +47,7 @@
 {"guid": "A07_047", "forms": [{"grammatical_form": "adjective/en_positive", "text": "grave", "is_base_form": true, "ipa": "/ɡreɪv/", "phonetic": "GRAYV"}]}
 {"guid": "A07_048", "forms": [{"grammatical_form": "adjective/en_positive", "text": "influential", "is_base_form": true, "ipa": "/ˌɪnfluˈɛnʃəl/", "phonetic": "in-floo-EN-shul"}]}
 {"guid": "A07_049", "forms": [{"grammatical_form": "adjective/en_positive", "text": "lesser", "is_base_form": true, "ipa": "/ˈlɛsər/", "phonetic": "LESS-er"}]}
-{"guid": "A07_050", "forms": [{"grammatical_form": "adjective/en_positive", "text": "remarkable", "is_base_form": true, "ipa": "/rɪˈmɑrkəbəl/", "phonetic": "ri-MAR-kuh-buhl"}]}
+{"guid": "A07_050", "forms": [{"grammatical_form": "adjective/en_positive", "text": "remarkable", "is_base_form": true, "ipa": "/rɪˈmɑrkəbəl/", "phonetic": "ri-MAR-kuh-buhl"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A07_051", "forms": [{"grammatical_form": "adjective/en_positive", "text": "vital", "is_base_form": true, "ipa": "/ˈvaɪtəl/", "phonetic": "VY-tuhl"}]}
 {"guid": "A07_052", "forms": [{"grammatical_form": "adjective/en_positive", "text": "insignificant", "is_base_form": true, "ipa": "/ˌɪnsɪɡˈnɪfɪkənt/", "phonetic": "in-sig-NIF-uh-kunt"}]}
 {"guid": "A07_053", "forms": [{"grammatical_form": "adjective/en_positive", "text": "sovereign", "is_base_form": true, "ipa": "/ˈsɑvrən/", "phonetic": "SOV-rin"}]}

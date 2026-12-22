@@ -1,3 +1,12 @@
+{"guid": "V03_003", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "desgarrado"}]}
+{"guid": "V03_004", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "demolido"}]}
+{"guid": "V03_006", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "hecho añicos"}]}
+{"guid": "V03_008", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}, {"fact_type": "past_participle", "fact_value": "hecho añicos"}]}
+{"guid": "V03_009", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "borrado"}]}
+{"guid": "V03_011", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "disuelto"}]}
+{"guid": "V03_012", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "derrumbado"}]}
+{"guid": "V03_013", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "eliminado"}]}
+{"guid": "V03_014", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "conquistado"}]}
 {"guid": "V03_020", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sacrificado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V03_021", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "eliminado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V03_022", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "frustrado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}

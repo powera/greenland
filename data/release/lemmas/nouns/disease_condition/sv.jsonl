@@ -1,0 +1,17 @@
+{"guid": "N04_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "förkylningar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "febrar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_003", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N04_004", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hostor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_009", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "skador"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_010", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sjukdomar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_011", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "cancrar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_014", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sår"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_039", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "symtom"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_040", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "biverkningar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_041", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "blåmärken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_042", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "svullnader"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_043", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hudutslag"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_044", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N04_047", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "funktionsnedsättningar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_068", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "obehag"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_098", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "punkteringar"}, {"fact_type": "plural_status", "fact_value": "override"}]}

@@ -48,3 +48,7 @@
 {"guid": "N35_100", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "barn"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N35_101", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "barnbarn"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N35_102", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mor-/farföräldrar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N35_110", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N35_112", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N35_119", "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "none"}]}
+{"guid": "N35_121", "variants": [{"kind": "gender", "key": "female", "forms": [{"grammatical_form": "noun/sv_singular", "text": "förmoder", "is_base_form": true}]}, {"kind": "gender", "key": "male", "forms": [{"grammatical_form": "noun/sv_singular", "text": "förfader", "is_base_form": true}]}], "grammar_facts": [{"fact_type": "gender_variant_status", "fact_value": "pair"}]}

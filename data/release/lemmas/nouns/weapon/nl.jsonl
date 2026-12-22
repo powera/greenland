@@ -1,0 +1,19 @@
+{"guid": "N44_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zwaarden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "schilden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_003", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "wapens"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_004", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "geweren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_005", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "staven"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_006", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bogen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_007", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pijlen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_009", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "speren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_010", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bommen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_011", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kogels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_012", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "geweren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_013", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pistolen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_014", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "harnassen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_015", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "helmen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_016", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "raketten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_017", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kanonnen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_018", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N44_024", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "knuppels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_037", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "trekkers"}, {"fact_type": "plural_status", "fact_value": "override"}]}

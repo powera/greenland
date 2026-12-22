@@ -1,0 +1,6 @@
+{"guid": "N27_007", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "scholen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N27_009", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zwermen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N27_010", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kuddes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N27_011", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zwermen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N27_014", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "rassen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N27_019", "grammar_facts": [{"fact_type": "number_type", "fact_value": "plurale_tantum"}, {"fact_type": "plural", "fact_value": "runderen"}, {"fact_type": "plural_status", "fact_value": "override"}]}

@@ -1,4 +1,8 @@
 {"guid": "V20_001", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "aprovechado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
+{"guid": "V20_009", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "competido"}]}
+{"guid": "V20_012", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "conmemorado"}]}
+{"guid": "V20_014", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "participado"}]}
+{"guid": "V20_016", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "derrotado"}]}
 {"guid": "V20_020", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "fallado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_022", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "negociado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_023", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "contratado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -15,6 +19,7 @@
 {"guid": "V20_034", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "castigado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_035", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "castigado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_036", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "castigado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V20_037", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "consentido"}]}
 {"guid": "V20_038", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "brindado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_039", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "abrazado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_040", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "acogido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -51,6 +56,8 @@
 {"guid": "V20_075", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "violado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_076", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "coordinado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_078", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "mendigado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V20_079", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "celebrado"}]}
+{"guid": "V20_080", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "ensalzado"}]}
 {"guid": "V20_081", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "disputado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_082", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "disculpado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_083", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -88,3 +95,15 @@
 {"guid": "V20_118", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "luchado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_119", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "confrontado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_120", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "presionado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V20_146", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "dirigido"}]}
+{"guid": "V20_147", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "rechazado"}]}
+{"guid": "V20_149", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "resuelto"}]}
+{"guid": "V20_150", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "realizado"}]}
+{"guid": "V20_151", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "convocado"}]}
+{"guid": "V20_152", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "desempeñado"}]}
+{"guid": "V20_153", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "cumplido"}]}
+{"guid": "V20_158", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "bautizado"}]}
+{"guid": "V20_165", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "besado"}]}
+{"guid": "V20_177", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}, {"fact_type": "past_participle", "fact_value": "postulado"}]}
+{"guid": "V20_180", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "hecho campaña"}]}
+{"guid": "V20_181", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "apoyado"}]}

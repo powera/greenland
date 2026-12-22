@@ -27,6 +27,7 @@
 {"guid": "A22_027", "forms": [{"grammatical_form": "adjective/en_positive", "text": "non-toxic", "is_base_form": true, "ipa": "/ˌnɑnˈtɑksɪk/", "phonetic": "non-TOK-sik"}]}
 {"guid": "A22_028", "forms": [{"grammatical_form": "adjective/en_positive", "text": "water-based", "is_base_form": true, "ipa": "/ˈwɔtɚˌbeɪst/", "phonetic": "WAW-ter-BAYST"}]}
 {"guid": "A22_029", "forms": [{"grammatical_form": "adjective/en_positive", "text": "weak", "is_base_form": true, "ipa": "/wiːk/", "phonetic": "WEEK"}]}
+{"guid": "A22_031", "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A22_035", "forms": [{"grammatical_form": "adjective/en_positive", "text": "candied", "is_base_form": true, "ipa": "/ˈkændid/", "phonetic": "KAN-deed"}]}
 {"guid": "A22_036", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dilute", "is_base_form": true, "ipa": "/daɪˈlut/", "phonetic": "dye-LOOT"}]}
 {"guid": "A22_037", "forms": [{"grammatical_form": "adjective/en_positive", "text": "pickled", "is_base_form": true, "ipa": "/ˈpɪkəld/", "phonetic": "PIK-uld"}]}

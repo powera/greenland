@@ -1,1 +1,10 @@
 {"guid": "N70_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bollar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "slagträn"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_017", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "skateboardar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_018", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "snowboardar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_020", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "spelkort"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_021", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pussel"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_023", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "skridskor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_024", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "skidor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_025", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tennisracketar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_034", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "handbollar"}, {"fact_type": "plural_status", "fact_value": "override"}]}

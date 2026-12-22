@@ -1,0 +1,5 @@
+{"guid": "N78_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Guds riken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N78_003", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "gudinnor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N78_008", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "själar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N78_011", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "änglar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N78_013", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "himlar"}, {"fact_type": "plural_status", "fact_value": "override"}]}

@@ -1,0 +1,16 @@
+{"guid": "N34_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "meters"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N34_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "centimeters"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N34_003", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kilometers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N34_004", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mijlen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N34_005", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "grammen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N34_006", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kilogrammen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N34_007", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "liters"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N34_008", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "milliliters"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N34_009", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "graden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N34_010", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "celsius"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N34_011", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N34_014", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "eetlepels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N34_031", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vaten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N34_036", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "calorieën"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N34_037", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "voeten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N34_038", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "yards"}, {"fact_type": "plural_status", "fact_value": "override"}]}

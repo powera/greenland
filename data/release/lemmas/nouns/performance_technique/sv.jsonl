@@ -1,0 +1,4 @@
+{"guid": "N61_116", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "föreläsningar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N61_118", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "framföranden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N61_119", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "presentationer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N61_122", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tekniker"}, {"fact_type": "plural_status", "fact_value": "override"}]}

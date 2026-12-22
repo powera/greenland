@@ -100,8 +100,8 @@
 {"guid": "A27_106", "forms": [{"grammatical_form": "adjective/en_positive", "text": "hereditary", "is_base_form": true, "ipa": "/həˈrɛdəˌtɛri/", "phonetic": "huh-REH-duh-tair-ee"}]}
 {"guid": "A27_107", "forms": [{"grammatical_form": "adjective/en_positive", "text": "privileged", "is_base_form": true, "ipa": "/ˈprɪvəlɪdʒd/", "phonetic": "PRIV-uh-lijd"}]}
 {"guid": "A27_108", "forms": [{"grammatical_form": "adjective/en_positive", "text": "sovereign", "is_base_form": true, "ipa": "/ˈsɑvrən/", "phonetic": "SOV-rin"}]}
-{"guid": "A27_109", "forms": [{"grammatical_form": "adjective/en_positive", "text": "forbidden", "is_base_form": true, "ipa": "/fərˈbɪdən/", "phonetic": "fer-BID-en"}]}
-{"guid": "A27_110", "forms": [{"grammatical_form": "adjective/en_positive", "text": "forbidden", "is_base_form": true, "ipa": "/fərˈbɪdən/", "phonetic": "fer-BID-en"}]}
+{"guid": "A27_109", "forms": [{"grammatical_form": "adjective/en_positive", "text": "forbidden", "is_base_form": true, "ipa": "/fərˈbɪdən/", "phonetic": "fer-BID-en"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
+{"guid": "A27_110", "forms": [{"grammatical_form": "adjective/en_positive", "text": "forbidden", "is_base_form": true, "ipa": "/fərˈbɪdən/", "phonetic": "fer-BID-en"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A27_111", "forms": [{"grammatical_form": "adjective/en_positive", "text": "illegal", "is_base_form": true, "ipa": "/ɪˈliːɡəl/", "phonetic": "ih-LEE-guhl"}]}
 {"guid": "A27_112", "forms": [{"grammatical_form": "adjective/en_positive", "text": "illegal", "is_base_form": true, "ipa": "/ɪˈliːɡəl/", "phonetic": "ih-LEE-guhl"}]}
 {"guid": "A27_113", "forms": [{"grammatical_form": "adjective/en_positive", "text": "innocent", "is_base_form": true, "ipa": "/ˈɪnəsənt/", "phonetic": "IN-uh-sent"}]}

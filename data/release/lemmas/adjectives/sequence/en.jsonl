@@ -1,6 +1,7 @@
 {"guid": "A15_011", "forms": [{"grammatical_form": "adjective/en_positive", "text": "last", "is_base_form": true, "ipa": "/læst/", "phonetic": "LAST"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "non_gradable"}, {"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
 {"guid": "A15_012", "forms": [{"grammatical_form": "adjective/en_positive", "text": "final", "is_base_form": true, "ipa": "/faɪnəl/", "phonetic": "FY-nəl"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "non_gradable"}, {"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
 {"guid": "A15_013", "grammar_facts": [{"fact_type": "gradability", "fact_value": "non_gradable"}, {"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
+{"guid": "A15_014", "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A15_015", "grammar_facts": [{"fact_type": "gradability", "fact_value": "non_gradable"}, {"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
 {"guid": "A15_017", "grammar_facts": [{"fact_type": "gradability", "fact_value": "non_gradable"}, {"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
 {"guid": "A15_018", "grammar_facts": [{"fact_type": "gradability", "fact_value": "non_gradable"}]}
@@ -17,14 +18,14 @@
 {"guid": "A15_029", "forms": [{"grammatical_form": "adjective/en_positive", "text": "third-highest", "is_base_form": true, "ipa": "/ˌθɝd ˈhaɪəst/", "phonetic": "THURD-HY-ist"}]}
 {"guid": "A15_030", "variants": [{"kind": "spelling", "key": "non-linear", "forms": [{"grammatical_form": "adjective/en_positive", "text": "non-linear", "is_base_form": true}]}]}
 {"guid": "A15_031", "forms": [{"grammatical_form": "adjective/en_positive", "text": "firstborn", "is_base_form": true}], "variants": [{"kind": "spelling", "key": "first-born", "forms": [{"grammatical_form": "adjective/en_positive", "text": "first-born", "is_base_form": true}]}]}
-{"guid": "A15_032", "forms": [{"grammatical_form": "adjective/en_positive", "text": "upper", "is_base_form": true}]}
+{"guid": "A15_032", "grammar_facts": [{"fact_type": "gradability", "fact_value": "synthetic"}, {"fact_type": "comparative", "fact_value": "higher"}, {"fact_type": "comparative_status", "fact_value": "override"}, {"fact_type": "superlative", "fact_value": "highest"}, {"fact_type": "superlative_status", "fact_value": "override"}]}
 {"guid": "A15_033", "forms": [{"grammatical_form": "adjective/en_positive", "text": "low-level", "is_base_form": true}]}
 {"guid": "A15_034", "forms": [{"grammatical_form": "adjective/en_positive", "text": "fastest-growing", "is_base_form": true}]}
 {"guid": "A15_035", "forms": [{"grammatical_form": "adjective/en_positive", "text": "one-act", "is_base_form": true}]}
 {"guid": "A15_036", "forms": [{"grammatical_form": "adjective/en_positive", "text": "seeded", "is_base_form": true, "ipa": "/ˈsiːdɪd/", "phonetic": "SEE-did"}]}
 {"guid": "A15_037", "forms": [{"grammatical_form": "adjective/en_positive", "text": "post hoc", "is_base_form": true, "ipa": "/ˌpoʊst ˈhɑk/", "phonetic": "POHST HOK"}]}
 {"guid": "A15_038", "forms": [{"grammatical_form": "adjective/en_positive", "text": "junior", "is_base_form": true, "ipa": "/ˈdʒuːnjɚ/", "phonetic": "JOON-yur"}]}
-{"guid": "A15_039", "forms": [{"grammatical_form": "adjective/en_positive", "text": "junior", "is_base_form": true, "ipa": "/ˈdʒuːnjɚ/", "phonetic": "JOON-yur"}]}
+{"guid": "A15_039", "forms": [{"grammatical_form": "adjective/en_positive", "text": "junior", "is_base_form": true, "ipa": "/ˈdʒuːnjɚ/", "phonetic": "JOON-yur"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "non_gradable"}, {"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
 {"guid": "A15_040", "forms": [{"grammatical_form": "adjective/en_positive", "text": "ascending", "is_base_form": true, "ipa": "/əˈsɛndɪŋ/", "phonetic": "uh-SEN-ding"}]}
 {"guid": "A15_041", "forms": [{"grammatical_form": "adjective/en_positive", "text": "eldest", "is_base_form": true, "ipa": "/ˈɛldɪst/", "phonetic": "EL-dist"}]}
 {"guid": "A15_042", "forms": [{"grammatical_form": "adjective/en_positive", "text": "prompt", "is_base_form": true, "ipa": "/prɑmpt/", "phonetic": "PROMPT"}]}
@@ -37,7 +38,7 @@
 {"guid": "A15_049", "forms": [{"grammatical_form": "adjective/en_positive", "text": "serial", "is_base_form": true, "ipa": "/ˈsɪriəl/", "phonetic": "SEER-ee-uhl"}]}
 {"guid": "A15_050", "forms": [{"grammatical_form": "adjective/en_positive", "text": "serial", "is_base_form": true, "ipa": "/ˈsɪriəl/", "phonetic": "SEER-ee-uhl"}]}
 {"guid": "A15_051", "forms": [{"grammatical_form": "adjective/en_positive", "text": "utmost", "is_base_form": true, "ipa": "/ˈʌtˌmoʊst/", "phonetic": "UT-most"}]}
-{"guid": "A15_052", "forms": [{"grammatical_form": "adjective/en_positive", "text": "immediate", "is_base_form": true, "ipa": "/ɪˈmiːdiət/", "phonetic": "ih-MEE-dee-it"}]}
+{"guid": "A15_052", "forms": [{"grammatical_form": "adjective/en_positive", "text": "immediate", "is_base_form": true, "ipa": "/ɪˈmiːdiət/", "phonetic": "ih-MEE-dee-it"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A15_053", "forms": [{"grammatical_form": "adjective/en_positive", "text": "initial", "is_base_form": true, "ipa": "/ɪˈnɪʃəl/", "phonetic": "ih-NISH-uhl"}]}
 {"guid": "A15_054", "forms": [{"grammatical_form": "adjective/en_positive", "text": "prior", "is_base_form": true, "ipa": "/ˈpraɪər/", "phonetic": "PRY-er"}]}
 {"guid": "A15_055", "forms": [{"grammatical_form": "adjective/en_positive", "text": "secondary", "is_base_form": true, "ipa": "/ˈsɛkənˌdɛri/", "phonetic": "SEK-un-dair-ee"}]}
@@ -52,13 +53,13 @@
 {"guid": "A15_064", "forms": [{"grammatical_form": "adjective/en_positive", "text": "cumulative", "is_base_form": true, "ipa": "/ˈkjuːmjəˌleɪtɪv/", "phonetic": "KYOO-myuh-luh-tiv"}]}
 {"guid": "A15_065", "forms": [{"grammatical_form": "adjective/en_positive", "text": "cumulative", "is_base_form": true, "ipa": "/ˈkjuːmjəˌleɪtɪv/", "phonetic": "KYOO-myuh-luh-tiv"}]}
 {"guid": "A15_066", "forms": [{"grammatical_form": "adjective/en_positive", "text": "simultaneous", "is_base_form": true, "ipa": "/ˌsaɪməlˈteɪniəs/", "phonetic": "sye-mul-TAY-nee-us"}]}
-{"guid": "A15_067", "forms": [{"grammatical_form": "adjective/en_positive", "text": "timely", "is_base_form": true, "ipa": "/ˈtaɪmli/", "phonetic": "TIME-lee"}]}
+{"guid": "A15_067", "forms": [{"grammatical_form": "adjective/en_positive", "text": "timely", "is_base_form": true, "ipa": "/ˈtaɪmli/", "phonetic": "TIME-lee"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A15_068", "forms": [{"grammatical_form": "adjective/en_positive", "text": "consecutive", "is_base_form": true, "ipa": "/kənˈsɛkjətɪv/", "phonetic": "kun-SEK-yuh-tiv"}]}
 {"guid": "A15_069", "forms": [{"grammatical_form": "adjective/en_positive", "text": "consecutive", "is_base_form": true, "ipa": "/kənˈsɛkjətɪv/", "phonetic": "kun-SEK-yuh-tiv"}]}
 {"guid": "A15_070", "forms": [{"grammatical_form": "adjective/en_positive", "text": "incoming", "is_base_form": true, "ipa": "/ˈɪnˌkʌmɪŋ/", "phonetic": "IN-kuh-ming"}]}
 {"guid": "A15_071", "forms": [{"grammatical_form": "adjective/en_positive", "text": "resultant", "is_base_form": true, "ipa": "/rɪˈzʌltənt/", "phonetic": "ri-ZUL-tunt"}]}
 {"guid": "A15_072", "forms": [{"grammatical_form": "adjective/en_positive", "text": "alternate", "is_base_form": true, "ipa": "/ˈɔltərnət/", "phonetic": "AWL-ter-nit"}]}
-{"guid": "A15_073", "forms": [{"grammatical_form": "adjective/en_positive", "text": "intermediate", "is_base_form": true, "ipa": "/ˌɪntərˈmidiət/", "phonetic": "in-ter-MEE-dee-it"}]}
+{"guid": "A15_073", "forms": [{"grammatical_form": "adjective/en_positive", "text": "intermediate", "is_base_form": true, "ipa": "/ˌɪntərˈmidiət/", "phonetic": "in-ter-MEE-dee-it"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A15_074", "forms": [{"grammatical_form": "adjective/en_positive", "text": "linear", "is_base_form": true, "ipa": "/ˈlɪniər/", "phonetic": "LIN-ee-er"}]}
 {"guid": "A15_075", "forms": [{"grammatical_form": "adjective/en_positive", "text": "logical", "is_base_form": true, "ipa": "/ˈlɑdʒɪkəl/", "phonetic": "LOJ-ih-kuhl"}]}
 {"guid": "A15_076", "forms": [{"grammatical_form": "adjective/en_positive", "text": "consequent", "is_base_form": true, "ipa": "/ˈkɑnsəkwənt/", "phonetic": "KON-suh-kwent"}]}
@@ -67,4 +68,4 @@
 {"guid": "A15_079", "forms": [{"grammatical_form": "adjective/en_positive", "text": "successive", "is_base_form": true, "ipa": "/səkˈsɛsɪv/", "phonetic": "suk-SESS-iv"}]}
 {"guid": "A15_080", "forms": [{"grammatical_form": "adjective/en_positive", "text": "ultimate", "is_base_form": true, "ipa": "/ˈʌltəmət/", "phonetic": "UL-tuh-mit"}]}
 {"guid": "A15_081", "forms": [{"grammatical_form": "adjective/en_positive", "text": "freshman", "is_base_form": true, "ipa": "/ˈfrɛʃmən/", "phonetic": "FRESH-muhn"}]}
-{"guid": "A15_082", "forms": [{"grammatical_form": "adjective/en_positive", "text": "early", "is_base_form": true, "ipa": "/ˈɝli/", "phonetic": "ER-lee"}]}
+{"guid": "A15_082", "forms": [{"grammatical_form": "adjective/en_positive", "text": "early", "is_base_form": true, "ipa": "/ˈɝli/", "phonetic": "ER-lee"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "synthetic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}

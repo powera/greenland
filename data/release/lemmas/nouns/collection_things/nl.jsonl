@@ -1,0 +1,34 @@
+{"guid": "N28_047", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "reeksen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_048", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "oogsten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_051", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hulpen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_064", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kostbaarheden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_067", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "voorraden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_068", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "gehelen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_070", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "cinema's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_072", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "uitrustingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_073", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "categorieën"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_074", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}]}
+{"guid": "N28_086", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tapijten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_087", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "fragmenten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_107", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "overvloeden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_113", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "overvloeden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_115", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N28_116", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "groeperingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_118", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N28_119", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N28_127", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hopen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_128", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hopen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_129", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hulpbronnen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_130", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "informatiebronnen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_133", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "colonnes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_147", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "lawines"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_148", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N28_160", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pakjes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_161", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "combinaties"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_163", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "afvallen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_164", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sets"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_168", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ladingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_169", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N28_170", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "toevoegingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_171", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "assortimenten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N28_174", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}

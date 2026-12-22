@@ -1,0 +1,10 @@
+{"guid": "N68_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "plurale_tantum"}, {"fact_type": "plural", "fact_value": "Alperna"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N68_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Amazonfloder"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N68_003", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Norra ishaven"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N68_004", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Atlanten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N68_005", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Östersjöar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N68_006", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Indiska oceaner"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N68_007", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Medelhav"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N68_008", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Nilen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N68_009", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Stilla hav"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N68_010", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}

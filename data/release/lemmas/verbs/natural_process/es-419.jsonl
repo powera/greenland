@@ -1,6 +1,8 @@
+{"guid": "V17_001", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "retumbado"}]}
 {"guid": "V17_002", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "burbujeado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V17_003", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "congelado"}, {"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}]}
 {"guid": "V17_004", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "brillado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V17_005", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "echado a perder"}]}
 {"guid": "V17_006", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "resonado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V17_007", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "granizado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V17_008", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "rugido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -21,3 +23,5 @@
 {"guid": "V17_023", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "resplandecido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V17_024", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "florecido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V17_025", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "brillado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V17_038", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "apestado"}]}
+{"guid": "V17_040", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "sonado"}]}

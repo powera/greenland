@@ -5,13 +5,16 @@
 {"guid": "V05_005", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sentido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V05_006", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "llorado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V05_007", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sonreído"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
+{"guid": "V05_008", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "extrañado"}]}
 {"guid": "V05_009", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "preocupado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
 {"guid": "V05_011", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "esperado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V05_012", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "temido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V05_013", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}, {"fact_type": "past_participle", "fact_value": "disfrutado"}]}
 {"guid": "V05_015", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sorprendido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V05_016", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "confiado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V05_018", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "lamentado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V05_019", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "importado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V05_039", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "molestado"}]}
 {"guid": "V05_041", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "identificado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
 {"guid": "V05_042", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "disfrutado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V05_043", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "apreciado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -57,6 +60,7 @@
 {"guid": "V05_084", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "aterrorizado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V05_085", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "relajado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
 {"guid": "V05_086", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "angustiado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V05_087", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "tenido ganas"}]}
 {"guid": "V05_088", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sentido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V05_089", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "abrumado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V05_090", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "despreciado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -68,3 +72,7 @@
 {"guid": "V05_096", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "deseado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V05_098", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "celebrado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V05_099", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "deslumbrado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V05_121", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "enojado"}]}
+{"guid": "V05_122", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "disgustado"}]}
+{"guid": "V05_125", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "importado"}]}
+{"guid": "V05_126", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "preocupado"}]}

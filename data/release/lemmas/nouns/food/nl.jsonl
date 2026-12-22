@@ -19,7 +19,13 @@
 {"guid": "N06_024", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pasta's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_026", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pizza's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_027", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sandwiches"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_028", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "salades"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_030", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "honingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_031", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "jams"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_032", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "augurken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_033", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mosterds"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_035", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mayonaises"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_036", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "azijnen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_038", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "melen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_039", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "maïzen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_040", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bonen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
@@ -27,14 +33,63 @@
 {"guid": "N06_042", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "citroenen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_043", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "limoenen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_044", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "druiven"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_045", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "aardbeien"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_047", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "frambozen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_048", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kersen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_049", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "perziken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_050", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "peren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_051", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "watermeloenen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_052", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "meloenen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_053", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ananassen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_054", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mango's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_055", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kokosnoten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_056", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "walnoten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_057", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "amandelen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_059", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "paddenstoelen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_060", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "knoflooktenen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_061", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kolen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_062", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sla's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_063", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N06_065", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bloemkolen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_066", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pepers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_067", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "komkommers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_068", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "selderijen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_070", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bieten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_071", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "knolrapen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_072", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "worsten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_073", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hammen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_074", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bacons"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_076", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}]}
+{"guid": "N06_077", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N06_078", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "lamsvlees"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_084", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "wortels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_086", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ontbijten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_087", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "lunches"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_088", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "avondmaaltijden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_092", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "eten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_094", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "verse producten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_096", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "snacks"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N06_099", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "maaltijden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_100", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "gangen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_101", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "dadels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_102", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bouillons"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_103", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "broodjes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_104", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ijsen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_105", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N06_107", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "olijfolies"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_116", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bakpoeders"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_127", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "fastfoods"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_130", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bruine suikers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_132", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "korsten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_186", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "taarten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_187", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sauzen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_188", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "groenten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_221", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hooien"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_261", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "desserts"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_265", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "broden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_266", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "broden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_276", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "feestmalen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_289", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "plakken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_298", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "buffetten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_301", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "restjes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N06_302", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "saladedressings"}, {"fact_type": "plural_status", "fact_value": "override"}]}

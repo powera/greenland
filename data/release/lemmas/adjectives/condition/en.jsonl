@@ -52,10 +52,10 @@
 {"guid": "A17_052", "forms": [{"grammatical_form": "adjective/en_positive", "text": "cloudy", "is_base_form": true, "ipa": "/ˈklaʊdi/", "phonetic": "KLOW-dee"}]}
 {"guid": "A17_053", "forms": [{"grammatical_form": "adjective/en_positive", "text": "tidy", "is_base_form": true, "ipa": "/ˈtaɪdi/", "phonetic": "TY-dee"}]}
 {"guid": "A17_054", "forms": [{"grammatical_form": "adjective/en_positive", "text": "foggy", "is_base_form": true, "ipa": "/ˈfɑːɡi/", "phonetic": "FOG-ee"}]}
-{"guid": "A17_055", "forms": [{"grammatical_form": "adjective/en_positive", "text": "active", "is_base_form": true, "ipa": "/ˈæk.tɪv/", "phonetic": "AK-tiv"}]}
-{"guid": "A17_056", "forms": [{"grammatical_form": "adjective/en_positive", "text": "rare", "is_base_form": true, "ipa": "/rɛr/", "phonetic": "RAIR"}]}
+{"guid": "A17_055", "forms": [{"grammatical_form": "adjective/en_positive", "text": "active", "is_base_form": true, "ipa": "/ˈæk.tɪv/", "phonetic": "AK-tiv"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
+{"guid": "A17_056", "forms": [{"grammatical_form": "adjective/en_positive", "text": "rare", "is_base_form": true, "ipa": "/rɛr/", "phonetic": "RAIR"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "synthetic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_057", "forms": [{"grammatical_form": "adjective/en_positive", "text": "fallow", "is_base_form": true, "ipa": "/ˈfæloʊ/", "phonetic": "FAL-oh"}]}
-{"guid": "A17_058", "forms": [{"grammatical_form": "adjective/en_positive", "text": "mild", "is_base_form": true, "ipa": "/maɪld/", "phonetic": "MYLD"}]}
+{"guid": "A17_058", "forms": [{"grammatical_form": "adjective/en_positive", "text": "mild", "is_base_form": true, "ipa": "/maɪld/", "phonetic": "MYLD"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "synthetic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_059", "forms": [{"grammatical_form": "adjective/en_positive", "text": "secure", "is_base_form": true, "ipa": "/sɪˈkjʊr/", "phonetic": "sih-KYOOR"}]}
 {"guid": "A17_060", "forms": [{"grammatical_form": "adjective/en_positive", "text": "creamed", "is_base_form": true, "ipa": "/krimd/", "phonetic": "KREEMD"}]}
 {"guid": "A17_061", "forms": [{"grammatical_form": "adjective/en_positive", "text": "moist", "is_base_form": true, "ipa": "/mɔɪst/", "phonetic": "MOYST"}]}
@@ -64,8 +64,8 @@
 {"guid": "A17_064", "forms": [{"grammatical_form": "adjective/en_positive", "text": "toasted", "is_base_form": true, "ipa": "/ˈtoʊstɪd/", "phonetic": "TOH-stid"}]}
 {"guid": "A17_065", "forms": [{"grammatical_form": "adjective/en_positive", "text": "aging", "is_base_form": true, "ipa": "/ˈeɪdʒɪŋ/", "phonetic": "AY-jing"}]}
 {"guid": "A17_066", "forms": [{"grammatical_form": "adjective/en_positive", "text": "crisp", "is_base_form": true, "ipa": "/krɪsp/", "phonetic": "KRISP"}]}
-{"guid": "A17_067", "forms": [{"grammatical_form": "adjective/en_positive", "text": "desperate", "is_base_form": true, "ipa": "/ˈdɛspərət/", "phonetic": "DES-puh-ruht"}]}
-{"guid": "A17_068", "forms": [{"grammatical_form": "adjective/en_positive", "text": "relaxed", "is_base_form": true, "ipa": "/rɪˈlækst/", "phonetic": "ri-LAKST"}]}
+{"guid": "A17_067", "forms": [{"grammatical_form": "adjective/en_positive", "text": "desperate", "is_base_form": true, "ipa": "/ˈdɛspərət/", "phonetic": "DES-puh-ruht"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
+{"guid": "A17_068", "forms": [{"grammatical_form": "adjective/en_positive", "text": "relaxed", "is_base_form": true, "ipa": "/rɪˈlækst/", "phonetic": "ri-LAKST"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_069", "forms": [{"grammatical_form": "adjective/en_positive", "text": "corrupt", "is_base_form": true, "ipa": "/kəˈrʌpt/", "phonetic": "kuh-RUPT"}]}
 {"guid": "A17_070", "forms": [{"grammatical_form": "adjective/en_positive", "text": "idle", "is_base_form": true, "ipa": "/ˈaɪdəl/", "phonetic": "EYE-dul"}]}
 {"guid": "A17_071", "forms": [{"grammatical_form": "adjective/en_positive", "text": "neat", "is_base_form": true, "ipa": "/nit/", "phonetic": "NEET"}]}
@@ -108,13 +108,13 @@
 {"guid": "A17_108", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unfinished", "is_base_form": true, "ipa": "/ʌnˈfɪnɪʃt/", "phonetic": "un-FIN-isht"}]}
 {"guid": "A17_109", "forms": [{"grammatical_form": "adjective/en_positive", "text": "vacant", "is_base_form": true, "ipa": "/ˈveɪkənt/", "phonetic": "VAY-kuhnt"}]}
 {"guid": "A17_110", "forms": [{"grammatical_form": "adjective/en_positive", "text": "venerable", "is_base_form": true, "ipa": "/ˈvɛnərəbəl/", "phonetic": "VEN-uh-ruh-bul"}]}
-{"guid": "A17_111", "forms": [{"grammatical_form": "adjective/en_positive", "text": "bruised", "is_base_form": true, "ipa": "/bruzd/", "phonetic": "BROOZD"}]}
+{"guid": "A17_111", "forms": [{"grammatical_form": "adjective/en_positive", "text": "bruised", "is_base_form": true, "ipa": "/bruzd/", "phonetic": "BROOZD"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_112", "forms": [{"grammatical_form": "adjective/en_positive", "text": "buggy", "is_base_form": true, "ipa": "/ˈbʌɡi/", "phonetic": "BUG-ee"}]}
 {"guid": "A17_113", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dormant", "is_base_form": true, "ipa": "/ˈdɔrmənt/", "phonetic": "DOR-munt"}]}
 {"guid": "A17_114", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dormant", "is_base_form": true, "ipa": "/ˈdɔrmənt/", "phonetic": "DOR-munt"}]}
 {"guid": "A17_115", "forms": [{"grammatical_form": "adjective/en_positive", "text": "rusty", "is_base_form": true, "ipa": "/ˈrʌsti/", "phonetic": "RUS-tee"}]}
 {"guid": "A17_116", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unaffected", "is_base_form": true, "ipa": "/ˌʌnəˈfɛktɪd/", "phonetic": "un-uh-FEK-tid"}]}
-{"guid": "A17_117", "forms": [{"grammatical_form": "adjective/en_positive", "text": "critical", "is_base_form": true, "ipa": "/ˈkrɪtɪkəl/", "phonetic": "KRIT-ih-kuhl"}]}
+{"guid": "A17_117", "forms": [{"grammatical_form": "adjective/en_positive", "text": "critical", "is_base_form": true, "ipa": "/ˈkrɪtɪkəl/", "phonetic": "KRIT-ih-kuhl"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_118", "forms": [{"grammatical_form": "adjective/en_positive", "text": "aggravated", "is_base_form": true, "ipa": "/ˈæɡrəˌveɪtɪd/", "phonetic": "AG-ruh-vay-tid"}]}
 {"guid": "A17_119", "forms": [{"grammatical_form": "adjective/en_positive", "text": "glacial", "is_base_form": true, "ipa": "/ˈɡleɪʃəl/", "phonetic": "GLAY-shul"}]}
 {"guid": "A17_120", "forms": [{"grammatical_form": "adjective/en_positive", "text": "residual", "is_base_form": true, "ipa": "/rɪˈzɪdʒuəl/", "phonetic": "ri-ZIJ-oo-uhl"}]}
@@ -122,25 +122,25 @@
 {"guid": "A17_122", "forms": [{"grammatical_form": "adjective/en_positive", "text": "volatile", "is_base_form": true, "ipa": "/ˈvɑːlətəl/", "phonetic": "VOL-uh-tile"}]}
 {"guid": "A17_123", "forms": [{"grammatical_form": "adjective/en_positive", "text": "degenerate", "is_base_form": true, "ipa": "/dɪˈdʒɛnərət/", "phonetic": "duh-JEN-uh-ruht"}]}
 {"guid": "A17_124", "forms": [{"grammatical_form": "adjective/en_positive", "text": "invariant", "is_base_form": true, "ipa": "/ɪnˈvɛriənt/", "phonetic": "in-VAIR-ee-uhnt"}]}
-{"guid": "A17_125", "forms": [{"grammatical_form": "adjective/en_positive", "text": "blank", "is_base_form": true, "ipa": "/blæŋk/", "phonetic": "BLANK"}]}
+{"guid": "A17_125", "forms": [{"grammatical_form": "adjective/en_positive", "text": "blank", "is_base_form": true, "ipa": "/blæŋk/", "phonetic": "BLANK"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "synthetic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_126", "forms": [{"grammatical_form": "adjective/en_positive", "text": "damp", "is_base_form": true, "ipa": "/dæmp/", "phonetic": "DAMP"}]}
 {"guid": "A17_127", "forms": [{"grammatical_form": "adjective/en_positive", "text": "peaceful", "is_base_form": true, "ipa": "/ˈpisfəl/", "phonetic": "PEES-ful"}]}
 {"guid": "A17_128", "forms": [{"grammatical_form": "adjective/en_positive", "text": "peaceful", "is_base_form": true, "ipa": "/ˈpisfəl/", "phonetic": "PEES-ful"}]}
-{"guid": "A17_129", "forms": [{"grammatical_form": "adjective/en_positive", "text": "sour", "is_base_form": true, "ipa": "/ˈsaʊər/", "phonetic": "SOW-er"}]}
+{"guid": "A17_129", "forms": [{"grammatical_form": "adjective/en_positive", "text": "sour", "is_base_form": true, "ipa": "/ˈsaʊər/", "phonetic": "SOW-er"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "synthetic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_130", "forms": [{"grammatical_form": "adjective/en_positive", "text": "spare", "is_base_form": true, "ipa": "/spɛr/", "phonetic": "SPAIR"}]}
-{"guid": "A17_131", "forms": [{"grammatical_form": "adjective/en_positive", "text": "stuffed", "is_base_form": true, "ipa": "/stʌft/", "phonetic": "STUFT"}]}
-{"guid": "A17_132", "forms": [{"grammatical_form": "adjective/en_positive", "text": "abnormal", "is_base_form": true, "ipa": "/æbˈnɔrməl/", "phonetic": "ab-NOR-muhl"}]}
+{"guid": "A17_131", "forms": [{"grammatical_form": "adjective/en_positive", "text": "stuffed", "is_base_form": true, "ipa": "/stʌft/", "phonetic": "STUFT"}, {"grammatical_form": "adjective/en_comparative", "text": "more stuffed", "is_base_form": false}, {"grammatical_form": "adjective/en_superlative", "text": "most stuffed", "is_base_form": false}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "non_gradable"}, {"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
+{"guid": "A17_132", "forms": [{"grammatical_form": "adjective/en_positive", "text": "abnormal", "is_base_form": true, "ipa": "/æbˈnɔrməl/", "phonetic": "ab-NOR-muhl"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_133", "forms": [{"grammatical_form": "adjective/en_positive", "text": "bald", "is_base_form": true, "ipa": "/bɔld/", "phonetic": "BAWLD"}]}
-{"guid": "A17_134", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dusty", "is_base_form": true, "ipa": "/ˈdʌsti/", "phonetic": "DUS-tee"}]}
+{"guid": "A17_134", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dusty", "is_base_form": true, "ipa": "/ˈdʌsti/", "phonetic": "DUS-tee"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "synthetic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_135", "forms": [{"grammatical_form": "adjective/en_positive", "text": "homeless", "is_base_form": true, "ipa": "/ˈhoʊmləs/", "phonetic": "HOHM-lis"}]}
-{"guid": "A17_136", "forms": [{"grammatical_form": "adjective/en_positive", "text": "rotten", "is_base_form": true, "ipa": "/ˈrɑtən/", "phonetic": "ROT-un"}]}
-{"guid": "A17_137", "forms": [{"grammatical_form": "adjective/en_positive", "text": "sleepy", "is_base_form": true, "ipa": "/ˈsliːpi/", "phonetic": "SLEE-pee"}]}
+{"guid": "A17_136", "forms": [{"grammatical_form": "adjective/en_positive", "text": "rotten", "is_base_form": true, "ipa": "/ˈrɑtən/", "phonetic": "ROT-un"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
+{"guid": "A17_137", "forms": [{"grammatical_form": "adjective/en_positive", "text": "sleepy", "is_base_form": true, "ipa": "/ˈsliːpi/", "phonetic": "SLEE-pee"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "synthetic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_138", "forms": [{"grammatical_form": "adjective/en_positive", "text": "snowy", "is_base_form": true, "ipa": "/ˈsnoʊi/", "phonetic": "SNOH-ee"}]}
 {"guid": "A17_139", "forms": [{"grammatical_form": "adjective/en_positive", "text": "snowy", "is_base_form": true, "ipa": "/ˈsnoʊi/", "phonetic": "SNOH-ee"}]}
-{"guid": "A17_140", "forms": [{"grammatical_form": "adjective/en_positive", "text": "stricken", "is_base_form": true, "ipa": "/ˈstrɪkən/", "phonetic": "STRIK-uhn"}]}
+{"guid": "A17_140", "forms": [{"grammatical_form": "adjective/en_positive", "text": "stricken", "is_base_form": true, "ipa": "/ˈstrɪkən/", "phonetic": "STRIK-uhn"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_141", "forms": [{"grammatical_form": "adjective/en_positive", "text": "stricken", "is_base_form": true, "ipa": "/ˈstrɪkən/", "phonetic": "STRIK-uhn"}]}
 {"guid": "A17_142", "forms": [{"grammatical_form": "adjective/en_positive", "text": "underwater", "is_base_form": true, "ipa": "/ˌʌndɚˈwɔtɚ/", "phonetic": "UN-der-WAW-ter"}]}
-{"guid": "A17_143", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unemployed", "is_base_form": true, "ipa": "/ˌʌnɪmˈplɔɪd/", "phonetic": "un-em-PLOYD"}]}
+{"guid": "A17_143", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unemployed", "is_base_form": true, "ipa": "/ˌʌnɪmˈplɔɪd/", "phonetic": "un-em-PLOYD"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_144", "forms": [{"grammatical_form": "adjective/en_positive", "text": "flawed", "is_base_form": true, "ipa": "/flɔd/", "phonetic": "FLAWD"}]}
 {"guid": "A17_145", "forms": [{"grammatical_form": "adjective/en_positive", "text": "inconsistent", "is_base_form": true, "ipa": "/ˌɪnkənˈsɪstənt/", "phonetic": "in-kuhn-SIS-tuhnt"}]}
 {"guid": "A17_146", "forms": [{"grammatical_form": "adjective/en_positive", "text": "nude", "is_base_form": true, "ipa": "/nuːd/", "phonetic": "NOOD"}]}
@@ -148,19 +148,19 @@
 {"guid": "A17_148", "forms": [{"grammatical_form": "adjective/en_positive", "text": "damaged", "is_base_form": true, "ipa": "/ˈdæmɪdʒd/", "phonetic": "DAM-ijd"}]}
 {"guid": "A17_149", "forms": [{"grammatical_form": "adjective/en_positive", "text": "damaged", "is_base_form": true, "ipa": "/ˈdæmɪdʒd/", "phonetic": "DAM-ijd"}]}
 {"guid": "A17_150", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dynamic", "is_base_form": true, "ipa": "/daɪˈnæmɪk/", "phonetic": "dye-NAM-ik"}]}
-{"guid": "A17_151", "forms": [{"grammatical_form": "adjective/en_positive", "text": "elderly", "is_base_form": true, "ipa": "/ˈɛldərli/", "phonetic": "EL-der-lee"}]}
+{"guid": "A17_151", "forms": [{"grammatical_form": "adjective/en_positive", "text": "elderly", "is_base_form": true, "ipa": "/ˈɛldərli/", "phonetic": "EL-der-lee"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_152", "forms": [{"grammatical_form": "adjective/en_positive", "text": "fried", "is_base_form": true, "ipa": "/fraɪd/", "phonetic": "FRYED"}]}
 {"guid": "A17_153", "forms": [{"grammatical_form": "adjective/en_positive", "text": "fried", "is_base_form": true, "ipa": "/fraɪd/", "phonetic": "FRYED"}]}
 {"guid": "A17_154", "forms": [{"grammatical_form": "adjective/en_positive", "text": "harsh", "is_base_form": true, "ipa": "/hɑrʃ/", "phonetic": "HARSH"}]}
 {"guid": "A17_155", "forms": [{"grammatical_form": "adjective/en_positive", "text": "injured", "is_base_form": true, "ipa": "/ˈɪndʒɚd/", "phonetic": "IN-jurd"}]}
 {"guid": "A17_156", "forms": [{"grammatical_form": "adjective/en_positive", "text": "injured", "is_base_form": true, "ipa": "/ˈɪndʒɚd/", "phonetic": "IN-jurd"}]}
 {"guid": "A17_157", "forms": [{"grammatical_form": "adjective/en_positive", "text": "ripe", "is_base_form": true, "ipa": "/raɪp/", "phonetic": "RYPE"}]}
-{"guid": "A17_158", "forms": [{"grammatical_form": "adjective/en_positive", "text": "ripe", "is_base_form": true, "ipa": "/raɪp/", "phonetic": "RYPE"}]}
+{"guid": "A17_158", "forms": [{"grammatical_form": "adjective/en_positive", "text": "ripe", "is_base_form": true, "ipa": "/raɪp/", "phonetic": "RYPE"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "synthetic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_159", "forms": [{"grammatical_form": "adjective/en_positive", "text": "ripe", "is_base_form": true, "ipa": "/raɪp/", "phonetic": "RYPE"}]}
 {"guid": "A17_160", "forms": [{"grammatical_form": "adjective/en_positive", "text": "wicked", "is_base_form": true, "ipa": "/ˈwɪkɪd/", "phonetic": "WIK-id"}]}
 {"guid": "A17_161", "forms": [{"grammatical_form": "adjective/en_positive", "text": "absent", "is_base_form": true, "ipa": "/ˈæbsənt/", "phonetic": "AB-sent"}]}
-{"guid": "A17_162", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dressed", "is_base_form": true, "ipa": "/drɛst/", "phonetic": "DREST"}]}
-{"guid": "A17_163", "forms": [{"grammatical_form": "adjective/en_positive", "text": "steady", "is_base_form": true, "ipa": "/ˈstɛdi/", "phonetic": "STED-ee"}]}
+{"guid": "A17_162", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dressed", "is_base_form": true, "ipa": "/drɛst/", "phonetic": "DREST"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
+{"guid": "A17_163", "forms": [{"grammatical_form": "adjective/en_positive", "text": "steady", "is_base_form": true, "ipa": "/ˈstɛdi/", "phonetic": "STED-ee"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "synthetic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_164", "forms": [{"grammatical_form": "adjective/en_positive", "text": "barren", "is_base_form": true, "ipa": "/ˈbærən/", "phonetic": "BAIR-un"}]}
 {"guid": "A17_165", "forms": [{"grammatical_form": "adjective/en_positive", "text": "distressed", "is_base_form": true, "ipa": "/dɪˈstrɛst/", "phonetic": "dih-STREST"}]}
 {"guid": "A17_166", "forms": [{"grammatical_form": "adjective/en_positive", "text": "distressed", "is_base_form": true, "ipa": "/dɪˈstrɛst/", "phonetic": "dih-STREST"}]}
@@ -175,9 +175,9 @@
 {"guid": "A17_175", "forms": [{"grammatical_form": "adjective/en_positive", "text": "deceased", "is_base_form": true, "ipa": "/dɪˈsist/", "phonetic": "dih-SEEST"}]}
 {"guid": "A17_176", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unclean", "is_base_form": true, "ipa": "/ʌnˈklin/", "phonetic": "un-KLEEN"}]}
 {"guid": "A17_177", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unclean", "is_base_form": true, "ipa": "/ʌnˈklin/", "phonetic": "un-KLEEN"}]}
-{"guid": "A17_178", "forms": [{"grammatical_form": "adjective/en_positive", "text": "aged", "is_base_form": true, "ipa": "/ˈeɪdʒɪd/", "phonetic": "AY-jid"}]}
-{"guid": "A17_179", "forms": [{"grammatical_form": "adjective/en_positive", "text": "aged", "is_base_form": true, "ipa": "/eɪdʒd/", "phonetic": "AYJD"}]}
-{"guid": "A17_180", "forms": [{"grammatical_form": "adjective/en_positive", "text": "aged", "is_base_form": true, "ipa": "/eɪdʒd/", "phonetic": "AYJD"}]}
+{"guid": "A17_178", "forms": [{"grammatical_form": "adjective/en_positive", "text": "aged", "is_base_form": true, "ipa": "/ˈeɪdʒɪd/", "phonetic": "AY-jid"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
+{"guid": "A17_179", "forms": [{"grammatical_form": "adjective/en_positive", "text": "aged", "is_base_form": true, "ipa": "/eɪdʒd/", "phonetic": "AYJD"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
+{"guid": "A17_180", "forms": [{"grammatical_form": "adjective/en_positive", "text": "aged", "is_base_form": true, "ipa": "/eɪdʒd/", "phonetic": "AYJD"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_181", "forms": [{"grammatical_form": "adjective/en_positive", "text": "naked", "is_base_form": true, "ipa": "/ˈneɪkɪd/", "phonetic": "NAY-kid"}]}
 {"guid": "A17_182", "forms": [{"grammatical_form": "adjective/en_positive", "text": "naked", "is_base_form": true, "ipa": "/ˈneɪkɪd/", "phonetic": "NAY-kid"}]}
 {"guid": "A17_183", "forms": [{"grammatical_form": "adjective/en_positive", "text": "naked", "is_base_form": true, "ipa": "/ˈneɪkɪd/", "phonetic": "NAY-kid"}]}
@@ -185,11 +185,12 @@
 {"guid": "A17_185", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unkempt", "is_base_form": true, "ipa": "/ʌnˈkɛmpt/", "phonetic": "un-KEMPT"}]}
 {"guid": "A17_186", "forms": [{"grammatical_form": "adjective/en_positive", "text": "disheveled", "is_base_form": true, "ipa": "/dɪˈʃɛvəld/", "phonetic": "dih-SHEV-uhld"}]}
 {"guid": "A17_187", "forms": [{"grammatical_form": "adjective/en_positive", "text": "bedraggled", "is_base_form": true, "ipa": "/bɪˈdræɡəld/", "phonetic": "bih-DRAG-uhld"}]}
-{"guid": "A17_188", "forms": [{"grammatical_form": "adjective/en_positive", "text": "old", "is_base_form": true, "ipa": "/oʊld/", "phonetic": "OHLD"}]}
+{"guid": "A17_188", "forms": [{"grammatical_form": "adjective/en_positive", "text": "old", "is_base_form": true, "ipa": "/oʊld/", "phonetic": "OHLD"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "synthetic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_192", "forms": [{"grammatical_form": "adjective/en_positive", "text": "paralyzed", "is_base_form": true, "ipa": "/ˈpɛrəˌlaɪzd/", "phonetic": "PAIR-uh-lyzd"}]}
 {"guid": "A17_193", "forms": [{"grammatical_form": "adjective/en_positive", "text": "muggy", "is_base_form": true, "ipa": "/ˈmʌɡi/", "phonetic": "MUG-ee"}]}
 {"guid": "A17_194", "forms": [{"grammatical_form": "adjective/en_positive", "text": "free", "is_base_form": true, "ipa": "/friː/", "phonetic": "FREE"}]}
-{"guid": "A17_196", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unpaid", "is_base_form": true, "ipa": "/ʌnˈpeɪd/", "phonetic": "un-PAYD"}]}
+{"guid": "A17_196", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unpaid", "is_base_form": true, "ipa": "/ʌnˈpeɪd/", "phonetic": "un-PAYD"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A17_197", "forms": [{"grammatical_form": "adjective/en_positive", "text": "faulty", "is_base_form": true, "ipa": "/ˈfɔlti/", "phonetic": "FAWL-tee"}]}
+{"guid": "A17_198", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unpaid", "is_base_form": true, "ipa": "/ʌnˈpeɪd/", "phonetic": "un-PAYD"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A27_038", "forms": [{"grammatical_form": "adjective/en_positive", "text": "de facto", "is_base_form": true, "ipa": "/də ˈfæktoʊ/", "phonetic": "duh-FAK-toh"}]}
 {"guid": "A27_042", "forms": [{"grammatical_form": "adjective/en_positive", "text": "de jure", "is_base_form": true}]}

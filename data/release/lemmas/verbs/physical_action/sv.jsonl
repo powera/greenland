@@ -1,6 +1,7 @@
 {"guid": "V01_001", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "ätit"}]}
 {"guid": "V01_002", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "druckit"}]}
 {"guid": "V01_003", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sovit"}]}
+{"guid": "V01_004", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "vaknat"}]}
 {"guid": "V01_006", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "spelat"}]}
 {"guid": "V01_007", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "arbetat"}]}
 {"guid": "V01_008", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "fått"}]}
@@ -14,27 +15,134 @@
 {"guid": "V01_018", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "hållit"}]}
 {"guid": "V01_019", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "fångat"}]}
 {"guid": "V01_020", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "kastat"}]}
+{"guid": "V01_023", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "lyft"}]}
+{"guid": "V01_024", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tappat"}]}
 {"guid": "V01_025", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "burit"}]}
 {"guid": "V01_026", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "rört"}]}
+{"guid": "V01_027", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "slagit"}]}
 {"guid": "V01_028", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "skurit"}]}
 {"guid": "V01_031", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "burit"}]}
 {"guid": "V01_032", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "suttit"}]}
 {"guid": "V01_033", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "stått"}]}
 {"guid": "V01_034", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "legat"}]}
+{"guid": "V01_035", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "böjt"}]}
+{"guid": "V01_036", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "skakat"}]}
+{"guid": "V01_037", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "gömt"}]}
 {"guid": "V01_040", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "hängt"}]}
 {"guid": "V01_041", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "väntat"}]}
 {"guid": "V01_045", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "förlorat"}]}
 {"guid": "V01_046", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "vunnit"}]}
+{"guid": "V01_049", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "dött"}]}
+{"guid": "V01_050", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "dödat"}]}
+{"guid": "V01_053", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "spridit"}]}
+{"guid": "V01_054", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "halkat"}]}
 {"guid": "V01_055", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "lagt till"}]}
+{"guid": "V01_056", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "skjutit"}]}
 {"guid": "V01_057", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "ritat"}]}
+{"guid": "V01_058", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "valt"}]}
 {"guid": "V01_060", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tvättat"}]}
 {"guid": "V01_061", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "lagat mat"}]}
 {"guid": "V01_062", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "rengjort"}]}
+{"guid": "V01_064", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "slagit"}]}
 {"guid": "V01_066", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "kokat"}]}
+{"guid": "V01_069", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "samlat"}]}
 {"guid": "V01_070", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "matt"}]}
 {"guid": "V01_072", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "lagat"}]}
+{"guid": "V01_074", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "vänt"}]}
 {"guid": "V01_075", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "vikat"}]}
+{"guid": "V01_076", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "lastat"}]}
+{"guid": "V01_077", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "massera"}]}
+{"guid": "V01_078", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "skalad"}]}
 {"guid": "V01_079", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "planterat"}]}
+{"guid": "V01_080", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tryckt"}]}
 {"guid": "V01_081", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "reparerat"}]}
+{"guid": "V01_083", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "gnuggat"}]}
+{"guid": "V01_087", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "spillt"}]}
+{"guid": "V01_088", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "staplat"}]}
+{"guid": "V01_089", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "rört"}]}
+{"guid": "V01_090", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "klistrat"}]}
+{"guid": "V01_091", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "stött"}]}
+{"guid": "V01_092", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tejpat"}]}
 {"guid": "V01_093", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "knutit"}]}
+{"guid": "V01_094", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "vridit"}]}
+{"guid": "V01_095", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "vinkat"}]}
+{"guid": "V01_096", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "torkat"}]}
+{"guid": "V01_097", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "slagit in"}]}
+{"guid": "V01_099", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "agerat"}]}
+{"guid": "V01_100", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "ställt"}]}
+{"guid": "V01_101", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "besegrat"}]}
+{"guid": "V01_183", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "jagat"}]}
+{"guid": "V01_184", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "mött"}]}
 {"guid": "V01_186", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "gjort"}]}
+{"guid": "V01_189", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sugit upp"}]}
+{"guid": "V01_190", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "badat"}]}
+{"guid": "V01_200", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "reagerat"}]}
+{"guid": "V01_215", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "konsumerat"}]}
+{"guid": "V01_217", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "försvarat"}]}
+{"guid": "V01_218", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "slagit på eller av"}]}
+{"guid": "V01_232", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "slängt"}]}
+{"guid": "V01_234", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "utfört"}]}
+{"guid": "V01_236", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "fäst"}]}
+{"guid": "V01_239", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "utsatt"}]}
+{"guid": "V01_241", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "samlat"}]}
+{"guid": "V01_246", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "belyst"}]}
+{"guid": "V01_248", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "laddat"}]}
+{"guid": "V01_250", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "armerat"}]}
+{"guid": "V01_253", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "lagt"}]}
+{"guid": "V01_254", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "dukat"}]}
+{"guid": "V01_255", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "applicerat"}]}
+{"guid": "V01_258", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "betat"}]}
+{"guid": "V01_259", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "mjölkat"}]}
+{"guid": "V01_260", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "skördat"}]}
+{"guid": "V01_261", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "drivit"}]}
+{"guid": "V01_304", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "stekt"}]}
+{"guid": "V01_305", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "möblerat"}]}
+{"guid": "V01_310", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tagit vara på"}]}
+{"guid": "V01_311", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "gripit"}]}
+{"guid": "V01_397", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "serverat"}]}
+{"guid": "V01_399", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "säkerställt"}]}
+{"guid": "V01_405", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tagit hand om"}]}
+{"guid": "V01_415", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "frösts"}]}
+{"guid": "V01_418", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "lett"}]}
+{"guid": "V01_426", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "dragit"}]}
+{"guid": "V01_442", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "klickat"}]}
+{"guid": "V01_447", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "knäppt"}]}
+{"guid": "V01_456", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sytt"}]}
+{"guid": "V01_487", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "gett"}]}
+{"guid": "V01_494", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "bidragit"}]}
+{"guid": "V01_495", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "möjliggjort"}]}
+{"guid": "V01_499", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "hällt"}]}
+{"guid": "V01_520", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "attraherat"}]}
+{"guid": "V01_523", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "främjat"}]}
+{"guid": "V01_527", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "översvämmat"}]}
+{"guid": "V01_531", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "ägnat sig åt"}]}
+{"guid": "V01_624", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tillfångatagit"}]}
+{"guid": "V01_625", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "drivit"}]}
+{"guid": "V01_626", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "rest"}]}
+{"guid": "V01_627", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "slagit på"}]}
+{"guid": "V01_628", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "stängt av"}]}
+{"guid": "V01_629", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "fotograferat"}]}
+{"guid": "V01_630", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "gripit"}]}
+{"guid": "V01_631", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "hanterat"}]}
+{"guid": "V01_632", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tillämpat"}]}
+{"guid": "V01_633", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "genomfört"}]}
+{"guid": "V01_634", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "främjat"}]}
+{"guid": "V01_635", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "gripit"}]}
+{"guid": "V01_636", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tagit itu med"}]}
+{"guid": "V01_637", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "serverat"}]}
+{"guid": "V01_638", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "bromsat"}]}
+{"guid": "V01_646", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tagit till vara"}]}
+{"guid": "V01_647", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "kidnappat"}]}
+{"guid": "V01_648", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "strypt"}]}
+{"guid": "V01_649", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "stuckit"}]}
+{"guid": "V01_650", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "slagit ut"}]}
+{"guid": "V01_651", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "gjort sig i ordning"}]}
+{"guid": "V01_664", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "angripit"}]}
+{"guid": "V01_665", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "bombat"}]}
+{"guid": "V01_666", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "smuttat"}]}
+{"guid": "V01_667", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "klätt av sig"}]}
+{"guid": "V01_668", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "återvunnit"}]}
+{"guid": "V01_669", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tränat"}]}
+{"guid": "V01_670", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "brottats"}]}
+{"guid": "V01_671", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "fastat"}]}
+{"guid": "V01_707", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "strukit"}]}

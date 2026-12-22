@@ -1,5 +1,24 @@
+{"guid": "N43_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "blenders"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N43_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ovens"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N43_003", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "koelkasten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_004", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "magnetrons"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N43_005", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "wasmachines"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_006", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "wasdrogers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_007", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vaatwassers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_008", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "broodroosters"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_009", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "koffiezetapparaten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_010", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stofzuigers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_011", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "airconditioners"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N43_012", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "fornuizen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_013", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "strijkijzers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_014", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vriezers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_015", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "waterkokers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_016", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "haardrogers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_017", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "verwarmingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N43_018", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ventilatoren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_019", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "naaimachines"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_020", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "waterverwarmers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_030", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "douches"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_031", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "fornuizen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_037", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kassa's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N43_039", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "huishoudelijke apparaten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
