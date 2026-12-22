@@ -2,3 +2,6 @@
 {"guid": "N21_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "geschiedenissen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N21_005", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "geografieën"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N21_009", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N21_176", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N21_189", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hoofdvakken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N21_194", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "basisbeginselen"}, {"fact_type": "plural_status", "fact_value": "override"}]}

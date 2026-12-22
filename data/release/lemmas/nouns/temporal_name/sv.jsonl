@@ -17,3 +17,7 @@
 {"guid": "N32_017", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "oktober"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N32_018", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "november"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N32_019", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "december"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N32_020", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "jular"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N32_021", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "påskar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N32_022", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "nyår"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N32_023", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "självständighetsdagar"}, {"fact_type": "plural_status", "fact_value": "override"}]}

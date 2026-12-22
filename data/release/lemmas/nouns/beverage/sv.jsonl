@@ -1,6 +1,46 @@
 {"guid": "N42_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vatten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N42_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kaffen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N42_003", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ter"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_004", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "öl"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_005", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "viner"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N42_006", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mjölkar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N42_007", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "läsk"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_008", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "juicer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N42_009", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "lemonader"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_010", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "varma choklader"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_011", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "smoothies"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_012", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "cocktails"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_013", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "spritdrycker"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_014", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "whiskys"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_015", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vodkor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_016", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "rom"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_017", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "champagner"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_018", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sake"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_019", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "cider"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_020", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "drycker"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_021", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "portviner"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_022", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "apelsinjuicer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_023", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "gröna teer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_024", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ister"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_025", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "snabbkaffen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_026", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mineralvatten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_027", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kolsyrade vatten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_028", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kranvatten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_030", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sherryn"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_031", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "milkshakes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_033", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mater"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_034", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "fruktnektarer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_035", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "dubblar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_036", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "maraschinlikörer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_037", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "brandys"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_039", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "saft"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_040", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stoutar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_041", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "saft"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_042", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "likörer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_044", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kakaon"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_045", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "punscher"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_046", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "spritdrycker"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_047", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "etanoler"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_048", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "aler"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_049", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "fatöler"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N42_051", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "droppar"}, {"fact_type": "plural_status", "fact_value": "override"}]}

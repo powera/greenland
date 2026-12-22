@@ -1,0 +1,36 @@
+{"guid": "N80_008", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zwaartekrachten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_009", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N80_010", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stralen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_011", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ritmes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_012", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "geluiden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_013", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "golven"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_014", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "roken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_015", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vuren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_016", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vlammen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_017", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "donders"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_018", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "golven"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_019", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "klappen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_020", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "flitsen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_021", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kloppen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_022", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "krachten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_023", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hittes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_024", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vermogens"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_025", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "drukken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_026", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stralingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_035", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ioniserende stralingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_043", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bellen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_044", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "glanzen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_074", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "geweld"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_091", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "audio's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_092", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "daglichten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_094", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "gelachen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_095", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N80_096", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N80_097", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "getijden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_101", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "schreeuwen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_102", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zonsopgangen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_105", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N80_107", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zuilen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_108", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "afdrukken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_131", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "duisternissen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N80_135", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kampvuren"}, {"fact_type": "plural_status", "fact_value": "override"}]}

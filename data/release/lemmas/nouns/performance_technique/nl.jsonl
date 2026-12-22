@@ -1,0 +1,4 @@
+{"guid": "N61_116", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "colleges"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N61_118", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "voordrachten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N61_119", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "presentaties"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N61_122", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "technieken"}, {"fact_type": "plural_status", "fact_value": "override"}]}

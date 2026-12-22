@@ -1,0 +1,94 @@
+{"guid": "N14_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "houten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "metalen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_003", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ijzers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_004", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stalen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_005", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "aluminiums"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_006", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kopers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_007", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "gouden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_008", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zilvers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_009", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "plastics"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_010", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "rubbers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_011", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "glazen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_012", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kartons"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_013", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stoffen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_014", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}]}
+{"guid": "N14_015", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "wollen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_016", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zijden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_017", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}]}
+{"guid": "N14_018", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stenen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_019", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "marmers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_020", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "betons"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_021", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bakstenen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_022", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "keramieken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_023", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kleien"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_024", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zanden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_025", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "luchten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_026", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stoffen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_028", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tinnen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_029", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "draden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_030", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "giften"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_031", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "planken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_032", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N14_034", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "cements"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_035", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "wassen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_036", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bronsen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_037", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "steenkolen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_038", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "houtskolen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_039", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "krijten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_040", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "schuimen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_041", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "verfstoffen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_042", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "inkten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_043", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}]}
+{"guid": "N14_044", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N14_045", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "granieten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_046", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kalkstenen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_047", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "glasvezels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_048", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "nylons"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_049", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "messingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_050", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N14_051", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "garens"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_052", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "afvallen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_053", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ladingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_054", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "verven"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_055", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "oliën"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_056", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vetten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_057", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "chemicaliën"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_058", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "geleien"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_059", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vloeistoffen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_060", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pasta's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_061", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "poeders"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_062", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "poetsmiddelen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_063", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stomen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_064", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "afwasmiddelen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_065", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "fossiele brandstoffen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_066", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hernieuwbare energieën"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_067", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "deeltjes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_068", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kristallen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_069", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vloeistoffen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_070", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "dampen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_071", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "korsten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_074", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vezels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_075", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "brandstoffen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_087", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "gassen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_088", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "webben"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_093", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "lijmen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_094", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "krantenpapieren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_096", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ijzen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_101", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "monsters"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_112", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "benzines"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_119", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "materialen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_120", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mesten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_121", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "meststoffen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_174", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "middelen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_191", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vochten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_192", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}]}
+{"guid": "N14_193", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vuilen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_194", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ivoren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_196", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "esdoornhouten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_197", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "parfums"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_201", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N14_202", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vochten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_203", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "preparaten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_204", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "platen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_214", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "modders"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N14_221", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "wasmiddelen"}, {"fact_type": "plural_status", "fact_value": "override"}]}

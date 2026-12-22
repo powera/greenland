@@ -39,3 +39,4 @@
 {"guid": "V10_039", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "manifesté"}]}
 {"guid": "V10_040", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "regardé"}]}
 {"guid": "V10_041", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "été témoin"}]}
+{"guid": "V10_054", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "goûté"}]}

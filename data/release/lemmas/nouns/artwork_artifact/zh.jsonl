@@ -1,2 +1,6 @@
-{"guid": "N10_096", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "measure_words", "fact_value": "台"}]}
-{"guid": "N10_097", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "measure_words", "fact_value": "把"}]}
+{"guid": "N10_096", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "measure_words", "fact_value": "台"}, {"fact_type": "measure_words_alternates", "fact_value": "架"}, {"fact_type": "measure_words_portions", "fact_value": "none"}]}
+{"guid": "N10_097", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "measure_words", "fact_value": "把"}, {"fact_type": "measure_words_alternates", "fact_value": "none"}, {"fact_type": "measure_words_portions", "fact_value": "none"}]}
+{"guid": "N10_098", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "measure_words", "fact_value": "件"}, {"fact_type": "measure_words_portions", "fact_value": "none"}]}
+{"guid": "N10_100", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "measure_words", "fact_value": "幅"}, {"fact_type": "measure_words_alternates", "fact_value": "个"}, {"fact_type": "measure_words_portions", "fact_value": "none"}]}
+{"guid": "N10_131", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "measure_words", "fact_value": "个"}, {"fact_type": "measure_words_portions", "fact_value": "none"}]}
+{"guid": "N10_137", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "measure_words", "fact_value": "段"}, {"fact_type": "measure_words_portions", "fact_value": "盘, 盒"}]}

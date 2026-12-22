@@ -1,4 +1,14 @@
 {"guid": "V07_001", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "entrenado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V07_006", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "madurado"}]}
+{"guid": "V07_009", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "educado"}]}
+{"guid": "V07_010", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}, {"fact_type": "past_participle", "fact_value": "fortalecido"}]}
+{"guid": "V07_011", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "fomentado"}]}
+{"guid": "V07_012", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "cultivado"}]}
+{"guid": "V07_014", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "perfeccionado"}]}
+{"guid": "V07_015", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "prosperado"}]}
+{"guid": "V07_016", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "criado"}]}
+{"guid": "V07_022", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "reproducido"}]}
+{"guid": "V07_023", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "graduado"}]}
 {"guid": "V07_027", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sanado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V07_028", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "aumentado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V07_029", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "fomentado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -8,3 +18,4 @@
 {"guid": "V07_033", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "crecido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V07_034", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "alcanzado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V07_035", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "desarrollado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
+{"guid": "V07_040", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "subido de peso"}]}

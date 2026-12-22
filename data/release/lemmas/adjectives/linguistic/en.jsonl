@@ -1,6 +1,6 @@
 {"guid": "A28_006", "forms": [{"grammatical_form": "adjective/en_positive", "text": "first-person", "is_base_form": true}]}
 {"guid": "A28_007", "forms": [{"grammatical_form": "adjective/en_positive", "text": "third-person", "is_base_form": true}]}
-{"guid": "A28_020", "forms": [{"grammatical_form": "adjective/en_positive", "text": "foreign", "is_base_form": true, "ipa": "/ˈfɔrən/", "phonetic": "FOR-in"}]}
+{"guid": "A28_020", "forms": [{"grammatical_form": "adjective/en_positive", "text": "foreign", "is_base_form": true, "ipa": "/ˈfɔrən/", "phonetic": "FOR-in"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A28_021", "forms": [{"grammatical_form": "adjective/en_positive", "text": "active", "is_base_form": true, "ipa": "/ˈæk.tɪv/", "phonetic": "AK-tiv"}]}
 {"guid": "A28_022", "forms": [{"grammatical_form": "adjective/en_positive", "text": "verbatim", "is_base_form": true, "ipa": "/vɚˈbeɪtɪm/", "phonetic": "ver-BAY-tim"}]}
 {"guid": "A28_023", "forms": [{"grammatical_form": "adjective/en_positive", "text": "epic", "is_base_form": true, "ipa": "/ˈɛpɪk/", "phonetic": "EP-ik"}]}

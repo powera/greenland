@@ -1,4 +1,17 @@
 {"guid": "N75_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "plurale_tantum"}, {"fact_type": "plural", "fact_value": "kontanter"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N75_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "plurale_tantum"}, {"fact_type": "plural", "fact_value": "pengar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N75_003", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "valutor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N75_004", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "växlar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N75_005", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mynt"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N75_006", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kreditkort"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N75_010", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "banköverföringar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N75_012", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "euro"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N75_013", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "en-centare"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N75_014", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pennyer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N75_019", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "cent"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N75_020", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "centmynt"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N75_021", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "checkar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N75_022", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "dollar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N75_023", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "dollar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N75_025", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sedlar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N75_026", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "25-centare"}, {"fact_type": "plural_status", "fact_value": "override"}]}

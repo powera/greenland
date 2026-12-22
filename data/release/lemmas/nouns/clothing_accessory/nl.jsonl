@@ -16,12 +16,48 @@
 {"guid": "N09_016", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "oorbellen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_017", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ringen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_018", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sjaals"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_019", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sandalen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_020", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pyjama's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_021", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "spijkerbroeken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_022", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "schorten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_023", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "regenjassen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_024", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pakken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_025", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "korte broeken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_026", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pakken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_027", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mantels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_028", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zakken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_029", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N09_030", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "laarzen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_031", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "halskettingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_032", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "T-shirts"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_033", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "armbanden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_034", "grammar_facts": [{"fact_type": "number_type", "fact_value": "plurale_tantum"}, {"fact_type": "plural", "fact_value": "sieraden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_035", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "gespen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_036", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zakdoeken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_037", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tops"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_038", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "overhemden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_039", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mouwloze shirts"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_040", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hoge hakken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_041", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "winterjassen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_042", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "reddingsvesten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_043", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "strikjes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_044", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "trouwjurken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_045", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "badpakken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_046", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "baseballpetten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_047", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "trouwringen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_049", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N09_050", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "badpakken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_052", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kostuums"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_053", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zonnebrillen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_054", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "uniformen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_063", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bovenwerken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_066", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bedels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_067", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kledingstukken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_081", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "avondjurken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_082", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "toga's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_084", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "mouwen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_085", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "petten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_098", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "onderhemden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_100", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "blouses"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_101", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hangers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N09_102", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "insignes"}, {"fact_type": "plural_status", "fact_value": "override"}]}

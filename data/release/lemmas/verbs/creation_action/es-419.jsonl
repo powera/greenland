@@ -1,5 +1,8 @@
 {"guid": "V02_001", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "hecho"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V02_002", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "construido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V02_004", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "escrito"}]}
+{"guid": "V02_006", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "compuesto"}]}
+{"guid": "V02_007", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "inventado"}]}
 {"guid": "V02_070", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sentado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V02_071", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "ideado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V02_072", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "erigido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -17,3 +20,10 @@
 {"guid": "V02_089", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "encargado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V02_090", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "catalogado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V02_091", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "manifestado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V02_106", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "grabado"}]}
+{"guid": "V02_107", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "redactado"}]}
+{"guid": "V02_108", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "lanzado"}]}
+{"guid": "V02_109", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "formado"}]}
+{"guid": "V02_112", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "hecho una lluvia de ideas"}]}
+{"guid": "V02_113", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "imitado"}]}
+{"guid": "V02_114", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "fotocopiado"}]}

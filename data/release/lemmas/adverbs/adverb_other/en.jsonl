@@ -3,5 +3,5 @@
 {"guid": "D99_003", "forms": [{"grammatical_form": "adverb/en_positive", "text": "twice", "is_base_form": true, "ipa": "/taɪs/", "phonetic": "TWAIS"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "non_gradable"}, {"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
 {"guid": "D99_004", "grammar_facts": [{"fact_type": "gradability", "fact_value": "non_gradable"}, {"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
 {"guid": "D99_005", "grammar_facts": [{"fact_type": "gradability", "fact_value": "non_gradable"}, {"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
-{"guid": "D99_006", "forms": [{"grammatical_form": "adverb/en_positive", "text": "likewise", "is_base_form": true}]}
+{"guid": "D99_006", "grammar_facts": [{"fact_type": "gradability", "fact_value": "non_gradable"}, {"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
 {"guid": "D99_007", "forms": [{"grammatical_form": "adverb/en_positive", "text": "inter alia", "is_base_form": true}]}

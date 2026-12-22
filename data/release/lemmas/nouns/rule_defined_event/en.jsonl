@@ -249,12 +249,12 @@
 {"guid": "N60_249", "forms": [{"grammatical_form": "noun/en_singular", "text": "handball", "is_base_form": true, "ipa": "/ˈhændˌbɔl/", "phonetic": "HAND-bawl"}]}
 {"guid": "N60_250", "forms": [{"grammatical_form": "noun/en_singular", "text": "derby", "is_base_form": true, "ipa": "/ˈdɝː.bi/", "phonetic": "DER-bee"}]}
 {"guid": "N60_251", "forms": [{"grammatical_form": "noun/en_singular", "text": "placement", "is_base_form": true, "ipa": "/ˈpleɪsmənt/", "phonetic": "PLAYS-muhnt"}]}
-{"guid": "N60_252", "forms": [{"grammatical_form": "noun/en_singular", "text": "debate", "is_base_form": true, "ipa": "/dɪˈbeɪt/", "phonetic": "duh-BAYT"}]}
+{"guid": "N60_252", "forms": [{"grammatical_form": "noun/en_singular", "text": "debate", "is_base_form": true, "ipa": "/dɪˈbeɪt/", "phonetic": "duh-BAYT"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N60_253", "forms": [{"grammatical_form": "noun/en_singular", "text": "referendum", "is_base_form": true, "ipa": "/ˌrɛfəˈrɛndəm/", "phonetic": "ref-uh-REN-dum"}]}
 {"guid": "N60_254", "forms": [{"grammatical_form": "noun/en_singular", "text": "visitation", "is_base_form": true, "ipa": "/ˌvɪzɪˈteɪʃən/", "phonetic": "viz-ih-TAY-shun"}]}
-{"guid": "N60_255", "forms": [{"grammatical_form": "noun/en_singular", "text": "feast", "is_base_form": true, "ipa": "/fist/", "phonetic": "FEEST"}]}
+{"guid": "N60_255", "forms": [{"grammatical_form": "noun/en_singular", "text": "feast", "is_base_form": true, "ipa": "/fist/", "phonetic": "FEEST"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N60_256", "forms": [{"grammatical_form": "noun/en_singular", "text": "bonus", "is_base_form": true, "ipa": "/ˈboʊnəs/", "phonetic": "BOH-nus"}]}
-{"guid": "N60_257", "forms": [{"grammatical_form": "noun/en_singular", "text": "examination", "is_base_form": true, "ipa": "/ɪɡˌzæməˈneɪʃən/", "phonetic": "ig-zam-uh-NAY-shun"}]}
+{"guid": "N60_257", "forms": [{"grammatical_form": "noun/en_singular", "text": "examination", "is_base_form": true, "ipa": "/ɪɡˌzæməˈneɪʃən/", "phonetic": "ig-zam-uh-NAY-shun"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N60_258", "forms": [{"grammatical_form": "noun/en_singular", "text": "murder", "is_base_form": true, "ipa": "/ˈmɝdɚ/", "phonetic": "MUR-der"}]}
 {"guid": "N60_259", "forms": [{"grammatical_form": "noun/en_singular", "text": "interference", "is_base_form": true, "ipa": "/ˌɪntərˈfɪrəns/", "phonetic": "in-ter-FEER-uhns"}]}
 {"guid": "N60_260", "forms": [{"grammatical_form": "noun/en_singular", "text": "fight", "is_base_form": true, "ipa": "/faɪt/", "phonetic": "FYTE"}]}
@@ -262,5 +262,5 @@
 {"guid": "N60_262", "forms": [{"grammatical_form": "noun/en_singular", "text": "start", "is_base_form": true, "ipa": "/stɑrt/", "phonetic": "START"}]}
 {"guid": "N60_263", "forms": [{"grammatical_form": "noun/en_singular", "text": "raffle", "is_base_form": true, "ipa": "/ˈræfəl/", "phonetic": "RAF-uhl"}]}
 {"guid": "N60_264", "forms": [{"grammatical_form": "noun/en_singular", "text": "blackmail", "is_base_form": true, "ipa": "/ˈblækˌmeɪl/", "phonetic": "BLAK-mayl"}]}
-{"guid": "N60_265", "forms": [{"grammatical_form": "noun/en_singular", "text": "graduation", "is_base_form": true, "ipa": "/ˌɡrædʒuˈeɪʃən/", "phonetic": "graj-oo-AY-shuhn"}]}
+{"guid": "N60_265", "forms": [{"grammatical_form": "noun/en_singular", "text": "graduation", "is_base_form": true, "ipa": "/ˌɡrædʒuˈeɪʃən/", "phonetic": "graj-oo-AY-shuhn"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N60_266", "forms": [{"grammatical_form": "noun/en_singular", "text": "ceasefire", "is_base_form": true, "ipa": "/ˈsiːsˌfaɪər/", "phonetic": "SEES-fy-er"}]}

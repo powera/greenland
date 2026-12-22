@@ -2,14 +2,98 @@
 {"guid": "V04_002", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "lärt"}]}
 {"guid": "V04_003", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "läst"}]}
 {"guid": "V04_004", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "skrivit"}]}
+{"guid": "V04_005", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "lyssnat"}]}
 {"guid": "V04_006", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "vetat"}]}
 {"guid": "V04_008", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tänkt"}]}
 {"guid": "V04_010", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "behövt"}]}
 {"guid": "V04_011", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "betytt"}]}
 {"guid": "V04_012", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "haft kommit ihåg"}]}
 {"guid": "V04_013", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "förstått"}]}
+{"guid": "V04_014", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "önskat"}]}
+{"guid": "V04_018", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "verkat"}]}
+{"guid": "V04_020", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "gissat"}]}
 {"guid": "V04_021", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "glömt"}]}
+{"guid": "V04_022", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "förväntat"}]}
+{"guid": "V04_023", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "hänt"}]}
 {"guid": "V04_024", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "räknat"}]}
+{"guid": "V04_026", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "accepterat"}]}
 {"guid": "V04_027", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "valt"}]}
+{"guid": "V04_028", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "föreställt"}]}
+{"guid": "V04_029", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "vågat"}]}
+{"guid": "V04_030", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "insett"}]}
+{"guid": "V04_031", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "övervägt"}]}
 {"guid": "V04_032", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "studerat"}]}
+{"guid": "V04_034", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "känt igen"}]}
+{"guid": "V04_035", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "hållit med"}]}
+{"guid": "V04_036", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "nickat"}]}
+{"guid": "V04_037", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "stirrat"}]}
+{"guid": "V04_038", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "kastat en blick"}]}
+{"guid": "V04_039", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tvivlat"}]}
+{"guid": "V04_040", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "planerat"}]}
+{"guid": "V04_041", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "jämfört"}]}
+{"guid": "V04_042", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "närvarat"}]}
+{"guid": "V04_044", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "mätt"}]}
+{"guid": "V04_045", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "vilat"}]}
+{"guid": "V04_056", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "analyserat"}]}
+{"guid": "V04_057", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "antagit"}]}
+{"guid": "V04_058", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "bedömt"}]}
+{"guid": "V04_059", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "beräknat"}]}
+{"guid": "V04_060", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "identifierat"}]}
+{"guid": "V04_061", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "identifierat"}]}
+{"guid": "V04_062", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tolkat"}]}
+{"guid": "V04_063", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "påmint"}]}
+{"guid": "V04_064", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "verifierat"}]}
 {"guid": "V04_068", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "kunnat"}]}
+{"guid": "V04_072", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tagit"}]}
+{"guid": "V04_075", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "anat"}]}
+{"guid": "V04_076", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "kontrasterat"}]}
+{"guid": "V04_077", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "avvisat"}]}
+{"guid": "V04_078", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "dragit slutsatsen"}]}
+{"guid": "V04_079", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "varit fördomsfull"}]}
+{"guid": "V04_082", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "varit"}]}
+{"guid": "V04_083", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sökt"}]}
+{"guid": "V04_084", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sökt"}]}
+{"guid": "V04_085", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "fastställt"}]}
+{"guid": "V04_086", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "klassificerat"}]}
+{"guid": "V04_087", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "ämnat"}]}
+{"guid": "V04_088", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "lokaliserat"}]}
+{"guid": "V04_090", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "betrakt"}]}
+{"guid": "V04_092", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "dragit slutsatsen"}]}
+{"guid": "V04_094", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "känt"}]}
+{"guid": "V04_095", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "förknippat"}]}
+{"guid": "V04_096", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "dragit slutsatsen"}]}
+{"guid": "V04_097", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "fängslat"}]}
+{"guid": "V04_098", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "avslagit"}]}
+{"guid": "V04_100", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tyckt"}]}
+{"guid": "V04_101", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "diagnostiserat"}]}
+{"guid": "V04_102", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "misstänkt"}]}
+{"guid": "V04_103", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "erkänt"}]}
+{"guid": "V04_104", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "omprövat"}]}
+{"guid": "V04_105", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "vägt"}]}
+{"guid": "V04_106", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "löst"}]}
+{"guid": "V04_107", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "ignorerat"}]}
+{"guid": "V04_109", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "svalt"}]}
+{"guid": "V04_138", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "övervägt"}]}
+{"guid": "V04_139", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "litat"}]}
+{"guid": "V04_140", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "hållit med"}]}
+{"guid": "V04_144", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tendit"}]}
+{"guid": "V04_149", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "varit säker"}]}
+{"guid": "V04_150", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "filtrerad"}]}
+{"guid": "V04_152", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "övervägt"}]}
+{"guid": "V04_153", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "övervägt"}]}
+{"guid": "V04_155", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tvekat"}]}
+{"guid": "V04_156", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tvekat"}]}
+{"guid": "V04_167", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "beräknat"}]}
+{"guid": "V04_168", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "uppskattat"}]}
+{"guid": "V04_169", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "föreställt sig"}]}
+{"guid": "V04_170", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "hoppats"}]}
+{"guid": "V04_171", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "motstått"}]}
+{"guid": "V04_173", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "övervunnit"}]}
+{"guid": "V04_174", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "löst"}]}
+{"guid": "V04_175", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "klargjort"}]}
+{"guid": "V04_194", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "känt"}]}
+{"guid": "V04_195", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "kunnat"}]}
+{"guid": "V04_196", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "menat"}]}
+{"guid": "V04_197", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "följt"}]}
+{"guid": "V04_202", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "resonerat"}]}
+{"guid": "V04_212", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "prissatt"}]}

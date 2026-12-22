@@ -1,1 +1,6 @@
+{"guid": "N10_096", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "piano's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N10_097", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "gitaren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N10_098", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "muziekinstrumenten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N10_100", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "composities"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N10_131", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tatoeages"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N10_137", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bandopnamen"}, {"fact_type": "plural_status", "fact_value": "override"}]}

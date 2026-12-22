@@ -1,0 +1,17 @@
+{"guid": "N04_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "verkoudheden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "koortsen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_003", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N04_004", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hoesten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_009", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "verwondingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_010", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ziekten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_011", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kankers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_014", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "wonden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_039", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "symptomen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_040", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bijwerkingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_041", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "blauwe plekken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_042", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zwellingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_043", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "huiduitslagen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_044", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N04_047", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "beperkingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_068", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ongemakken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N04_098", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "lekke banden"}, {"fact_type": "plural_status", "fact_value": "override"}]}

@@ -23,3 +23,90 @@
 {"guid": "N45_023", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Vietnams"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N45_024", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Zuid-Afrika's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N45_025", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N45_026", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Alabama's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_027", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N45_028", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Arizona's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_029", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Arkansas"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_030", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Californië's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_031", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Colorado's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_032", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Connecticuts"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_033", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Delawares"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_034", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Florida's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_035", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Georgia's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_036", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Hawaï's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_037", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Idaho's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_038", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Illinois"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_039", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Indiana's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_040", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Iowa's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_041", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Kansas"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_042", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Kentucky's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_043", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Louisiana's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_044", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Maines"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_045", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Marylands"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_046", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}]}
+{"guid": "N45_047", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Michiganen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_048", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Minnesota's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_049", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Mississippis"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_050", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Missouri's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_051", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Montana's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_052", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Nebraska's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_053", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Nevada's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_054", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "New Hampshires"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_055", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "New Jerseys"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_056", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "New Mexico's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_057", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "North Carolinas"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_058", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "North Dakotas"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_059", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Ohio's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_060", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Oklahomas"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_062", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Pennsylvanias"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_063", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Rhode Islands"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_064", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "South Carolinas"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_065", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "South Dakota's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_066", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Tennessees"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_067", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Texas"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_068", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Utahs"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_069", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Vermonts"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_070", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Virginia's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_071", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Washingtons"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_072", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "West Virginias"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_073", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N45_074", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Wyomings"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_075", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Griekenlanden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_076", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Turkijes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_077", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Irans"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_078", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Iraks"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_079", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N45_080", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Zwitserlanden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_081", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Portugals"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_082", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Nederland"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_083", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "België's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_084", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N45_085", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Ierlanden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_086", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N45_087", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N45_088", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N45_089", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Oekraïnes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_090", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Mexico's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_091", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Argentiniës"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_092", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Chili's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_093", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Peru's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_094", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N45_095", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N45_096", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N45_097", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N45_098", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N45_099", "grammar_facts": [{"fact_type": "number_type", "fact_value": "plurale_tantum"}, {"fact_type": "plural", "fact_value": "Filipijnen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_100", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Europa's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_101", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Aziës"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_102", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Afrika's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_103", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Noord-Amerika's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_104", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Zuid-Amerika's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_105", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N45_112", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "staten New York"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_113", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Verenigde Koninkrijken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_114", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Taiwans"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_115", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Tanzania's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_116", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N45_117", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Nigeria's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_118", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Saoedi-Arabiës"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N45_266", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Latijns-Amerika's"}, {"fact_type": "plural_status", "fact_value": "override"}]}

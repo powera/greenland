@@ -29,7 +29,7 @@
 {"guid": "V04_032", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "étudié"}]}
 {"guid": "V04_033", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "décidé"}]}
 {"guid": "V04_034", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "reconnu"}]}
-{"guid": "V04_035", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "être"}, {"fact_type": "past_participle", "fact_value": "été"}]}
+{"guid": "V04_035", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "été"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}]}
 {"guid": "V04_036", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "hoché"}]}
 {"guid": "V04_037", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "fixé"}]}
 {"guid": "V04_038", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "jeté"}]}
@@ -68,7 +68,7 @@
 {"guid": "V04_079", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "préjugé"}]}
 {"guid": "V04_080", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "émis"}]}
 {"guid": "V04_081", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "communié"}]}
-{"guid": "V04_082", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "être"}, {"fact_type": "past_participle", "fact_value": "été"}]}
+{"guid": "V04_082", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "été"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}]}
 {"guid": "V04_083", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "recherché"}]}
 {"guid": "V04_084", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "cherché"}]}
 {"guid": "V04_085", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "déterminé"}]}
@@ -167,3 +167,9 @@
 {"guid": "V04_178", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "rappelé"}]}
 {"guid": "V04_179", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "être"}, {"fact_type": "past_participle", "fact_value": "attardé"}]}
 {"guid": "V04_180", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "être"}, {"fact_type": "past_participle", "fact_value": "rappelé"}]}
+{"guid": "V04_194", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "connu"}]}
+{"guid": "V04_195", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "su"}]}
+{"guid": "V04_196", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "eu l'intention"}]}
+{"guid": "V04_197", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "suivi"}]}
+{"guid": "V04_202", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "raisonné"}]}
+{"guid": "V04_212", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "fixé"}]}

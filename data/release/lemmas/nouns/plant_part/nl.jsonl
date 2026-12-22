@@ -1,3 +1,22 @@
 {"guid": "N38_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bladeren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N38_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "wortels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_003", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "takken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_004", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zaden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N38_005", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vruchten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_006", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "schorsen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_007", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N38_008", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stammen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_009", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stengels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_010", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bloembladen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_011", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "doornen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_012", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "knoppen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_013", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bloemen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_014", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sprieten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_015", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bodems"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_020", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "noten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_032", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N38_049", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "leliebloemen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_050", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pitten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_052", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tabakken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_054", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "takjes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N38_055", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "schillen"}, {"fact_type": "plural_status", "fact_value": "override"}]}

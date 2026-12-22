@@ -1,0 +1,5 @@
+{"guid": "N16_006", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "medicijnen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N16_007", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vitaminen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N16_015", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "dosissen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N16_019", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "recepten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N16_807", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "lotions"}, {"fact_type": "plural_status", "fact_value": "override"}]}

@@ -96,7 +96,7 @@
 {"guid": "A20_096", "forms": [{"grammatical_form": "adjective/en_positive", "text": "oceanic", "is_base_form": true, "ipa": "/ˌoʊʃiˈænɪk/", "phonetic": "oh-shee-AN-ik"}]}
 {"guid": "A20_097", "forms": [{"grammatical_form": "adjective/en_positive", "text": "terrestrial", "is_base_form": true, "ipa": "/təˈrɛstriəl/", "phonetic": "tuh-RES-tree-uhl"}]}
 {"guid": "A20_098", "forms": [{"grammatical_form": "adjective/en_positive", "text": "geographic", "is_base_form": true, "ipa": "/ˌdʒiːəˈɡræfɪk/", "phonetic": "jee-uh-GRAF-ik"}]}
-{"guid": "A20_099", "forms": [{"grammatical_form": "adjective/en_positive", "text": "indoor", "is_base_form": true, "ipa": "/ˈɪnˌdɔr/", "phonetic": "IN-dor"}]}
+{"guid": "A20_099", "forms": [{"grammatical_form": "adjective/en_positive", "text": "indoor", "is_base_form": true, "ipa": "/ˈɪnˌdɔr/", "phonetic": "IN-dor"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A20_100", "forms": [{"grammatical_form": "adjective/en_positive", "text": "underwater", "is_base_form": true, "ipa": "/ˌʌndɚˈwɔtɚ/", "phonetic": "UN-der-WAW-ter"}]}
 {"guid": "A20_101", "forms": [{"grammatical_form": "adjective/en_positive", "text": "localized", "is_base_form": true, "ipa": "/ˈloʊkəˌlaɪzd/", "phonetic": "LOH-kuh-lyzd"}]}
 {"guid": "A20_102", "forms": [{"grammatical_form": "adjective/en_positive", "text": "nationwide", "is_base_form": true, "ipa": "/ˌneɪʃənˈwaɪd/", "phonetic": "NAY-shun-WYDE"}]}

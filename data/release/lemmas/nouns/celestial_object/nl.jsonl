@@ -1,1 +1,9 @@
+{"guid": "N64_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zonnen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N64_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "manen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N64_004", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sterren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N64_006", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "aardes"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N64_008", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zonnestelsels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N64_098", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sterrenbeelden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N64_099", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "maanfasen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N64_100", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vallende sterren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N64_104", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Aardes"}, {"fact_type": "plural_status", "fact_value": "override"}]}

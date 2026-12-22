@@ -1,0 +1,2 @@
+{"guid": "N79_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "drakar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N79_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "monster"}, {"fact_type": "plural_status", "fact_value": "override"}]}

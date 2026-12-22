@@ -1,1 +1,10 @@
 {"guid": "N70_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ballen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "knuppels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_017", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "skateboards"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_018", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "snowboards"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_020", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "speelkaarten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_021", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "puzzels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_023", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "schaatsen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_024", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ski's"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_025", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tennisrackets"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N70_034", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "handballen"}, {"fact_type": "plural_status", "fact_value": "override"}]}

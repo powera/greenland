@@ -1,0 +1,135 @@
+{"guid": "N46_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Warszawor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Berlin"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_003", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Paris"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_004", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "London"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_005", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Rom"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_006", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Madridar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_007", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Moskvor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_008", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "New York"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_009", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Chicagoer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_010", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Los Angeles"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_011", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Tokyoer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_012", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Pekingar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_013", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Stockholm"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_014", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Osloer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_015", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Helsingforsar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_016", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Seoul"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_017", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Kairoer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_018", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Sydneyer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_019", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Bangkokar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_020", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Mexico Citys"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_022", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "São Pauloer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_023", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Toronto"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_024", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Amsterdam"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_025", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Wien"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_026", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Prag"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_027", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Aten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_028", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Istanbul"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_029", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Lissaboner"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_030", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Dublin"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_031", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Köpenhamnar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_032", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Bryssel"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_033", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Barcelonaer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_034", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Shanghai"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_035", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Mumbai"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_036", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Singapore"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_037", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Hongkong"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_038", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Taipeier"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_039", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Jakartor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_040", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Lagos"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_041", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Nairobi"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_042", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Kapstäder"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_043", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Dubai"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_044", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Melbourner"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_049", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N46_050", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Meckor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_051", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Delhi"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_052", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Kolkata"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_053", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Bengaluru­er"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_054", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Karachis"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_055", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Teheraner"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_056", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Bagdad"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_057", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Damaskus"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_058", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Beirut"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_059", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Riyadhs"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_060", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Tel Aviv"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_061", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Ankaraer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_062", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Hanoi"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_063", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Ho Chi Minh-städer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_064", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Kuala Lumpur"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_065", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Manila"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_066", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Osaka"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_067", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Kyoton"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_068", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Guangzhouer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_069", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Shenzhen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_070", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Casablancas"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_071", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Johannesburg"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_072", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Rio de Janeiros"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_073", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N46_074", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}]}
+{"guid": "N46_075", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Bogotás"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_076", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Santiagoer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_077", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Havannor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_078", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Vilnius"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_079", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Kaunas"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_080", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Rigor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_081", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Tallinn"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_082", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Kyiv"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_083", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Budapest"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_084", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Bukarest"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_085", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Kraków"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_086", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Sankt Petersburg"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_087", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "München"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_088", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Frankfurts"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_089", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Hamburg"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_090", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Zürichar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_091", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Genèves"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_092", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Milanoer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_093", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Venedig"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_094", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Florens"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_095", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Neapel"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_096", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Marseiller"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_097", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Lyoner"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_098", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Edinburgher"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_099", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Manchesters"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_100", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Liverpool"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_101", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Birmingham"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_102", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Oxford"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_103", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Cambridges"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_104", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}]}
+{"guid": "N46_105", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Boston"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_106", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Philadelphia"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_107", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "San Franciscos"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_108", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Seattle"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_109", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Atlanta"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_110", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Baltimore"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_111", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Clevelands"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_112", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Detroit"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_113", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Dallas"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_114", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Houston"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_115", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Miami"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_116", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Denver"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_117", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Pittsburghs"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_118", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Portland"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_119", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Las Vegas"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_120", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "New Orleans"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_121", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "San Diegoer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_122", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Phoenixer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_123", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Minneapolis"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_124", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N46_125", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Nashvilles"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_126", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Honolulu"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_127", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Austin"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_128", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Salt Lake Cities"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_129", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Orlandon"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_130", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Kansas Cities"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_131", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}]}
+{"guid": "N46_132", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Brooklyns"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_133", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N46_134", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Montrealer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_135", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Vancouver"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_136", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Ottawor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_137", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Québec"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_138", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Calgaryer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_139", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Guadalajara"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N46_140", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Monterrey"}, {"fact_type": "plural_status", "fact_value": "override"}]}

@@ -1,1 +1,37 @@
+{"guid": "N12_038", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "zagen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_042", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "machines"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_046", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sloten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_047", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hamers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_048", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "schroevendraaiers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_049", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "boren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_050", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "moersleutels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_051", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ladders"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N12_054", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "scharen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_055", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "spijkers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_056", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "schoppen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_057", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bijlen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_058", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "touwen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_059", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tangen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_062", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "harken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_064", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "plakbanden"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_065", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kwasten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_066", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N12_067", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "apparaten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_069", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kettingen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_071", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "haken"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_072", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "instrumenten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_073", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ploegen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_074", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pompen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_075", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "spades"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_077", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stempels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_078", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "verlengsnoeren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_082", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "blikopeners"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_083", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "flesopeners"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_085", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "brandblussers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_092", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "linialen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_093", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vijlen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_094", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kabels"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_169", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "filters"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_172", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "optische instrumenten"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_174", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bankschroeven"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N12_176", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "riemen"}, {"fact_type": "plural_status", "fact_value": "override"}]}

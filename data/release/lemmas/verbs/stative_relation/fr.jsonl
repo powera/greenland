@@ -9,7 +9,7 @@
 {"guid": "V18_009", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "être"}, {"fact_type": "past_participle", "fact_value": "accordé"}]}
 {"guid": "V18_010", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "catégorisé"}]}
 {"guid": "V18_011", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "impliqué"}]}
-{"guid": "V18_012", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "être"}, {"fact_type": "past_participle", "fact_value": "lié"}]}
+{"guid": "V18_012", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "lié"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}]}
 {"guid": "V18_013", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "fondé"}]}
 {"guid": "V18_014", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "classé"}]}
 {"guid": "V18_015", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "être"}, {"fact_type": "past_participle", "fact_value": "appliqué"}]}
@@ -82,3 +82,9 @@
 {"guid": "V18_082", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "fourmillé"}]}
 {"guid": "V18_083", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "flanqué"}]}
 {"guid": "V18_084", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "ressemblé"}]}
+{"guid": "V18_105", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "été en tête de"}]}
+{"guid": "V18_106", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "compté"}]}
+{"guid": "V18_107", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "servi"}]}
+{"guid": "V18_110", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "convenu"}]}
+{"guid": "V18_111", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "être"}, {"fact_type": "past_participle", "fact_value": "allé"}]}
+{"guid": "V18_113", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "eu"}]}

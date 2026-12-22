@@ -1,1 +1,6 @@
+{"guid": "N10_096", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pianon"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N10_097", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "gitarrer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N10_098", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "musikinstrument"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N10_100", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kompositioner"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N10_131", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tatueringar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N10_137", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bandinspelningar"}, {"fact_type": "plural_status", "fact_value": "override"}]}

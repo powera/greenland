@@ -1,6 +1,73 @@
 {"guid": "V06_002", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "haft"}]}
+{"guid": "V06_003", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tjänat"}]}
 {"guid": "V06_004", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "köpt"}]}
 {"guid": "V06_005", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "gett"}]}
 {"guid": "V06_006", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tagit"}]}
 {"guid": "V06_007", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sålt"}]}
+{"guid": "V06_008", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "lånat"}]}
+{"guid": "V06_009", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "lånade ut"}]}
+{"guid": "V06_010", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "ägt"}]}
+{"guid": "V06_012", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "stulit"}]}
 {"guid": "V06_013", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "betalat"}]}
+{"guid": "V06_014", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tagit emot"}]}
+{"guid": "V06_016", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "anställt"}]}
+{"guid": "V06_017", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "gett"}]}
+{"guid": "V06_020", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tillhandahållit"}]}
+{"guid": "V06_021", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "krävt"}]}
+{"guid": "V06_022", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "uppnått i genomsnitt"}]}
+{"guid": "V06_023", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "innehållit"}]}
+{"guid": "V06_024", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "kostat"}]}
+{"guid": "V06_025", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "saknat"}]}
+{"guid": "V06_026", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "utmätt"}]}
+{"guid": "V06_027", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "spenderat"}]}
+{"guid": "V06_028", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "beviljat"}]}
+{"guid": "V06_038", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "åtagit sig"}]}
+{"guid": "V06_039", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "fått"}]}
+{"guid": "V06_041", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "försörjt"}]}
+{"guid": "V06_043", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "försett"}]}
+{"guid": "V06_048", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "inbringat"}]}
+{"guid": "V06_050", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "erhållit"}]}
+{"guid": "V06_051", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "förvärvat"}]}
+{"guid": "V06_052", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "kontrollerat"}]}
+{"guid": "V06_053", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "gjort anspråk på"}]}
+{"guid": "V06_054", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "bevarat"}]}
+{"guid": "V06_055", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "förvärvat"}]}
+{"guid": "V06_056", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tagit betalt"}]}
+{"guid": "V06_059", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tilldelat"}]}
+{"guid": "V06_060", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "beväpnat"}]}
+{"guid": "V06_065", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "anställt"}]}
+{"guid": "V06_066", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "haft råd"}]}
+{"guid": "V06_067", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "varit skyldig"}]}
+{"guid": "V06_068", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "återbetalat"}]}
+{"guid": "V06_069", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "köpt"}]}
+{"guid": "V06_070", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "investerat"}]}
+{"guid": "V06_071", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tagit ut"}]}
+{"guid": "V06_072", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "reserverat"}]}
+{"guid": "V06_073", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "avgått"}]}
+{"guid": "V06_075", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "begåvat"}]}
+{"guid": "V06_076", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "försett"}]}
+{"guid": "V06_077", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "beslagtagen"}]}
+{"guid": "V06_078", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "intagit"}]}
+{"guid": "V06_092", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "delat ut"}]}
+{"guid": "V06_093", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "ägt"}]}
+{"guid": "V06_094", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "besuttit"}]}
+{"guid": "V06_097", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sålt"}]}
+{"guid": "V06_100", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "återfått"}]}
+{"guid": "V06_101", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "rånat"}]}
+{"guid": "V06_102", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "berövat"}]}
+{"guid": "V06_105", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tjänat"}]}
+{"guid": "V06_106", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "förtjänat"}]}
+{"guid": "V06_107", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "finansierat"}]}
+{"guid": "V06_109", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "bidragit"}]}
+{"guid": "V06_110", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "bidragit"}]}
+{"guid": "V06_129", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "bytt"}]}
+{"guid": "V06_130", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "ansvarat"}]}
+{"guid": "V06_131", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "återlämnat"}]}
+{"guid": "V06_134", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sparat"}]}
+{"guid": "V06_135", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "återköpt"}]}
+{"guid": "V06_137", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "delegerat"}]}
+{"guid": "V06_139", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "återbetalat"}]}
+{"guid": "V06_140", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "belönat"}]}
+{"guid": "V06_141", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "försäkrat"}]}
+{"guid": "V06_142", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "bokat"}]}
+{"guid": "V06_157", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "satt in"}]}

@@ -85,7 +85,7 @@
 {"guid": "V05_085", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "être"}, {"fact_type": "past_participle", "fact_value": "détendu"}]}
 {"guid": "V05_086", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "affligé"}]}
 {"guid": "V05_087", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "eu"}]}
-{"guid": "V05_088", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "être"}, {"fact_type": "past_participle", "fact_value": "attiré"}]}
+{"guid": "V05_088", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "attiré"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}]}
 {"guid": "V05_089", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "submergé"}]}
 {"guid": "V05_090", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "méprisé"}]}
 {"guid": "V05_091", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "méprisé"}]}
@@ -97,3 +97,7 @@
 {"guid": "V05_097", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "être"}, {"fact_type": "past_participle", "fact_value": "réjoui"}]}
 {"guid": "V05_098", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "être"}, {"fact_type": "past_participle", "fact_value": "réjoui"}]}
 {"guid": "V05_099", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "assuré"}]}
+{"guid": "V05_121", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "être"}, {"fact_type": "past_participle", "fact_value": "fâché"}]}
+{"guid": "V05_122", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "déplu"}]}
+{"guid": "V05_125", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "dérangé"}]}
+{"guid": "V05_126", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "inquiété"}]}

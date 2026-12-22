@@ -31,11 +31,11 @@
 {"guid": "A06_031", "forms": [{"grammatical_form": "adjective/en_positive", "text": "live-action", "is_base_form": true, "ipa": "/ˈlaɪv ˌækʃən/", "phonetic": "LIVE-AK-shun"}]}
 {"guid": "A06_032", "forms": [{"grammatical_form": "adjective/en_positive", "text": "science-fiction", "is_base_form": true, "ipa": "/ˈsaɪəns ˌfɪkʃən/", "phonetic": "SY-uhns-FIK-shun"}]}
 {"guid": "A06_033", "forms": [{"grammatical_form": "adjective/en_positive", "text": "on-screen", "is_base_form": true, "ipa": "/ˌɑnˈskrin/", "phonetic": "on-SCREEN"}]}
-{"guid": "A06_034", "forms": [{"grammatical_form": "adjective/en_positive", "text": "good-looking", "is_base_form": true, "ipa": "/ˌɡʊdˈlʊkɪŋ/", "phonetic": "GOOD-LOOK-ing"}]}
+{"guid": "A06_034", "forms": [{"grammatical_form": "adjective/en_positive", "text": "good-looking", "is_base_form": true, "ipa": "/ˌɡʊdˈlʊkɪŋ/", "phonetic": "GOOD-LOOK-ing"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "synthetic"}, {"fact_type": "comparative", "fact_value": "better-looking"}, {"fact_type": "comparative_status", "fact_value": "override"}, {"fact_type": "superlative", "fact_value": "best-looking"}, {"fact_type": "superlative_status", "fact_value": "override"}]}
 {"guid": "A06_035", "forms": [{"grammatical_form": "adjective/en_positive", "text": "good-looking", "is_base_form": true, "ipa": "/ˌɡʊdˈlʊkɪŋ/", "phonetic": "GOOD-LOOK-ing"}]}
 {"guid": "A06_036", "forms": [{"grammatical_form": "adjective/en_positive", "text": "neo-classical", "is_base_form": true, "ipa": "/ˌni.oʊˈklæsɪkəl/", "phonetic": "nee-oh-KLASS-i-kul"}]}
 {"guid": "A06_037", "forms": [{"grammatical_form": "adjective/en_positive", "text": "mystical", "is_base_form": true, "ipa": "/ˈmɪstɪkəl/", "phonetic": "MIS-ti-kul"}]}
-{"guid": "A06_038", "forms": [{"grammatical_form": "adjective/en_positive", "text": "ugly", "is_base_form": true, "ipa": "/ˈʌɡli/", "phonetic": "UG-lee"}]}
+{"guid": "A06_038", "forms": [{"grammatical_form": "adjective/en_positive", "text": "ugly", "is_base_form": true, "ipa": "/ˈʌɡli/", "phonetic": "UG-lee"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "synthetic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A06_039", "forms": [{"grammatical_form": "adjective/en_positive", "text": "delicious", "is_base_form": true, "ipa": "/dɪˈlɪʃəs/", "phonetic": "duh-LISH-us"}]}
 {"guid": "A06_040", "forms": [{"grammatical_form": "adjective/en_positive", "text": "lovely", "is_base_form": true, "ipa": "/ˈlʌvli/", "phonetic": "LUHV-lee"}]}
 {"guid": "A06_041", "forms": [{"grammatical_form": "adjective/en_positive", "text": "divine", "is_base_form": true}]}
@@ -46,7 +46,7 @@
 {"guid": "A06_046", "forms": [{"grammatical_form": "adjective/en_positive", "text": "lively", "is_base_form": true, "ipa": "/ˈlaɪvli/", "phonetic": "LIVE-lee"}]}
 {"guid": "A06_047", "forms": [{"grammatical_form": "adjective/en_positive", "text": "magical", "is_base_form": true, "ipa": "/ˈmædʒɪkəl/", "phonetic": "MAJ-ih-kul"}]}
 {"guid": "A06_048", "forms": [{"grammatical_form": "adjective/en_positive", "text": "magnificent", "is_base_form": true, "ipa": "/mæɡˈnɪfɪsənt/", "phonetic": "mag-NIF-uh-sent"}]}
-{"guid": "A06_049", "forms": [{"grammatical_form": "adjective/en_positive", "text": "pleasing", "is_base_form": true, "ipa": "/ˈpliːzɪŋ/", "phonetic": "PLEE-zing"}]}
+{"guid": "A06_049", "forms": [{"grammatical_form": "adjective/en_positive", "text": "pleasing", "is_base_form": true, "ipa": "/ˈpliːzɪŋ/", "phonetic": "PLEE-zing"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A06_050", "forms": [{"grammatical_form": "adjective/en_positive", "text": "realistic", "is_base_form": true, "ipa": "/ˌriːəˈlɪstɪk/", "phonetic": "ree-uh-LIS-tik"}]}
 {"guid": "A06_051", "forms": [{"grammatical_form": "adjective/en_positive", "text": "realistic", "is_base_form": true, "ipa": "/ˌriːəˈlɪstɪk/", "phonetic": "ree-uh-LIS-tik"}]}
 {"guid": "A06_052", "forms": [{"grammatical_form": "adjective/en_positive", "text": "conspicuous", "is_base_form": true, "ipa": "/kənˈspɪkjuəs/", "phonetic": "kuhn-SPIK-yoo-us"}]}
@@ -73,19 +73,19 @@
 {"guid": "A06_073", "forms": [{"grammatical_form": "adjective/en_positive", "text": "quaint", "is_base_form": true, "ipa": "/kweɪnt/", "phonetic": "KWAYNT"}]}
 {"guid": "A06_074", "forms": [{"grammatical_form": "adjective/en_positive", "text": "quaint", "is_base_form": true, "ipa": "/kweɪnt/", "phonetic": "KWAYNT"}]}
 {"guid": "A06_075", "forms": [{"grammatical_form": "adjective/en_positive", "text": "harmonic", "is_base_form": true, "ipa": "/hɑrˈmɑnɪk/", "phonetic": "har-MAH-nik"}]}
-{"guid": "A06_076", "forms": [{"grammatical_form": "adjective/en_positive", "text": "handsome", "is_base_form": true, "ipa": "/ˈhæn.səm/", "phonetic": "HAN-sum"}]}
-{"guid": "A06_077", "forms": [{"grammatical_form": "adjective/en_positive", "text": "handsome", "is_base_form": true, "ipa": "/ˈhæn.səm/", "phonetic": "HAN-sum"}]}
-{"guid": "A06_078", "forms": [{"grammatical_form": "adjective/en_positive", "text": "smart", "is_base_form": true, "ipa": "/smɑrt/", "phonetic": "SMART"}]}
+{"guid": "A06_076", "forms": [{"grammatical_form": "adjective/en_positive", "text": "handsome", "is_base_form": true, "ipa": "/ˈhæn.səm/", "phonetic": "HAN-sum"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
+{"guid": "A06_077", "forms": [{"grammatical_form": "adjective/en_positive", "text": "handsome", "is_base_form": true, "ipa": "/ˈhæn.səm/", "phonetic": "HAN-sum"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
+{"guid": "A06_078", "forms": [{"grammatical_form": "adjective/en_positive", "text": "smart", "is_base_form": true, "ipa": "/smɑrt/", "phonetic": "SMART"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "synthetic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A06_079", "forms": [{"grammatical_form": "adjective/en_positive", "text": "sophisticated", "is_base_form": true, "ipa": "/səˈfɪstəˌkeɪtɪd/", "phonetic": "suh-FIS-tuh-kay-tid"}]}
 {"guid": "A06_080", "forms": [{"grammatical_form": "adjective/en_positive", "text": "splendid", "is_base_form": true, "ipa": "/ˈsplɛndɪd/", "phonetic": "SPLEN-did"}]}
 {"guid": "A06_081", "forms": [{"grammatical_form": "adjective/en_positive", "text": "splendid", "is_base_form": true, "ipa": "/ˈsplɛndɪd/", "phonetic": "SPLEN-did"}]}
-{"guid": "A06_082", "forms": [{"grammatical_form": "adjective/en_positive", "text": "amusing", "is_base_form": true, "ipa": "/əˈmjuːzɪŋ/", "phonetic": "uh-MYOO-zing"}]}
+{"guid": "A06_082", "forms": [{"grammatical_form": "adjective/en_positive", "text": "amusing", "is_base_form": true, "ipa": "/əˈmjuːzɪŋ/", "phonetic": "uh-MYOO-zing"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A06_083", "forms": [{"grammatical_form": "adjective/en_positive", "text": "fashionable", "is_base_form": true, "ipa": "/ˈfæʃənəbəl/", "phonetic": "FASH-uh-nuh-buhl"}]}
 {"guid": "A06_084", "forms": [{"grammatical_form": "adjective/en_positive", "text": "gorgeous", "is_base_form": true, "ipa": "/ˈɡɔrdʒəs/", "phonetic": "GOR-jus"}]}
 {"guid": "A06_085", "forms": [{"grammatical_form": "adjective/en_positive", "text": "gorgeous", "is_base_form": true, "ipa": "/ˈɡɔrdʒəs/", "phonetic": "GOR-jus"}]}
 {"guid": "A06_086", "forms": [{"grammatical_form": "adjective/en_positive", "text": "graceful", "is_base_form": true, "ipa": "/ˈɡreɪs.fəl/", "phonetic": "GRAYS-ful"}]}
 {"guid": "A06_087", "forms": [{"grammatical_form": "adjective/en_positive", "text": "graceful", "is_base_form": true, "ipa": "/ˈɡreɪs.fəl/", "phonetic": "GRAYS-ful"}]}
-{"guid": "A06_088", "forms": [{"grammatical_form": "adjective/en_positive", "text": "incredible", "is_base_form": true, "ipa": "/ɪnˈkrɛdəbəl/", "phonetic": "in-KRED-uh-buhl"}]}
+{"guid": "A06_088", "forms": [{"grammatical_form": "adjective/en_positive", "text": "incredible", "is_base_form": true, "ipa": "/ɪnˈkrɛdəbəl/", "phonetic": "in-KRED-uh-buhl"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A06_089", "forms": [{"grammatical_form": "adjective/en_positive", "text": "marvellous", "is_base_form": true, "ipa": "/ˈmɑrvələs/", "phonetic": "MAR-vuh-lus"}]}
 {"guid": "A06_090", "forms": [{"grammatical_form": "adjective/en_positive", "text": "shiny", "is_base_form": true, "ipa": "/ˈʃaɪni/", "phonetic": "SHY-nee"}]}
 {"guid": "A06_091", "forms": [{"grammatical_form": "adjective/en_positive", "text": "nude", "is_base_form": true, "ipa": "/nuːd/", "phonetic": "NOOD"}]}
@@ -94,7 +94,7 @@
 {"guid": "A06_094", "forms": [{"grammatical_form": "adjective/en_positive", "text": "fancy", "is_base_form": true, "ipa": "/ˈfænsi/", "phonetic": "FAN-see"}]}
 {"guid": "A06_095", "forms": [{"grammatical_form": "adjective/en_positive", "text": "fancy", "is_base_form": true, "ipa": "/ˈfænsi/", "phonetic": "FAN-see"}]}
 {"guid": "A06_096", "forms": [{"grammatical_form": "adjective/en_positive", "text": "minimal", "is_base_form": true, "ipa": "/ˈmɪnəməl/", "phonetic": "MIN-uh-muhl"}]}
-{"guid": "A06_097", "forms": [{"grammatical_form": "adjective/en_positive", "text": "attractive", "is_base_form": true, "ipa": "/əˈtræktɪv/", "phonetic": "uh-TRAK-tiv"}]}
+{"guid": "A06_097", "forms": [{"grammatical_form": "adjective/en_positive", "text": "attractive", "is_base_form": true, "ipa": "/əˈtræktɪv/", "phonetic": "uh-TRAK-tiv"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A06_098", "forms": [{"grammatical_form": "adjective/en_positive", "text": "grand", "is_base_form": true, "ipa": "/ɡrænd/", "phonetic": "GRAND"}]}
 {"guid": "A06_099", "forms": [{"grammatical_form": "adjective/en_positive", "text": "noble", "is_base_form": true, "ipa": "/ˈnoʊbəl/", "phonetic": "NOH-buhl"}]}
 {"guid": "A06_100", "forms": [{"grammatical_form": "adjective/en_positive", "text": "striking", "is_base_form": true, "ipa": "/ˈstraɪkɪŋ/", "phonetic": "STRY-king"}]}
@@ -106,9 +106,9 @@
 {"guid": "A06_106", "forms": [{"grammatical_form": "adjective/en_positive", "text": "heavenly", "is_base_form": true, "ipa": "/ˈhɛvənli/", "phonetic": "HEV-un-lee"}]}
 {"guid": "A06_107", "forms": [{"grammatical_form": "adjective/en_positive", "text": "classic", "is_base_form": true, "ipa": "/ˈklæsɪk/", "phonetic": "KLASS-ik"}]}
 {"guid": "A06_108", "forms": [{"grammatical_form": "adjective/en_positive", "text": "desirable", "is_base_form": true, "ipa": "/dɪˈzaɪrəbəl/", "phonetic": "di-ZY-ruh-buhl"}]}
-{"guid": "A06_109", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dark-haired", "is_base_form": true, "ipa": "/ˌdɑrk ˈhɛrd/", "phonetic": "DARK-HAIRD"}]}
-{"guid": "A06_110", "forms": [{"grammatical_form": "adjective/en_positive", "text": "gray-haired", "is_base_form": true, "ipa": "/ˌɡreɪˈhɛrd/", "phonetic": "GRAY-HAIRD"}]}
-{"guid": "A06_111", "forms": [{"grammatical_form": "adjective/en_positive", "text": "cute", "is_base_form": true, "ipa": "/kjuːt/", "phonetic": "KYOOT"}]}
+{"guid": "A06_109", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dark-haired", "is_base_form": true, "ipa": "/ˌdɑrk ˈhɛrd/", "phonetic": "DARK-HAIRD"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative", "fact_value": "more dark-haired"}, {"fact_type": "comparative_status", "fact_value": "override"}, {"fact_type": "superlative", "fact_value": "most dark-haired"}, {"fact_type": "superlative_status", "fact_value": "override"}]}
+{"guid": "A06_110", "forms": [{"grammatical_form": "adjective/en_positive", "text": "gray-haired", "is_base_form": true, "ipa": "/ˌɡreɪˈhɛrd/", "phonetic": "GRAY-HAIRD"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative", "fact_value": "more gray-haired"}, {"fact_type": "comparative_status", "fact_value": "override"}, {"fact_type": "superlative", "fact_value": "most gray-haired"}, {"fact_type": "superlative_status", "fact_value": "override"}]}
+{"guid": "A06_111", "forms": [{"grammatical_form": "adjective/en_positive", "text": "cute", "is_base_form": true, "ipa": "/kjuːt/", "phonetic": "KYOOT"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "synthetic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A06_112", "forms": [{"grammatical_form": "adjective/en_positive", "text": "balding", "is_base_form": true, "ipa": "/ˈbɔldɪŋ/", "phonetic": "BAWL-ding"}]}
 {"guid": "A06_113", "forms": [{"grammatical_form": "adjective/en_positive", "text": "clean-shaven", "is_base_form": true, "ipa": "/ˌkliːnˈʃeɪvən/", "phonetic": "KLEEN-SHAY-vuhn"}]}
 {"guid": "A06_114", "forms": [{"grammatical_form": "adjective/en_positive", "text": "stunning", "is_base_form": true, "ipa": "/ˈstʌnɪŋ/", "phonetic": "STUN-ning"}]}

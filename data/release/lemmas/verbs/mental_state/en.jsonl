@@ -198,7 +198,7 @@
 {"guid": "V04_209", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "hypnotize", "is_base_form": true, "ipa": "/ˈhɪp.nə.taɪz/", "phonetic": "HIP-nuh-tize"}]}
 {"guid": "V04_210", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "stand", "is_base_form": true, "ipa": "/stænd/", "phonetic": "STAND"}]}
 {"guid": "V04_211", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "see", "is_base_form": true, "ipa": "/siː/", "phonetic": "SEE"}]}
-{"guid": "V04_212", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "price", "is_base_form": true, "ipa": "/praɪs/", "phonetic": "PRYSS"}]}
+{"guid": "V04_212", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "price", "is_base_form": true, "ipa": "/praɪs/", "phonetic": "PRYSS"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "priced"}, {"fact_type": "past_participle", "fact_value": "priced"}]}
 {"guid": "V04_213", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "waver", "is_base_form": true, "ipa": "/ˈweɪvər/", "phonetic": "WAY-ver"}]}
 {"guid": "V04_214", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "judge", "is_base_form": true, "ipa": "/dʒʌdʒ/", "phonetic": "JUJ"}]}
 {"guid": "V04_215", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "underestimate", "is_base_form": true, "ipa": "/ˌʌndərˈɛstəˌmeɪt/", "phonetic": "UN-der-ES-tuh-mayt"}]}

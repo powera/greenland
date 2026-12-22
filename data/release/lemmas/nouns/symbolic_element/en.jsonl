@@ -35,20 +35,20 @@
 {"guid": "N18_049", "forms": [{"grammatical_form": "noun/en_singular", "text": "pie chart", "is_base_form": true}]}
 {"guid": "N18_050", "forms": [{"grammatical_form": "noun/en_singular", "text": "tenor part", "is_base_form": true}]}
 {"guid": "N18_052", "forms": [{"grammatical_form": "noun/en_singular", "text": "binomial name", "is_base_form": true}], "variants": [{"kind": "equivalent", "key": "binomial", "forms": [{"grammatical_form": "noun/en_singular", "text": "binomial", "is_base_form": true}]}]}
-{"guid": "N18_054", "variants": [{"kind": "equivalent", "key": "engraving", "forms": [{"grammatical_form": "noun/en_singular", "text": "engraving", "is_base_form": true}]}]}
+{"guid": "N18_054", "variants": [{"kind": "equivalent", "key": "engraving", "forms": [{"grammatical_form": "noun/en_singular", "text": "engraving", "is_base_form": true}]}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N18_055", "forms": [{"grammatical_form": "noun/en_singular", "text": "motif", "is_base_form": true}]}
 {"guid": "N18_056", "variants": [{"kind": "equivalent", "key": "accent", "forms": [{"grammatical_form": "noun/en_singular", "text": "accent", "is_base_form": true}]}]}
 {"guid": "N18_058", "forms": [{"grammatical_form": "noun/en_singular", "text": "punctuation mark", "is_base_form": true}]}
 {"guid": "N18_059", "forms": [{"grammatical_form": "noun/en_singular", "text": "platinum certification", "is_base_form": true}], "variants": [{"kind": "equivalent", "key": "platinum", "forms": [{"grammatical_form": "noun/en_singular", "text": "platinum", "is_base_form": true}]}]}
 {"guid": "N18_060", "forms": [{"grammatical_form": "noun/en_singular", "text": "speech bubble", "is_base_form": true}], "variants": [{"kind": "equivalent", "key": "balloon", "forms": [{"grammatical_form": "noun/en_singular", "text": "balloon", "is_base_form": true}]}]}
-{"guid": "N18_062", "forms": [{"grammatical_form": "noun/en_singular", "text": "capital letter", "is_base_form": true}], "variants": [{"kind": "equivalent", "key": "capital", "forms": [{"grammatical_form": "noun/en_singular", "text": "capital", "is_base_form": true}]}]}
+{"guid": "N18_062", "forms": [{"grammatical_form": "noun/en_singular", "text": "capital letter", "is_base_form": true}], "variants": [{"kind": "equivalent", "key": "capital", "forms": [{"grammatical_form": "noun/en_singular", "text": "capital", "is_base_form": true}]}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural", "fact_value": "capital letters"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N18_063", "forms": [{"grammatical_form": "noun/en_singular", "text": "alto part", "is_base_form": true}]}
 {"guid": "N18_065", "forms": [{"grammatical_form": "noun/en_singular", "text": "dash", "is_base_form": true, "ipa": "/dæʃ/", "phonetic": "DASH"}]}
 {"guid": "N18_066", "forms": [{"grammatical_form": "noun/en_singular", "text": "memento mori", "is_base_form": true, "ipa": "/məˈmɛntoʊ ˈmɔri/", "phonetic": "muh-MEN-toh MOR-ee"}]}
 {"guid": "N18_067", "forms": [{"grammatical_form": "noun/en_singular", "text": "grid", "is_base_form": true, "ipa": "/ɡrɪd/", "phonetic": "GRID"}]}
 {"guid": "N18_068", "forms": [{"grammatical_form": "noun/en_singular", "text": "grid", "is_base_form": true, "ipa": "/ɡrɪd/", "phonetic": "GRID"}]}
 {"guid": "N18_069", "forms": [{"grammatical_form": "noun/en_singular", "text": "bubble", "is_base_form": true, "ipa": "/ˈbʌbəl/", "phonetic": "BUB-uhl"}]}
-{"guid": "N18_070", "forms": [{"grammatical_form": "noun/en_singular", "text": "charm", "is_base_form": true, "ipa": "/tʃɑrm/", "phonetic": "CHARM"}]}
+{"guid": "N18_070", "forms": [{"grammatical_form": "noun/en_singular", "text": "charm", "is_base_form": true, "ipa": "/tʃɑrm/", "phonetic": "CHARM"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N18_071", "forms": [{"grammatical_form": "noun/en_singular", "text": "rating", "is_base_form": true, "ipa": "/ˈreɪtɪŋ/", "phonetic": "RAY-ting"}]}
 {"guid": "N18_072", "forms": [{"grammatical_form": "noun/en_singular", "text": "crest", "is_base_form": true, "ipa": "/krɛst/", "phonetic": "KREST"}]}
 {"guid": "N18_073", "forms": [{"grammatical_form": "noun/en_singular", "text": "mask", "is_base_form": true, "ipa": "/mæsk/", "phonetic": "MASK"}]}
@@ -60,7 +60,7 @@
 {"guid": "N18_079", "forms": [{"grammatical_form": "noun/en_singular", "text": "symbol", "is_base_form": true, "ipa": "/ˈsɪmbəl/", "phonetic": "SIM-buhl"}]}
 {"guid": "N18_080", "forms": [{"grammatical_form": "noun/en_singular", "text": "beta", "is_base_form": true, "ipa": "/ˈbeɪtə/", "phonetic": "BAY-tuh"}]}
 {"guid": "N18_081", "forms": [{"grammatical_form": "noun/en_singular", "text": "gamma", "is_base_form": true, "ipa": "/ˈɡæmə/", "phonetic": "GAM-uh"}]}
-{"guid": "N18_082", "forms": [{"grammatical_form": "noun/en_singular", "text": "diagram", "is_base_form": true, "ipa": "/ˈdaɪəˌɡræm/", "phonetic": "DYE-uh-gram"}]}
+{"guid": "N18_082", "forms": [{"grammatical_form": "noun/en_singular", "text": "diagram", "is_base_form": true, "ipa": "/ˈdaɪəˌɡræm/", "phonetic": "DYE-uh-gram"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N18_083", "forms": [{"grammatical_form": "noun/en_singular", "text": "signature", "is_base_form": true, "ipa": "/ˈsɪɡnətʃər/", "phonetic": "SIG-nuh-cher"}]}
 {"guid": "N18_084", "forms": [{"grammatical_form": "noun/en_singular", "text": "signature", "is_base_form": true, "ipa": "/ˈsɪɡnətʃər/", "phonetic": "SIG-nuh-cher"}]}
 {"guid": "N18_085", "forms": [{"grammatical_form": "noun/en_singular", "text": "logo", "is_base_form": true, "ipa": "/ˈloʊɡoʊ/", "phonetic": "LOH-goh"}]}
@@ -77,9 +77,9 @@
 {"guid": "N18_096", "forms": [{"grammatical_form": "noun/en_singular", "text": "design", "is_base_form": true, "ipa": "/dɪˈzaɪn/", "phonetic": "dih-ZINE"}]}
 {"guid": "N18_097", "forms": [{"grammatical_form": "noun/en_singular", "text": "brand", "is_base_form": true, "ipa": "/brænd/", "phonetic": "BRAND"}]}
 {"guid": "N18_098", "forms": [{"grammatical_form": "noun/en_singular", "text": "look", "is_base_form": true, "ipa": "/lʊk/", "phonetic": "LOOK"}]}
-{"guid": "N18_099", "forms": [{"grammatical_form": "noun/en_singular", "text": "character", "is_base_form": true, "ipa": "/ˈkærɪktɚ/", "phonetic": "KAIR-ik-ter"}]}
-{"guid": "N18_100", "forms": [{"grammatical_form": "noun/en_singular", "text": "grade", "is_base_form": true, "ipa": "/ɡreɪd/", "phonetic": "GRAYD"}]}
-{"guid": "N18_101", "forms": [{"grammatical_form": "noun/en_singular", "text": "number", "is_base_form": true, "ipa": "/ˈnʌmbɚ/", "phonetic": "NUM-ber"}]}
+{"guid": "N18_099", "forms": [{"grammatical_form": "noun/en_singular", "text": "character", "is_base_form": true, "ipa": "/ˈkærɪktɚ/", "phonetic": "KAIR-ik-ter"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N18_100", "forms": [{"grammatical_form": "noun/en_singular", "text": "grade", "is_base_form": true, "ipa": "/ɡreɪd/", "phonetic": "GRAYD"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N18_101", "forms": [{"grammatical_form": "noun/en_singular", "text": "number", "is_base_form": true, "ipa": "/ˈnʌmbɚ/", "phonetic": "NUM-ber"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N18_102", "forms": [{"grammatical_form": "noun/en_singular", "text": "letter", "is_base_form": true, "ipa": "/ˈlɛtɚ/", "phonetic": "LET-er"}]}
 {"guid": "N18_103", "forms": [{"grammatical_form": "noun/en_singular", "text": "exclamation mark", "is_base_form": true}], "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "exclamation marks"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N18_104", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}

@@ -17,3 +17,7 @@
 {"guid": "N32_017", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "oktobers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N32_018", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "novembers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N32_019", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "decembers"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N32_020", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N32_021", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Pasens"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N32_022", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Nieuwjaren"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N32_023", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "Onafhankelijkheidsdagen"}, {"fact_type": "plural_status", "fact_value": "override"}]}

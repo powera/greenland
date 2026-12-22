@@ -1,3 +1,16 @@
+{"guid": "D06_001", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
+{"guid": "D06_002", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
+{"guid": "D06_003", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
+{"guid": "D06_004", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
 {"guid": "D06_005", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
 {"guid": "D06_006", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
+{"guid": "D06_007", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
+{"guid": "D06_009", "grammar_facts": [{"fact_type": "comparative", "fact_value": "más lejos"}, {"fact_type": "comparative_status", "fact_value": "override"}, {"fact_type": "superlative", "fact_value": "lo más lejos"}, {"fact_type": "superlative_status", "fact_value": "override"}]}
 {"guid": "D06_011", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
+{"guid": "D06_014", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
+{"guid": "D06_023", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
+{"guid": "D06_024", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
+{"guid": "D06_030", "grammar_facts": [{"fact_type": "comparative", "fact_value": "más hacia fuera"}, {"fact_type": "comparative_status", "fact_value": "override"}, {"fact_type": "superlative", "fact_value": "lo más hacia fuera"}, {"fact_type": "superlative_status", "fact_value": "override"}]}
+{"guid": "D06_031", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
+{"guid": "D06_033", "grammar_facts": [{"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
+{"guid": "D06_037", "grammar_facts": [{"fact_type": "comparative", "fact_value": "más atrás"}, {"fact_type": "comparative_status", "fact_value": "override"}, {"fact_type": "superlative", "fact_value": "lo más atrás"}, {"fact_type": "superlative_status", "fact_value": "override"}]}

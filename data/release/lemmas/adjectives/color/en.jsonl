@@ -38,8 +38,7 @@
 {"guid": "A02_047", "forms": [{"grammatical_form": "adjective/en_positive", "text": "shaded", "is_base_form": true, "ipa": "/ˈʃeɪdɪd/", "phonetic": "SHAY-did"}]}
 {"guid": "A02_048", "forms": [{"grammatical_form": "adjective/en_positive", "text": "silvery", "is_base_form": true, "ipa": "/ˈsɪlvəri/", "phonetic": "SIL-ver-ee"}]}
 {"guid": "A02_049", "forms": [{"grammatical_form": "adjective/en_positive", "text": "wan", "is_base_form": true, "ipa": "/wɑn/", "phonetic": "WAN"}]}
-{"guid": "A02_050", "forms": [{"grammatical_form": "adjective/en_positive", "text": "fair-haired", "is_base_form": true, "ipa": "/ˌfɛr ˈhɛrd/", "phonetic": "FAIR-haird"}]}
-{"guid": "A02_051", "forms": [{"grammatical_form": "adjective/en_positive", "text": "fair", "is_base_form": true, "ipa": "/fɛr/", "phonetic": "FAIR"}]}
+{"guid": "A02_050", "forms": [{"grammatical_form": "adjective/en_positive", "text": "fair-haired", "is_base_form": true, "ipa": "/ˌfɛr ˈhɛrd/", "phonetic": "FAIR-haird"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative", "fact_value": "more fair-haired"}, {"fact_type": "comparative_status", "fact_value": "override"}, {"fact_type": "superlative", "fact_value": "most fair-haired"}, {"fact_type": "superlative_status", "fact_value": "override"}]}
 {"guid": "A02_052", "forms": [{"grammatical_form": "adjective/en_positive", "text": "auburn", "is_base_form": true, "ipa": "/ˈɔːbɚn/", "phonetic": "AW-burn"}]}
 {"guid": "A02_053", "forms": [{"grammatical_form": "adjective/en_positive", "text": "hazel", "is_base_form": true, "ipa": "/ˈheɪzəl/", "phonetic": "HAY-zuhl"}]}
 {"guid": "A02_054", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dyed", "is_base_form": true, "ipa": "/daɪd/", "phonetic": "DYED"}]}

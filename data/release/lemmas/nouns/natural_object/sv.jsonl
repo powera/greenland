@@ -1,0 +1,11 @@
+{"guid": "N74_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bon"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N74_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "spindelnät"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N74_003", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "fossiler"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N74_004", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stenar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N74_005", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sprickor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N74_006", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pinnar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N74_007", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "skal"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N74_008", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "snäckor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N74_020", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stockar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N74_022", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "diamanter"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N74_026", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "brunnar"}, {"fact_type": "plural_status", "fact_value": "override"}]}

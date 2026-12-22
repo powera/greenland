@@ -51,4 +51,4 @@
 {"guid": "V10_051", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "time", "is_base_form": true, "ipa": "/taɪm/", "phonetic": "TYME"}]}
 {"guid": "V10_052", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "overlook", "is_base_form": true, "ipa": "/ˌoʊvɚˈlʊk/", "phonetic": "oh-ver-LOOK"}]}
 {"guid": "V10_053", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "screen", "is_base_form": true, "ipa": "/skrin/", "phonetic": "SKREEN"}]}
-{"guid": "V10_054", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "try", "is_base_form": true, "ipa": "/traɪ/", "phonetic": "TRY"}]}
+{"guid": "V10_054", "forms": [{"grammatical_form": "verb/en_infinitive", "text": "try", "is_base_form": true, "ipa": "/traɪ/", "phonetic": "TRY"}], "grammar_facts": [{"fact_type": "verb_transitivity", "fact_value": "transitive"}, {"fact_type": "past", "fact_value": "tried"}, {"fact_type": "past_participle", "fact_value": "tried"}]}

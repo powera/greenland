@@ -1,0 +1,19 @@
+{"guid": "N44_001", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "svärd"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_002", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "sköldar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_003", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "vapen"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_004", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "gevär"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_005", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "stavar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_006", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bågar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_007", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pilar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_009", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "spjut"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_010", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "bomber"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_011", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kulor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_012", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "gevär"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_013", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "pistoler"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_014", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "rustningar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_015", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hjälmar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_016", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "missiler"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_017", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kanoner"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_018", "grammar_facts": [{"fact_type": "number_type", "fact_value": "singulare_tantum"}, {"fact_type": "plural_status", "fact_value": "not_applicable"}]}
+{"guid": "N44_024", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "klubbor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N44_037", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "avtryckare"}, {"fact_type": "plural_status", "fact_value": "override"}]}

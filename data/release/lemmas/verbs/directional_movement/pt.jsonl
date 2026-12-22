@@ -5,11 +5,51 @@
 {"guid": "V12_005", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "vindo"}]}
 {"guid": "V12_006", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "voltado"}]}
 {"guid": "V12_007", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "saído"}]}
+{"guid": "V12_008", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "virado"}]}
+{"guid": "V12_010", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "passado"}]}
+{"guid": "V12_011", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "caído"}]}
+{"guid": "V12_012", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "trazido"}]}
+{"guid": "V12_014", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "chegado"}]}
+{"guid": "V12_015", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "enviado"}]}
 {"guid": "V12_016", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "andado"}]}
+{"guid": "V12_017", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "liderado"}]}
 {"guid": "V12_018", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "voado"}]}
 {"guid": "V12_019", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "atravessado"}]}
 {"guid": "V12_021", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "entrado"}]}
 {"guid": "V12_022", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "viajado"}]}
+{"guid": "V12_024", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "escalado"}]}
+{"guid": "V12_025", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "descido"}]}
 {"guid": "V12_026", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "nadado"}]}
+{"guid": "V12_029", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "navegado"}]}
 {"guid": "V12_030", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "visitado"}]}
 {"guid": "V12_039", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "chegado"}]}
+{"guid": "V12_045", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "prosseguido"}]}
+{"guid": "V12_050", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "invadido"}]}
+{"guid": "V12_057", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "estabelecido"}]}
+{"guid": "V12_059", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "feito uma digressão"}]}
+{"guid": "V12_062", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "reformado"}]}
+{"guid": "V12_066", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "partido"}]}
+{"guid": "V12_091", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "ido de férias"}]}
+{"guid": "V12_096", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "aglomerado"}]}
+{"guid": "V12_097", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "afundado"}]}
+{"guid": "V12_127", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "dirigido"}]}
+{"guid": "V12_128", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "dirigido"}]}
+{"guid": "V12_129", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "levado"}]}
+{"guid": "V12_130", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "frequentado"}]}
+{"guid": "V12_131", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "prosseguido"}]}
+{"guid": "V12_132", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "estacionado"}]}
+{"guid": "V12_133", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "baixado"}]}
+{"guid": "V12_137", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "levado"}]}
+{"guid": "V12_138", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "mudado"}]}
+{"guid": "V12_139", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "trazido de volta"}]}
+{"guid": "V12_140", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "alcançado"}]}
+{"guid": "V12_141", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "mudado"}]}
+{"guid": "V12_142", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "desviado"}]}
+{"guid": "V12_143", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "aterrado"}]}
+{"guid": "V12_144", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "descolado"}]}
+{"guid": "V12_146", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "feito um cruzeiro"}]}
+{"guid": "V12_147", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "patrulhado"}]}
+{"guid": "V12_148", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "dado um passo"}]}
+{"guid": "V12_149", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "estacionado"}]}
+{"guid": "V12_150", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "embarcado"}]}
+{"guid": "V12_151", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "visitado"}]}
