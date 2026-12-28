@@ -18,6 +18,7 @@ from storage.integrity.sentences import (
     check_sentences_missing_punctuation,
     period_for_language,
 )
+from storage.integrity.translations import check_translation_characters
 from storage.integrity.report import run_integrity_report
 
 __all__ = [
@@ -32,6 +33,7 @@ __all__ = [
     "check_orphaned_derivative_forms",
     "check_sentence_levels",
     "check_sentences_missing_punctuation",
+    "check_translation_characters",
     "period_for_language",
     "run_integrity_report",
 ]

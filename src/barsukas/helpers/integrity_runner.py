@@ -54,6 +54,11 @@ INTEGRITY_CHECKS: List[Tuple[str, str, str]] = [
         "Sentences whose minimum_level doesn't match their linked word difficulties",
     ),
     (
+        "translation-characters",
+        "Translation Characters",
+        "Translations with letters or symbols their language does not use",
+    ),
+    (
         "audio-mismatches",
         "Audio Mismatches",
         "Audio files whose expected text no longer matches the current translation",
@@ -74,6 +79,7 @@ INTEGRITY_CHECKS: List[Tuple[str, str, str]] = [
 FIXABLE_CHECKS = {
     "missing-punctuation",
     "sentence-levels",
+    "translation-characters",
     "audio-mismatches",
 }
 
@@ -110,6 +116,7 @@ def run_integrity_check(check_type: str, fix: bool = False) -> Optional[Dict[str
         "invalid-levels": checker.check_invalid_difficulty_levels,
         "missing-punctuation": lambda: checker.check_sentences_missing_punctuation(fix=fix),
         "sentence-levels": lambda: checker.check_sentence_levels(fix=fix),
+        "translation-characters": lambda: checker.check_translation_characters(fix=fix),
         "audio-mismatches": lambda: legacy_audio_checker.check_audio_translation_mismatches(
             fix=fix
         ),

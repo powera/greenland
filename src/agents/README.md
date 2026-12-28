@@ -146,9 +146,11 @@ bebras.py --check-integrity --check missing-punctuation --fix
 
 Checks: `orphaned`, `missing-fields`, `english-base-forms`, `no-derivatives`,
 `duplicates`, `duplicate-words`, `invalid-levels`, `missing-punctuation`,
-`sentence-levels`, `audio-mismatches`, `pronunciation-fields`, `all`.  `--fix`
+`sentence-levels`, `translation-characters`, `audio-mismatches`,
+`pronunciation-fields`, `all`.  `--fix`
 repairs english-base-forms, missing-punctuation, sentence-levels,
-audio-mismatches and pronunciation-fields.
+audio-mismatches and pronunciation-fields, and for translation-characters
+removes invisible characters only.
 
 ```bash
 # Translation verification (LLM)

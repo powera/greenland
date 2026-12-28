@@ -50,6 +50,11 @@ CHECKS: List[Tuple[str, str, str]] = [
         "Sentence Levels",
         "Sentences whose minimum_level disagrees with their linked words",
     ),
+    (
+        "translation-characters",
+        "Translation Characters",
+        "Translations with letters or symbols their language does not use",
+    ),
 ]
 
 # Each check's method on the storage IntegrityChecker, and the result key holding
@@ -66,6 +71,7 @@ CHECK_METHODS: Dict[str, Tuple[str, str]] = {
     "invalid-levels": ("check_invalid_difficulty_levels", "invalid_count"),
     "missing-punctuation": ("check_sentences_missing_punctuation", "missing_count"),
     "sentence-levels": ("check_sentence_levels", "issue_count"),
+    "translation-characters": ("check_translation_characters", "issue_count"),
 }
 
 

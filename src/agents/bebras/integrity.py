@@ -369,6 +369,7 @@ class _LegacyAudioIntegrityChecker(StorageIntegrityChecker):
                 "invalid_difficulty_levels": self.check_invalid_difficulty_levels(),
                 "sentences_missing_punctuation": self.check_sentences_missing_punctuation(),
                 "sentence_levels": self.check_sentence_levels(),
+                "translation_characters": self.check_translation_characters(),
                 "audio_translation_mismatches": self.check_audio_translation_mismatches(),
                 "pronunciation_fields": self.check_pronunciation_fields(),
             },
@@ -451,6 +452,13 @@ class _LegacyAudioIntegrityChecker(StorageIntegrityChecker):
         logger.info(f"  Incorrect: {sentence_levels['issue_count']}")
         logger.info("")
 
+        characters = checks["translation_characters"]
+        logger.info("TRANSLATION CHARACTERS:")
+        logger.info(f"  Translations to check: {characters['issue_count']}")
+        for problem, count in sorted(characters["by_problem"].items()):
+            logger.info(f"    {problem}: {count}")
+        logger.info("")
+
         audio_mismatches = checks["audio_translation_mismatches"]
         logger.info("AUDIO-TRANSLATION MISMATCHES:")
         logger.info(
@@ -525,6 +533,7 @@ def get_argument_parser() -> argparse.ArgumentParser:
             "invalid-levels",
             "missing-punctuation",
             "sentence-levels",
+            "translation-characters",
             "audio-mismatches",
             "pronunciation-fields",
             "all",
@@ -537,7 +546,8 @@ def get_argument_parser() -> argparse.ArgumentParser:
         action="store_true",
         help=(
             "Fix issues where possible "
-            "(english-base-forms, missing-punctuation, sentence-levels, audio-mismatches, pronunciation-fields)"
+            "(english-base-forms, missing-punctuation, sentence-levels, "
+            "translation-characters [invisible characters only], audio-mismatches, pronunciation-fields)"
         ),
     )
 
@@ -652,6 +662,19 @@ def main() -> None:
                         f"expected={item.get('expected_level')} "
                         f"(words: {item.get('word_count')}, levels: {item.get('difficulty_levels')})"
                     )
+
+    elif args.check == "translation-characters":
+        results = checker.check_translation_characters(fix=args.fix)
+        print(f"\nTranslations with unexpected characters: {results['issue_count']}")
+        if args.fix:
+            print(f"Cleaned: {results['fixed_count']}")
+        for problem, count in sorted(results["by_problem"].items()):
+            print(f"  {problem}: {count}")
+        for item in cast(List[Dict[str, Any]], results["issues"])[:20]:
+            print(
+                f"  [{item['language_code']}] {item['guid']} {item['lemma_text']}: "
+                f"{item['translation']!r} ({', '.join(item['problems'])})"
+            )
 
     elif args.check == "audio-mismatches":
         results = checker.check_audio_translation_mismatches(fix=args.fix)

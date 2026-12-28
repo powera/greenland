@@ -30,6 +30,7 @@ def run_integrity_report(
             "invalid_difficulty_levels": checker.check_invalid_difficulty_levels(),
             "sentences_missing_punctuation": checker.check_sentences_missing_punctuation(),
             "sentence_levels": checker.check_sentence_levels(),
+            "translation_characters": checker.check_translation_characters(),
         },
     }
     results["duration_seconds"] = (datetime.now() - started_at).total_seconds()
