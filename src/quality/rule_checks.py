@@ -4,7 +4,8 @@
 Run these before a sharded review (``release_review.py``), so that reviewers do
 not spend their time on what a pattern can catch.  No LLM is called and nothing
 is written to the database.  Each hit is a place to look, not a proven error:
-every rule has legitimate exceptions.
+every rule has legitimate exceptions.  The first three rules live in
+``storage.translation_rules``, which also refuses such text when it is saved.
 
     GREENLAND_TEST_MODE=1 PYTHONPATH=src python src/quality/rule_checks.py
     GREENLAND_TEST_MODE=1 PYTHONPATH=src python src/quality/rule_checks.py \\
@@ -55,35 +56,10 @@ from quality.release_review import generated_and_mismatched
 from storage.backend import DataSourceConfig, create_session
 from storage.models.schema import Lemma
 from storage.translation_charset import find_character_problems
+from storage.translation_rules import character_problems, leading_article, placeholder
 from words.mechanical_forms import SUPPORTED
 
 ENGLISH = "en"
-
-_ARTICLES: Dict[str, str] = {
-    "de": r"(der|die|das|ein|eine) ",
-    "es": r"(el|la|los|las|un|una) ",
-    "fr": r"((le|la|les|un|une) |l['’])",
-    "it": r"((il|lo|la|i|gli|le|un|uno|una) |(l|un)['’])",
-    "nl": r"(de|het|een) ",
-    "pt": r"(o|a|os|as|um|uma) ",
-    "sv": r"(en|ett) ",
-}
-_PLACEHOLDERS: Dict[str, str] = {
-    "de": r"\b(jemand\w*|etwas|jdn|jdm|etw)\b",
-    "es": r"\b(alguien|algo)\b",
-    "fr": r"\b(quelqu['’]une?|quelque chose|qqn|qqch)\b",
-    "it": r"\b(qualcun\w*|qualcosa)\b",
-    "lt": r"\b(kažk\w+|(ką|kam|kuo|ko|kas) nors)\b",
-    "nl": r"\b(iemand|iets)\b",
-    "pt": r"\b(alguém|algo)\b",
-    "sv": r"\b(någon|något|nån|nåt)\b",
-    "zh": r"某人|某事|某物",
-}
-#: Storage dialects that follow another variety's rules above.
-_SAME_RULES = {"es-419": "es", "pt-br": "pt"}
-
-#: English words whose translation is properly an indefinite word.
-_INDEFINITE_ENGLISH = re.compile(r"\b(some|any)(body|one|thing|what|where|time|times|how|way)?\b")
 
 _DEFINITION_OPENINGS: Dict[str, str] = {
     "verb": r"(A|An|The) ",
@@ -144,37 +120,23 @@ def _facts(lemma: Lemma) -> Dict[str, Dict[str, str]]:
     return by_language
 
 
-def _rule(rules: Dict[str, str], language: str) -> Optional[str]:
-    return rules.get(_SAME_RULES.get(language, language))
-
-
 def check_leading_article(session: Session, lemma: Lemma) -> Iterator[Hit]:
-    if lemma.pos_type != "noun":
-        return
-    named = lemma.lemma_text[:1].isupper()
     for language, text in _translations(lemma):
-        pattern = _rule(_ARTICLES, language)
-        match = re.match(pattern, text, re.IGNORECASE) if pattern else None
-        # A name's own article is capitalized (El Cairo); "der Montag" is not a name's.
-        if match and not (named and text[0].isupper()):
-            yield Hit(language, "translation", text, f"starts with {match.group().strip()!r}")
+        article = leading_article(language, text, lemma.lemma_text, lemma.pos_type)
+        if article:
+            yield Hit(language, "translation", text, f"starts with {article!r}")
 
 
 def check_placeholder(session: Session, lemma: Lemma) -> Iterator[Hit]:
-    if _INDEFINITE_ENGLISH.search(lemma.lemma_text.lower()):
-        return
     for language, text in _translations(lemma):
-        pattern = _rule(_PLACEHOLDERS, language)
-        match = re.search(pattern, text, re.IGNORECASE) if pattern else None
-        if match:
-            yield Hit(language, "translation", text, f"contains {match.group()!r}")
+        stand_in = placeholder(language, text, lemma.lemma_text)
+        if stand_in:
+            yield Hit(language, "translation", text, f"contains {stand_in!r}")
 
 
 def check_translation_characters(session: Session, lemma: Lemma) -> Iterator[Hit]:
-    # "pardon" is "Wie bitte?" even though the English has no question mark.
-    english = lemma.lemma_text + ("?" if lemma.pos_type == "interjection" else "")
     for language, text in _translations(lemma):
-        problems = find_character_problems(language, text, english)
+        problems = character_problems(language, text, lemma.lemma_text, lemma.pos_type)
         if problems:
             yield Hit(language, "translation", text, ", ".join(problems))
 

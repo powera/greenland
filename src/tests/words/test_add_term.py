@@ -76,8 +76,11 @@ class _FakeClient:
 
 
 def _all_languages(text: str = "ex post facto") -> Dict[str, str]:
-    """A complete response: every target language borrows the term unchanged."""
-    return {lang_code: text for lang_code in TRANSLATION_LANGUAGES}
+    """A complete response: every target language but Chinese borrows the term."""
+    return {
+        lang_code: "溯及既往的" if lang_code == "zh" else text
+        for lang_code in TRANSLATION_LANGUAGES
+    }
 
 
 def _add(session: Session, config: DataSourceConfig, client: _FakeClient, **kwargs: Any) -> Any:
@@ -117,8 +120,16 @@ class TestCreation:
         assert lemmas[0].pos_type == "adjective"
         assert lemmas[0].definition_text.startswith("applying to acts")
 
-        for lang_code in TRANSLATION_LANGUAGES:
-            assert get_translation(session, lemmas[0], lang_code) == "ex post facto"
+        for lang_code, text in _all_languages().items():
+            assert get_translation(session, lemmas[0], lang_code) == text
+
+    def test_a_refused_translation_is_reported_missing(
+        self, session: Session, config: DataSourceConfig
+    ) -> None:
+        client = _FakeClient({**_all_languages(), "zh": "ex post facto"})
+        result = _add(session, config, client)
+        assert result.missing_languages == ["zh"]
+        assert "zh" not in result.translations
 
     def test_exactly_one_llm_call_is_made(self, session: Session, config: DataSourceConfig) -> None:
         client = _FakeClient(_all_languages())

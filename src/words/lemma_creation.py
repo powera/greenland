@@ -16,6 +16,7 @@ This module deliberately imports nothing from ``words.pending_imports``, so the
 approval code can import it at module scope.
 """
 
+import logging
 from typing import Any, Dict, Optional, Tuple
 
 from sqlalchemy.orm import Session
@@ -24,17 +25,24 @@ from storage.crud.derivative_form import add_derivative_form
 from storage.crud.operation_log import log_translation_change
 from storage.crud.sentence import EXAMPLE_SENTENCE_COLLECTION, add_sentence
 from storage.crud.sentence_translation import add_sentence_translation
-from storage.crud.uncertain_llm_result import LLMQuestion, confidence_gated
+from storage.crud.uncertain_llm_result import (
+    LLMQuestion,
+    confidence_gated,
+    record_uncertain_llm_result,
+)
 from langtools.en.base_forms import en_base_form
 from storage.models.schema import Lemma, SentenceWordHint, WordToken
-from storage.models.uncertain_llm_result import TOPIC_TRANSLATION
+from storage.models.uncertain_llm_result import REASON_REJECTED, TOPIC_TRANSLATION
 from storage.translation_helpers import (
     convert_llm_response_to_lang_codes,
     ensure_english_translation,
     set_translation,
 )
+from storage.translation_rules import TranslationRejectedError
 from storage.utils.guid import generate_guid
 from words.definitions import DEFINITIONS_PROMPT_LANGUAGES
+
+logger = logging.getLogger(__name__)
 
 # Level for a lemma whose difficulty nobody has decided yet. Exports skip it,
 # so an unassessed sense does not ship at a made-up level.
@@ -150,17 +158,33 @@ def store_llm_translation(
     One below min_confidence is recorded as uncertain, not set, and the
     translation populate pass then leaves the language missing.
 
+    A text that storage.translation_rules refuses is recorded as uncertain
+    too, so one bad answer does not cost the caller the rest of its batch.
+
     Returns:
-        The translation stored, or None for an answer below min_confidence.
+        The translation stored, or None for an answer below min_confidence or
+        refused.
     """
-    old_translation, _ = set_translation(
-        session,
-        lemma,
-        lang_code,
-        translation,
-        translation_status=translation_status,
-        translation_status_note=translation_status_note,
-    )
+    try:
+        old_translation, _ = set_translation(
+            session,
+            lemma,
+            lang_code,
+            translation,
+            translation_status=translation_status,
+            translation_status_note=translation_status_note,
+        )
+    except TranslationRejectedError as error:
+        logger.warning("Not stored for %s: %s", lemma.guid, error)
+        record_uncertain_llm_result(
+            session,
+            TOPIC_TRANSLATION,
+            lang_code,
+            REASON_REJECTED,
+            f"{model or 'unknown model'}: {error}",
+            lemma_id=lemma.id,
+        )
+        return None
     log_translation_change(
         session=session,
         source=source,
@@ -169,6 +193,7 @@ def store_llm_translation(
         language_code=lang_code,
         old_translation=old_translation,
         new_translation=translation,
+        entity_guid=lemma.guid,
         guid=lemma.guid,
         model=model,
     )

@@ -19,6 +19,9 @@ english / note for the reader.  Actions:
 * ``set_translation`` -- also clears that language's grammar facts, forms and
   variants for the lemma, which described the old word.  Refill them with lape2
   and vilkas.
+* ``respell_translation`` -- for the same word written properly ("der Flur" ->
+  "Flur"): like ``set_translation``, but the facts and variants stay, and the
+  forms are corrected.
 * ``set_fact`` -- ``field`` is the fact type; an empty ``old_value`` means there
   was no fact, an empty ``new_value`` deletes it.
 * ``not_comparable`` -- drops the comparative and superlative and marks both
@@ -62,6 +65,7 @@ from storage.models.grammar_fact import GrammarFact
 from storage.models.schema import DerivativeForm, Lemma
 from storage.models.variant_form import VariantForm
 from storage.translation_helpers import get_translation, set_translation
+from storage.translation_rules import TranslationRejectedError
 from words.mechanical_forms import (
     build_for_lemma,
     generate_lemma_forms,
@@ -83,6 +87,7 @@ ACTION_ORDER = (
     "set_definition",
     "set_level",
     "set_translation",
+    "respell_translation",
     "set_fact",
     "not_comparable",
     "set_concept_fact",
@@ -127,7 +132,11 @@ def _set_translation(session: Session, lemma: Lemma, row: Dict[str, str]) -> str
         return ALREADY
     if current != row["old_value"]:
         return CHANGED
-    old, stored = set_translation(session, lemma, language, new)
+    try:
+        old, stored = set_translation(session, lemma, language, new)
+    except TranslationRejectedError as error:
+        print(f"  {error}")
+        return REJECTED
     log_translation_change(
         session=session,
         source=SOURCE,
@@ -137,6 +146,8 @@ def _set_translation(session: Session, lemma: Lemma, row: Dict[str, str]) -> str
         old_translation=old,
         new_translation=stored,
     )
+    if row["action"] == "respell_translation":
+        return APPLIED
     fact_types = [
         fact.fact_type
         for fact in session.query(GrammarFact).filter_by(lemma_id=lemma.id, language_code=language)
@@ -161,7 +172,7 @@ def _apply_row(session: Session, lemma: Lemma, row: Dict[str, str]) -> str:
     action, language, field = row["action"], row["language"], row["field"]
     old, new = row["old_value"], row["new_value"]
 
-    if action == "set_translation":
+    if action in ("set_translation", "respell_translation"):
         return _set_translation(session, lemma, row)
 
     if action == "not_comparable":
@@ -301,7 +312,11 @@ def apply_rows(session: Session, rows: Sequence[Dict[str, str]]) -> Counter[str]
                 f"[{outcome}] {row['guid']} {word} {row['language']} {row['action']} "
                 f"{row['field']}: {row['old_value'][:60]!r} -> {row['new_value'][:60]!r}"
             )
-        if outcome == APPLIED and row["action"] in ("set_fact", "not_comparable"):
+        if outcome == APPLIED and row["action"] in (
+            "respell_translation",
+            "set_fact",
+            "not_comparable",
+        ):
             to_sync.setdefault((row["guid"], row["language"]), False)
 
     for (guid, language), strict in to_sync.items():

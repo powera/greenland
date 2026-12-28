@@ -90,7 +90,7 @@ def test_unhandled_phrases_are_still_declined(
     lemma = Lemma(lemma_text="test", pos_type=pos, definition_text="A test sense")
     session.add(lemma)
     session.flush()
-    set_translation(session, lemma, language, text)
+    set_translation(session, lemma, language, text, allow_problems=True)
     assert generate_lemma_forms(session, lemma, language)["forms_added"] == 0
 
 

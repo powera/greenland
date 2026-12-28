@@ -29,6 +29,8 @@ from .schema import Base
 
 # The model answered, but below the caller's confidence threshold.
 REASON_LOW_CONFIDENCE = "low_confidence"
+# The model was confident, but storage.translation_rules refused the text.
+REASON_REJECTED = "rejected"
 
 # The topic of a lemma's translation into ``language_code``.  Every
 # set_translation clears it, so a translation however written answers it.

@@ -55,7 +55,7 @@ def lemma(session: Session, text: str = "cat", pos: str = "noun", **translations
     session.add(word)
     session.flush()
     for language, translation in translations.items():
-        set_translation(session, word, language, translation)
+        set_translation(session, word, language, translation, allow_problems=True)
     session.commit()
     return word
 

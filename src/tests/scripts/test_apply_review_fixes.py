@@ -57,6 +57,19 @@ def _row(action: str, old: str = "", new: str = "", field: str = "") -> Dict[str
     }
 
 
+def test_respelling_keeps_the_facts(session: Session) -> None:
+    teacher = session.query(Lemma).one()
+    outcomes = apply_rows(session, [_row("respell_translation", "mokytojas", "Mokytojas")])
+    assert outcomes[APPLIED] == 1
+    assert get_translation(session, teacher, "lt") == "Mokytojas"
+    assert get_grammar_fact_value(session, teacher.id, "lt", "grammatical_gender") == "masculine"
+
+
+def test_refused_translation_is_skipped(session: Session) -> None:
+    outcomes = apply_rows(session, [_row("set_translation", "mokytojas", "mokytojas/a")])
+    assert outcomes == {REJECTED: 1}
+
+
 def _stored(session: Session) -> Dict[str, str]:
     return {
         form.grammatical_form: form.derivative_form_text for form in session.query(DerivativeForm)
