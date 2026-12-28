@@ -19,6 +19,11 @@ live in `prompts/quality/<name>/`.
   `<pos>_other`); edit the column, then `--apply` the file.  Applying renumbers
   each moved lemma's GUID and tombstones the old one; pass `--backup` to take
   a `.backup` of the database first.
+- `rule_checks.py` — pattern checks with no LLM: articles and placeholders in
+  translations, wrong characters, definitions worded for another part of
+  speech, contradictory facts, stored forms the rules disagree with.  Prints
+  counts, and `--output` lists every hit; writes nothing to the database.  Each
+  hit is a place to look, not a proven error.  Add new rules to `CHECKS`.
 - `release_review.py` — cuts the word data into shards for reviewers to check,
   scores them, and merges their findings into a TSV of fixes.  Makes no LLM
   calls and writes nothing to the database.  Procedure below.
@@ -31,10 +36,10 @@ Checks definitions, translations, grammar facts and forms for accuracy.
 had an IPA or respelling error, so pronunciation needs regenerating rather than
 reviewing row by row.  The shards leave it out.
 
-1. **Rule checks first.**  They are free: `bebras.py --check-integrity --check
-   translation-characters`, and the `form_mismatches.tsv` that `build` writes.
-   A form-generator bug outranks any single wrong word, because one code fix
-   corrects many words and the release files do not show regenerated forms.
+1. **Rule checks first.**  `rule_checks.py` is free and covers the whole
+   database; fix or dismiss its hits before cutting shards.  A form-generator
+   bug outranks any single wrong word, because one code fix corrects many words
+   and the release files do not show regenerated forms.
 2. **`release_review.py build DIR --min-level N --max-level M`** cuts shards
    from the current database, one language each (`es` with `es-419`).  `DIR-key`
    holds the planted errors: never point a reviewer at it.
