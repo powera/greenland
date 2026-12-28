@@ -26,6 +26,13 @@ For repo-level checks and deployment helpers, see the top-level `scripts/`
 directory instead. Dated one-off migrations, including the historical staging
 audio path migration, live in root-level `migrations/`.
 
+## Applying reviewed fixes
+
+- `apply_review_fixes.py`: apply a reviewed TSV of definition, translation,
+  grammar-fact and form fixes. Shows every change and rolls back unless
+  `--execute` is given, which backs up the database first. Rows whose data has
+  changed since the review are skipped, so a file can be rerun safely.
+
 ## Vocabulary maintenance
 
 These commands were moved from `wordfreq/tools/`. Use
