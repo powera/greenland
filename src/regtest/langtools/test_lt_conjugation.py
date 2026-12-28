@@ -457,7 +457,7 @@ class TestConjugateVerb:
         assert forms["2s_past"] == "buvai"
         assert forms["3s_past"] == "buvo"
         assert forms["1s_future"] == "būsiu"
-        assert forms["3s_future"] == "būs"
+        assert forms["3s_future"] == "bus"
         assert forms["1s_conditional"] == "būčiau"
         assert forms["3s_conditional"] == "būtų"
         assert forms["2s_imperative"] == "būk"

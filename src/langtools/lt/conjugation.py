@@ -24,6 +24,7 @@ cannot be derived mechanically and is hard-coded.
 """
 
 import logging
+import re
 from typing import Dict, Optional
 
 from langtools.lt.utils import palatalize_final
@@ -31,7 +32,7 @@ from langtools.lt.utils import palatalize_final
 logger = logging.getLogger(__name__)
 
 # Hard-coded forms for būti (to be) — the only irregular verb.
-# Past and future are actually regular, but we hard-code all forms
+# Most of the past and future is regular, but we hard-code all forms
 # for clarity and correctness.
 _BUTI_FORMS: Dict[str, str] = {
     "1s_present": "esu",
@@ -48,10 +49,10 @@ _BUTI_FORMS: Dict[str, str] = {
     "3p_past": "buvo",
     "1s_future": "būsiu",
     "2s_future": "būsi",
-    "3s_future": "būs",
+    "3s_future": "bus",
     "1p_future": "būsime",
     "2p_future": "būsite",
-    "3p_future": "būs",
+    "3p_future": "bus",
     "1s_conditional": "būčiau",
     "2s_conditional": "būtum",
     "3s_conditional": "būtų",
@@ -62,6 +63,17 @@ _BUTI_FORMS: Dict[str, str] = {
     "2p_imperative": "būkite",
     "habitual_past": "būdavo",
 }
+
+
+# Verbs whose third person future shortens the root vowel, with any prefix: žus,
+# lis, įsigis.  Lexical, so listed: siūti, ryti and vyti keep theirs (siūs), as
+# do suffixed verbs (daryti -> darys).
+_SHORTENING_FUTURE = re.compile(
+    r"(?:ap|api|at|ati|į|iš|nu|pa|par|per|pra|pri|su|už)?(?:si)?" r"(?:bū|džiū|griū|pū|žū|gy|ly)ti"
+)
+
+# Verbs with no first or second person and no imperative.
+_IMPERSONAL_VERBS = frozenset({"lyti", "reikėti", "snigti"})
 
 
 # Kept as a module-level alias: the rule is shared with declension and now
@@ -209,14 +221,17 @@ def _conjugate_future(infinitive: str) -> Dict[str, str]:
     Endings: -iu (1s), -i (2s), (bare stem, 3), -ime (1p), -ite (2p).
     """
     future_stem = _make_future_stem(infinitive)
+    third_person = future_stem
+    if _SHORTENING_FUTURE.fullmatch(infinitive):
+        third_person = future_stem[:-2] + {"ū": "u", "y": "i"}[future_stem[-2]] + "s"
 
     return {
         "1s_future": future_stem + "iu",
         "2s_future": future_stem + "i",
-        "3s_future": future_stem,
+        "3s_future": third_person,
         "1p_future": future_stem + "ime",
         "2p_future": future_stem + "ite",
-        "3p_future": future_stem,
+        "3p_future": third_person,
     }
 
 
@@ -295,6 +310,8 @@ def _conjugate_reflexive(infinitive: str, present_3: str, past_3: str) -> Option
     plain_forms = conjugate(infinitive[:-1], present_3[:-2], past_3[:-2])
     if plain_forms is None:
         return None
+    # Any shortening applies only at the end of the word, not before -is.
+    plain_forms["3s_future"] = plain_forms["3p_future"] = _make_future_stem(infinitive[:-1])
     forms: Dict[str, str] = {}
     for form_key, plain_form in plain_forms.items():
         if form_key == "2s_conditional":
@@ -375,6 +392,12 @@ def conjugate(infinitive: str, present_3: str, past_3: str) -> Optional[Dict[str
         all_forms.update(imperative_forms)
     if habitual_past_forms is not None:
         all_forms.update(habitual_past_forms)
+    if infinitive in _IMPERSONAL_VERBS:
+        return {
+            form_key: form
+            for form_key, form in all_forms.items()
+            if not form_key.startswith(("1", "2"))
+        }
     return all_forms
 
 

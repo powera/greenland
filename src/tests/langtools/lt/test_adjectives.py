@@ -23,11 +23,11 @@ class TestDeclineAdjective(unittest.TestCase):
         self.assertEqual(forms["dative_plural_m"], "baltiems")
         self.assertEqual(forms["superlative_nominative_singular_m"], "balčiausias")
 
-    def test_ias_class_keeps_soft_stem(self) -> None:
+    def test_ias_class_is_soft_only_before_back_vowels(self) -> None:
         forms = decline_adjective("plokščias")
         assert forms is not None
-        self.assertEqual(forms["nominative_plural_m"], "plokšči")
-        self.assertEqual(forms["dative_plural_m"], "plokščiems")
+        self.assertEqual(forms["nominative_plural_m"], "plokšti")
+        self.assertEqual(forms["dative_plural_m"], "plokštiems")
         self.assertEqual(forms["comparative_nominative_singular_m"], "plokštesnis")
         self.assertEqual(forms["superlative_nominative_singular_m"], "plokščiausias")
 
