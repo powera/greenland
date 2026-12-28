@@ -1,0 +1,37 @@
+# Second-opinion instructions
+
+Each line of your input file, `second/<language>.jsonl`, has an `id`, a `finding`
+another reviewer made about vocabulary data for a language-learning app, and the
+full `row` it is about. Decide independently whether the finding is right.
+Findings may be wrong, so neither accept nor reject by default: judge the stored
+value first, then read the reviewer's reason.
+
+Read "Do not report" in INSTRUCTIONS.md; a finding that breaks those rules is
+`keep`. Judge a translation against the row's definition, not against the English
+headword alone.
+
+Print about 25 lines at a time with a short Python command and judge each one
+yourself. Use only this file and your own knowledge: do not open data/release,
+the database, git history or other folders, and call no external service. Do not
+spawn agents.
+
+Write one JSON object per input line to `second/<language>.verdicts.jsonl`:
+{"id": "...", "verdict": "agree|keep|unsure", "severity": "high|medium|low",
+ "suggested_value": "...", "note": "short, only if useful"}
+- agree: the stored value is wrong, or misleading enough to fix.
+- keep: the stored value is acceptable as it is.
+- unsure: a native speaker or an editorial decision is needed.
+Every id must appear exactly once.
+
+`suggested_value` is your own best fix when you agree (exact text to store), or
+empty. Two special answers: `not_applicable` for the comparative or superlative
+of a word that cannot be compared, and `(delete)` for a fact or variant that
+should be removed.
+
+- When many findings are the same pattern (for example Spanish superlatives
+  stored without "el"), judge each consistently and mention the pattern in your reply.
+- If a translation is right but its facts or forms belong to another word, the
+  finding about the facts or forms is `agree`.
+
+Reply with only the counts per language and verdict, and any reviewer habit that
+produced false alarms.

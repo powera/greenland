@@ -19,3 +19,42 @@ live in `prompts/quality/<name>/`.
   `<pos>_other`); edit the column, then `--apply` the file.  Applying renumbers
   each moved lemma's GUID and tombstones the old one; pass `--backup` to take
   a `.backup` of the database first.
+- `release_review.py` — cuts the word data into shards for reviewers to check,
+  scores them, and merges their findings into a TSV of fixes.  Makes no LLM
+  calls and writes nothing to the database.  Procedure below.
+
+## Sharded data review
+
+Checks definitions, translations, grammar facts and forms for accuracy.
+
+**Pronunciation is out of scope.**  About a third of the words in levels 1-30
+had an IPA or respelling error, so pronunciation needs regenerating rather than
+reviewing row by row.  The shards leave it out.
+
+1. **Rule checks first.**  They are free: `bebras.py --check-integrity --check
+   translation-characters`, and the `form_mismatches.tsv` that `build` writes.
+   A form-generator bug outranks any single wrong word, because one code fix
+   corrects many words and the release files do not show regenerated forms.
+2. **`release_review.py build DIR --min-level N --max-level M`** cuts shards
+   from the current database, one language each (`es` with `es-419`).  `DIR-key`
+   holds the planted errors: never point a reviewer at it.
+3. **First pass:** one reviewer per file in `DIR/shards`, told its shard name,
+   its language, and to follow `DIR/INSTRUCTIONS.md`.
+4. **`release_review.py second-opinion DIR`** stops if any shard was not fully
+   reviewed, reports how many planted errors were caught, and mixes false
+   findings in with the real ones.
+5. **Second pass:** a fresh reviewer per file in `DIR/second`, following
+   `DIR/SECOND_OPINION.md`.
+6. **`release_review.py merge DIR --output release_review/NAME`** writes
+   `NAME_findings.tsv` and `NAME_fixes.tsv`.  Fixes both reviewers worded the
+   same way are marked `yes`; the rest need a decision.  Confirmed problems in
+   generated forms appear only in the findings, since the fix is in the code or
+   a fact.
+7. **Apply** with `src/scripts/apply_review_fixes.py`: dry-run, then
+   `--execute` with every file in one call, so there is one backup.
+8. **Refill** what a new translation cleared: `lape2.py populate` for facts,
+   vilkas for forms.  Then export.
+
+Fix English definitions before reviewing translations where possible: one bad
+definition causes findings in every language.  Levels 1-30 in six languages took
+20 shards and about 2.9M tokens.
