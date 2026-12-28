@@ -47,7 +47,7 @@ from storage.crud.operation_log import log_translation_change
 from storage.models.guid_prefixes import SUBTYPE_GUID_PREFIXES
 from storage.models.schema import Lemma
 from storage.queries.lemma import word_exists_in_english
-from storage.translation_helpers import ensure_english_translation, set_translation
+from storage.translation_helpers import ensure_english_translation
 from storage.utils.guid import generate_guid, run_lemma_write
 from words.translation import build_term_translation_prompt
 
@@ -220,7 +220,7 @@ def add_term(
         session.flush()
         ensure_english_translation(session, new_lemma)
         # Import the creation workflow only when attaching the forms.
-        from words.lemma_creation import attach_english_forms
+        from words.lemma_creation import attach_english_forms, store_llm_translation
 
         attach_english_forms(session, new_lemma, source=source)
 
@@ -242,20 +242,13 @@ def add_term(
             model=resolved_model,
         )
 
-        for lang_code, translation in translations.items():
-            set_translation(session, new_lemma, lang_code, translation)
-            log_translation_change(
-                session=session,
-                source=source,
-                operation_type="translation",
-                lemma_id=new_lemma.id,
-                language_code=lang_code,
-                old_translation=None,
-                new_translation=translation,
-                entity_guid=guid,
-                guid=guid,
-                model=resolved_model,
+        for lang_code, translation in list(translations.items()):
+            stored = store_llm_translation(
+                session, new_lemma, lang_code, translation, source=source, model=resolved_model
             )
+            if stored is None:
+                del translations[lang_code]
+                missing.append(lang_code)
 
         if tags:
             # Imported here for the same reason as the client: keeps module import

@@ -64,6 +64,17 @@
                                                 {% if config.get('READONLY', False) %}disabled title="Not available in hosted mode"{% endif %}>
                                             <i class="bi bi-save"></i> {{ STRINGS.sentences.save }}
                                         </button>
+                                        {% if lang_code != 'en' %}
+                                            <div class="form-check form-check-inline ms-2">
+                                                <input type="checkbox" class="form-check-input" name="allow_problems"
+                                                       value="yes" id="allow_problems_{{ lang_code }}"
+                                                       {% if config.get('READONLY', False) %}disabled{% endif %}>
+                                                <label class="form-check-label" for="allow_problems_{{ lang_code }}"
+                                                       title="Store the text even if it has an article, a placeholder, brackets or unexpected letters">
+                                                    Save anyway
+                                                </label>
+                                            </div>
+                                        {% endif %}
                                     </div>
                                 </div>
                             </form>

@@ -24,6 +24,7 @@ from sqlalchemy.orm import Session
 from storage.crud.uncertain_llm_result import clear_uncertain_llm_result
 from storage.models.schema import AudioQualityReview, Lemma, LemmaTranslation
 from storage.translation_charset import clean_translation_text
+from storage.translation_rules import validate_translation
 from storage.models.uncertain_llm_result import TOPIC_DEFINITION, TOPIC_TRANSLATION
 
 logger = logging.getLogger(__name__)
@@ -779,6 +780,8 @@ def set_translation(
     definition: Optional[str] = None,
     translation_status: Optional[str] = None,
     translation_status_note: Optional[str] = None,
+    *,
+    allow_problems: bool = False,
 ) -> Tuple[Optional[str], str]:
     """
     Set translation for a lemma in the specified language.
@@ -794,12 +797,16 @@ def set_translation(
         definition: Optional definition text in this language
         translation_status: Optional status marker for the translation
         translation_status_note: Optional human-readable note for the status
+        allow_problems: Store the text even if storage.translation_rules
+            objects to it; for a person who has looked at it
 
     Returns:
         Tuple of (old_translation, new_translation)
 
     Raises:
         ValueError: If lang_code is not supported
+        TranslationRejectedError: (a ValueError) If the text is new and breaks
+            a rule in storage.translation_rules.  Nothing has been written.
     """
     if lang_code not in LANGUAGE_FIELDS:
         raise ValueError(f"Unsupported language code: {lang_code}")
@@ -812,6 +819,11 @@ def set_translation(
 
     # Get old translation for logging
     old_translation = get_translation(session, lemma, lang_code)
+
+    # Saving an unchanged text again is not refused: the caller is editing
+    # something else about the row.
+    if translation and translation != old_translation and not allow_problems:
+        validate_translation(lang_code, translation, lemma.lemma_text, lemma.pos_type)
 
     # Insert or update in LemmaTranslation table
     translation_obj = (

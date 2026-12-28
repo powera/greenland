@@ -19,6 +19,7 @@ from storage.translation_helpers import (
     set_translation,
     set_translation_disambiguation,
 )
+from storage.translation_rules import TranslationRejectedError
 
 bp = Blueprint("translations", __name__, url_prefix="/translations")
 bp.before_request(resolve_lemma_ref)
@@ -64,7 +65,13 @@ def update_translation(lemma_id: int, lang_code: str) -> Response:
 
     try:
         # Update translation using helper
-        old_translation, new_translation = set_translation(g.db, lemma, lang_code, new_translation)
+        old_translation, new_translation = set_translation(
+            g.db,
+            lemma,
+            lang_code,
+            new_translation,
+            allow_problems=request.form.get("allow_problems") == "yes",
+        )
 
         # Update disambiguation if provided (non-English languages only)
         if lang_code != "en":
@@ -91,6 +98,9 @@ def update_translation(lemma_id: int, lang_code: str) -> Response:
         else:
             flash(message, "success")
 
+    except TranslationRejectedError as e:
+        flash(f'Not saved: {e}. To keep it, tick "Save anyway" and save again.', "error")
+        return redirect(url_for("lemmas.edit_lemma_translations", lemma_id=lemma_id))
     except ValueError as e:
         flash(str(e), "error")
         return redirect(failure_target)

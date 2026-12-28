@@ -72,6 +72,7 @@ from storage.translation_helpers import (
     set_translation,
 )
 from storage.utils.guid import LemmaWriteBusyError, generate_guid, run_lemma_write
+from storage.translation_rules import TranslationRejectedError
 from words.lemma_creation import attach_english_forms
 from workqueue.task_queue import TaskStatus, TaskType, enqueue_task
 from barsukas.routes.api import bp
@@ -1020,7 +1021,10 @@ def add_lemmas() -> ResponseReturnValue:
 
             seeded_languages: List[str] = []
             for lang_code, translation_text in translations.items():
-                set_translation(g.db, new_lemma, lang_code, translation_text)
+                try:
+                    set_translation(g.db, new_lemma, lang_code, translation_text)
+                except TranslationRejectedError as exc:
+                    raise _LemmaItemError(f"{lemma_text}: {exc}")
                 log_translation_change(
                     session=g.db,
                     source=Config.OPERATION_LOG_SOURCE,
