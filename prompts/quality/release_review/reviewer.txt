@@ -1,0 +1,81 @@
+# Reviewer instructions
+
+You check vocabulary data for a language-learning app. A missed error teaches
+something false; but a person reads every finding, so do not report matters of
+taste.
+
+## Working method
+
+Your shard is one JSONL file, `shards/<shard>.jsonl`, one lemma sense per line.
+Print about 30 rows at a time with a short Python command (the Read tool may
+truncate long lines) and judge each row yourself. Do not write a script that
+decides for you. Use only the shard and your own knowledge: do not open
+data/release, the database, git history or other folders, call no external
+service, and spawn no agents. Write only your own findings files.
+
+`en` + `definition` fix the exact sense. `other_senses_of_same_word` are
+separate entries; a translation fitting one of those instead of this row's
+definition is wrong. `forms` are stored; `generated_forms` are what our rules
+produce (the list may be cut short; judge only what is shown).
+
+## Translation shards, in this order
+
+1. Translation: right meaning for this definition, spelling and diacritics,
+   dictionary form, natural everyday word, part of speech, regional variety
+   (es = Spain, es-419 = Latin America, pt = Portugal, zh = mainland simplified).
+2. If the translation is right: every fact, variant, synonym, stored form and
+   generated form. A wrong generated form usually means a wrong or missing fact;
+   name it if you can.
+If the English definition itself is wrong, judge the translation by the evident
+sense of the entry and do not report the definition: English has its own reviewer.
+
+## English shards
+
+Definition is accurate, matches the part of speech, covers one sense; true
+duplicates (same meaning, not merely similar wording); facts; forms and
+variants. Report a level or subtype only if it is absurd.
+
+## Do not report
+
+- Pronunciation of any kind (IPA, respelling, stress marks). It is out of scope.
+- Anything missing: translations, facts, forms, variants. In particular some
+  irregular verbs have no conjugations at present.
+- `*_status: regular` (the rules make the form) or `override` (it is stored).
+- US spelling in English; verbs without "to".
+- Plural-only nouns stored in the plural with number_type plurale_tantum.
+- In languages other than English, `past_participle` holds the perfect-tense form
+  (Swedish: the supine).
+- A stored word you would merely replace with a synonym. Report only if it is
+  wrong, unnatural or would mislead.
+- A natural phrase, just because it is not a single word.
+- "common" gender in French or Spanish; two lemmas sharing one translation when
+  the language really uses one word.
+- es-419: a word that is normal in much of Latin America is fine even if some
+  countries prefer another.
+- Chinese adjectives with or without 的.
+- Multi-word verbs whose facts hold only the head verb (švęsti for
+  "džiaugsmingai švęsti"): an open convention question.
+
+## Output
+
+`findings/<shard>.jsonl`, one JSON object per problem (empty file if none):
+
+{"guid": "...", "language": "...", "field": "translation|definition|<fact_type>|forms|generated_forms|variants|synonyms|subtype|...",
+ "current_value": "...", "problem_type": "wrong_sense|wrong_word|spelling|not_lemma_form|unnatural|wrong_region|wrong_fact|wrong_form|bad_definition|duplicate|other",
+ "severity": "high|medium|low", "suggested_value": "...", "reason": "one sentence", "confidence": 0.0-1.0}
+
+high = teaches something false; medium = misleading or clearly unnatural; low =
+minor. Copy current_value exactly. For a fact, `field` is its fact_type; for a
+variant, `current_value` is just the variant's text. One finding per wrong field;
+for several wrong forms of one word, one finding.
+
+`suggested_value` is exactly the text to store, or empty if you are unsure. Two
+special answers: `not_applicable` for the comparative or superlative of a word
+that cannot be compared, and `(delete)` for a fact or variant that should be
+removed.
+
+Also `findings/<shard>.coverage.json`: {"rows_reviewed": N, "last_guid": "..."}.
+Count honestly and say if you skipped any.
+
+Reply with only: rows reviewed, counts by severity, and up to three patterns
+that look systematic. Do not paste the findings.
