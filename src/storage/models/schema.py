@@ -20,11 +20,19 @@ from sqlalchemy import (
     literal_column,
 )
 from sqlalchemy.ext.hybrid import hybrid_property
-from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship, synonym
+from sqlalchemy.orm import (
+    DeclarativeBase,
+    Mapped,
+    mapped_column,
+    relationship,
+    synonym,
+    validates,
+)
 
 from storage.elements.interfaces import ElementRef, LanguageValue
 from storage.models.pgvector import PGVector
 from storage.rhyme_keys import sync_derivative_form_rhyme_key
+from storage.translation_charset import clean_translation_text
 
 
 class Base(DeclarativeBase):
@@ -315,6 +323,11 @@ class LemmaTranslation(Base):
 
     # Relationships
     lemma = relationship("Lemma", back_populates="translations")
+
+    @validates("translation")
+    def _clean_translation(self, _key: str, value: Optional[str]) -> Optional[str]:
+        """Drop invisible characters however the row is written."""
+        return clean_translation_text(value) if value else value
 
 
 class LemmaDifficultyOverride(Base):

@@ -23,6 +23,7 @@ from sqlalchemy.orm import Session
 
 from storage.crud.uncertain_llm_result import clear_uncertain_llm_result
 from storage.models.schema import AudioQualityReview, Lemma, LemmaTranslation
+from storage.translation_charset import clean_translation_text
 from storage.models.uncertain_llm_result import TOPIC_DEFINITION, TOPIC_TRANSLATION
 
 logger = logging.getLogger(__name__)
@@ -804,6 +805,10 @@ def set_translation(
         raise ValueError(f"Unsupported language code: {lang_code}")
 
     field_name, _ = LANGUAGE_FIELDS[lang_code]
+
+    # The model cleans it too; doing it here keeps the sort key, the audio
+    # comparison and the returned value in step with what is stored.
+    translation = clean_translation_text(translation) if translation else translation
 
     # Get old translation for logging
     old_translation = get_translation(session, lemma, lang_code)

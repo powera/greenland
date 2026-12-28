@@ -22,6 +22,7 @@ from storage.integrity.sentences import (
     check_sentence_levels,
     check_sentences_missing_punctuation,
 )
+from storage.integrity.translations import check_translation_characters
 
 logger = logging.getLogger(__name__)
 
@@ -94,6 +95,12 @@ class IntegrityChecker:
     def check_sentence_levels(self, fix: bool = False) -> Dict[str, Any]:
         return self._run(
             lambda session: check_sentence_levels(session, fix=fix),
+            commit_repairs=fix,
+        )
+
+    def check_translation_characters(self, fix: bool = False) -> Dict[str, Any]:
+        return self._run(
+            lambda session: check_translation_characters(session, fix=fix),
             commit_repairs=fix,
         )
 
