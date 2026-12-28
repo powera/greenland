@@ -134,6 +134,10 @@ def _attach(stem: str, suffix: str, palatalizes: bool) -> str:
     suffix's leading "i" (žali + iems -> žaliems).
     """
     if stem.endswith("i") and suffix.startswith("i"):
+        if len(suffix) == 1 or suffix[1] not in _BACK_VOWELS:
+            # Here the i is the ending's own vowel, so č and dž revert:
+            # tuščias -> tušti, tuštiems.
+            return _depalatalize(stem[:-1]) + suffix
         return stem + suffix[1:]
     if palatalizes and len(suffix) > 1 and suffix[0] == "i" and suffix[1] in _BACK_VOWELS:
         return palatalize_final(stem) + suffix

@@ -91,7 +91,7 @@ class TestLithuanianMechanicalDeclension(unittest.TestCase):
         self.assertEqual(fem["vocative_singular"], "naktie")
         self.assertEqual(fem["instrumental_singular"], "naktimi")
         self.assertEqual(fem["dative_singular"], "nakčiai")
-        self.assertEqual(fem["genitive_plural"], "nakčių")
+        self.assertEqual(fem["genitive_plural"], "naktų")
 
     def test_non_dental_stems_are_unchanged(self) -> None:
         forms = decline_noun("traukinys")

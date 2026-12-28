@@ -39,6 +39,38 @@ _IRREGULAR_NOUNS: Set[str] = {
 }
 
 
+# Regular nouns that end like the definite forms refused below.
+_NOT_DEFINITE_NOUNS: Set[str] = {"ausis", "hasis", "sausis"}
+
+# Feminine -is nouns whose genitive plural is hard: šaknų, not *šaknių.
+_HARD_GENITIVE_PLURAL: Set[str] = {"naktis", "obelis", "šaknis", "žąsis"}
+
+# -jas nouns that are not agents take -yje in the locative: vėjyje.
+_JAS_LOCATIVE_YJE: Set[str] = {"kraujas", "vėjas"}
+_AGENT_JAS_ENDINGS: tuple[str, ...] = ("tojas", "ėjas")
+
+# -jus nouns decline like sūnus in the singular but take the -ai plural:
+# muziejai, muziejams, not *muziejūs, *muziejums.
+_JUS_PLURAL_SUFFIXES: Dict[str, str] = {
+    "nominative": "ai",
+    "genitive": "ų",
+    "dative": "ams",
+    "accusative": "us",
+    "instrumental": "ais",
+    "locative": "uose",
+    "vocative": "ai",
+}
+
+
+def _is_definite_noun(noun: str) -> bool:
+    """True for definite adjectives and reflexive nouns used as nouns.
+
+    miegamasis, tikintysis and mokymasis have paradigms of their own
+    (miegamojo, tikinčiojo, mokymosi) that no table here builds.
+    """
+    return noun.endswith(("asis", "usis", "ysis")) and noun not in _NOT_DEFINITE_NOUNS
+
+
 @dataclass(frozen=True)
 class DeclensionPattern:
     """Suffix table for a regular declension class."""
@@ -298,6 +330,9 @@ def _find_pattern(
         ]
         if len(gender_matches) == 1:
             return gender_matches[0]
+        # dėdė and kolega are masculine but decline like any -ė / -a noun.
+        if grammatical_gender == "masculine" and normalized_noun.endswith(("ė", "a")):
+            return matching_patterns[0]
         return None
 
     if len(matching_patterns) == 1:
@@ -328,6 +363,8 @@ def decline_noun(
     normalized_noun = noun.strip().lower()
     if not normalized_noun or normalized_noun in _IRREGULAR_NOUNS:
         return None
+    if "/" in normalized_noun or _is_definite_noun(normalized_noun):
+        return None
 
     if number_type and number_type != NounNumberType.REGULAR.value:
         return None
@@ -349,9 +386,24 @@ def decline_noun(
         forms[f"{case_name}_singular"] = _join(stem, palatalized_stem, singular_suffix)
         forms[f"{case_name}_plural"] = _join(stem, palatalized_stem, plural_suffix)
 
+    if normalized_noun.endswith("jas"):
+        forms["vocative_singular"] = stem + "au"
+        if normalized_noun in _JAS_LOCATIVE_YJE:
+            forms["locative_singular"] = stem + "yje"
+        elif normalized_noun.endswith(_AGENT_JAS_ENDINGS):
+            forms["locative_singular"] = stem + "uje"
+        else:
+            # radijas, Tokijas: usage is divided, so the slot is left empty.
+            del forms["locative_singular"]
+    elif normalized_noun.endswith("jus"):
+        for case_name, suffix in _JUS_PLURAL_SUFFIXES.items():
+            forms[f"{case_name}_plural"] = stem + suffix
+    elif normalized_noun in _HARD_GENITIVE_PLURAL:
+        forms["genitive_plural"] = stem + "ų"
+
     forms["number_type"] = NounNumberType.REGULAR.value
     forms["declension_class"] = pattern.class_name
-    forms["gender"] = pattern.gender
+    forms["gender"] = grammatical_gender or pattern.gender
     return forms
 
 
