@@ -875,6 +875,208 @@ _PROCLITIC_TENSES = (
 _KEEPS_IMPERATIVE_D = {"irse"}
 
 
+# Irregular verbs the tables above do not cover.  Which verbs change their stem
+# is lexical (contar -> cuento, but montar -> monto), so nothing in the spelling
+# warns the regular rules off: these are listed so they are declined instead.
+# Their forms have to be stored, and stored forms the rules cannot reproduce
+# are exported to data/release.  To support one, describe it fully in the
+# tables above and remove it here.
+UNSUPPORTED_IRREGULAR_VERBS: Set[str] = {
+    "absolver",
+    "acrecentar",
+    "ahijar",
+    "ahumar",
+    "aislar",
+    "alentar",
+    "aliar",
+    "ansiar",
+    "apacentar",
+    "argüir",
+    "arrendar",
+    "asentar",
+    "asentir",
+    "aserrar",
+    "asir",
+    "ataviar",
+    "aullar",
+    "aventar",
+    "avergonzar",
+    "averiar",
+    "cartografiar",
+    "cegar",
+    "cernir",
+    "chirriar",
+    "cimentar",
+    "cohibir",
+    "colar",
+    "colegir",
+    "concebir",
+    "concernir",
+    "concertar",
+    "condescender",
+    "condoler",
+    "conferir",
+    "conmover",
+    "consolar",
+    "constreñir",
+    "contrariar",
+    "controvertir",
+    "degollar",
+    "demoler",
+    "denegar",
+    "derrengar",
+    "derretir",
+    "desalentar",
+    "desandar",
+    "desaprobar",
+    "descollar",
+    "desconcertar",
+    "descontar",
+    "desenterrar",
+    "desmentir",
+    "desollar",
+    "desplegar",
+    "desterrar",
+    "desteñir",
+    "desvestir",
+    "devolver",
+    "diferir",
+    "discernir",
+    "disentir",
+    "disolver",
+    "distender",
+    "embestir",
+    "encomendar",
+    "enmendar",
+    "ensangrentar",
+    "enterrar",
+    "envolver",
+    "equivaler",
+    "erguir",
+    "errar",
+    "escarmentar",
+    "escocer",
+    "esforzar",
+    "esquiar",
+    "estregar",
+    "estreñir",
+    "expedir",
+    "expiar",
+    "extraviar",
+    "fotografiar",
+    "fregar",
+    "hastiar",
+    "heder",
+    "henchir",
+    "hender",
+    "hendir",
+    "herrar",
+    "holgar",
+    "hollar",
+    "inferir",
+    "ingerir",
+    "injerir",
+    "interferir",
+    "inventariar",
+    "investir",
+    "malcriar",
+    "malherir",
+    "maullar",
+    "moler",
+    "pervertir",
+    "piar",
+    "placer",
+    "plegar",
+    "poblar",
+    "podrir",
+    "presentir",
+    "prevaler",
+    "proferir",
+    "prohibir",
+    "promover",
+    "proseguir",
+    "pudrir",
+    "reasentar",
+    "recalentar",
+    "recomenzar",
+    "recontar",
+    "recostar",
+    "reelegir",
+    "reenviar",
+    "reforzar",
+    "regir",
+    "rehusar",
+    "reimprimir",
+    "remendar",
+    "remover",
+    "renegar",
+    "renovar",
+    "replegar",
+    "repoblar",
+    "reprobar",
+    "requerir",
+    "resentir",
+    "resonar",
+    "restregar",
+    "retorcer",
+    "reunir",
+    "reventar",
+    "revertir",
+    "revestir",
+    "revolver",
+    "segar",
+    "sembrar",
+    "serrar",
+    "soldar",
+    "soltar",
+    "sosegar",
+    "soterrar",
+    "subarrendar",
+    "subvertir",
+    "telegrafiar",
+    "temblar",
+    "tender",
+    "tentar",
+    "transferir",
+    "trascender",
+    "travestir",
+    "trocar",
+    "tronar",
+    "volcar",
+    "yacer",
+    "zaherir",
+}
+
+# Families whose participle is irregular: descrito, descubierto, reabierto,
+# disuelto, devuelto.
+_IRREGULAR_PARTICIPLE_SUFFIXES = ("scribir", "cubrir", "abrir", "solver", "volver")
+
+# Not "pre": presentar is regular, not pre + sentar.
+_PRODUCTIVE_PREFIXES = ("re", "des", "sobre", "sub")
+
+
+def is_unsupported_irregular(infinitive: str) -> bool:
+    """True for an irregular verb the conjugator must decline rather than guess.
+
+    Besides the listed verbs this catches irregular-participle compounds and a
+    prefixed stem-changer that is not in the table itself (redormir).  Expects
+    a non-reflexive infinitive.
+    """
+    inf = infinitive.lower().strip()
+    if inf in UNSUPPORTED_IRREGULAR_VERBS:
+        return True
+    if inf in IRREGULAR_PAST_PARTICIPLES:
+        return False
+    if inf.endswith(_IRREGULAR_PARTICIPLE_SUFFIXES):
+        return True
+    if _is_registered(inf) or get_compound_base(inf) is not None:
+        return False
+    return any(
+        inf.startswith(prefix) and inf[len(prefix) :] in STEM_CHANGING_VERBS
+        for prefix in _PRODUCTIVE_PREFIXES
+    )
+
+
 def is_reflexive(infinitive: str) -> bool:
     """True if ``infinitive`` is a pronominal infinitive such as ``levantarse``."""
     inf = infinitive.lower().strip()
@@ -981,7 +1183,8 @@ def conjugate(infinitive: str) -> Optional[Dict[str, str]]:
       2s_imperative, 3s_imperative, 1p_imperative, 2p_imperative, 3p_imperative,
       infinitive, gerund, past_participle
 
-    Returns None if the infinitive is not a recognised Spanish verb form.
+    Returns None if the infinitive is not a recognised Spanish verb form, or is
+    an irregular verb the tables do not cover.
     """
     inf = infinitive.lower().strip()
     if is_reflexive(inf):
@@ -989,6 +1192,9 @@ def conjugate(infinitive: str) -> Optional[Dict[str, str]]:
 
     verb_class = get_verb_class(inf)
     if verb_class is None:
+        return None
+
+    if is_unsupported_irregular(inf):
         return None
 
     if inf in EIR_VERBS:

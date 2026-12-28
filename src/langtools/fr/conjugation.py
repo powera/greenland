@@ -20,9 +20,10 @@ Regular patterns handled:
 
 Note: Some -ir verbs belong to the third group (e.g. partir, dormir)
 and do NOT follow the -iss- pattern.  These are included in the
-irregular verbs table.  If an -ir verb is not in the table, the
-second-group (-iss-) rules are applied, which may be incorrect for
-third-group -ir verbs.
+irregular verbs table.  An irregular verb that is not in the table is
+declined (see ``is_unsupported_irregular``), never conjugated as if it were
+regular: its forms have to be stored, and stored forms the rules cannot
+reproduce are exported to data/release.
 
 Usage:
     from langtools.fr.conjugation import conjugate
@@ -560,7 +561,6 @@ _COMPOUND_VERBS: Dict[str, Tuple[str, str]] = {
     # dire family (only redire; contredire/interdire differ in 2p)
     "redire": ("re", "dire"),
     # écrire family
-    "décrire": ("dé", "écrire"),
     "réécrire": ("ré", "écrire"),
     # lire family
     "relire": ("re", "lire"),
@@ -916,6 +916,68 @@ del _verb, _entry, _prefix, _base, _strip
 # ---------------------------------------------------------------------------
 
 
+# The -re verbs that follow vendre.  Every other -re verb is irregular.
+_REGULAR_RE_ENDINGS = ("andre", "endre", "ondre", "erdre", "ordre")
+
+# Third-group -ir families.  The third group is closed (new -ir verbs all take
+# -iss-), so matching its endings is enough to tell the two groups apart.
+_IRREGULAR_IR_ENDINGS = (
+    "oir",
+    "enir",
+    "quérir",
+    "férir",
+    "courir",
+    "mourir",
+    "ouvrir",
+    "ffrir",
+    "cueillir",
+    "aillir",
+    "bouillir",
+    "dormir",
+    "mentir",
+    "sentir",
+    "repentir",
+    "partir",
+    "sortir",
+    "servir",
+    "vêtir",
+    "fuir",
+    "gésir",
+    "haïr",
+    "ouïr",
+)
+
+# Second-group verbs that happen to end like one of the families above.
+_REGULAR_IR_LOOKALIKES = frozenset(
+    {
+        "asservir",
+        "assortir",
+        "impartir",
+        "jaillir",
+        "rejaillir",
+        "réassortir",
+        "répartir",
+    }
+)
+
+
+def is_unsupported_irregular(infinitive: str) -> bool:
+    """True for an irregular verb the tables do not cover.
+
+    The regular rules would produce plausible non-words for these (il ri, nous
+    mentissons), so the conjugator declines them.  Expects a non-reflexive
+    infinitive.
+    """
+    verb = infinitive.strip()
+    if verb in _IRREGULAR_FORMS:
+        return False
+    if verb.endswith("re"):
+        return not verb.endswith(_REGULAR_RE_ENDINGS) or verb.endswith("prendre")
+    if verb.endswith(("ir", "ïr")):
+        return verb.endswith(_IRREGULAR_IR_ENDINGS) and verb not in _REGULAR_IR_LOOKALIKES
+    return False
+
+
 def conjugate(infinitive: str) -> Optional[Dict[str, str]]:
     """Conjugate a French verb, returning a ``{form_key: form}`` dict or ``None``.
 
@@ -939,7 +1001,8 @@ def conjugate_detailed(infinitive: str) -> Tuple[VerbConjugation, bool]:
 
     Returns ``(VerbConjugation, True)`` on success, or
     ``(VerbConjugation(word=infinitive), False)`` when the verb
-    cannot be conjugated (unrecognised ending, etc.).
+    cannot be conjugated (unrecognised ending, or an irregular verb the
+    tables do not cover).
 
     The function checks, in order:
       1. Hard-coded irregular and compound verbs
@@ -947,9 +1010,8 @@ def conjugate_detailed(infinitive: str) -> Tuple[VerbConjugation, bool]:
       3. Regular second-group (-ir, with -iss-)
       4. Regular third-group  (-re)
 
-    For -ir verbs not in the irregular table, second-group rules are
-    applied.  Third-group -ir verbs (e.g. *partir*) must be in the
-    irregular table to be conjugated correctly.
+    Irregular -ir and -re verbs missing from the tables are declined between
+    steps 1 and 2 rather than conjugated by the regular rules.
     """
     verb = infinitive.strip().replace("’", "'")
     base_verb = verb[3:] if verb.startswith("se ") else verb[2:] if verb.startswith("s'") else None
@@ -1018,6 +1080,9 @@ def conjugate_detailed(infinitive: str) -> Tuple[VerbConjugation, bool]:
             True,
         )
 
+    if is_unsupported_irregular(verb):
+        return VerbConjugation(word=verb), False
+
     # 2. Regular -er
     if verb.endswith("er") and len(verb) > 2:
         return (
@@ -1036,8 +1101,8 @@ def conjugate_detailed(infinitive: str) -> Tuple[VerbConjugation, bool]:
             VerbConjugation(
                 word=verb,
                 forms=_conjugate_ir(verb),
-                confidence=0.8,
-                notes="regular -ir (assumed second group)",
+                confidence=1.0,
+                notes="regular -ir (second group)",
             ),
             True,
         )
@@ -1048,7 +1113,7 @@ def conjugate_detailed(infinitive: str) -> Tuple[VerbConjugation, bool]:
             VerbConjugation(
                 word=verb,
                 forms=_conjugate_re(verb),
-                confidence=0.8,
+                confidence=1.0,
                 notes="regular -re",
             ),
             True,

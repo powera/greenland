@@ -514,8 +514,8 @@ class TestConjugateSafe(unittest.TestCase):
             self.assertEqual(warnings, [], verb)
 
     def test_warning_for_lexically_ambiguous_iar(self) -> None:
-        """cambiar glides but enviar accents; an unlisted -iar verb is a guess."""
-        forms, warnings = conjugate_safe("chirriar")
+        """cambiar glides but enviar accents, so an unlisted -iar verb is flagged."""
+        forms, warnings = conjugate_safe("cambiar")
         self.assertIn("1s_present", forms)
         self.assertEqual(len(warnings), 1)
 
