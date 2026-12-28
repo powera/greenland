@@ -295,8 +295,8 @@ class TestRegularIrVerbs(_ConjugationTestBase):
     def test_ir_confidence(self) -> None:
         conjugation, ok = conjugate_detailed("choisir")
         self.assertTrue(ok)
-        self.assertEqual(conjugation.confidence, 0.8)
-        self.assertIn("assumed second group", conjugation.notes or "")
+        self.assertEqual(conjugation.confidence, 1.0)
+        self.assertIn("second group", conjugation.notes or "")
 
 
 class TestRegularReVerbs(_ConjugationTestBase):
