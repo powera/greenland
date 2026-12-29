@@ -9,7 +9,9 @@ from sqlalchemy.orm import Session
 
 from scripts.apply_review_fixes import ALREADY, APPLIED, CHANGED, REJECTED, apply_rows
 from storage.crud.grammar_fact import add_grammar_fact, get_grammar_fact_value
+from storage.crud.uncertain_llm_result import get_uncertain_llm_result
 from storage.models.schema import Base, DerivativeForm, Lemma, LemmaTranslation
+from storage.models.uncertain_llm_result import TOPIC_TRANSLATION
 from storage.translation_helpers import get_translation
 
 
@@ -63,6 +65,18 @@ def test_respelling_keeps_the_facts(session: Session) -> None:
     assert outcomes[APPLIED] == 1
     assert get_translation(session, teacher, "lt") == "Mokytojas"
     assert get_grammar_fact_value(session, teacher.id, "lt", "grammatical_gender") == "masculine"
+
+
+def test_deleting_a_translation_leaves_a_note(session: Session) -> None:
+    teacher = session.query(Lemma).one()
+    row = {**_row("delete_translation", "mokytojas"), "note": "try dėstytojas"}
+    assert apply_rows(session, [row])[APPLIED] == 1
+    assert get_translation(session, teacher, "lt") is None
+    assert _stored(session) == {}
+    assert get_grammar_fact_value(session, teacher.id, "lt", "grammatical_gender") is None
+    noted = get_uncertain_llm_result(session, TOPIC_TRANSLATION, "lt", lemma_id=teacher.id)
+    assert noted is not None and "try dėstytojas" in (noted.note or "")
+    assert apply_rows(session, [row]) == {ALREADY: 1}
 
 
 def test_refused_translation_is_skipped(session: Session) -> None:

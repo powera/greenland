@@ -22,6 +22,9 @@ english / note for the reader.  Actions:
 * ``respell_translation`` -- for the same word written properly ("der Flur" ->
   "Flur"): like ``set_translation``, but the facts and variants stay, and the
   forms are corrected.
+* ``delete_translation`` -- for a wrong word with no agreed replacement: removes
+  the translation with its facts, forms and variants, and records ``note`` so
+  the next populate leaves it for another model or a person.
 * ``set_fact`` -- ``field`` is the fact type; an empty ``old_value`` means there
   was no fact, an empty ``new_value`` deletes it.
 * ``not_comparable`` -- drops the comparative and superlative and marks both
@@ -64,7 +67,7 @@ from storage.crud.variant_form import delete_variant
 from storage.models.grammar_fact import GrammarFact
 from storage.models.schema import DerivativeForm, Lemma
 from storage.models.variant_form import VariantForm
-from storage.translation_helpers import get_translation, set_translation
+from storage.translation_helpers import get_translation, remove_translation, set_translation
 from storage.translation_rules import TranslationRejectedError
 from words.mechanical_forms import (
     build_for_lemma,
@@ -88,6 +91,7 @@ ACTION_ORDER = (
     "set_level",
     "set_translation",
     "respell_translation",
+    "delete_translation",
     "set_fact",
     "not_comparable",
     "set_concept_fact",
@@ -125,6 +129,49 @@ def _forms(session: Session, lemma: Lemma, language: str) -> List[DerivativeForm
     return forms
 
 
+def _clear_word_data(session: Session, lemma: Lemma, language: str) -> None:
+    """Remove the facts, forms and variants of a word being replaced."""
+    fact_types = [
+        fact.fact_type
+        for fact in session.query(GrammarFact).filter_by(lemma_id=lemma.id, language_code=language)
+    ]
+    for fact_type in fact_types:
+        _write_fact(session, lemma, language, fact_type, "")
+    for form in _forms(session, lemma, language):
+        delete_derivative_form(session, form.id, source=SOURCE)
+    variants = {
+        (variant.variant_kind, variant.variant_key)
+        for variant in session.query(VariantForm).filter_by(
+            lemma_id=lemma.id, language_code=language
+        )
+    }
+    for kind, key in variants:
+        delete_variant(session, lemma, key, language, kind, source=SOURCE)
+
+
+def _delete_translation(session: Session, lemma: Lemma, row: Dict[str, str]) -> str:
+    language = row["language"]
+    current = get_translation(session, lemma, language) or ""
+    if not current:
+        return ALREADY
+    if current != row["old_value"]:
+        return CHANGED
+    remove_translation(
+        session, lemma, language, f"review removed {current!r}: {row.get('note') or 'wrong'}"
+    )
+    log_translation_change(
+        session=session,
+        source=SOURCE,
+        operation_type="translation",
+        lemma_id=lemma.id,
+        language_code=language,
+        old_translation=current,
+        new_translation=None,
+    )
+    _clear_word_data(session, lemma, language)
+    return APPLIED
+
+
 def _set_translation(session: Session, lemma: Lemma, row: Dict[str, str]) -> str:
     language, new = row["language"], row["new_value"]
     current = get_translation(session, lemma, language) or ""
@@ -148,22 +195,7 @@ def _set_translation(session: Session, lemma: Lemma, row: Dict[str, str]) -> str
     )
     if row["action"] == "respell_translation":
         return APPLIED
-    fact_types = [
-        fact.fact_type
-        for fact in session.query(GrammarFact).filter_by(lemma_id=lemma.id, language_code=language)
-    ]
-    for fact_type in fact_types:
-        _write_fact(session, lemma, language, fact_type, "")
-    for form in _forms(session, lemma, language):
-        delete_derivative_form(session, form.id, source=SOURCE)
-    variants = {
-        (variant.variant_kind, variant.variant_key)
-        for variant in session.query(VariantForm).filter_by(
-            lemma_id=lemma.id, language_code=language
-        )
-    }
-    for kind, key in variants:
-        delete_variant(session, lemma, key, language, kind, source=SOURCE)
+    _clear_word_data(session, lemma, language)
     return APPLIED
 
 
@@ -174,6 +206,9 @@ def _apply_row(session: Session, lemma: Lemma, row: Dict[str, str]) -> str:
 
     if action in ("set_translation", "respell_translation"):
         return _set_translation(session, lemma, row)
+
+    if action == "delete_translation":
+        return _delete_translation(session, lemma, row)
 
     if action == "not_comparable":
         if all(

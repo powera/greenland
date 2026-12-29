@@ -50,8 +50,9 @@ variants. Report a level or subtype only if it is absurd.
 - A natural phrase, just because it is not a single word.
 - "common" gender in French or Spanish; two lemmas sharing one translation when
   the language really uses one word.
-- es-419: a word that is normal in much of Latin America is fine even if some
-  countries prefer another.
+- es-419: a word that is normal in Mexico is fine (popote, rastrillo, cerillo),
+  even if other countries prefer another. Where countries differ and one word has
+  to be chosen, suggest the Mexican one.
 - Chinese adjectives with or without 的.
 - Multi-word verbs whose facts hold only the head verb (švęsti for
   "džiaugsmingai švęsti"): an open convention question.

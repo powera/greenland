@@ -32,6 +32,10 @@ audio path migration, live in root-level `migrations/`.
   grammar-fact and form fixes. Shows every change and rolls back unless
   `--execute` is given, which backs up the database first. Rows whose data has
   changed since the review are skipped, so a file can be rerun safely.
+- `merge_duplicate_lemmas.py`: fold duplicate lemmas together from a reviewed TSV
+  of `keep_guid` / `remove_guid` pairs. Prints each pair side by side unless
+  `--execute` is given, which backs up once and merges the rows marked `yes`
+  through a running Barsukas.
 
 ## Vocabulary maintenance
 
