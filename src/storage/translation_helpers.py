@@ -21,11 +21,18 @@ from typing import Any, Dict, List, Optional, Tuple
 
 from sqlalchemy.orm import Session
 
-from storage.crud.uncertain_llm_result import clear_uncertain_llm_result
+from storage.crud.uncertain_llm_result import (
+    clear_uncertain_llm_result,
+    record_uncertain_llm_result,
+)
 from storage.models.schema import AudioQualityReview, Lemma, LemmaTranslation
 from storage.translation_charset import clean_translation_text
 from storage.translation_rules import validate_translation
-from storage.models.uncertain_llm_result import TOPIC_DEFINITION, TOPIC_TRANSLATION
+from storage.models.uncertain_llm_result import (
+    REASON_REJECTED,
+    TOPIC_DEFINITION,
+    TOPIC_TRANSLATION,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -865,6 +872,39 @@ def set_translation(
     )
 
     return old_translation, translation
+
+
+def remove_translation(session: Session, lemma: Lemma, lang_code: str, note: str) -> Optional[str]:
+    """Take away a translation judged wrong, leaving the language missing.
+
+    *note* says why, and what was suggested instead.  It is kept as an
+    uncertain result, so the ordinary populate pass does not ask the same model
+    again; ``--retry-uncertain`` (with another model) or a hand edit fills it.
+
+    Audio for the old text is marked for replacement.  The word's facts, forms
+    and variants are the caller's to remove.  Flushes; the caller commits.
+
+    Returns:
+        The text removed, or None if there was no translation.
+    """
+    if lang_code == "en" or lang_code not in LANGUAGE_FIELDS:
+        raise ValueError(f"Cannot remove a translation for language code: {lang_code}")
+    row = (
+        session.query(LemmaTranslation)
+        .filter_by(lemma_id=lemma.id, language_code=LANGUAGE_FIELDS[lang_code][0])
+        .first()
+    )
+    if row is None or not row.translation:
+        return None
+    removed: str = row.translation
+    invalidate_audio_for_translation_change(session, lemma.guid, lang_code, removed, "")
+    session.delete(row)
+    session.flush()
+    session.expire(lemma, ["translations"])
+    record_uncertain_llm_result(
+        session, TOPIC_TRANSLATION, lang_code, REASON_REJECTED, note, lemma_id=lemma.id
+    )
+    return removed
 
 
 def ensure_english_translation(session: Session, lemma: Lemma) -> bool:

@@ -1521,6 +1521,11 @@ def add_sense_endpoint() -> ResponseReturnValue:
     )
 
 
+def _same_spelling(first: str, second: str) -> bool:
+    """Whether two words differ only in case or in the style of apostrophe."""
+    return first.replace("’", "'").casefold() == second.replace("’", "'").casefold()
+
+
 @bp.route("/v1/lemma/<main_guid>/merge-synonym/<synonym_guid>", methods=["POST"])
 @mirrored_facade("/api/v1/lemma/<main_guid>/merge-synonym/<synonym_guid>", "POST")
 @mirrored_facade("/api/v1/lemma/<main_guid>/merge-synonym/<synonym_guid>", "POST")
@@ -1579,6 +1584,14 @@ def merge_lemma_synonym(main_guid: str, synonym_guid: str) -> ResponseReturnValu
         # Where both lemmas share a translation, a synonym form would only
         # repeat the main lemma's own translation.
         if language_code in matched_language_set:
+            continue
+        # Nor is a word a synonym of itself, or of its other apostrophe.
+        main_text = (
+            main_lemma.lemma_text
+            if language_code == "en"
+            else main_translations.get(language_code, "")
+        )
+        if _same_spelling(synonym_text, main_text):
             continue
         if _main_has_synonym(main_lemma.id, language_code, synonym_text):
             existing_synonyms.append({"language_code": language_code, "text": synonym_text})
