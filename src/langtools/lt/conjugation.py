@@ -69,7 +69,8 @@ _BUTI_FORMS: Dict[str, str] = {
 # lis, įsigis.  Lexical, so listed: siūti, ryti and vyti keep theirs (siūs), as
 # do suffixed verbs (daryti -> darys).
 _SHORTENING_FUTURE = re.compile(
-    r"(?:ap|api|at|ati|į|iš|nu|pa|par|per|pra|pri|su|už)?(?:si)?" r"(?:bū|džiū|griū|pū|žū|gy|ly)ti"
+    r"(?:ap|api|at|ati|į|iš|nu|pa|par|per|pra|pri|su|už)?(?:si)?"
+    r"(?:bū|džiū|griū|kliū|pū|žū|gy|ly)ti"
 )
 
 # Verbs with no first or second person and no imperative.

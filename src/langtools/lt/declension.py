@@ -43,7 +43,20 @@ _IRREGULAR_NOUNS: Set[str] = {
 _NOT_DEFINITE_NOUNS: Set[str] = {"ausis", "hasis", "sausis"}
 
 # Feminine -is nouns whose genitive plural is hard: šaknų, not *šaknių.
-_HARD_GENITIVE_PLURAL: Set[str] = {"naktis", "obelis", "šaknis", "žąsis"}
+_HARD_GENITIVE_PLURAL: Set[str] = {
+    "debesis",
+    "krūtis",
+    "naktis",
+    "obelis",
+    "pušis",
+    "šaknis",
+    "šlaunis",
+    "žąsis",
+}
+
+# Masculine nouns that decline like the feminine -is class, but with a dative
+# in -iui: žvėries, žvėrys, žvėriui.
+_MASCULINE_I_STEMS: Set[str] = {"debesis", "žvėris"}
 
 # -jas nouns that are not agents take -yje in the locative: vėjyje.
 _JAS_LOCATIVE_YJE: Set[str] = {"kraujas", "vėjas"}
@@ -324,6 +337,9 @@ def _find_pattern(
     if not matching_patterns:
         return None
 
+    if normalized_noun in _MASCULINE_I_STEMS:
+        return next(pattern for pattern in matching_patterns if pattern.class_name == "fem_is")
+
     if grammatical_gender:
         gender_matches = [
             pattern for pattern in matching_patterns if pattern.gender == grammatical_gender
@@ -401,9 +417,14 @@ def decline_noun(
     elif normalized_noun in _HARD_GENITIVE_PLURAL:
         forms["genitive_plural"] = stem + "ų"
 
+    gender = grammatical_gender or pattern.gender
+    if normalized_noun in _MASCULINE_I_STEMS:
+        gender = "masculine"
+        forms["dative_singular"] = stem + "iui"
+
     forms["number_type"] = NounNumberType.REGULAR.value
     forms["declension_class"] = pattern.class_name
-    forms["gender"] = grammatical_gender or pattern.gender
+    forms["gender"] = gender
     return forms
 
 

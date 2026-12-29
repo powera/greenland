@@ -34,6 +34,7 @@ Usage:
         print(result.forms["3p_future"])   # "parleront"
 """
 
+import re
 from typing import Dict, List, Optional, Tuple
 
 from langtools.fr.types import VerbConjugation
@@ -58,6 +59,10 @@ _SILENT_PRESENT_INDICES = {0, 1, 2, 5}  # je, tu, il/elle, ils/elles
 
 # Vowels (including accented forms and y) used when detecting -er stem changes.
 _VOWELS = "aàâäeéèêëiîïoôöuùûüy"
+
+# é before a consonant group that opens the next syllable changes like é before
+# a single consonant: célébrer -> célèbre, sécher -> sèche, régner -> règne.
+_E_ACUTE_STEM = re.compile(r"é(?:[bcdfgptv][rl]|ch|gn|gu|qu)$")
 
 # -eler / -eter verbs that take è (gèle) rather than doubling their
 # consonant (appelle).  Everything else in -eler/-eter doubles.
@@ -186,7 +191,10 @@ def _conjugate_er(infinitive: str) -> Dict[str, str]:
     # followed by exactly one consonant before the -er ending.  A stem ending
     # in two consonants (rester) keeps its stable /ɛ/ and never changes.
     change: Optional[str] = None  # "grave" (e->è) | "acute" (é->è) | "double"
-    if len(stem) >= 2 and stem[-2] in ("e", "é") and _is_consonant(stem[-1]):
+    acute_ending = _E_ACUTE_STEM.search(stem)
+    if acute_ending:
+        change = "acute"
+    elif len(stem) >= 2 and stem[-2] in ("e", "é") and _is_consonant(stem[-1]):
         if stem[-2] == "é":
             change = "acute"
         elif stem.endswith(("el", "et")):
@@ -195,7 +203,9 @@ def _conjugate_er(infinitive: str) -> Dict[str, str]:
             change = "grave"
 
     # Stems used by the various changes (only meaningful when ``change`` set).
-    grave_stem = stem[:-2] + "è" + stem[-1]  # lev -> lèv ; préfér -> préfèr
+    # lev -> lèv ; préfér -> préfèr ; célébr -> célèbr
+    vowel_index = acute_ending.start() if acute_ending else len(stem) - 2
+    grave_stem = stem[:vowel_index] + "è" + stem[vowel_index + 1 :]
     double_stem = stem + stem[-1:]  # appel -> appell ; jet -> jett
 
     def _present_stem(index: int, ending: str) -> str:

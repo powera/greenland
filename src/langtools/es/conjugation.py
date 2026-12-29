@@ -1170,7 +1170,27 @@ def get_stem(infinitive: str) -> str:
     return inf[:-2]
 
 
+# Since 2010 the forms of these verbs with one written syllable carry no
+# accent: crie, crio, criais (but crían, criaré).
+_MONOSYLLABIC_IAR_VERBS: Set[str] = {"criar", "fiar", "guiar", "liar"}
+_MONOSYLLABIC_SLOTS = (
+    "1s_preterite",
+    "3s_preterite",
+    "2p_present",
+    "2p_subjunctive_present",
+)
+
+
 def conjugate(infinitive: str) -> Optional[Dict[str, str]]:
+    """Conjugate a Spanish verb; see :func:`_conjugate` for the form keys."""
+    forms = _conjugate(infinitive)
+    if forms is not None and infinitive.lower().strip() in _MONOSYLLABIC_IAR_VERBS:
+        for slot in _MONOSYLLABIC_SLOTS:
+            forms[slot] = strip_accents(forms[slot])
+    return forms
+
+
+def _conjugate(infinitive: str) -> Optional[Dict[str, str]]:
     """Conjugate a Spanish verb, returning a dict of form_key → form.
 
     Form keys match VerbConjugation.ALL_FORMS from langtools.es.types:

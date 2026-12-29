@@ -67,6 +67,8 @@ _IRREGULAR: Dict[str, Dict[str, str]] = {
     "contigu": _table("contigu", "contiguë", "contigus", "contiguës"),
     "andalou": _table("andalou", "andalouse", "andalous", "andalouses"),
     "hébreu": _table("hébreu", "hébraïque", "hébreux", "hébraïques"),
+    # A noun or infinitive used as a modifier does not agree: les billets aller.
+    "aller": _table("aller", "aller", "aller", "aller"),
     "final": _table("final", "finale", "finaux", "finales"),
     "dû": _table("dû", "due", "dus", "dues"),
 }
