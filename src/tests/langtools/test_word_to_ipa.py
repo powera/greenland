@@ -4,7 +4,9 @@ from typing import Optional
 
 import pytest
 
+from langtools.it import ipa_rules as it_rules
 from langtools.fr.ipa_rules import FINAL_CONSONANT, VERB_ENT
+from langtools.ko.ipa_rules import TENSING
 from langtools.lt.ipa_rules import STRESS
 from langtools.word_to_ipa import ipa_rules_available, word_to_ipa
 
@@ -126,7 +128,98 @@ def test_lithuanian_sounds(word: str, expected: str) -> None:
     assert _ipa("lt", word) == expected
 
 
-@pytest.mark.parametrize("language", ["es", "fr", "lt"])
+@pytest.mark.parametrize(
+    "word, expected",
+    [
+        ("città", "tʃitˈta"),
+        ("pizza", "ˈpittsa"),
+        ("azzurro", "adˈdzurro"),
+        ("famiglia", "faˈmiʎa"),
+        ("scienza", "ˈʃɛntsa"),
+        ("farmacia", "farmaˈtʃia"),
+        ("storia", "ˈstɔrja"),
+        ("telefono", "teˈlɛfono"),
+        ("organizzazione", "orɡaniddzaˈtsjone"),
+        ("trentadue", "trentaˈdue"),
+    ],
+)
+def test_italian(word: str, expected: str) -> None:
+    result = word_to_ipa("it", word)
+    assert result is not None
+    assert result.ipa == expected
+    assert result.uncertain == ()
+
+
+def test_italian_flags_open_vowel() -> None:
+    result = word_to_ipa("it", "oggi")
+    assert result is not None and it_rules.OPEN_VOWEL in result.uncertain
+
+
+@pytest.mark.parametrize(
+    "word, european, brazilian",
+    [
+        ("cidade", "siˈdadɨ", "siˈdadʒi"),
+        ("escola", "ˈʃkɔlɐ", "esˈkɔlɐ"),
+        ("azul", "ɐˈzul", "aˈzuw"),
+        ("português", "puɾtuˈɡeʃ", "poɾtuˈɡes"),
+        ("leite", "ˈlɐjtɨ", "ˈlejtʃi"),
+        ("homem", "ˈomɐ̃j̃", "ˈomẽj̃"),
+        ("igual", "iˈɡwal", "iˈɡwaw"),
+        ("rainha", "ʁɐˈiɲɐ", "ʁaˈiɲɐ"),
+        ("pão", "pɐ̃w̃", "pɐ̃w̃"),
+    ],
+)
+def test_portuguese(word: str, european: str, brazilian: str) -> None:
+    assert _ipa("pt", word) == european
+    assert _ipa("pt-br", word) == brazilian
+
+
+@pytest.mark.parametrize(
+    "word, expected",
+    [
+        ("güzel", "ɡyˈzel"),
+        ("dağ", "daː"),
+        ("doğum", "doˈum"),
+        ("İstanbul", "isˈtanbul"),
+        ("Irak", "ɯˈɾak"),
+        ("Almanya", "alˈmanja"),
+    ],
+)
+def test_turkish(word: str, expected: str) -> None:
+    assert _ipa("tr", word) == expected
+
+
+@pytest.mark.parametrize(
+    "word, said",
+    [
+        ("학교", "학꾜"),
+        ("한국말", "한궁말"),
+        ("같이", "가치"),
+        ("좋다", "조타"),
+        ("많이", "마니"),
+        ("읽고", "일꼬"),
+        ("신라", "실라"),
+        ("없어", "업써"),
+        ("독립", "동닙"),
+        ("꽃이", "꼬치"),
+        ("닫히다", "다치다"),
+        ("맏형", "마텽"),
+        ("앓는", "알른"),
+    ],
+)
+def test_korean_sound_changes(word: str, said: str) -> None:
+    """Each word reads the same as its Standard Pronunciation respelling."""
+    assert _ipa("ko", word) == _ipa("ko", said)
+
+
+def test_korean_symbols_and_tensing_flag() -> None:
+    assert _ipa("ko", "한국말") == "hanɡuŋmal"
+    assert _ipa("ko", "시계") == "ɕiɡe"
+    result = word_to_ipa("ko", "갈등")
+    assert result is not None and result.uncertain == (TENSING,)
+
+
+@pytest.mark.parametrize("language", ["es", "fr", "it", "ko", "lt", "pt", "tr"])
 @pytest.mark.parametrize("text", ["USB", "4 x", "", "..."])
 def test_unreadable_text_gives_none(language: str, text: str) -> None:
     assert word_to_ipa(language, text) is None

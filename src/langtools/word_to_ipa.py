@@ -2,7 +2,9 @@
 
 ``word_to_ipa(language, text)`` dispatches to ``langtools.<lang>.ipa_rules``.
 It is for languages whose spelling mostly determines the pronunciation, and it
-makes no LLM calls.  English is absent on purpose: its spelling does not.
+makes no LLM calls.  English is absent on purpose: its spelling does not.  So
+are German and Dutch, where vowel length, stress and final devoicing depend on
+splitting compounds first, and Swedish, whose pitch accent is not written.
 
 The transcriptions are broad (phonemic) and carry no slashes.  A rule set
 returns ``None`` for text it cannot read, such as an acronym or a digit, and
@@ -22,7 +24,7 @@ from langtools.dialect_overrides import get_base_language
 
 #: Languages with an ``ipa_rules`` module.  Dialects use their parent's module,
 #: which receives the full code.
-IPA_RULE_LANGUAGES = frozenset({"es", "fr", "lt"})
+IPA_RULE_LANGUAGES = frozenset({"es", "fr", "it", "ko", "lt", "pt", "tr"})
 
 # Two capitals together mean an acronym (USB) or a Roman numeral (XIX).
 _ACRONYM = re.compile(r"[^\W\d_]*[A-ZÀ-ÖØ-Þ]{2}")
@@ -55,6 +57,9 @@ def word_to_ipa(language: str, text: str) -> Optional[IpaResult]:
     normalized = unicodedata.normalize("NFC", text).strip().replace("’", "'")
     if not normalized or _ACRONYM.search(normalized):
         return None
+    if base_language == "tr":
+        # Turkish pairs İ with i and I with ı, which str.lower() does not know.
+        normalized = normalized.replace("İ", "i").replace("I", "ı")
     rules = import_module(f"langtools.{base_language}.ipa_rules")
     result: Optional[IpaResult] = rules.text_to_ipa(normalized.lower(), language)
     return result
