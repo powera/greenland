@@ -78,16 +78,19 @@ _PAST_PARTICIPLE_TABLE: _Table = (
     "usios usių usioms usias usiomis usiose usios".split(),
 )
 
-# Forms the class table gets wrong, keyed by adjective then form key.
-# "didelis" takes the ia-stem plural (dideli, dideliems) rather than the
-# io-stem one (*dideliai, *dideliams).
-_IRREGULAR_FORMS: Dict[str, Dict[str, str]] = {
-    "didelis": {
-        "nominative_plural_m": "dideli",
-        "dative_plural_m": "dideliems",
-        "vocative_plural_m": "dideli",
-    },
+# "didelis" and every comparative take the ia-stem masculine plural (dideli,
+# dideliems; pranašesni, pranašesniems) rather than the io-stem one of
+# "medinis" (*dideliai, *dideliams).
+_IA_PLURAL_ENDINGS: Tuple[str, ...] = ("didelis", "esnis")
+_IA_PLURAL_SUFFIXES: Dict[str, str] = {
+    "nominative_plural_m": "i",
+    "dative_plural_m": "iems",
+    "vocative_plural_m": "i",
 }
+
+# Stored as adjectives but not declined as any: a genitive used as a modifier
+# (dešimties metų amžiaus), and nouns.
+_NOT_ADJECTIVES = frozenset({"amžiaus", "bedarbis", "beprotis"})
 
 # Comparison stems for -is adjectives that do compare: didelis -> didesnis,
 # didžiausias.
@@ -195,7 +198,7 @@ def decline_adjective(
         -> text.  Degree forms are only present for adjectives that compare.
     """
     adjective = adjective.strip()
-    if not _is_safe_word(adjective):
+    if not _is_safe_word(adjective) or adjective in _NOT_ADJECTIVES:
         return None
     classified = _classify(adjective)
     if classified is None:
@@ -214,7 +217,9 @@ def decline_adjective(
     for number, gender, endings in columns:
         for case, ending in zip(_CASES, endings):
             forms[f"{case}_{number}_{gender}"] = _attach(stem, ending, palatalizes)
-    forms.update(_IRREGULAR_FORMS.get(adjective, {}))
+    if adjective.endswith(_IA_PLURAL_ENDINGS):
+        for form_key, suffix in _IA_PLURAL_SUFFIXES.items():
+            forms[form_key] = stem + suffix
 
     gradable = (
         comparison_base is not None
@@ -225,9 +230,9 @@ def decline_adjective(
         superlative_stem = palatalize_final(comparison_base)
         for slot in _DEGREE_SLOTS:
             case, number, gender = slot
-            suffix = f"{case}_{number}_{gender}"
-            forms[f"comparative_{suffix}"] = comparison_base + _COMPARATIVE_ENDINGS[slot]
-            forms[f"superlative_{suffix}"] = superlative_stem + _SUPERLATIVE_ENDINGS[slot]
+            slot_key = f"{case}_{number}_{gender}"
+            forms[f"comparative_{slot_key}"] = comparison_base + _COMPARATIVE_ENDINGS[slot]
+            forms[f"superlative_{slot_key}"] = superlative_stem + _SUPERLATIVE_ENDINGS[slot]
 
     return forms
 

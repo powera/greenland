@@ -61,6 +61,9 @@ _GENDERED_ENDINGS = ("or", "ón", "án", "ín", "és")
 # gender; these few are not.
 GENDERED_CONSONANT_ADJECTIVES: Set[str] = {"andaluz", "español", "mongol"}
 
+# Nouns used as modifiers, with one form throughout: guerras relámpago.
+NOUN_MODIFIERS: Set[str] = {"miniatura", "relámpago"}
+
 _VOWEL_ENDINGS = "aeiouáéó"
 
 
@@ -182,6 +185,9 @@ def _agreement_forms(singular_m: str) -> Optional[Dict[str, str]]:
     if not any(char in "aeiouáéíóúü" for char in singular_m):
         return None
 
+    if singular_m in NOUN_MODIFIERS:
+        return _two_form(singular_m, singular_m)
+
     # -o adjectives: four distinct forms (rojo / roja / rojos / rojas).
     if singular_m.endswith("o"):
         stem = singular_m[:-1]
@@ -238,6 +244,10 @@ _STRESS_SHIFT_PLURALS: Dict[str, str] = {
 }
 
 
+# Compounds whose second part is already plural: el ciempiés / los ciempiés.
+_INVARIANT_PLURALS: Set[str] = {"ciempiés"}
+
+
 def _noun_plural(noun: str) -> Optional[str]:
     """Return the plural of a single-word noun, or None when it is not regular."""
     if noun in _STRESS_SHIFT_PLURALS:
@@ -258,13 +268,15 @@ def _noun_plural(noun: str) -> Optional[str]:
         # Stress before the last syllable: invariant (la crisis / las crisis,
         # el lunes, el tórax).  Stress on it: -es (autobuses, países, meses).
         nuclei = syllable_nuclei(noun)
-        if stressed_nucleus(noun) != nuclei[-1]:
+        if noun in _INVARIANT_PLURALS or stressed_nucleus(noun) != nuclei[-1]:
             return noun
         return _suffix(noun, 0, "es") if last == "s" else None
     if last == "y":
-        # One-syllable -y nouns add -es (rey / reyes, ley / leyes); longer
-        # ones vary (jersey / jerséis).
-        return noun + "es" if len(syllable_nuclei(noun)) == 1 else None
+        # One-syllable -y nouns add -es (rey / reyes, ley / leyes).  Longer
+        # ones vary (jersey / jerséis), as do loans in a consonant + y
+        # (whisky / whiskys, brandy / brandis).
+        one_syllable = len(syllable_nuclei(noun)) == 1 and noun[-2:-1] in tuple("aeiou")
+        return noun + "es" if one_syllable else None
     if last in _NOUN_ES_ENDINGS:
         return _suffix(noun, 0, "es")
     return None
