@@ -68,8 +68,8 @@ capabilities. Current target categories:
 8. **Script/romanization helpers** (CJK-focused converters/readings)
 9. **LLM form-query integration** (registry-based form slots + query adapters)
 10. **Spelling to IPA** (`word_to_ipa` dispatcher + per-language `ipa_rules.py`
-    exposing `text_to_ipa(text, language)`).  Implemented for `es` (and its
-    dialects), `fr` and `lt`.  It returns `None` for text it cannot read and
+    exposing `text_to_ipa(text, language)`).  Implemented for `es` and `pt` (and
+    their dialects), `fr`, `it`, `ko`, `lt` and `tr`.  It returns `None` for text it cannot read and
     lists what the spelling leaves open in `IpaResult.uncertain`; Lithuanian
     stress is always open unless the input carries accent marks.  English has
     no rules on purpose, and Chinese uses `zh/pinyin_helper.py`.
