@@ -621,6 +621,11 @@ def stored_value(session: Session, lemma: Lemma, language: str, field: str) -> O
     return fact
 
 
+def _letters(text: str) -> str:
+    """*text* without accents, spaces or case, to tell a typo from another word."""
+    return strip_accents(text).replace(" ", "").lower()
+
+
 class FixBuilder:
     """Turns confirmed findings into rows for ``apply_review_fixes.py``."""
 
@@ -704,11 +709,30 @@ class FixBuilder:
                 self._add(merged, "set_definition", ready=ready, old=old, new=new)
         elif field == "translation":
             if current and new and new != DELETE:
-                self._add(merged, "set_translation", ready=ready, old=old, new=new)
+                # A typo leaves the word, and so its facts, as they were.
+                same_word = _letters(old) == _letters(new)
+                action = "respell_translation" if same_word else "set_translation"
+                self._add(merged, action, ready=ready, old=old, new=new)
         elif translation_fixed:
             return  # Changing the translation clears the old word's facts and forms.
         elif field in COMPARISON_FIELDS and new in (DELETE, NOT_APPLICABLE):
+            if merged["language"] == ENGLISH:
+                # English builds its degrees from gradability, so nothing is
+                # stored under the reported field and it has no current value.
+                ready = first in (DELETE, NOT_APPLICABLE) and second in (DELETE, NOT_APPLICABLE)
+                gradability = self._fact(lemma, ENGLISH, "gradability")
+                if gradability != "non_gradable":
+                    self._add(
+                        merged,
+                        "set_fact",
+                        ready=ready,
+                        field="gradability",
+                        old=gradability,
+                        new="non_gradable",
+                    )
             self._add(merged, "not_comparable", ready=ready, note="cannot be compared")
+            if merged["language"] == ENGLISH:
+                self._add(merged, "sync_forms", ready=ready, note="cannot be compared")
         elif "variant" in field:
             for variant_kind in self._variant_kinds(lemma, merged["language"], old):
                 self._add(
