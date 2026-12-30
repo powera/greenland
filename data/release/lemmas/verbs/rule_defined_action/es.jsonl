@@ -28,16 +28,15 @@
 {"guid": "V14_039", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "cumplido"}]}
 {"guid": "V14_040", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "aprobado"}]}
 {"guid": "V14_041", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "corrido"}]}
-{"guid": "V14_042", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "prohibido"}]}
+{"guid": "V14_042", "forms": [{"grammatical_form": "verb/es_infinitive", "text": "prohibir", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "prohibido"}]}
 {"guid": "V14_044", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "casado"}]}
 {"guid": "V14_045", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "impuesto"}]}
-{"guid": "V14_046", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "prescrito"}]}
+{"guid": "V14_046", "forms": [{"grammatical_form": "verb/es_infinitive", "text": "prescribir", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "prescrito"}]}
 {"guid": "V14_047", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "cancelado"}]}
 {"guid": "V14_048", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "iniciado"}]}
 {"guid": "V14_049", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "cerrado"}]}
 {"guid": "V14_050", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "consagrado"}]}
 {"guid": "V14_051", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "clasificado"}]}
-{"guid": "V14_052", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "tomado"}]}
 {"guid": "V14_053", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "lanzado"}]}
 {"guid": "V14_054", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "condenado"}]}
 {"guid": "V14_055", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "divorciado"}]}
@@ -56,13 +55,13 @@
 {"guid": "V14_068", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "ajustado"}]}
 {"guid": "V14_069", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "incumplido"}]}
 {"guid": "V14_070", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "usado como predeterminado"}]}
-{"guid": "V14_071", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "prohibido"}]}
+{"guid": "V14_071", "forms": [{"grammatical_form": "verb/es_infinitive", "text": "prohibir", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "prohibido"}]}
 {"guid": "V14_072", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "limitado"}]}
 {"guid": "V14_073", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "acatado"}]}
 {"guid": "V14_074", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "emprendido"}]}
 {"guid": "V14_079", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "perdido"}]}
 {"guid": "V14_080", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "perdido"}]}
-{"guid": "V14_081", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "presentado"}]}
+{"guid": "V14_081", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "presentado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
 {"guid": "V14_088", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "colgado"}]}
 {"guid": "V14_093", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "seguido"}]}
 {"guid": "V14_097", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "programado"}]}

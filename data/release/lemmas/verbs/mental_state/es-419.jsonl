@@ -75,7 +75,7 @@
 {"guid": "V04_108", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "fingido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V04_109", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "tragado"}, {"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}]}
 {"guid": "V04_110", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "comprendido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V04_111", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "concebido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V04_111", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "concebir", "is_base_form": true}], "grammar_facts": [{"fact_type": "past_participle", "fact_value": "concebido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V04_112", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "imaginado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V04_113", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "adoptado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V04_114", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "prestado atención"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -132,7 +132,6 @@
 {"guid": "V04_167", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "calculado"}]}
 {"guid": "V04_168", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "calculado"}]}
 {"guid": "V04_169", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "imaginado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V04_170", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "esperado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V04_171", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "resistido"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
 {"guid": "V04_172", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "preferido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V04_173", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "vencido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}

@@ -16,7 +16,7 @@
 {"guid": "V02_016", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "patentado"}]}
 {"guid": "V02_017", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "parodiado"}]}
 {"guid": "V02_018", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "excavado"}]}
-{"guid": "V02_019", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "soldado"}]}
+{"guid": "V02_019", "forms": [{"grammatical_form": "verb/es_infinitive", "text": "soldar", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "soldado"}]}
 {"guid": "V02_020", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "confeccionado"}]}
 {"guid": "V02_021", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "dirigido"}]}
 {"guid": "V02_022", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "horneado"}]}
@@ -27,12 +27,10 @@
 {"guid": "V02_027", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "marcado"}]}
 {"guid": "V02_028", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "ilustrado"}]}
 {"guid": "V02_029", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "sintetizado"}]}
-{"guid": "V02_030", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "nombrado"}]}
 {"guid": "V02_031", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "introducido"}]}
 {"guid": "V02_032", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "adaptado"}]}
 {"guid": "V02_033", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "organizado"}]}
 {"guid": "V02_034", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "organizado"}]}
-{"guid": "V02_035", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}, {"fact_type": "past_participle", "fact_value": "organizado"}]}
 {"guid": "V02_036", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "inspirado"}]}
 {"guid": "V02_037", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "imprimido"}]}
 {"guid": "V02_038", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "impreso"}]}
@@ -49,13 +47,13 @@
 {"guid": "V02_049", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "fabricado"}]}
 {"guid": "V02_050", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "pintado"}]}
 {"guid": "V02_051", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "desovado"}]}
-{"guid": "V02_052", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "soldado"}]}
+{"guid": "V02_052", "forms": [{"grammatical_form": "verb/es_infinitive", "text": "soldar", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "soldado"}]}
 {"guid": "V02_053", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "creado"}]}
 {"guid": "V02_054", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "promulgado"}]}
 {"guid": "V02_055", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "moldeado"}]}
 {"guid": "V02_056", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "cofundado"}]}
 {"guid": "V02_057", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "restablecido"}]}
-{"guid": "V02_058", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "coescrito"}]}
+{"guid": "V02_058", "forms": [{"grammatical_form": "verb/es_infinitive", "text": "coescribir", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "coescrito"}]}
 {"guid": "V02_059", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "coproducido"}]}
 {"guid": "V02_060", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "relanzado"}]}
 {"guid": "V02_061", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "acentuado"}]}
@@ -72,7 +70,7 @@
 {"guid": "V02_072", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "erigido"}]}
 {"guid": "V02_073", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "creado"}]}
 {"guid": "V02_074", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V02_075", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "reimpreso"}]}
+{"guid": "V02_075", "forms": [{"grammatical_form": "verb/es_infinitive", "text": "reimprimir", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "reimpreso"}]}
 {"guid": "V02_076", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "ideado"}]}
 {"guid": "V02_077", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "producido"}]}
 {"guid": "V02_078", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "aleado"}]}

@@ -1,0 +1,1268 @@
+apply	action	guid	language	field	old_value	new_value	level	english	note
+yes	set_fact	A01_038	en	gradability	periphrastic	non_gradable	162	maximum	"""Maximum"" already means the greatest possible, so it has no comparative. The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	A01_038	en				162	maximum	cannot be compared
+yes	sync_forms	A01_038	en				162	maximum	cannot be compared
+yes	set_fact	A05_687	en	gradability		non_gradable	176	free	"Something that costs nothing cannot cost ""freer""; those forms belong only to the liberty sense. The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	A05_687	en				176	free	cannot be compared
+yes	sync_forms	A05_687	en				176	free	cannot be compared
+yes	set_fact	A09_126	en	gradability	periphrastic	non_gradable	195	household	This sense is a classifying (relational) adjective and is not compared. The superlative is wrong for the same reason (gradability should be non_gradable).
+yes	not_comparable	A09_126	en				195	household	cannot be compared
+yes	sync_forms	A09_126	en				195	household	cannot be compared
+yes	set_fact	A15_032	en	gradability	synthetic	non_gradable	101	upper	"""Higher/highest"" are the forms of ""high"", not ""upper"", which is itself comparative in meaning and has no comparative. The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	A15_032	en				101	upper	cannot be compared
+yes	sync_forms	A15_032	en				101	upper	cannot be compared
+yes	set_fact	A21_083	en	gradability	periphrastic	non_gradable	106	inner	"""Inner"" is itself comparative in meaning and ""more inner"" is not English; the related extreme form is the separate word ""innermost"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	A21_083	en				106	inner	cannot be compared
+yes	sync_forms	A21_083	en				106	inner	cannot be compared
+yes	set_fact	A21_085	en	gradability	periphrastic	non_gradable	106	inner	"""Inner"" is itself comparative in meaning and ""more inner"" is not English; the related extreme form is the separate word ""innermost"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	A21_085	en				106	inner	cannot be compared
+yes	sync_forms	A21_085	en				106	inner	cannot be compared
+yes	set_fact	A21_110	en	gradability	periphrastic	non_gradable	106	innermost	"""Innermost"" is already a superlative. The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	A21_110	en				106	innermost	cannot be compared
+yes	sync_forms	A21_110	en				106	innermost	cannot be compared
+yes	set_fact	A21_111	en	gradability	periphrastic	non_gradable	110	submarine	This sense is a classifying (relational) adjective and is not compared. The superlative is wrong for the same reason (gradability should be non_gradable).
+yes	not_comparable	A21_111	en				110	submarine	cannot be compared
+yes	sync_forms	A21_111	en				110	submarine	cannot be compared
+yes	set_fact	D01_026	en	gradability	periphrastic	non_gradable	105	slightly	"This is itself a degree or proportion adverb and does not take ""more"" or ""most"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D01_026	en				105	slightly	cannot be compared
+yes	sync_forms	D01_026	en				105	slightly	cannot be compared
+yes	set_fact	D01_031	en	gradability	periphrastic	non_gradable	105	entirely	"This is itself a degree or proportion adverb and does not take ""more"" or ""most"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D01_031	en				105	entirely	cannot be compared
+yes	sync_forms	D01_031	en				105	entirely	cannot be compared
+yes	set_fact	D01_032	en	gradability	periphrastic	non_gradable	105	possibly	"""Possibly"" meaning ""perhaps"" is not compared. The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D01_032	en				105	possibly	cannot be compared
+yes	sync_forms	D01_032	en				105	possibly	cannot be compared
+yes	set_fact	D01_202	en	gradability	periphrastic	non_gradable	105	aloud	"""Aloud"" is not compared; the comparative idea is ""louder"" or ""more loudly"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D01_202	en				105	aloud	cannot be compared
+yes	sync_forms	D01_202	en				105	aloud	cannot be compared
+yes	set_fact	D09_008	en	gradability	periphrastic	non_gradable	105	barely	"This is itself a degree or proportion adverb and does not take ""more"" or ""most"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D09_008	en				105	barely	cannot be compared
+yes	sync_forms	D09_008	en				105	barely	cannot be compared
+yes	set_fact	D09_009	en	gradability	periphrastic	non_gradable	105	absolutely	"This is itself a degree or proportion adverb and does not take ""more"" or ""most"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D09_009	en				105	absolutely	cannot be compared
+yes	sync_forms	D09_009	en				105	absolutely	cannot be compared
+yes	set_fact	D09_010	en	gradability	periphrastic	non_gradable	105	somewhat	"This is itself a degree or proportion adverb and does not take ""more"" or ""most"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D09_010	en				105	somewhat	cannot be compared
+yes	sync_forms	D09_010	en				105	somewhat	cannot be compared
+yes	set_fact	D09_015	en	gradability	periphrastic	non_gradable	106	mostly	"This is itself a degree or proportion adverb and does not take ""more"" or ""most"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D09_015	en				106	mostly	cannot be compared
+yes	sync_forms	D09_015	en				106	mostly	cannot be compared
+yes	set_fact	D09_016	en	gradability	periphrastic	non_gradable	106	largely	"This is itself a degree or proportion adverb and does not take ""more"" or ""most"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D09_016	en				106	largely	cannot be compared
+yes	sync_forms	D09_016	en				106	largely	cannot be compared
+yes	set_fact	D09_066	en	gradability	periphrastic	non_gradable	105	fairly	"This is itself a degree or proportion adverb and does not take ""more"" or ""most"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D09_066	en				105	fairly	cannot be compared
+yes	sync_forms	D09_066	en				105	fairly	cannot be compared
+yes	set_fact	D10_003	en	gradability	periphrastic	non_gradable	105	partly	"This is itself a degree or proportion adverb and does not take ""more"" or ""most"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D10_003	en				105	partly	cannot be compared
+yes	sync_forms	D10_003	en				105	partly	cannot be compared
+yes	set_fact	D10_005	en	gradability	periphrastic	non_gradable	105	totally	"This is itself a degree or proportion adverb and does not take ""more"" or ""most"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D10_005	en				105	totally	cannot be compared
+yes	sync_forms	D10_005	en				105	totally	cannot be compared
+yes	set_fact	D17_002	en	gradability	periphrastic	non_gradable	106	mainly	"This is itself a degree or proportion adverb and does not take ""more"" or ""most"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D17_002	en				106	mainly	cannot be compared
+yes	sync_forms	D17_002	en				106	mainly	cannot be compared
+yes	set_fact	A01_015	en	comparative	more large-scale	larger-scale	101	large-scale	Superlative likewise: largest-scale.
+yes	set_fact	A01_016	en	comparative	more small-scale	smaller-scale	101	small-scale	The compound compares its first element, as A01_017 already does; the periphrastic form is unnatural.
+yes	set_fact	A01_018	en	gradability	periphrastic	non_gradable	101	full-scale	"""Full-scale"" is an absolute and is not compared. The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	A01_018	en				101	full-scale	cannot be compared
+yes	sync_forms	A01_018	en				101	full-scale	cannot be compared
+yes	set_fact	A05_508	en	gradability	periphrastic	non_gradable	150	superior	"""Superior"" already means better than another, so ""more superior"" is a recognized error. The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	A05_508	en				150	superior	cannot be compared
+yes	sync_forms	A05_508	en				150	superior	cannot be compared
+yes	set_fact	A09_042	en	gradability	periphrastic	non_gradable	106	nuclear	This sense is a classifying (relational) adjective and is not compared. The superlative is wrong for the same reason (gradability should be non_gradable).
+yes	not_comparable	A09_042	en				106	nuclear	cannot be compared
+yes	sync_forms	A09_042	en				106	nuclear	cannot be compared
+yes	set_fact	A09_046	en	gradability	periphrastic	non_gradable	106	economic	This sense is a classifying (relational) adjective and is not compared. The superlative is wrong for the same reason (gradability should be non_gradable).
+yes	not_comparable	A09_046	en				106	economic	cannot be compared
+yes	sync_forms	A09_046	en				106	economic	cannot be compared
+yes	set_fact	A09_066	en	gradability	periphrastic	non_gradable	176	financial	This sense is a classifying (relational) adjective and is not compared. The superlative is wrong for the same reason (gradability should be non_gradable).
+yes	not_comparable	A09_066	en				176	financial	cannot be compared
+yes	sync_forms	A09_066	en				176	financial	cannot be compared
+yes	set_fact	A09_081	en	gradability	periphrastic	non_gradable	110	residential	This sense is a classifying (relational) adjective and is not compared. The superlative is wrong for the same reason (gradability should be non_gradable).
+yes	not_comparable	A09_081	en				110	residential	cannot be compared
+yes	sync_forms	A09_081	en				110	residential	cannot be compared
+yes	set_fact	A09_122	en	gradability	periphrastic	non_gradable	100	environmental	This sense is a classifying (relational) adjective and is not compared. The superlative is wrong for the same reason (gradability should be non_gradable).
+yes	not_comparable	A09_122	en				100	environmental	cannot be compared
+yes	sync_forms	A09_122	en				100	environmental	cannot be compared
+yes	set_fact	A09_212	en	gradability	periphrastic	non_gradable	140	mobile	This sense is a classifying (relational) adjective and is not compared. The superlative is wrong for the same reason (gradability should be non_gradable).
+yes	not_comparable	A09_212	en				140	mobile	cannot be compared
+yes	sync_forms	A09_212	en				140	mobile	cannot be compared
+yes	set_fact	A12_032	en	gradability	periphrastic	non_gradable	115	extra	Not comparable: in the sense 'additional' it has no degrees; 'more extra' fits only the slang sense A16_162. Gradability should be non_gradable.
+yes	not_comparable	A12_032	en				115	extra	cannot be compared
+yes	sync_forms	A12_032	en				115	extra	cannot be compared
+yes	set_fact	A14_024	en	gradability		non_gradable	106	lightning	Not comparable: used only before a noun, as in 'lightning speed'. No gradability fact is stored; it should be non_gradable.
+yes	not_comparable	A14_024	en				106	lightning	cannot be compared
+yes	sync_forms	A14_024	en				106	lightning	cannot be compared
+yes	set_fact	A14_034	en	gradability	periphrastic	non_gradable	100	everyday	Not comparable: 'daily' has no degrees; 'more everyday' fits only the 'ordinary' sense A05_666. Gradability should be non_gradable.
+yes	not_comparable	A14_034	en				100	everyday	cannot be compared
+yes	sync_forms	A14_034	en				100	everyday	cannot be compared
+yes	set_fact	A15_073	en	gradability	periphrastic	non_gradable	106	intermediate	A fixed middle level between beginner and advanced is not compared. The superlative is wrong for the same reason (gradability should be non_gradable).
+yes	not_comparable	A15_073	en				106	intermediate	cannot be compared
+yes	sync_forms	A15_073	en				106	intermediate	cannot be compared
+yes	set_fact	A17_180	en	gradability	periphrastic	non_gradable	106	aged	Not comparable: used with a stated age, as in 'aged five'; 'more aged' fits only the other senses. Gradability should be non_gradable.
+yes	not_comparable	A17_180	en				106	aged	cannot be compared
+yes	sync_forms	A17_180	en				106	aged	cannot be compared
+yes	set_fact	A18_173	en	gradability	periphrastic	non_gradable	133	shocked	Not comparable: for electric shock it has no degrees; 'more shocked' fits only the emotional sense A19_052. Gradability should be non_gradable.
+yes	not_comparable	A18_173	en				133	shocked	cannot be compared
+yes	sync_forms	A18_173	en				133	shocked	cannot be compared
+yes	set_fact	A20_099	en	gradability	periphrastic	non_gradable	119	indoor	Not comparable: a classifying adjective for location. Gradability should be non_gradable.
+yes	not_comparable	A20_099	en				119	indoor	cannot be compared
+yes	sync_forms	A20_099	en				119	indoor	cannot be compared
+yes	set_fact	A21_046	en	gradability	periphrastic	non_gradable	106	internal	Being situated inside is not compared in this sense. The superlative is wrong for the same reason (gradability should be non_gradable).
+yes	not_comparable	A21_046	en				106	internal	cannot be compared
+yes	sync_forms	A21_046	en				106	internal	cannot be compared
+yes	set_fact	A21_123	en	gradability	periphrastic	non_gradable	106	intermediate	Being between two points is not a matter of degree. The superlative is wrong for the same reason (gradability should be non_gradable).
+yes	not_comparable	A21_123	en				106	intermediate	cannot be compared
+yes	sync_forms	A21_123	en				106	intermediate	cannot be compared
+yes	set_fact	A23_161	en	gradability	periphrastic	non_gradable	106	teenage	Not comparable: an age-group classification. Gradability should be non_gradable.
+yes	not_comparable	A23_161	en				106	teenage	cannot be compared
+yes	sync_forms	A23_161	en				106	teenage	cannot be compared
+yes	set_fact	A25_063	en	gradability	periphrastic	non_gradable	106	historical	This sense is a classifying (relational) adjective and is not compared. The superlative is wrong for the same reason (gradability should be non_gradable).
+yes	not_comparable	A25_063	en				106	historical	cannot be compared
+yes	sync_forms	A25_063	en				106	historical	cannot be compared
+yes	set_fact	A30_001	en	gradability	periphrastic	non_gradable	133	internal	Not comparable: a relational adjective for the inside of the body. Gradability should be non_gradable.
+yes	not_comparable	A30_001	en				133	internal	cannot be compared
+yes	sync_forms	A30_001	en				133	internal	cannot be compared
+yes	set_fact	A30_029	en	gradability	periphrastic	non_gradable	133	homeless	Not comparable: a relational adjective, as in 'homeless shelter'. Gradability should be non_gradable.
+yes	not_comparable	A30_029	en				133	homeless	cannot be compared
+yes	sync_forms	A30_029	en				133	homeless	cannot be compared
+yes	set_fact	A31_078	en	gradability	periphrastic	non_gradable	106	apparent	Not comparable: 'more apparent' normally means 'more evident', the other sense A31_077. Gradability should be non_gradable.
+yes	not_comparable	A31_078	en				106	apparent	cannot be compared
+yes	sync_forms	A31_078	en				106	apparent	cannot be compared
+yes	set_fact	D01_020	en	gradability	periphrastic	non_gradable	105	surely	"In the sense ""certainly"" the adverb is not compared; ""more surely"" belongs to the ""steadily, reliably"" sense. The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D01_020	en				105	surely	cannot be compared
+yes	sync_forms	D01_020	en				105	surely	cannot be compared
+yes	set_fact	D09_104	en	gradability	periphrastic	non_gradable	106	alike	"In the sense ""equally"" (""young and old alike"") the adverb cannot be compared. The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D09_104	en				106	alike	cannot be compared
+yes	sync_forms	D09_104	en				106	alike	cannot be compared
+yes	set_fact	D17_003	en	gradability	periphrastic	non_gradable	106	primarily	"This is itself a degree or proportion adverb and does not take ""more"" or ""most"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D17_003	en				106	primarily	cannot be compared
+yes	sync_forms	D17_003	en				106	primarily	cannot be compared
+yes	set_fact	A01_008	en	gradability	periphrastic	non_gradable	101	miniature	"""More miniature"" is not natural English; ""miniature"" is a classifying adjective. The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	A01_008	en				101	miniature	cannot be compared
+yes	sync_forms	A01_008	en				101	miniature	cannot be compared
+yes	set_fact	A06_109	en	comparative	more dark-haired	darker-haired	103	dark-haired	When compared, the first element inflects: 'darker-haired'.
+yes	set_fact	A08_064	en	gradability	periphrastic	non_gradable	106	foreign	Not comparable: a classifying use; 'more foreign' fits the 'unfamiliar' sense A05_712. Gradability should be non_gradable.
+yes	not_comparable	A08_064	en				106	foreign	cannot be compared
+yes	sync_forms	A08_064	en				106	foreign	cannot be compared
+yes	set_fact	A14_030	en	gradability	periphrastic	non_gradable	106	occasional	Not comparable: for 'made for a particular occasion' it has no degrees; 'more occasional' would mean the frequency sense. Gradability should be non_gradable.
+yes	not_comparable	A14_030	en				106	occasional	cannot be compared
+yes	sync_forms	A14_030	en				106	occasional	cannot be compared
+yes	set_fact	A17_143	en	gradability	periphrastic	non_gradable	106	unemployed	Not comparable: a classifying employment status. Gradability should be non_gradable.
+yes	not_comparable	A17_143	en				106	unemployed	cannot be compared
+yes	sync_forms	A17_143	en				106	unemployed	cannot be compared
+yes	set_fact	A18_151	en	gradability	periphrastic	non_gradable	106	whole	Not comparable: 'complete, with nothing missing' is absolute. Gradability should be non_gradable.
+yes	not_comparable	A18_151	en				106	whole	cannot be compared
+yes	sync_forms	A18_151	en				106	whole	cannot be compared
+yes	set_fact	A18_171	en	gradability	periphrastic	non_gradable	101	motionless	Not comparable: 'completely still' is absolute. Gradability should be non_gradable.
+yes	not_comparable	A18_171	en				101	motionless	cannot be compared
+yes	sync_forms	A18_171	en				101	motionless	cannot be compared
+yes	set_fact	A18_315	en	gradability	periphrastic	non_gradable	185	rechargeable	This sense is a classifying (relational) adjective and is not compared. The superlative is wrong for the same reason (gradability should be non_gradable).
+yes	not_comparable	A18_315	en				185	rechargeable	cannot be compared
+yes	sync_forms	A18_315	en				185	rechargeable	cannot be compared
+yes	set_fact	A21_107	en	gradability	periphrastic	non_gradable	106	outward	This sense is a classifying (relational) adjective and is not compared. The superlative is wrong for the same reason (gradability should be non_gradable).
+yes	not_comparable	A21_107	en				106	outward	cannot be compared
+yes	sync_forms	A21_107	en				106	outward	cannot be compared
+yes	set_fact	A22_031	en	gradability	periphrastic	non_gradable	106	digital	Not comparable: something either is or is not digital in this sense. Gradability should be non_gradable.
+yes	not_comparable	A22_031	en				106	digital	cannot be compared
+yes	sync_forms	A22_031	en				106	digital	cannot be compared
+yes	set_fact	A24_073	en	gradability	periphrastic	non_gradable	106	cultural	Not comparable: a relational adjective ('relating to'). Gradability should be non_gradable.
+yes	not_comparable	A24_073	en				106	cultural	cannot be compared
+yes	sync_forms	A24_073	en				106	cultural	cannot be compared
+yes	set_fact	A25_114	en	gradability	periphrastic	non_gradable	103	teenage	This sense is a classifying (relational) adjective and is not compared. The superlative is wrong for the same reason (gradability should be non_gradable).
+yes	not_comparable	A25_114	en				103	teenage	cannot be compared
+yes	sync_forms	A25_114	en				103	teenage	cannot be compared
+yes	set_fact	A28_020	en	gradability	periphrastic	non_gradable	106	foreign	Not comparable: a classifying use, as in 'foreign language'. Gradability should be non_gradable.
+yes	not_comparable	A28_020	en				106	foreign	cannot be compared
+yes	sync_forms	A28_020	en				106	foreign	cannot be compared
+yes	set_fact	A30_024	en	gradability	periphrastic	non_gradable	133	pregnant	Not comparable: an absolute state; 'more pregnant' is only jocular. Gradability should be non_gradable.
+yes	not_comparable	A30_024	en				133	pregnant	cannot be compared
+yes	sync_forms	A30_024	en				133	pregnant	cannot be compared
+yes	set_fact	A30_037	en	gradability	periphrastic	non_gradable	134	emotional	Not comparable: a relational use, as in 'emotional health'; 'more emotional' fits the other senses. Gradability should be non_gradable.
+yes	not_comparable	A30_037	en				134	emotional	cannot be compared
+yes	sync_forms	A30_037	en				134	emotional	cannot be compared
+yes	set_fact	A31_087	en	gradability	periphrastic	non_gradable	106	unable	Not comparable: 'unable' is not normally compared; English says 'less able'. Gradability should be non_gradable.
+yes	not_comparable	A31_087	en				106	unable	cannot be compared
+yes	sync_forms	A31_087	en				106	unable	cannot be compared
+yes	set_fact	A31_088	en	gradability	periphrastic	non_gradable	106	unable	Not comparable: 'unable' is not normally compared; English says 'less able'. Gradability should be non_gradable.
+yes	not_comparable	A31_088	en				106	unable	cannot be compared
+yes	sync_forms	A31_088	en				106	unable	cannot be compared
+yes	set_fact	A31_201	en	gradability	periphrastic	non_gradable	106	relative	Not comparable: 'relative as opposed to absolute' is a classification. Gradability should be non_gradable.
+yes	not_comparable	A31_201	en				106	relative	cannot be compared
+yes	sync_forms	A31_201	en				106	relative	cannot be compared
+yes	set_fact	D01_030	en	gradability	periphrastic	non_gradable	105	evidently	"As a sentence adverb meaning ""apparently, obviously"" it is not compared. The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D01_030	en				105	evidently	cannot be compared
+yes	sync_forms	D01_030	en				105	evidently	cannot be compared
+yes	set_fact	D09_077	en	gradability	periphrastic	non_gradable	105	distinctly	"This is itself a degree or proportion adverb and does not take ""more"" or ""most"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D09_077	en				105	distinctly	cannot be compared
+yes	sync_forms	D09_077	en				105	distinctly	cannot be compared
+yes	set_fact	D09_080	en	gradability	periphrastic	non_gradable	105	unusually	"This is itself a degree or proportion adverb and does not take ""more"" or ""most"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D09_080	en				105	unusually	cannot be compared
+yes	sync_forms	D09_080	en				105	unusually	cannot be compared
+yes	set_fact	D09_082	en	gradability	periphrastic	non_gradable	105	terribly	"This is itself a degree or proportion adverb and does not take ""more"" or ""most"". The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D09_082	en				105	terribly	cannot be compared
+yes	sync_forms	D09_082	en				105	terribly	cannot be compared
+yes	set_fact	D15_036	en	gradability	periphrastic	non_gradable	105	officially	"""According to an official statement"" is a sentence-adverb sense that is not compared. The superlative is wrong for the same reason (gradability should be non_gradable)."
+yes	not_comparable	D15_036	en				105	officially	cannot be compared
+yes	sync_forms	D15_036	en				105	officially	cannot be compared
+yes	set_fact	D18_023	en	gradability	periphrastic	non_gradable	100	legally	This viewpoint sense (legally as opposed to practically or morally) cannot be compared; the superlative 'most legally' is wrong for the same reason.
+yes	not_comparable	D18_023	en				100	legally	cannot be compared
+yes	sync_forms	D18_023	en				100	legally	cannot be compared
+yes	set_concept_fact	N52_103		concreteness	physical	abstract	140	bug	A software defect is not a physical object; the value fits the insect sense.
+yes	set_concept_fact	N01_411		concreteness	abstract	physical	100	angel	This sense is a real person, and other person nouns are marked physical.
+yes	set_concept_fact	N35_089		concreteness	abstract	physical	102	father-in-law	A father-in-law is a person; mother-in-law and the other relatives are marked physical.
+yes	set_concept_fact	N52_003		concreteness	physical	abstract	140	website	A website is not a physical object; app, database, file and software are all marked abstract.
+yes	set_fact	N52_010	en	countability	both	uncountable	140	software	"This sense is a mass noun; the fact produces the unnatural plural ""softwares"", a classic learner error."
+yes	set_fact	N02_177	en	countability	both	uncountable	130	wildlife	Wildlife is a mass noun; it takes no article or number and has no plural, so the stored plural 'wildlife' should go too.
+yes	set_fact	N03_048	en	countability	both	uncountable	160	flesh	The noun is uncountable in this sense, and 'both' generates the plural 'fleshes', which is not used.
+yes	set_fact	N08_126	en	countability	both	uncountable	199	toilet paper	"This sense is a mass noun; the fact produces the unnatural plural ""toilet papers"", which is stored as an override."
+yes	set_fact	N14_005	en	countability	both	uncountable	184	aluminum	In this sense 'aluminum' is a mass noun, so the generated plural 'aluminums' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N14_047	en	countability	both	uncountable	184	fiberglass	In this sense 'fiberglass' is a mass noun, so the generated plural 'fiberglasses' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N14_052	en	countability	both	uncountable	184	trash	In this sense 'trash' is a mass noun, so the generated plural 'trashes' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N14_056	en	countability	uncountable	both	179	fat	Fat is commonly countable for types (saturated fats, fats and oils), so the no-plural facts (singulare_tantum, plural not_applicable) are also wrong.
+yes	set_fact	N14_192	en	countability	both	uncountable	180	dirt	This sense is uncountable, so the generated plural 'dirts' is wrong or belongs to another sense; number_type and plural_status should follow.
+yes	set_fact	N14_193	en	countability	both	uncountable	180	dirt	This sense is uncountable, so the generated plural 'dirts' is wrong or belongs to another sense; number_type and plural_status should follow.
+yes	set_fact	N14_202	en	countability	both	uncountable	180	moisture	This sense is uncountable, so the generated plural 'moistures' is wrong or belongs to another sense; number_type and plural_status should follow.
+yes	set_fact	N19_253	en	countability	both	uncountable	100	honesty	"This sense is a mass noun; the fact produces the unnatural plural ""honesties""."
+yes	set_fact	N19_257	en	countability	both	uncountable	151	willingness	"This sense is a mass noun; the fact produces the unnatural plural ""willingnesses""."
+yes	set_fact	N23_005	en	countability	both	uncountable	100	tiredness	In this sense 'tiredness' is a mass noun, so the generated plural 'tirednesses' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N23_015	en	countability	both	uncountable	100	loneliness	In this sense 'loneliness' is a mass noun, so the generated plural 'lonelinesses' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N23_044	en	countability	both	uncountable	100	fun	In this sense 'fun' is a mass noun, so the generated plural 'funs' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N23_060	en	countability	both	uncountable	100	cheer	In this sense 'cheer' is a mass noun, so the generated plural 'cheers' is wrong ('cheers' belongs to the shout sense); number_type should then be singulare_tantum.
+yes	set_fact	N23_111	en	countability	both	uncountable	100	pity	In this sense 'pity' is a mass noun, so the generated plural 'pities' is wrong ('pities' is not used for the feeling); number_type should then be singulare_tantum.
+yes	set_fact	N24_831	en	countability	both	uncountable	196	pollution	"This sense is a mass noun; the fact produces the unnatural plural ""pollutions""."
+yes	set_fact	N28_163	en	countability	both	uncountable	195	garbage	The noun is uncountable in this sense, and 'both' generates the plural 'garbages', which is not used.
+yes	set_fact	N41_450	en	countability	both	uncountable	195	maintenance	Maintenance is uncountable in this sense; the generated plural 'maintenances' is not used.
+yes	set_fact	N76_071	en	countability	both	uncountable	176	wealth	In this sense 'wealth' is a mass noun, so the generated plural 'wealths' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N80_074	en	countability	both	uncountable	135	violence	This sense is uncountable, so the generated plural 'violences' is wrong or belongs to another sense; number_type and plural_status should follow.
+yes	set_fact	N80_094	en	countability	both	uncountable	136	laughter	This sense is uncountable, so the generated plural 'laughters' is wrong or belongs to another sense; number_type and plural_status should follow.
+yes	set_fact	N02_067	en	countability	both	countable	130	lobster	The animal is countable; the mass use belongs to the food sense N06_083.
+yes	set_fact	N05_017	en	countability	both	countable	165	nut	'nut' in this sense is an ordinary countable noun with no mass use.
+yes	set_fact	N11_052	en	countability	both	uncountable	135	ground	This sense is uncountable, so the generated plural 'grounds' is wrong or belongs to another sense; number_type and plural_status should follow.
+yes	set_fact	N11_060	en	countability	both	countable	135	bank	'bank' in this sense is an ordinary countable noun with no mass use.
+yes	set_fact	N14_003	en	countability	both	uncountable	179	iron	In this sense 'iron' is a mass noun, so the generated plural 'irons' is wrong ('irons' belongs to the appliance and golf-club senses); number_type should then be singulare_tantum.
+yes	set_fact	N14_006	en	countability	both	uncountable	179	copper	In this sense 'copper' is a mass noun, so the generated plural 'coppers' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N14_007	en	countability	both	uncountable	179	gold	In this sense 'gold' is a mass noun, so the generated plural 'golds' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N14_008	en	countability	both	uncountable	179	silver	In this sense 'silver' is a mass noun, so the generated plural 'silvers' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N14_012	en	countability	both	uncountable	184	cardboard	In this sense 'cardboard' is a mass noun, so the generated plural 'cardboards' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N14_019	en	countability	both	uncountable	180	marble	In this sense 'marble' is a mass noun, so the generated plural 'marbles' is wrong ('marbles' are the toy balls, the other sense); number_type should then be singulare_tantum.
+yes	set_fact	N14_020	en	countability	both	uncountable	180	concrete	In this sense 'concrete' is a mass noun, so the generated plural 'concretes' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N14_025	en	countability	both	uncountable	179	air	In this sense 'air' is a mass noun, so the generated plural 'airs' is wrong ('airs' means affected manners or tunes); number_type should then be singulare_tantum.
+yes	set_fact	N14_026	en	countability	both	uncountable	179	dust	In this sense 'dust' is a mass noun, so the generated plural 'dusts' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N14_028	en	countability	both	uncountable	179	tin	In this sense 'tin' is a mass noun, so the generated plural 'tins' is wrong ('tins' are containers); number_type should then be singulare_tantum.
+yes	set_fact	N14_032	en	countability	both	uncountable	179	lead	In this sense 'lead' is a mass noun, so the generated plural 'leads' is wrong ('leads' belongs to other senses); number_type should then be singulare_tantum.
+yes	set_fact	N14_057	en	countability	both	countable	179	chemical	'chemical' in this sense is an ordinary countable noun with no mass use.
+yes	set_fact	N14_067	en	countability	both	countable	180	particle	'particle' in this sense is an ordinary countable noun with no mass use.
+yes	set_fact	N14_088	en	countability	both	countable	180	web	'web' in this sense is an ordinary countable noun with no mass use.
+yes	set_fact	N14_096	en	countability	both	uncountable	135	ice	This sense is uncountable, so the generated plural 'ices' is wrong or belongs to another sense; number_type and plural_status should follow.
+yes	set_fact	N14_112	en	countability	both	uncountable	180	gas	This sense is uncountable, so the generated plural 'gases' is wrong or belongs to another sense; number_type and plural_status should follow.
+yes	set_fact	N16_007	en	countability	both	countable	133	vitamin	'vitamin' in this sense is an ordinary countable noun with no mass use.
+yes	set_fact	N19_243	en	countability	both	uncountable	140	reception	"This sense is a mass noun; the fact produces the unnatural plural ""receptions""."
+yes	set_fact	N22_179	en	countability	both	uncountable	162	worth	"The definition also mixes in ""ten dollars' worth""."
+yes	set_fact	N23_058	en	countability	both	uncountable	100	admiration	In this sense 'admiration' is a mass noun, so the generated plural 'admirations' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N23_059	en	countability	both	uncountable	100	appreciation	In this sense 'appreciation' is a mass noun, so the generated plural 'appreciations' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N23_107	en	countability	both	uncountable	100	despair	In this sense 'despair' is a mass noun, so the generated plural 'despairs' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N23_108	en	countability	both	uncountable	100	devotion	In this sense 'devotion' is a mass noun, so the generated plural 'devotions' is wrong ('devotions' means prayers, the other sense); number_type should then be singulare_tantum.
+yes	set_fact	N23_133	en	countability	both	uncountable	100	isolation	In this sense 'isolation' is a mass noun, so the generated plural 'isolations' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N24_067	en	countability	both	uncountable	196	transport	This sense is uncountable, so the generated plural 'transports' is wrong or belongs to another sense; number_type and plural_status should follow.
+yes	set_fact	N24_392	en	countability	both	countable	133	swallow	'swallow' in this sense is an ordinary countable noun with no mass use.
+yes	set_fact	N24_715	en	countability	both	uncountable	196	conservation	"This sense is a mass noun; the fact produces the unnatural plural ""conservations""."
+yes	set_fact	N24_736	en	countability	countable	both	196	administration	"The act of giving or applying something is normally a mass noun (""the administration of justice / of medication"")."
+yes	set_fact	N24_832	en	countability	both	uncountable	196	preservation	"This sense is a mass noun; the fact produces the unnatural plural ""preservations""."
+yes	set_fact	N24_833	en	countability	both	uncountable	196	preservation	"This sense is a mass noun; the fact produces the unnatural plural ""preservations""."
+yes	set_fact	N28_119	en	countability	both	uncountable	195	rubbish	The noun is uncountable in this sense, and 'both' generates the plural 'rubbishes', which is not used.
+yes	set_fact	N41_441	en	countability	both	uncountable	100	acceptance	Acceptance as coming to terms with something has no plural; 'acceptances' belongs to the offer and admission senses.
+yes	set_fact	N42_028	en	countability	both	uncountable	172	tap water	Tap water is a mass noun and, unlike other drinks, is not ordered by the serving; the stored plural 'tap waters' is unnatural.
+yes	set_fact	N47_059	en	countability	countable	uncountable	120	downstairs	number_type should be singulare_tantum.
+yes	set_fact	N52_001	en	countability	both	uncountable	140	internet	"This sense is a mass noun; the fact produces the unnatural plural ""internets""."
+yes	set_fact	N52_004	en	countability	both	uncountable	140	social media	"""Social media"" is not counted (""a social media""), and the other facts already say it has no plural."
+yes	set_fact	N54_135	en	countability	both	uncountable	133	gas	Intestinal gas is a mass noun; the plural 'gases' belongs to the state-of-matter sense.
+yes	set_fact	N54_306	en	countability	both	countable	100	annoyance	A person or thing that annoys is countable ('an annoyance'); the uncountable use is the separate feeling sense N23_116.
+yes	set_fact	N75_012	en	countability	both	countable	194	euro	'euro' in this sense is an ordinary countable noun with no mass use.
+yes	set_fact	N76_028	en	countability	both	uncountable	176	admission	In this sense 'admission' is a mass noun, so the generated plural 'admissions' is wrong ('admissions' belongs to the act-of-entering sense); number_type should then be singulare_tantum.
+yes	set_fact	N76_041	en	countability	both	countable	176	deposit	A security deposit is countable ('a deposit', 'two deposits').
+yes	set_fact	N76_057	en	countability	both	uncountable	176	appreciation	In this sense 'appreciation' is a mass noun, so the generated plural 'appreciations' is wrong; number_type should then be singulare_tantum.
+yes	set_fact	N76_095	en	countability	both	countable	176	fund	A fund is countable ('a fund', 'funds').
+yes	set_fact	N76_102	en	countability	both	countable	176	fortune	'Fortune' meaning great wealth is countable ('a fortune', 'fortunes'); the uncountable use is the luck sense.
+yes	set_fact	N76_113	en	countability	both	uncountable	176	credit	In this sense 'credit' is a mass noun, so the generated plural 'credits' is wrong ('credits' belongs to other senses); number_type should then be singulare_tantum.
+yes	set_fact	N76_121	en	countability	both	countable	176	tip	A gratuity is countable ('a tip', 'tips'); 'some tip' is not used.
+yes	set_fact	N80_091	en	countability	both	uncountable	140	audio	This sense is uncountable, so the generated plural 'audios' is wrong or belongs to another sense; number_type and plural_status should follow.
+yes	set_definition	V04_079	en		To form an unfair or unreasonable opinion about someone or something before having enough information.	To cause someone to have an unfair or unreasonable opinion about someone or something, especially before they have enough information.	150	prejudice	The verb 'prejudice' means to bias another person, not to form a biased opinion oneself.
+yes	set_definition	A05_356	en		The simplest level of a service or product, with only essential features.	Of a service or product, at the simplest level, with only essential features.	106	basic	"The definition is a noun phrase (""The simplest level of..."") for an adjective."
+yes	set_definition	A31_117	en		Mixing things up or failing to distinguish one thing from another; liable to cause mistaken identification.	Likely to make someone mistake one thing for another, especially because the two are similar.	106	confusing	'Mixing things up or failing to distinguish' describes a person who confuses things (the verb), not the adjective, which describes the thing causing the mix-up.
+yes	set_definition	D01_037	en		"to a certain degree; fairly; rather; completely or entirely (e.g., ""quite good"", ""quite certain"")."	"to a certain degree; fairly; rather (e.g., ""quite good"")."	105	quite	"Joins two opposed senses, ""fairly"" and ""completely"", in one entry."
+yes	set_definition	D01_044	en		"in a simple manner; merely; just; absolutely (e.g., ""simply put"", ""simply the best"")."	In a simple, plain, or straightforward way.	105	simply	"Fits the subtype and the comparative; if the entry is meant as ""merely; just"", keep that sense and mark it non_gradable."
+yes	set_definition	D01_053	en		"nevertheless; yet; but; in whatever way or to whatever extent (e.g., ""however difficult"", ""However, we must try"")."	"nevertheless; yet; but (e.g., ""However, we must try"")."	105	however	"Joins the contrast connector with the separate sense ""to whatever extent"" (""however difficult"")."
+yes	set_definition	D01_054	en		"to a certain degree; somewhat; instead; preferably; more precisely (e.g., ""rather difficult"", ""or rather"")."	"to a certain degree; somewhat (e.g., ""rather difficult"")."	105	rather	"Joins the degree sense ""somewhat"" with the separate senses ""instead, preferably"" and ""more precisely""."
+yes	set_definition	N02_082	en		A large wild ox native to Africa, especially the African buffalo.	A large, heavy ox of Africa or Asia with curved horns, such as the African buffalo or the water buffalo.	125	buffalo	Restricting buffalo to Africa wrongly excludes the Asian water buffalo, and the definition is circular.
+yes	set_definition	N11_007	en		A large body of salt water that covers most of the Earth's surface and is partly enclosed by land; one of the principal divisions of the ocean.	A large body of salt water, smaller than an ocean and often partly enclosed by land.	135	sea	A sea that is partly enclosed by land cannot also cover most of the Earth's surface; the text conflates 'the sea' with 'a sea'.
+yes	set_definition	N14_003	en		a strong, hard, silvery-gray metal (chemical element Fe) used widely in construction and manufacturing; also, an alloy of iron and carbon such as steel	a strong, hard, silvery-gray metal (chemical element Fe) used widely in construction and manufacturing	179	iron	The added clause says 'iron' also means steel; steel is a different material with its own entry (N14_004).
+yes	set_definition	N14_088	en		A thin, threadlike membrane or connected structure resembling a spider's web.	A mesh or network of fine threads or strands resembling a spider's web.	180	web	If the skin between toes is meant, define that instead.
+yes	set_definition	N14_094	en		Paper made from old newspapers, especially when used as inexpensive wrapping or packing material.	The paper of old newspapers, especially when used as inexpensive wrapping or packing material.	180	newspaper	'Paper made from old newspapers' describes recycled paper; this sense is the sheets of old newspapers themselves.
+yes	set_definition	N41_479	en		The act of making physical contact with someone or something, or the sense that lets you feel things through contact.	The sense that lets you feel things through physical contact with the body, especially the skin.	133	touch	Combines two senses, the act of touching and the faculty of touch; the row is labeled 'sense'.
+yes	set_definition	N42_019	en		An alcoholic or non-alcoholic beverage made from fermented apple juice.	A drink made from pressed apples, either fermented and alcoholic or unfermented and non-alcoholic.	172	cider	Self-contradictory: non-alcoholic cider is made from unfermented apple juice.
+yes	set_definition	N42_048	en		A type of beer made by fermenting yeast at relatively warm temperatures, traditionally with a top-fermenting yeast; also beer of this type generally.	A type of beer brewed at relatively warm temperatures, traditionally with a top-fermenting yeast.	173	ale	Yeast is not what is fermented; it ferments the malt sugars.
+yes	set_definition	N47_097	en		A sunken area or enclosed space used for a particular activity, such as a theater orchestra, a boxing match, or a vehicle service area.	A sunken or enclosed area used for a particular activity, such as the space for the orchestra in front of a theater stage or the area where mechanics work beneath vehicles.	120	pit	A boxing match takes place in a ring, not a pit, and the examples are not themselves activities or pits.
+yes	set_definition	N52_109	en		A person or program that allows a user to create or modify text, images, code, or other digital content.	A program that allows a user to create or modify text, images, code, or other digital content.	140	editor	It merges a person with a program; the software sense is meant (inanimate, technology), and people are covered by separate entries.
+yes	set_definition	N57_004	en		a device for receiving and transmitting sound programmed broadcasts over electromagnetic waves; (also) the system of broadcasting and receiving audio signals via radio waves	A device for receiving sound broadcasts sent by radio waves.	185	radio	'Sound programmed broadcasts' is garbled, and the definition merges the device with the broadcasting system.
+yes	set_definition	N74_007	en		A hard outer covering, such as that of an egg, a nut or a snail (come out of one's shell).	A hard outer covering, such as that of an egg, a nut or a snail.	160	shell	The parenthetical 'come out of one's shell' is a figurative idiom that does not belong to this literal sense.
+yes	set_definition	N76_048	en		A reduction from the usual selling price of a good or service in a money, payment, or agreement context.	A reduction from the usual price of a good or service.	176	discount	'In a money, payment, or agreement context' is topic-label text leaked into the definition.
+yes	set_definition	N80_022	en		power or energy as an attribute of action; in physics, an influence that causes an object to undergo a change in speed, direction, or shape	In physics, an influence that causes an object to undergo a change in speed, direction, or shape.	162	force	Joins two senses (general power or strength, and the physics quantity), and equating force with power or energy is wrong in physics.
+yes	set_definition	V04_087	en		To intend or plan to do something.	To have something in mind as a plan or purpose.	151	intend	The definition is circular: it defines 'intend' as 'to intend'.
+yes	set_definition	V09_107	en		To acknowledge that something is true, often while maintaining that another point is also true.	To acknowledge that something is true, often reluctantly.	151	admit	"The variant ""grant"" fits the old conceding definition better."
+yes	set_definition	V12_129	en		To bring or carry something with you from one place to another.	To carry something with you or move it from one place to another.	153	take	Defining 'take' as 'to bring' blurs the take/bring contrast that learners need.
+yes	set_definition	V12_139	en		To return someone or something to a place in movement or sending.	To return someone or something to the place where they were before.	145	bring back	The phrase 'to a place in movement or sending' is garbled: a topic label has leaked into the sentence.
+yes	set_definition	V18_003	en		To operate or function at a particular level, especially in a test, competition, or job.	To work or operate, especially in the correct or intended way.	152	function	Circular (uses 'function' to define 'function'), and 'at a particular level in a test, competition, or job' describes 'perform', not 'function'.
+yes	set_definition	V18_005	en		To indicate or suggest that something exists, is happening, or is likely to happen.	To be a sign that something exists, is happening, or is likely to happen.	152	indicate	Circular: 'indicate' is defined as 'to indicate or suggest'.
+yes	set_definition	A04_003	en		Having hair or fibers that form curls or coils rather than hanging straight.	Of hair or fibers: forming curls or coils rather than hanging straight.	103	curly	'Curly' chiefly describes the hair itself (curly hair), but the definition describes something that has such hair.
+yes	set_definition	A04_054	en		In descriptions of physical appearance, having hair that forms gentle curves, neither straight nor tightly curled.	Of hair: forming gentle curves, neither straight nor tightly curled.	103	wavy	'Wavy' chiefly describes the hair itself (wavy hair), but the definition describes a person who has such hair.
+yes	set_definition	A06_076	en		Attractive in appearance, typically describing a man or boy; also used more broadly for people or things with an appealing, well-proportioned appearance.	Attractive in appearance, typically describing a man or boy.	103	handsome	The clause about things with an appealing appearance covers a second sense, already held by A06_077.
+yes	set_definition	A14_035	en		Occurring less often than usual or at unpredictable intervals, especially of menstruation.	Occurring at uneven or unpredictable intervals, especially of menstruation.	100	irregular	'Less often than usual' means infrequent, not irregular.
+yes	set_definition	D01_004	en		In a poor or unsatisfactory manner; to a severe or serious degree.	In a poor or unsatisfactory manner.	105	badly	Degree sense ('badly hurt') needs its own entry.
+yes	set_definition	D01_011	en		happening quickly and unexpectedly; all at once.	quickly and unexpectedly; all at once.	105	suddenly	"""Happening quickly..."" is adjectival wording for an adverb."
+yes	set_definition	D15_034	en		In a positive, affirmative, or approving way; with confidence or certainty.	With confidence or certainty.	105	positively	Matches the epistemic subtype; D01_257 covers the favorable sense.
+yes	set_definition	N02_021	en		A large waterfowl with a long neck, webbed feet, and a flat bill, commonly kept domestically or found wild (singular).	A large waterfowl with a long neck, webbed feet, and a flat bill, commonly kept domestically or found wild.	130	goose	The stray grammar note '(singular)' does not belong in the definition.
+yes	set_definition	N02_057	en		A soft-bodied sea creature with eight long tentacles, known for its intelligence and ability to change color.	A soft-bodied sea creature with eight long arms, known for its intelligence and ability to change color.	130	octopus	An octopus has eight arms, not tentacles; the squid entry N02_234 draws this same distinction.
+yes	set_definition	N02_084	en		A freshwater or sea-dwelling fish of the salmon family, commonly caught for food or sport; the plural can also be trout.	A freshwater or sea-dwelling fish of the salmon family, commonly caught for food or sport.	125	trout	The note about the plural is grammar, not meaning, and 'also' conflicts with the stored plural 'trout'.
+yes	set_definition	N02_195	en		A stout, grey burrowing mammal with a distinctive black-and-white striped face.	A stout, gray burrowing mammal with a distinctive black-and-white striped face.	126	badger	British spelling 'grey' in a US-spelling dataset; the raccoon entry uses 'gray'.
+yes	set_definition	N02_196	en		An African great ape of the genus *Pan*, one of the closest living relatives of humans.	An African great ape of the genus Pan, one of the closest living relatives of humans.	126	chimpanzee	Raw Markdown asterisks around the genus name.
+yes	set_definition	N02_200	en		A large Arctic marine mammal of the seal family, known for its long tusks.	A large Arctic marine mammal related to seals, known for its long tusks.	126	walrus	The walrus is not in a seal family; it is the only member of its own family, Odobenidae.
+yes	set_definition	N02_207	en		A small songbird with a red-orange breast, especially a member of the thrush family in the genus *Erithacus* or *Turdus*.	A small songbird with a red-orange breast, especially the European robin or the larger American robin.	126	robin	Contains raw Markdown asterisks, and the European robin (Erithacus) is now classed with the Old World flycatchers, not the thrush family.
+yes	set_definition	N02_224	en		An amphibian, usually with dry, bumpy skin and shorter hind legs than a frog, belonging to a group commonly called toads.	An amphibian similar to a frog but usually with dry, bumpy skin and shorter hind legs.	127	toad	Circular: it defines a toad as belonging to 'a group commonly called toads'.
+yes	set_definition	N03_122	en		The hard covering on the foot of a farm animal such as a horse, cow, or sheep.	The hard covering on the foot of certain animals, such as horses, cows, sheep, and deer.	160	hoof	Hooves are not limited to farm animals.
+yes	set_definition	N07_076	en		a multi-storey building for parking cars	a multi-story building for parking cars	114	parking garage	'Storey' is the British spelling; the data uses US spelling.
+yes	set_definition	N07_149	en		A structure or device from which water is pumped or flows, usually in a decorative spray or stream; also, a natural source where water rises from the ground.	A structure or device from which water is pumped or flows, usually in a decorative spray or stream.	110	fountain	The definition adds a second sense, a natural spring.
+yes	set_definition	N11_001	en		a large natural elevation of the Earth's surface rising abruptly from the surrounding level; a large steep hill, usually higher and steeper than a hill	A large natural elevation of the Earth's surface rising steeply from the surrounding land, higher and usually steeper than a hill.	135	mountain	Defining it as 'a large steep hill, usually higher and steeper than a hill' is self-contradictory.
+yes	set_definition	N14_007	en		a dense, soft, yellow precious metal (chemical element gold, symbol Au, atomic number 79) used for jewelry, currency, and electronics; also any gold-colored alloy or coating.	a dense, soft, yellow precious metal (chemical element gold, symbol Au, atomic number 79) used for jewelry, currency, and electronics	179	gold	The metal is not 'any gold-colored alloy or coating'; brass, for example, is not gold.
+yes	set_definition	N14_010	en		a tough, elastic polymer material (natural or synthetic) used for making tires, seals, hoses, and elastic goods; (also) an object made from this material, e.g., an eraser (chiefly British)	a tough, elastic polymer material (natural or synthetic) used for making tires, seals, hoses, and elastic goods	179	rubber	The definition merges the material with the separate British sense 'eraser'.
+yes	set_definition	N14_044	en		a soft paste made from lime, cement, sand, and water that hardens when dry, used for coating walls and ceilings or for making casts and molds	a soft paste made from lime, gypsum, or cement mixed with water, often with sand, that hardens when dry, used for coating walls and ceilings or for making casts and molds	184	plaster	Plaster for casts and molds is gypsum, which the definition omits; it presents lime, cement and sand as the fixed recipe.
+yes	set_definition	N14_096	en		Frozen water; a solid form of water produced when temperature falls below 0°C (32°F), often appearing as clear or opaque solid, used for cooling or forming ice sheets and icicles.	Water that has frozen into a solid, which happens at or below 0°C (32°F).	135	ice	The definition ends illogically: ice is not 'used for' forming ice sheets and icicles.
+yes	set_definition	N16_019	en		A written or electronic instruction from an authorized medical professional for a medicine or treatment, or the medicine supplied according to that instruction.	A written or electronic instruction from an authorized medical professional for a medicine or treatment.	134	prescription	Covers two senses, the instruction and the medicine supplied; many languages use different words for them.
+yes	set_definition	N24_906	en		An escape of liquid or gas through a hole or crack in equipment or a system during an event or process.	An escape of liquid or gas through a hole or crack.	196	leak	"""in equipment or a system during an event or process"" is meaningless padding and wrongly narrows the sense."
+yes	set_definition	N42_026	en		natural water bottled for drinking	Water from a natural spring that contains dissolved minerals, usually bottled for drinking.	172	mineral water	Omits the defining feature, dissolved minerals, so it fits any bottled natural water.
+yes	set_definition	N47_012	en		a level area at the top of stairs	A level area at the top of a flight of stairs or between one flight and another.	120	landing	A landing is also the level area between flights, as the entry for 'flight' itself assumes.
+yes	set_definition	N57_003	en		a device that receives broadcast or recorded visual and audio signals and displays them as moving images and sound; also the system of broadcasting programs for such devices	A device that receives broadcast or recorded signals and displays them as moving images with sound.	185	television	The definition merges two senses, the set and the broadcasting system; this entry is an electronic device.
+yes	set_definition	N57_050	en		An optical disc used to store and play digital video, audio, or other data; originally, a digital versatile disc.	An optical disc used to store and play digital video, audio, or other data.	185	DVD	'Originally, a digital versatile disc' is backwards: the original expansion was 'digital video disc', and 'versatile' came later.
+yes	set_definition	N74_022	en		A very hard, clear precious stone used in jewellery and cutting tools.	A very hard, clear precious stone used in jewelry and cutting tools.	184	diamond	British spelling 'jewellery' where the data uses US spelling.
+yes	set_definition	N76_040	en		A plan for how available money will be spent in a financial or payment arrangement.	A plan for how available money will be spent over a period or on a project.	176	budget	'In a financial or payment arrangement' is topic-label text leaked into the definition and is not part of the meaning.
+yes	set_definition	R99_067	en		Opposed to or against a person, idea, action, or thing; used before a noun or by itself as a noun for someone who is opposed.	Opposed to or against a person, idea, action, or thing.	151	anti	The entry is a preposition, but the definition also describes a noun use (a person who is opposed).
+yes	set_definition	V04_035	en		to have the same opinion; to consent or accept.	To have the same opinion as someone else.	150	agree	The definition joins two senses: sharing an opinion, and consenting to something.
+yes	set_definition	V04_103	en		To recognize or accept a fact in a judgment or communication.	To accept or admit that something is true or exists.	151	acknowledge	The phrase 'in a judgment or communication' is a leaked topic label that obscures the meaning.
+yes	set_definition	V04_104	en		In judgment and communication, to think again about a decision, often to decide whether to change it.	To think again about a decision, often to decide whether to change it.	151	reconsider	The opening 'In judgment and communication' is an internal topic label, not part of the meaning.
+yes	set_definition	V09_121	en		To refuse is to say that you will not accept, agree to, or do something.	To say that you will not accept, agree to, or do something.	151	refuse	The definition repeats the headword ('To refuse is to say') instead of defining it directly.
+yes	set_definition	V09_170	en		In communication, to emphasize something is to give it particular importance or prominence when expressing it.	To give something particular importance or prominence when speaking or writing.	151	emphasize	The definition repeats the headword and starts with a stray topic label instead of a plain verb definition.
+yes	set_definition	V09_171	en		To express doubt about the truth or value of a claim, decision, or action in communication.	To express doubt about the truth or value of a claim, decision, or action.	151	question	The trailing 'in communication' is a leaked topic label and makes the sentence confusing.
+yes	set_definition	V12_012	en		to carry or take something to a place.	To carry or take someone or something with you to a place.	145	bring	Without a direction the definition equally describes 'take', losing the bring/take contrast.
+yes	set_definition	V12_140	en		In movement or sending, to go faster than someone or something ahead until you reach them.	To go faster than someone or something ahead until you reach them.	145	catch up	The opening 'in movement and/or sending' is an internal topic label, not part of the meaning.
+yes	set_definition	V12_141	en		In movement and sending, to begin living in a new home.	To begin living in a new home.	145	move in	The opening 'in movement and/or sending' is an internal topic label, not part of the meaning.
+yes	set_definition	V12_142	en		In movement and sending, to change the course or route of something so that it goes a different way.	To change the course or route of something so that it goes a different way.	145	divert	The opening 'in movement and/or sending' is an internal topic label, not part of the meaning.
+yes	set_definition	V18_007	en		To reach a particular total when the parts or items are added together.	To amount to a particular number or sum when the parts or items are added together.	152	total	Circular: 'total' is defined as reaching 'a particular total'.
+yes	sync_forms	N04_044	en				134	nausea	The noun is uncountable (its own facts say singulare_tantum), so the stored plural and possessive plural should not exist.
+yes	sync_forms	N28_148	en				119	furniture	The noun is uncountable (its own facts say singulare_tantum), so the stored plural and possessive plural should not exist.
+yes	sync_forms	N50_405	en				151	guidance	The noun is uncountable (its own facts say singulare_tantum), so the stored plural and possessive plural should not exist.
+yes	sync_forms	A10_020	en				194	stuffed	Stored comparative and superlative contradict the correct non_gradable fact: this sense cannot be compared; keep only the positive form.
+yes	sync_forms	A18_176	en				173	neat	Stored comparative and superlative contradict the correct non_gradable fact: this sense cannot be compared; keep only the positive form.
+yes	sync_forms	A30_006	en				134	unconscious	Stored comparative and superlative contradict the correct non_gradable fact: this sense cannot be compared; keep only the positive form.
+yes	sync_forms	A30_021	en				134	mental	Stored comparative and superlative contradict the correct non_gradable fact: this sense cannot be compared; keep only the positive form.
+yes	sync_forms	D09_089	en				106	positively	Stored comparative and superlative contradict the non_gradable fact, and this sense is not compared.
+yes	sync_forms	D15_026	en				105	supposedly	Stored comparative and superlative contradict the non_gradable fact, and this sense is not compared.
+yes	sync_forms	N03_192	en				103	bangs	'Bangs' is plural-only, so there is no possessive singular; the possessive is bangs'.
+yes	sync_forms	N08_373	en				103	glasses	A plural-only noun has no singular possessive; the possessive is glasses'.
+yes	sync_forms	N14_191	en				179	damp	Stored plural forms contradict the uncountable, singulare_tantum facts and are not normal English in this sense.
+yes	sync_forms	N14_201	en				180	moisture	Stored plural forms contradict the uncountable, singulare_tantum facts and are not normal English in this sense.
+yes	sync_forms	N19_369	en				103	looks	A plural-only noun has no singular possessive; the possessive is looks'.
+yes	sync_forms	N21_176	en				140	telecommunications	"The possessive of a noun already ending in plural -s is ""telecommunications'""."
+yes	sync_forms	N22_216	en				162	plenty	"Stored plural and plural possessive contradict the uncountable/singulare_tantum facts; ""plenties"" is not used in this sense."
+yes	sync_forms	N23_021	en				100	boredom	'Boredom' is uncountable and marked singulare_tantum, yet a plural and plural possessive are stored.
+yes	sync_forms	N52_005	en				140	programming	"Stored plural and plural possessive contradict the uncountable/singulare_tantum facts; ""programmings"" is not used."
+yes	sync_forms	N52_107	en				140	telecommunications	A noun ending in plural -s takes only an apostrophe in the possessive.
+yes	sync_forms	N54_167	en				133	fitness	The stored plural and possessive plural contradict the correct uncountable / singulare_tantum facts; 'fitnesses' is not used in this sense.
+yes	sync_forms	N76_045	en				176	savings	"'Savings' is plural-only here; its possessive is ""savings'""."
+yes	sync_forms	N80_095	en				135	lightning	Stored plural forms contradict the uncountable, singulare_tantum facts and are not normal English in this sense.
+yes	sync_forms	N80_105	en				135	sunlight	Stored plural forms contradict the uncountable, singulare_tantum facts and are not normal English in this sense.
+yes	sync_forms	D01_070	en				106	accidentally	Stored comparative and superlative contradict the non_gradable fact, and this sense is not compared.
+yes	sync_forms	D15_005	en				105	definitely	"Stored comparative contradicts the non_gradable fact and is not used in the sense ""certainly""; ""most definitely"" exists only as an emphatic phrase."
+yes	sync_forms	D15_023	en				105	naturally	Stored comparative and superlative contradict the non_gradable fact, and this sense is not compared.
+yes	sync_forms	N07_095	en				115	headquarters	Nouns plural in form but singular in meaning normally take only an apostrophe.
+yes	sync_forms	N14_050	en				184	asphalt	The entry is marked uncountable with no plural, yet a plural and plural possessive are stored.
+yes	sync_forms	N14_063	en				179	steam	Stored plural forms contradict the uncountable, singulare_tantum facts and are not normal English in this sense.
+yes	set_fact	A18_148	en	gradability	periphrastic	synthetic	101	brown	"""More brown"" is possible but browner/brownest are standard."
+yes	set_fact	D01_011	en	gradability	non_gradable	periphrastic	105	suddenly	"""More suddenly"" is ordinary English in this sense."
+yes	set_fact	D05_009	en	gradability	non_gradable	periphrastic	106	gradually	"""More gradually"" is ordinary English in this sense."
+yes	set_concept_fact	N03_053		individuation	non_individuated	individual	160	lap	A lap is a single countable thing, like the other body parts.
+yes	set_concept_fact	N11_040		individuation	non_individuated	individual	135	slope	A slope is a discrete, countable feature, like the hill and lake entries marked individual.
+yes	set_concept_fact	N11_057		individuation	non_individuated	individual	135	stream	A stream is a discrete, countable feature, like the hill and lake entries marked individual.
+yes	set_concept_fact	N11_060		individuation	non_individuated	individual	135	bank	A riverbank is a discrete, countable feature, like the hill and lake entries marked individual.
+yes	set_concept_fact	N42_039		individuation	individual	non_individuated	172	squash	A drink is a liquid substance; the other drinks in this group are non_individuated.
+yes	set_concept_fact	N42_042		individuation	individual	non_individuated	173	cordial	A drink is a liquid substance; the other drinks in this group are non_individuated.
+yes	set_concept_fact	N42_046		individuation	individual	non_individuated	173	spirit	A drink is a liquid substance; the other drinks in this group are non_individuated.
+yes	set_concept_fact	N76_041		individuation	non_individuated	individual	176	deposit	A deposit is a discrete sum; the bank-deposit entry N76_123 is marked individual.
+yes	set_concept_fact	N76_121		individuation	non_individuated	individual	176	tip	Each tip is a discrete payment.
+yes	set_fact	N23_106	en	number_type	regular	singulare_tantum	100	alarm	The fear sense is marked uncountable, but number_type 'regular' still generates the plural 'alarms', which belongs to the device sense.
+yes	set_fact	N23_106	en	plural_status	regular	not_applicable	100	alarm	follows from number_type
+yes	set_fact	N02_076	en	plural	rattle snakes	rattlesnakes	130	rattle snake	"The headword should also be ""rattlesnake""."
+yes	set_fact	N07_115	en	plural	sports centres	sports centers	114	sports centre	The plural has the British spelling, like its headword.
+yes	set_fact	A01_015	en	superlative	most large-scale	largest-scale	101	large-scale	Comparative should likewise be larger-scale.
+yes	set_fact	A01_016	en	superlative	most small-scale	smallest-scale	101	small-scale	The compound compares its first element, as A01_017 already does; the periphrastic form is unnatural.
+yes	set_fact	A06_109	en	superlative	most dark-haired	darkest-haired	103	dark-haired	When compared, the first element inflects: 'darkest-haired'.
+yes	delete_variant	V08_062	en	equivalent	defended		153	retain	The variant was stored in the past tense, so every inflection is a non-word (defendeds, defendeded, defendeding).
+yes	delete_variant	V08_075	en	equivalent	re-establishing		153	restore	The variant was stored as a participle, so every inflection is a non-word (re-establishings, re-establishinged).
+yes	delete_variant	V18_003	en	equivalent	performed		152	function	"If kept at all it must be ""perform"", but that is not equivalent to ""function""."
+yes	delete_variant	N42_005	en	expanded	fortified wine		173	wine	Fortified wine is a particular type of wine with added spirits, not another way of saying wine.
+yes	delete_variant	V01_189	en	equivalent	soak		153	absorb	'Soak' means to wet thoroughly; only the phrasal 'soak up' means absorb, so 'the sponge soaked the water' is wrong.
+yes	delete_variant	V04_086	en	equivalent	identify		152	classify	Identifying something is not assigning it to a category, so 'identify' is not equivalent to 'classify' in this sense.
+yes	delete_variant	N11_002	en	spelling	Hill		135	hill	Capitalization inside proper names is not a spelling variant of the common noun.
+yes	delete_variant	N11_003	en	spelling	Valley		135	valley	Capitalization inside proper names is not a spelling variant of the common noun.
+yes	delete_variant	N11_005	en	spelling	Lake		135	lake	Capitalization inside proper names is not a spelling variant of the common noun.
+yes	delete_variant	N11_007	en	spelling	Sea		135	sea	Capitalization inside proper names is not a spelling variant of the common noun.
+yes	delete_variant	N24_001	en	spelling	War		196	war	Capitalization inside proper names is not a spelling variant of the common noun.
+yes	delete_variant	N42_005	en	expanded	table wine		173	wine	"""Fortified wine"" has the same problem."
+yes	delete_variant	V06_028	en	equivalent	award		175	grant	Not interchangeable for this definition: one grants, but does not award, permission or a request.
+yes	set_fact	V01_638	en	verb_transitivity	transitive	ambitransitive	145	brake	The verb is most often used without an object ('she braked hard').
+yes	set_fact	V04_042	en	verb_transitivity	intransitive	transitive	110	attend	In the sense of being present at an event, 'attend' normally takes a direct object (attend a meeting).
+yes	set_fact	V06_109	en	verb_transitivity	intransitive	ambitransitive	175	contribute	The defined sense takes a direct object ('contribute money to a cause') as well as being used without one.
+yes	set_fact	V06_140	en	verb_transitivity	ditransitive	transitive	176	reward	One rewards someone with or for something; 'reward someone something' is not grammatical, so the verb is not ditransitive.
+yes	set_fact	V09_141	en	verb_transitivity	transitive	intransitive	119	propose	In the marriage sense one proposes to someone; the person is not a direct object.
+yes	set_fact	V18_007	en	verb_transitivity	intransitive	transitive	152	total	In this sense the verb takes the amount directly ('sales totaled $5 million'), and dictionaries class it as transitive.
+yes	set_fact	V18_025	en	verb_transitivity	intransitive	ambitransitive	152	face	The thing faced is a direct object ('the house faces the park'); intransitive use is only with directions ('faces north').
+yes	set_fact	V18_105	en	verb_transitivity	intransitive	transitive	145	head	This sense needs a direct object ('her name heads the list').
+yes	set_fact	V01_442	en	verb_transitivity	transitive	ambitransitive	140	click	Very commonly intransitive in this sense ('click on the link', 'click here').
+yes	set_fact	V04_063	en	verb_transitivity	ditransitive	transitive	150	remind	The verb takes one noun object, with the content added as of/about something, or a clause, not a second noun object.
+yes	set_fact	V09_122	en	verb_transitivity	ditransitive	transitive	151	advise	The verb takes one noun object, with the content added as about/on something, or a clause, not a second noun object.
+yes	set_fact	V09_154	en	verb_transitivity	ditransitive	transitive	152	inform	The verb takes one noun object, with the content added as of/about something, or a clause, not a second noun object.
+yes	set_fact	V09_246	en	verb_transitivity	ditransitive	transitive	151	compliment	'Compliment' takes one object, with the topic after 'on' (compliment her on her work).
+yes	set_fact	V11_021	en	verb_transitivity	ambitransitive	intransitive	153	operate	In the sense of carrying on business in a place, 'operate' takes no object; the transitive use is a different sense.
+yes	set_fact	V12_059	en	verb_transitivity	intransitive	ambitransitive	153	tour	This sense is also commonly transitive (tour Europe, tour the country).
+yes	set_fact	V12_140	en	verb_transitivity	transitive	intransitive	145	catch up	Transitive 'catch someone up' is British only.
+yes	not_comparable	A01_038	es				162	maximum	cannot be compared
+yes	not_comparable	A05_508	es				150	superior	cannot be compared
+yes	set_fact	A01_016	es	comparative	más a pequeña escala	a menor escala	101	small-scale	"""Más a pequeña escala"" is ungrammatical; the comparative is ""a menor escala""."
+yes	not_comparable	A01_018	es				101	full-scale	cannot be compared
+yes	not_comparable	A05_687	es				176	free	cannot be compared
+yes	set_fact	A06_109	es	comparative	más de cabello oscuro	de cabello más oscuro	103	dark-haired	'más' must modify the adjective inside the phrase, not stand before 'de'.
+yes	not_comparable	A09_042	es				106	nuclear	cannot be compared
+yes	not_comparable	A09_046	es				106	economic	cannot be compared
+yes	not_comparable	A09_066	es				176	financial	cannot be compared
+yes	not_comparable	A09_081	es				110	residential	cannot be compared
+yes	not_comparable	A09_122	es				100	environmental	cannot be compared
+yes	not_comparable	A09_124	es				106	formal	cannot be compared
+yes	not_comparable	A09_212	es				140	mobile	cannot be compared
+yes	not_comparable	A12_032	es				115	extra	cannot be compared
+yes	not_comparable	A13_022	es				103	middle-aged	cannot be compared
+yes	not_comparable	A14_025	es				106	monthly	cannot be compared
+yes	not_comparable	A15_073	es				106	intermediate	cannot be compared
+yes	not_comparable	A17_125	es				194	blank	cannot be compared
+yes	not_comparable	A17_143	es				106	unemployed	cannot be compared
+yes	not_comparable	A17_180	es				106	aged	cannot be compared
+yes	not_comparable	A18_173	es				133	shocked	cannot be compared
+yes	not_comparable	A18_315	es				185	rechargeable	cannot be compared
+yes	not_comparable	A21_081	es				106	global	cannot be compared
+yes	not_comparable	A21_110	es				106	innermost	cannot be compared
+yes	not_comparable	A21_111	es				110	submarine	cannot be compared
+yes	not_comparable	A25_063	es				106	historical	cannot be compared
+yes	not_comparable	A30_024	es				133	pregnant	cannot be compared
+yes	not_comparable	A30_027	es				133	breathless	cannot be compared
+yes	set_fact	A30_032	es	comparative	más en baja forma	en peor forma	134	unfit	'más en baja forma' is not Spanish; the comparison is made with 'peor forma'.
+yes	set_fact	A30_051	es	comparative	más con sobrepeso	con más sobrepeso	103	overweight	'más' goes before the noun 'sobrepeso', not before 'con'.
+yes	set_fact	A30_052	es	comparative	más en buena forma física	en mejor forma física	103	fit	'más en buena forma' is not Spanish; 'buena' becomes 'mejor'.
+yes	set_fact	A31_121	es	comparative	más malo	peor	106	hopeless	The standard comparative of 'malo' for lack of ability is 'peor'; 'más malo' is nonstandard here.
+yes	set_fact	D01_005	es	comparative	más en voz alta	en voz más alta	105	loudly	"The adjective inside the phrase is compared: ""en voz más alta"", not ""más en voz alta""."
+yes	not_comparable	D01_027	es				105	silently	cannot be compared
+yes	not_comparable	D01_031	es				105	entirely	cannot be compared
+yes	not_comparable	D01_202	es				105	aloud	cannot be compared
+yes	not_comparable	D09_009	es				105	absolutely	cannot be compared
+yes	not_comparable	D09_011	es				105	further	cannot be compared
+yes	not_comparable	D09_013	es				105	highly	cannot be compared
+yes	not_comparable	D09_015	es				106	mostly	cannot be compared
+yes	set_fact	D09_068	es	comparative	mucho más	más	106	heavily	"The superlative ""muchísimo"" is an absolute superlative."
+yes	not_comparable	D09_082	es				105	terribly	cannot be compared
+yes	not_comparable	D09_104	es				106	alike	cannot be compared
+yes	not_comparable	D10_003	es				105	partly	cannot be compared
+yes	not_comparable	D10_005	es				105	totally	cannot be compared
+yes	not_comparable	D15_036	es				105	officially	cannot be compared
+yes	not_comparable	D17_002	es				106	mainly	cannot be compared
+yes	not_comparable	D17_003	es				106	primarily	cannot be compared
+yes	not_comparable	A05_502	es				145	ideal	cannot be compared
+yes	not_comparable	A05_688	es				106	so-so	cannot be compared
+yes	not_comparable	A08_064	es				106	foreign	cannot be compared
+yes	not_comparable	A09_128	es				106	practical	cannot be compared
+yes	not_comparable	A13_045	es				134	chronic	cannot be compared
+yes	not_comparable	A18_151	es				106	whole	cannot be compared
+yes	not_comparable	A20_099	es				119	indoor	cannot be compared
+yes	not_comparable	A21_119	es				106	upward	cannot be compared
+yes	not_comparable	A21_123	es				106	intermediate	cannot be compared
+yes	not_comparable	A23_161	es				106	teenage	cannot be compared
+yes	not_comparable	A28_020	es				106	foreign	cannot be compared
+yes	not_comparable	A31_088	es				106	unable	cannot be compared
+yes	not_comparable	A31_201	es				106	relative	cannot be compared
+yes	not_comparable	D01_032	es				105	possibly	cannot be compared
+yes	not_comparable	D09_080	es				105	unusually	cannot be compared
+yes	not_comparable	D09_084	es				105	wildly	cannot be compared
+yes	not_comparable	D10_004	es				105	fully	cannot be compared
+yes	not_comparable	D18_023	es				100	legally	cannot be compared
+yes	not_comparable	D18_039	es				151	personally	cannot be compared
+yes	not_comparable	D18_046	es				133	physically	cannot be compared
+yes	sync_forms	N52_005	es				140	programming	if deleted, es-419 has the same stored plural
+yes	set_fact	N14_202	es	grammatical_gender	feminine	masculine	180	moisture	The head noun is 'contenido', so the phrase is masculine: el contenido de humedad.
+yes	set_fact	N47_055	es	grammatical_gender	feminine	masculine	120	orchestra	The head noun is patio, which is masculine: el patio de butacas.
+yes	set_fact	N57_004	es	grammatical_gender	masculine	feminine	185	radio	In Spain radio is feminine for both the device and the broadcasting system (la radio).
+yes	set_fact	N03_076	es	number_type	regular	plurale_tantum	160	vocal cords	"Alternatively store the singular ""cuerda vocal""."
+yes	set_fact	N03_076	es	plural	cuerdas vocales		160	vocal cords	follows from number_type
+yes	set_fact	N03_076	es	plural_status	override	not_applicable	160	vocal cords	follows from number_type
+yes	set_fact	N28_148	es	number_type	regular	plurale_tantum	119	furniture	"Alternatively store the singular ""mueble""."
+yes	set_fact	N28_148	es	plural_status	regular	not_applicable	119	furniture	follows from number_type
+yes	set_fact	N47_027	es	number_type	regular	plurale_tantum	120	emergency room	Urgencias as a hospital department is used only in the plural.
+yes	set_fact	N47_027	es	plural_status	regular	not_applicable	120	emergency room	follows from number_type
+yes	set_fact	N54_135	es	number_type	regular	plurale_tantum	133	gas	"The entry is stored in the plural and used so in this sense, but ""regular"" makes the plural also serve as a singular form."
+yes	set_fact	N54_135	es	plural	gases intestinales		133	gas	follows from number_type
+yes	set_fact	N54_135	es	plural_status	override	not_applicable	133	gas	follows from number_type
+yes	set_fact	N76_045	es	number_type	regular	plurale_tantum	176	savings	The entry is stored as plural 'ahorros' with an identical generated singular, so it should be marked plural-only.
+yes	set_fact	N76_045	es	plural_status	regular	not_applicable	176	savings	follows from number_type
+yes	set_fact	N76_047	es	number_type	regular	plurale_tantum	176	income	"Also: es grammatical_gender is ""feminine""; ingresos is masculine."
+yes	set_fact	N76_047	es	plural_status	regular	not_applicable	176	income	follows from number_type
+yes	set_fact	V16_033	es	past_participle	toseado	tosido	133	cough	"The participle of toser is ""tosido""; ""toseado"" does not exist."
+yes	set_fact	V06_066	es	past_participle	permitido	podido	176	afford	"The head verb is poder, so the perfect is ""he podido permitirme / he podido pagar""; the stored participle belongs to the dependent infinitive."
+yes	set_fact	N01_467	es	plural	moren as	morenas	103	brunette	The stored plural has a stray space, which also breaks the generated plural.
+yes	set_fact	N52_001	es	plural	internets		140	internet	"""Internet"" has no normal plural in Spanish; ""internets"" should not be taught."
+yes	set_fact	A01_016	es	superlative	el más a pequeña escala	a la menor escala	101	small-scale	"""El más a pequeña escala"" is ungrammatical; the phrase itself takes the superlative."
+yes	set_fact	A06_109	es	superlative	el más de cabello oscuro	el de cabello más oscuro	103	dark-haired	'más' must modify the adjective inside the phrase, not stand before 'de'.
+yes	set_fact	A17_132	es	superlative	más anormal	el más anormal	134	abnormal	The stored superlative is identical to the comparative; the superlative needs the article.
+yes	set_fact	A24_096	es	superlative	más feliz	el más feliz	100	merry	The stored superlative is identical to the comparative; the superlative needs the article.
+yes	set_fact	A30_032	es	superlative	el más en baja forma	el que está en peor forma	134	unfit	'más en baja forma' is not Spanish; the comparison is made with 'peor forma'.
+yes	set_fact	A30_051	es	superlative	el más con sobrepeso	el que tiene más sobrepeso	103	overweight	'más' goes before the noun 'sobrepeso', not before 'con'.
+yes	set_fact	A30_052	es	superlative	el más en buena forma física	el que está en mejor forma física	103	fit	'más en buena forma' is not Spanish; 'buena' becomes 'mejor'.
+yes	set_fact	A31_121	es	superlative	el más malo	el peor	106	hopeless	The standard comparative of 'malo' for lack of ability is 'peor'; 'más malo' is nonstandard here.
+yes	set_fact	A31_153	es	superlative	menos claro	el menos claro	106	unclear	The stored superlative is identical to the comparative; the superlative needs the article.
+yes	set_fact	A31_187	es	superlative	más fiel	el más fiel	106	faithful	The stored superlative is identical to the comparative; the superlative needs the article.
+yes	set_fact	D01_005	es	superlative	lo más en voz alta	en la voz más alta	105	loudly	"""Lo más en voz alta"" is ungrammatical; the adjective inside the phrase is compared."
+yes	set_fact	A05_656	es	superlative	más tolerable	el más tolerable	100	acceptable	The article is missing, so the superlative repeats the comparative.
+yes	set_fact	A05_670	es	superlative	irregularísimo	el más irregular	106	irregular	"""Irregularísimo"" is hardly used; the ordinary superlative is ""el más irregular""."
+yes	set_fact	A06_076	es	superlative	guapísimo	el más guapo	103	handsome	Valid absolute superlative, but the slot holds the relative one elsewhere.
+yes	set_fact	A14_019	es	superlative	rapidísimo	el más rápido	106	rapid	Valid absolute superlative, but the slot holds the relative one elsewhere.
+yes	set_fact	A14_028	es	superlative	rapidísimo	el más rápido	106	hasty	The -ísimo form means 'very/extremely X', not 'the most X', and is inconsistent with the 'el más ...' form stored elsewhere.
+yes	set_fact	A17_056	es	superlative	menos hecho	el menos hecho	109	rare	The stored superlative is identical to the comparative; the superlative needs the article.
+yes	set_fact	A17_058	es	superlative	más leve	el más leve	134	mild	The stored superlative is identical to the comparative; the superlative needs the article.
+yes	set_fact	A18_248	es	superlative	tremendísimo	el más tremendo	101	terrific	The -ísimo form means 'very/extremely X', not 'the most X', and is inconsistent with the 'el más ...' form stored elsewhere.
+yes	set_fact	A21_080	es	superlative	extremísimo	el más extremo	106	extreme	"""Extremísimo"" is hardly used and does not fit the positional sense; use ""el más extremo""."
+yes	set_fact	A30_031	es	superlative	muy somnoliento	el más somnoliento	133	sleepy	Absolute superlative; the slot holds the relative one elsewhere.
+yes	set_fact	A31_017	es	superlative	ridiculísimo	el más ridículo	106	ridiculous	The -ísimo form means 'very/extremely X', not 'the most X', and is inconsistent with the 'el más ...' form stored elsewhere.
+yes	set_fact	D01_021	es	superlative	muy obviamente	lo más obviamente	105	obviously	"""Muy obviamente"" only means ""very""; it is not a superlative form."
+yes	set_fact	D01_073	es	superlative	muy bellamente	lo más bellamente	106	beautifully	"""Muy bellamente"" only means ""very""; it is not a superlative form."
+yes	set_fact	D01_080	es	superlative	más regularmente	lo más regularmente	106	evenly	"""Lo"" is missing, so the superlative repeats the comparative."
+yes	set_fact	D01_208	es	superlative	muy amablemente	lo más amablemente	105	kindly	"""Muy amablemente"" only means ""very""; it is not a superlative form."
+yes	set_fact	D01_257	es	superlative	muy positivamente	lo más positivamente	105	positively	"""Muy positivamente"" only means ""very""; it is not a superlative form."
+yes	set_fact	D01_265	es	superlative	muy firmemente	lo más firmemente	106	steadily	"""Muy firmemente"" only means ""very""; it is not a superlative form."
+yes	set_fact	D02_007	es	superlative	muy tristemente	lo más tristemente	136	sadly	"""Muy tristemente"" only means ""very""; it is not a superlative form."
+yes	not_comparable	D09_012	es				105	particularly	cannot be compared
+yes	set_fact	D09_070	es	superlative	muy fuertemente	lo más fuertemente	105	heavily	"""Muy fuertemente"" only means ""very""; it is not a superlative form."
+yes	set_translation	N24_019	es		moción	movimiento	196	motion	'Moción' is a motion put to an assembly; physical moving is 'movimiento' (masculine).
+yes	set_translation	N42_008	es		jugo	zumo	172	juice	In Spain fruit juice as a drink is zumo; jugo is Latin American (the orange juice entry already has zumo).
+yes	set_translation	N57_012	es		computadora	ordenador	185	computer	The normal word in Spain is 'ordenador' (as in this shard's own laptop and desktop rows); 'computadora' is Latin American.
+yes	respell_translation	V17_002	es		burbuje ar	burbujear	135	bubble	A stray space splits the word; the verb is burbujear.
+yes	set_translation	A01_008	es		miniatura	en miniatura	101	miniature	"""Miniatura"" is a noun; the adjectival expression is the invariable ""en miniatura"" (un tren en miniatura), so the generated agreement forms mislead."
+yes	set_translation	A03_027	es		curvo	rizado	101	curly	"""Curvo"" is simply ""curved""; a shape made of loops or spirals is ""rizado""."
+yes	delete_translation	A05_515	es		valer		162	worth	reviewers disagreed; one suggestion: que vale
+yes	set_translation	A06_111	es		lindo	mono	103	cute	In Spain the everyday word for 'cute' is 'mono'; 'lindo' sounds Latin American.
+yes	set_translation	A17_129	es		torcido	agriado	134	sour	'torcido' means crooked or twisted; a relationship or deal gone sour is 'agriado' (the verb torcerse has this sense, but the bare adjective does not convey it).
+yes	set_translation	A21_049	es		occidental	hacia el oeste	120	westward	"""Occidental"" means western; it does not express movement or direction toward the west."
+yes	set_translation	A30_021	es		psiquiátrico	mental	134	mental	The ordinary adjective is 'mental' (salud mental, trastorno mental); 'psiquiátrico' means psychiatric and does not fit those phrases.
+yes	set_translation	A30_029	es		para personas sin hogar	sin hogar	133	homeless	'para personas sin hogar' means 'for homeless people' and only fits things like shelters, not 'homeless people' or 'homeless population'.
+yes	set_translation	A31_115	es		que amenaza	amenazante	106	threatening	'que amenaza' is an explanatory relative clause; the normal adjective is 'amenazante' (the Spain comparative already uses it).
+yes	set_translation	D01_015	es		en cambio	en su lugar	105	instead	"""En cambio"" marks contrast (""on the other hand""); replacement or alternative is ""en su lugar""."
+yes	set_translation	D01_020	es		seguramente	sin duda	105	surely	"In everyday Spanish ""seguramente"" means ""probably"", weaker than ""certainly; without doubt""."
+yes	set_translation	D01_301	es		por igual	de la misma manera	105	alike	"""Por igual"" means equally, to the same extent; ""in the same way"" (dress alike, think alike) is ""de la misma manera"" or ""igual""."
+yes	set_translation	D02_037	es		enojadamente	con enfado	136	angrily	"Spain says enfado/enfadado rather than enojo, and the adverb ""enojadamente"" is hardly ever used."
+yes	set_translation	N02_067	es		langosta	bogavante	130	lobster	In Spain the lobster with large front claws is the bogavante; langosta is the clawless spiny lobster (new word is masculine).
+yes	set_translation	N02_073	es		pigargo calvo	águila calva	130	bald eagle	Gender and plural must change: feminine, águilas calvas.
+yes	set_translation	N02_078	es		lobo marino	león marino	130	sea lion	Spain says león marino; lobo marino is South American usage and in Spain suggests a seal (plural leones marinos).
+yes	set_translation	N05_017	es		nuez	fruto seco	165	nut	Masculine, plural frutos secos.
+yes	set_translation	N05_028	es		ají de Cayena	cayena	165	cayenne	Feminine; plural cayenas.
+yes	set_translation	N05_070	es		lirio	azucena	165	lily	Feminine.
+yes	set_translation	N07_092	es		asilo de ancianos	residencia de ancianos	114	nursing home	In Spain asilo is dated and has a charity or poorhouse ring; the normal term is residencia de ancianos (or de mayores).
+yes	set_translation	N08_034	es		navaja de afeitar	maquinilla de afeitar	199	razor	"""Navaja de afeitar"" is a barber's straight razor; the ordinary razor is ""maquinilla de afeitar"" in Spain."
+yes	set_translation	N08_123	es		papelera	cubo de basura	199	trash can	Masculine, plural cubos de basura.
+yes	set_translation	N08_348	es		prenda	artículo	199	item	"""Prenda"" covers only clothing, but the definition also includes equipment and other goods; ""artículo"" (masculine) covers all of them."
+yes	set_translation	N22_016	es		pieza	trozo	162	piece	"""Pieza"" is a component or a unit of a set; a portion of something is ""trozo"" or ""pedazo""."
+yes	set_translation	N22_140	es		suma insignificante de dinero	céntimo	162	penny	"This is an explanation, not a term a speaker uses; the trivial-sum sense is expressed with ""céntimo"" (""no vale ni un céntimo"")."
+yes	set_translation	N24_044	es		competencia	competición	196	competition	In Spain a contest is a 'competición'; 'competencia' is rivalry in business or competence.
+yes	set_translation	N24_346	es		resultado exitoso	éxito	196	success	Masculine, plural éxitos.
+yes	set_translation	N24_392	es		trago	deglución	133	swallow	Feminine.
+yes	set_translation	N30_087	es		patio de recreo	parque infantil	114	playground	In Spain 'patio de recreo' is a school yard; a play area with swings and slides is a 'parque infantil'.
+yes	set_translation	N30_139	es		cantero	arriate	165	bed	Masculine, plural arriates.
+yes	set_translation	N42_033	es		yerba mate	mate	172	yerba mate	plural should become mates
+yes	delete_translation	N42_039	es		bebida concentrada de frutas		172	squash	reviewers disagreed; one suggestion: bebida de concentrado de frutas
+yes	set_translation	N47_052	es		ático	desván	115	attic	In Spain ático normally means a top-floor flat or penthouse; the storage space under the roof is a desván or buhardilla.
+yes	set_translation	N47_112	es		superficie exterior del tejado	tejado	120	rooftop	"Masculine, plural tejados; a flat roof is ""azotea""."
+yes	set_translation	N50_472	es		propósito	idea principal	152	point	Propósito means aim or intention, not the central meaning of a remark as in 'you missed the point'.
+yes	set_translation	N52_073	es		programa	script	140	script	Masculine, plural scripts.
+yes	set_translation	N57_006	es		auricular	auriculares	185	headphones	Headphones as a pair are 'auriculares'; the singular means one earpiece (and is already the translation of 'earbud').
+yes	set_translation	N72_017	es		resorte	muelle	195	spring	In Spain the everyday word for a coiled metal spring is 'muelle'; 'resorte' is technical there and usual in Latin America.
+yes	set_translation	N80_095	es		rayo	relámpago	135	lightning	The definition is the flash of light, which is 'relámpago'; 'rayo' is the electrical discharge or bolt itself.
+yes	set_translation	V01_074	es		voltear	dar la vuelta a	185	flip	"In Spain turning something over is ""dar la vuelta a""; voltear in this sense is Latin American."
+yes	set_translation	V01_091	es		golpearse	golpearse el dedo del pie	194	stub	"""Golpearse"" alone means to hit oneself anywhere; the toe is the core of the sense, as es-419 has it."
+yes	set_translation	V01_236	es		adjuntar	unir	153	attach	"""Adjuntar"" is only for attaching documents or files; it cannot be used for physically joining one thing to another."
+yes	delete_translation	V04_170	es		esperar con ansias		150	pray	reviewers disagreed; one suggestion: rezar
+yes	set_translation	V12_149	es		estacionar	aparcar	153	park	"In Spain the everyday verb is ""aparcar""; ""estacionar"" is formal there and the normal word in Latin America."
+yes	set_translation	V18_019	es		contribuir conjuntamente	combinarse	152	combine	"""Contribuir conjuntamente"" is a stilted paraphrase; factors ""se combinan"" to produce a result."
+yes	set_translation	D01_060	es		típicamente	normalmente	106	typically	"For ""usually, as is generally the case"" Spanish says ""normalmente"" or ""por lo general""; ""típicamente"" means characteristically (the other sense)."
+yes	set_translation	N23_005	es		fatiga	cansancio	100	tiredness	The everyday word for needing rest or sleep is 'cansancio'; 'fatiga' suggests exhaustion from effort or breathlessness.
+yes	set_translation	N23_012	es		bochorno	vergüenza	100	embarrassment	The everyday word is 'vergüenza'; 'bochorno' is acute mortification and in Spain commonly means muggy heat.
+yes	set_translation	N23_148	es		tristeza	abatimiento	100	depression	'Tristeza' is plain sadness and misses the deep discouragement and low spirits in the definition.
+yes	set_translation	N38_012	es		brote	yema	170	bud	"""Brote"" is common loosely, but the definition is exactly ""yema"". Feminine."
+yes	set_translation	N38_049	es		flor de lirio	azucena	170	lily	Feminine; same word as the plant.
+yes	set_translation	N47_007	es		escaleras	escalera	120	stairs	Escaleras is the plural of escalera, so the generated singular 'escaleras' is wrong; es-419 already stores escalera.
+yes	set_translation	N52_006	es		dato	datos	140	data	"""Dato"" is a single fact or data point; ""data"" in this collective sense is the plural ""datos"", as es-419 has."
+yes	set_translation	N52_052	es		bot de software	bot	140	robot	"Spanish speakers simply say ""bot""; ""bot de software"" is an unnatural expansion."
+yes	set_translation	N64_099	es		fase lunar	fase	135	phase	Fase lunar covers only the Moon, but the definition includes other celestial bodies such as Venus.
+yes	delete_translation	N75_023	es		billete o moneda de un dólar		176	dollar	reviewers disagreed; one suggestion: dólar
+yes	set_translation	V01_024	es		soltar	dejar caer	145	drop	"""Soltar"" is to let go of or release; letting something fall is dejar caer, as es-419 has."
+yes	set_translation	V09_189	es		asegurar	jurar	151	swear	"""Asegurar"" is merely to assure; the everyday equivalent of ""I swear it is true"" is ""jurar""."
+yes	set_translation	V09_284	es		instar	animar	151	encourage	"Used with ""a"": animar a alguien a hacer algo."
+yes	set_translation	V18_031	es		consistir	constar de	152	consist	"""Consistir"" also needs ""en""; bare it is incomplete."
+yes	set_fact	N57_003	es-419	countability	both	countable	185	television	'Televisor' names only the device, which is countable; it has no mass use for the broadcasting system.
+yes	sync_forms	N52_005	es-419				140	programming	Consistent with singulare_tantum; the es row stores the same plural.
+yes	set_fact	N08_373	es-419	grammatical_gender	feminine	masculine	103	glasses	"""Lentes"" meaning spectacles is masculine in Latin America: los lentes."
+yes	set_fact	N14_041	es-419	grammatical_gender	feminine	masculine	184	dye	'Tinte' is masculine (el tinte).
+yes	set_fact	N14_202	es-419	grammatical_gender	feminine	masculine	180	moisture	The head noun is 'contenido', so the phrase is masculine: el contenido de humedad.
+yes	set_fact	N47_025	es-419	grammatical_gender	feminine	masculine	120	flight	The head noun is tramo, which is masculine: el tramo de escalera.
+yes	set_fact	V16_033	es-419	past_participle	toseado	tosido	133	cough	The es row has the same wrong participle.
+yes	set_fact	V06_066	es-419	past_participle	pagado	podido	176	afford	"The head verb is poder, so the perfect is ""he podido permitirme / he podido pagar""; the stored participle belongs to the dependent infinitive."
+yes	respell_translation	V17_002	es-419		burbuje ar	burbujear	135	bubble	A stray space splits the word; the verb is burbujear.
+yes	set_translation	A01_008	es-419		miniatura	en miniatura	101	miniature	"""Miniatura"" is a noun; the adjectival expression is the invariable ""en miniatura"" (un tren en miniatura), so the generated agreement forms mislead."
+yes	set_translation	A03_027	es-419		curvo	rizado	101	curly	"""Curvo"" is simply ""curved""; a shape made of loops or spirals is ""rizado""."
+yes	delete_translation	A05_515	es-419		valer		162	worth	reviewers disagreed; one suggestion: que vale
+yes	set_translation	A17_129	es-419		torcido	agriado	134	sour	'torcido' means crooked or twisted; a relationship or deal gone sour is 'agriado' (the verb torcerse has this sense, but the bare adjective does not convey it).
+yes	set_translation	A21_049	es-419		occidental	hacia el oeste	120	westward	"""Occidental"" means western; it does not express movement or direction toward the west."
+yes	set_translation	A30_021	es-419		psiquiátrico	mental	134	mental	The ordinary adjective is 'mental' (salud mental, trastorno mental); 'psiquiátrico' means psychiatric and does not fit those phrases.
+yes	set_translation	A31_115	es-419		que amenaza	amenazante	106	threatening	'que amenaza' is an explanatory relative clause; the normal adjective is 'amenazante' (the Spain comparative already uses it).
+yes	set_translation	D01_020	es-419		seguramente	sin duda	105	surely	"In everyday Spanish ""seguramente"" means ""probably"", weaker than ""certainly; without doubt""."
+yes	set_translation	D01_301	es-419		por igual	de la misma manera	105	alike	"""Por igual"" means equally, to the same extent; ""in the same way"" (dress alike, think alike) is ""de la misma manera"" or ""igual""."
+yes	set_translation	D02_037	es-419		enojadamente	con enojo	136	angrily	"""Enojadamente"" is very rare; the natural expression is ""con enojo""."
+yes	set_translation	N02_073	es-419		pigargo calvo	águila calva	130	bald eagle	Gender must change to feminine.
+yes	set_translation	N08_348	es-419		prenda	artículo	199	item	Masculine.
+yes	set_translation	N11_052	es-419		tierra	suelo	135	ground	'Tierra' is earth, soil or land; the surface one stands and walks on is 'suelo' (masculine).
+yes	set_translation	N14_064	es-419		lavavajillas	jabón para platos	184	dish soap	Regional alternatives: lavaplatos, lavaloza, detergente. Masculine.
+yes	set_translation	N22_016	es-419		pieza	pedazo	162	piece	Masculine.
+yes	set_translation	N22_140	es-419		suma insignificante de dinero	centavo	162	penny	"This is an explanation, not a term a speaker uses; the trivial-sum sense is expressed with ""centavo"" (""no vale ni un centavo"")."
+yes	set_translation	N24_346	es-419		resultado exitoso	éxito	196	success	Masculine, plural éxitos.
+yes	set_translation	N24_392	es-419		trago	deglución	133	swallow	Feminine.
+yes	set_translation	N42_033	es-419		yerba mate	mate	172	yerba mate	"Masculine; ""yerba mate"" is the leaf and is feminine."
+yes	set_translation	N42_039	es-419		concentrado de fruta	bebida de concentrado de fruta	172	squash	'Concentrado de fruta' is the undiluted concentrate, not the drink made by diluting it.
+yes	set_translation	N47_012	es-419		descansillo	descanso	120	landing	Descansillo is chiefly Peninsular; Latin America generally says descanso (or rellano).
+yes	set_translation	N47_112	es-419		superficie exterior del techo	techo	120	rooftop	A definition-like paraphrase that nobody uses as a word for rooftop; techo (or azotea for a flat roof) is the everyday word.
+yes	set_translation	N50_472	es-419		propósito	idea principal	152	point	Propósito means aim or intention, not the central meaning of a remark as in 'you missed the point'.
+yes	set_translation	N52_004	es-419		red social	redes sociales	140	social media	"Social media collectively is the plural ""redes sociales""; ""red social"" is a single social network, a separate entry."
+yes	set_translation	N52_073	es-419		programa	script	140	script	Masculine, plural scripts.
+yes	set_translation	N74_004	es-419		peña	roca	135	rock	'Peña' is a restricted, literary or place-name word in Latin America, where it also means a social or folk-music gathering; the everyday word is 'roca'.
+yes	set_translation	N80_095	es-419		rayo	relámpago	135	lightning	The es row has the same problem.
+yes	set_translation	V01_236	es-419		adjuntar	unir	153	attach	"""Adjuntar"" is only for attaching documents or files; it cannot be used for physically joining one thing to another."
+yes	delete_translation	V04_170	es-419		esperar con ansias		150	pray	reviewers disagreed; one suggestion: rezar
+yes	set_translation	V09_138	es-419		reconocer	acusar recibo	151	acknowledge	"""Reconocer"" means to recognize or admit, which is the other senses of acknowledge; indicating receipt is ""acusar recibo""."
+yes	set_translation	V18_019	es-419		contribuir conjuntamente	combinarse	152	combine	"""Contribuir conjuntamente"" is a stilted paraphrase; factors ""se combinan"" to produce a result."
+yes	set_translation	A17_151	es-419		adulto mayor	mayor	134	elderly	'adulto mayor' is a noun phrase ('an older adult'), not an adjective.
+yes	set_translation	D01_060	es-419		típicamente	normalmente	106	typically	"For ""usually, as is generally the case"" Spanish says ""normalmente"" or ""por lo general""; ""típicamente"" means characteristically (the other sense)."
+yes	set_translation	N08_086	es-419		bombilla	foco	195	bulb	no pan-regional word, but foco is wider than bombilla
+yes	set_translation	N08_120	es-419		bombilla	foco	199	light bulb	Masculine; regional (also bombillo, ampolleta, lamparita).
+yes	set_translation	N11_040	es-419		ladera	pendiente	135	slope	'Ladera' is only the side of a hill or mountain; the general sloping surface defined here is 'pendiente'.
+yes	set_translation	N19_037	es-419		viveza	animación	100	animation	"In much of Latin America ""viveza"" is chiefly understood as cunning or sharpness (""viveza criolla""), so it can mislead for liveliness."
+yes	set_translation	N23_148	es-419		tristeza	abatimiento	100	depression	'Tristeza' is plain sadness and misses the deep discouragement and low spirits in the definition.
+yes	set_translation	N24_640	es-419		accidente	choque	196	crash	'Accidente' is any accident; one in which a vehicle hits something is a 'choque'.
+yes	set_translation	N38_012	es-419		brote	yema	170	bud	"""Brote"" is common loosely, but the definition is exactly ""yema"". Feminine."
+yes	set_translation	N52_052	es-419		bot de software	bot	140	robot	"Spanish speakers simply say ""bot""; ""bot de software"" is an unnatural expansion."
+yes	set_translation	N64_099	es-419		fase lunar	fase	135	phase	Fase lunar covers only the Moon, but the definition includes other celestial bodies such as Venus.
+yes	set_translation	N75_023	es-419		billete o moneda de un dólar	billete de un dólar	176	dollar	'Billete o moneda de un dólar' is a gloss offering two alternatives with different genders, not something a speaker says.
+yes	set_translation	V09_310	es-419		dirigirse a	llamar	151	address	"""Dirigirse a"" means to speak to someone, which is another sense of address; using a name or title for someone is ""llamar""."
+yes	set_translation	V18_031	es-419		consistir	constar de	152	consist	For being made up of parts or members the standard expression is constar de; consistir (en) fits the other sense (V18_032).
+yes	set_fact	V01_200	fr	auxiliary_verb	avoir	être	153	respond	Intervenir takes être like venir: il est intervenu.
+yes	not_comparable	A05_508	fr				150	superior	cannot be compared
+yes	set_fact	A18_291	fr	comparative	moins peu profond	moins profond	135	shallow	"""moins peu profond"" literally means ""less shallow"", the opposite; ""shallower"" is ""moins profond""."
+yes	not_comparable	A01_008	fr				101	miniature	cannot be compared
+yes	set_fact	A01_016	fr	comparative	plus à petite échelle	à plus petite échelle	101	small-scale	"""plus"" goes before the adjective inside the phrase, as in the entry A01_017."
+yes	not_comparable	A01_038	fr				162	maximum	cannot be compared
+yes	not_comparable	A05_356	fr				106	basic	cannot be compared
+yes	not_comparable	A05_687	fr				176	free	cannot be compared
+yes	not_comparable	A06_110	fr				103	gray-haired	cannot be compared
+yes	not_comparable	A08_064	fr				106	foreign	cannot be compared
+yes	not_comparable	A09_042	fr				106	nuclear	cannot be compared
+yes	not_comparable	A09_046	fr				106	economic	cannot be compared
+yes	not_comparable	A09_066	fr				176	financial	cannot be compared
+yes	not_comparable	A09_081	fr				110	residential	cannot be compared
+yes	not_comparable	A09_122	fr				100	environmental	cannot be compared
+yes	not_comparable	A09_124	fr				106	formal	cannot be compared
+yes	not_comparable	A09_126	fr				195	household	cannot be compared
+yes	not_comparable	A09_128	fr				106	practical	cannot be compared
+yes	not_comparable	A09_212	fr				140	mobile	cannot be compared
+yes	not_comparable	A12_012	fr				106	basic	cannot be compared
+yes	not_comparable	A12_032	fr				115	extra	cannot be compared
+yes	not_comparable	A13_022	fr				103	middle-aged	cannot be compared
+yes	not_comparable	A13_045	fr				134	chronic	cannot be compared
+yes	not_comparable	A14_025	fr				106	monthly	cannot be compared
+yes	not_comparable	A14_034	fr				100	everyday	cannot be compared
+yes	not_comparable	A15_032	fr				101	upper	cannot be compared
+yes	not_comparable	A15_073	fr				106	intermediate	cannot be compared
+yes	not_comparable	A17_125	fr				194	blank	cannot be compared
+yes	not_comparable	A17_143	fr				106	unemployed	cannot be compared
+yes	not_comparable	A17_162	fr				106	dressed	cannot be compared
+yes	not_comparable	A18_151	fr				106	whole	cannot be compared
+yes	not_comparable	A18_315	fr				185	rechargeable	cannot be compared
+yes	not_comparable	A20_099	fr				119	indoor	cannot be compared
+yes	not_comparable	A21_046	fr				106	internal	cannot be compared
+yes	not_comparable	A21_049	fr				120	westward	cannot be compared
+yes	not_comparable	A21_081	fr				106	global	cannot be compared
+yes	not_comparable	A21_082	fr				106	immediate	cannot be compared
+yes	not_comparable	A21_085	fr				106	inner	cannot be compared
+yes	not_comparable	A21_108	fr				106	outward	cannot be compared
+yes	not_comparable	A21_110	fr				106	innermost	cannot be compared
+yes	not_comparable	A21_111	fr				110	submarine	cannot be compared
+yes	not_comparable	A21_119	fr				106	upward	cannot be compared
+yes	not_comparable	A21_123	fr				106	intermediate	cannot be compared
+yes	not_comparable	A22_031	fr				106	digital	cannot be compared
+yes	not_comparable	A23_161	fr				106	teenage	cannot be compared
+yes	not_comparable	A24_073	fr				106	cultural	cannot be compared
+yes	not_comparable	A25_063	fr				106	historical	cannot be compared
+yes	not_comparable	A28_020	fr				106	foreign	cannot be compared
+yes	not_comparable	A30_001	fr				133	internal	cannot be compared
+yes	not_comparable	A30_008	fr				134	helpless	cannot be compared
+yes	not_comparable	A30_024	fr				133	pregnant	cannot be compared
+yes	not_comparable	A30_029	fr				133	homeless	cannot be compared
+yes	set_fact	A30_032	fr	comparative	plus en mauvaise condition physique	en plus mauvaise condition physique	134	unfit	"""plus"" cannot precede the prepositional phrase; the comparison goes on ""mauvaise""."
+yes	set_fact	A31_004	fr	comparative	plus réussi	qui a mieux réussi	100	successful	superlative 'le plus réussi' has the same fault
+yes	not_comparable	A31_088	fr				106	unable	cannot be compared
+yes	not_comparable	D01_021	fr				105	obviously	cannot be compared
+yes	not_comparable	D01_022	fr				105	especially	cannot be compared
+yes	not_comparable	D01_202	fr				105	aloud	cannot be compared
+yes	not_comparable	D01_212	fr				106	socially	cannot be compared
+yes	not_comparable	D09_009	fr				105	absolutely	cannot be compared
+yes	not_comparable	D09_011	fr				105	further	cannot be compared
+yes	not_comparable	D09_015	fr				106	mostly	cannot be compared
+yes	not_comparable	D09_104	fr				106	alike	cannot be compared
+yes	not_comparable	D10_003	fr				105	partly	cannot be compared
+yes	not_comparable	D10_005	fr				105	totally	cannot be compared
+yes	not_comparable	D15_024	fr				105	truly	cannot be compared
+yes	not_comparable	D17_002	fr				106	mainly	cannot be compared
+yes	not_comparable	D17_003	fr				106	primarily	cannot be compared
+yes	not_comparable	A01_046	fr				101	tremendous	cannot be compared
+yes	not_comparable	A05_502	fr				145	ideal	cannot be compared
+yes	not_comparable	A17_180	fr				106	aged	cannot be compared
+yes	not_comparable	A18_039	fr				133	blind	cannot be compared
+yes	not_comparable	A18_171	fr				101	motionless	cannot be compared
+yes	not_comparable	A21_048	fr				106	sheer	cannot be compared
+yes	not_comparable	A27_110	fr				100	forbidden	cannot be compared
+yes	not_comparable	A30_037	fr				134	emotional	cannot be compared
+yes	not_comparable	A31_201	fr				106	relative	cannot be compared
+yes	not_comparable	D01_020	fr				105	surely	cannot be compared
+yes	not_comparable	D01_031	fr				105	entirely	cannot be compared
+yes	not_comparable	D01_223	fr				106	visually	cannot be compared
+yes	set_fact	D01_269	fr	comparative	plus facilement	avec moins de difficulté	105	freely	the superlative le plus facilement also belongs to facilement
+yes	not_comparable	D09_013	fr				105	highly	cannot be compared
+yes	not_comparable	D09_080	fr				105	unusually	cannot be compared
+yes	not_comparable	D10_004	fr				105	fully	cannot be compared
+yes	not_comparable	D15_036	fr				105	officially	cannot be compared
+yes	not_comparable	D18_023	fr				100	legally	cannot be compared
+yes	not_comparable	D18_046	fr				133	physically	cannot be compared
+yes	set_fact	N11_060	fr	countability	both	countable	135	bank	'Berge' (riverbank) is an ordinary count noun with no mass use.
+yes	sync_forms	N52_005	fr				140	programming	The stored plural contradicts number_type singulare_tantum and plural_status not_applicable; computer programming is not pluralised in this sense.
+yes	set_fact	N02_227	fr	grammatical_gender	feminine	masculine	127	cobra	Cobra is masculine: un cobra.
+yes	set_fact	N19_313	fr	grammatical_gender	feminine	masculine	101	cream	Colour names used as nouns are masculine in French (le crème, un crème pâle); feminine 'la crème' is the food or the cosmetic.
+yes	set_fact	N42_015	fr	grammatical_gender	masculine	feminine	173	vodka	Vodka is feminine: la vodka.
+yes	set_fact	N76_043	fr	grammatical_gender	feminine	masculine	176	charge	Frais (costs, charges) is masculine: des frais élevés, frais bancaires.
+yes	set_fact	N03_053	fr	number_type	regular	plurale_tantum	160	lap	singular genou exists; the point is that genoux is stored as a plural
+yes	set_fact	N03_053	fr	plural_status	regular	not_applicable	160	lap	follows from number_type
+yes	set_fact	N28_119	fr	number_type	regular	plurale_tantum	195	rubbish	'ordures' is a plural form, so it has no separate plural; with 'regular' it is treated as a singular and the generated singular 'ordures' is false.
+yes	set_fact	N28_119	fr	plural_status	regular	not_applicable	195	rubbish	follows from number_type
+yes	set_fact	N28_148	fr	number_type	regular	plurale_tantum	119	furniture	'meubles' is a plural form, so it has no separate plural; with 'regular' it is treated as a singular and the generated singular 'meubles' is false (the singular is 'meuble').
+yes	set_fact	N28_148	fr	plural_status	regular	not_applicable	119	furniture	follows from number_type
+yes	set_fact	N28_163	fr	number_type	regular	plurale_tantum	195	garbage	'ordures' is a plural form, so it has no separate plural; with 'regular' it is treated as a singular and the generated singular 'ordures' is false.
+yes	set_fact	N28_163	fr	plural_status	regular	not_applicable	195	garbage	follows from number_type
+yes	set_fact	N76_043	fr	number_type	regular	plurale_tantum	176	charge	Frais in the sense of charges is used only in the plural and has no singular.
+yes	set_fact	N76_043	fr	plural_status	regular	not_applicable	176	charge	follows from number_type
+yes	set_fact	N03_076	fr	number_type	regular	plurale_tantum	160	vocal cords	singular corde vocale exists; the entry is stored in the plural
+yes	set_fact	N03_076	fr	plural	cordes vocales		160	vocal cords	follows from number_type
+yes	set_fact	N03_076	fr	plural_status	override	not_applicable	160	vocal cords	follows from number_type
+yes	set_fact	N03_216	fr	number_type	regular	plurale_tantum	160	body hair	'poils corporels' is a plural form, so it has no separate plural; with 'regular' it is treated as a singular.
+yes	set_fact	N03_216	fr	plural	poils corporels		160	body hair	follows from number_type
+yes	set_fact	N03_216	fr	plural_status	override	not_applicable	160	body hair	follows from number_type
+yes	set_fact	N14_052	fr	number_type	regular	plurale_tantum	184	trash	Ordures meaning trash is stored as a plural-only noun but marked regular, so the rules give a false singular ordures.
+yes	set_fact	N14_052	fr	plural_status	regular	not_applicable	184	trash	follows from number_type
+yes	set_fact	N52_001	fr	number_type	regular	singulare_tantum	140	internet	'Internet' names a single global network and has no ordinary plural, so the generated form 'internets' should not be taught.
+yes	set_fact	N52_001	fr	plural_status	regular	not_applicable	140	internet	follows from number_type
+yes	set_fact	N52_004	fr	number_type	regular	plurale_tantum	140	social media	The translation is stored in the plural, 'médias sociaux', and has no singular in the entry, so it should be marked as plural-only.
+yes	set_fact	N52_004	fr	plural	médias sociaux		140	social media	follows from number_type
+yes	set_fact	N52_004	fr	plural_status	override	not_applicable	140	social media	follows from number_type
+yes	set_fact	N54_135	fr	number_type	regular	plurale_tantum	133	gas	The headword is stored in the plural and has no singular in this form, so number_type regular is wrong.
+yes	set_fact	N54_135	fr	plural	gaz intestinaux		133	gas	follows from number_type
+yes	set_fact	N54_135	fr	plural_status	override	not_applicable	133	gas	follows from number_type
+yes	set_fact	N71_008	fr	number_type	regular	plurale_tantum	199	chopsticks	The entry is stored in the plural but marked regular, so the rules give baguettes as the singular; the real singular is baguette.
+yes	set_fact	N71_008	fr	plural_status	regular	not_applicable	199	chopsticks	follows from number_type
+yes	set_fact	V04_149	fr	past_participle	pari	parié	152	bet	The past participle of parier is parié; 'pari' is the noun 'bet'.
+yes	set_fact	V18_001	fr	past_participle	prévénu	prévenu	134	prevent	The past participle of prévenir is prévenu, with no accent on the second e.
+yes	set_fact	V06_066	fr	past_participle	permis	pu	176	afford	The head verb is pouvoir (il a pu se permettre); permis with auxiliary avoir gives a wrong perfect tense.
+yes	set_fact	V18_012	fr	past_participle	lié		152	relate	head verb is être; été lié if the field should hold the whole phrase
+yes	set_fact	N02_226	fr	plural	alligator	alligators	127	alligator	Alligator takes a regular -s plural; the stored override also makes the generated plural wrong.
+yes	set_fact	A18_291	fr	superlative	le moins peu profond	le moins profond	135	shallow	"""le moins peu profond"" literally means ""least shallow"", the opposite; ""shallowest"" is ""le moins profond""."
+yes	set_fact	A01_016	fr	superlative	le plus à petite échelle	à la plus petite échelle	101	small-scale	the comparative has the same fault: à plus petite échelle
+yes	set_fact	A30_032	fr	superlative	le plus en mauvaise condition physique		134	unfit	preposition changes to dans; not_applicable would also be defensible
+yes	set_fact	A30_052	fr	superlative	le plus en forme physique	le plus en forme	103	fit	comparative is 'en meilleure forme physique'
+yes	set_fact	A31_004	fr	superlative	le plus réussi	qui a le mieux réussi	100	successful	the comparative plus réussi has the same fault: qui a mieux réussi
+yes	set_fact	D01_008	fr	superlative	le plus durement	le plus dur	105	hard	"Does not match the adverb ""dur"" and its comparative ""plus dur""; ""durement"" is a different adverb meaning harshly."
+yes	set_fact	D01_056	fr	superlative	de manière la plus espiègle	de la manière la plus espiègle	105	playfully	"The article is required before the noun: ""de la manière la plus ...""."
+yes	set_fact	D01_061	fr	superlative	de manière la plus typique	de la manière la plus typique	105	typically	"The article is required before the noun: ""de la manière la plus ...""."
+yes	set_fact	D01_269	fr	superlative	le plus facilement	avec le moins de difficulté	105	freely	"""le plus facilement"" is the superlative of ""facilement"", not of the stored ""sans difficulté""."
+yes	not_comparable	D18_039	fr				151	personally	cannot be compared
+yes	set_translation	A01_018	fr		à grande échelle	grandeur nature	101	full-scale	"""à grande échelle"" means large-scale (A01_015); something made at the real size is ""grandeur nature""."
+yes	set_translation	A05_515	fr		valoir	d'une valeur de	162	worth	generated forms are nonsense
+yes	respell_translation	A30_025	fr		rep u	repu	134	stuffed	"Stray space inside the word; the adjective is ""repu""."
+yes	set_translation	D02_002	fr		curieusement	avec curiosité	100	curiously	"In modern French ""curieusement"" means strangely/oddly (the other sense, D01_076); inquisitively is ""avec curiosité""."
+yes	set_translation	N24_019	fr		motion	mouvement	196	motion	gender becomes masculine
+yes	set_translation	N39_017	fr		lit	lits superposés	119	bunk bed	plural-only: number_type changes too
+yes	set_translation	V18_060	fr		cela dépendre des circonstances	dépendre	152	depend	A subject pronoun cannot stand before an infinitive; the phrase is ungrammatical. The verb is dépendre (ça dépend).
+yes	set_translation	V20_028	fr		bénéficier	porter bonheur à	153	bless	Bénéficier (de) means to receive a benefit, not to bring good fortune or benefit to someone.
+yes	set_translation	A07_050	fr		digne de remarque	remarquable	106	remarkable	"""digne de remarque"" is stilted; the everyday word for exactly this sense is ""remarquable"". The facts would change with it."
+yes	set_translation	A18_173	fr		électrocuté	électrisé	133	shocked	loose everyday usage does say électrocuté of survivors, but its proper meaning is killed
+yes	set_translation	A30_002	fr		étourdi	pris de vertiges	134	dizzy	comparative, superlative and feminine (prise de vertiges) change with it
+yes	set_translation	A30_021	fr		psychiatrique	mental	134	mental	"The mental-health sense is ""mental"" (santé mentale, troubles mentaux); ""psychiatrique"" refers to psychiatry."
+yes	set_translation	D01_030	fr		évidemment	manifestement	105	evidently	"""évidemment"" normally means ""of course""; evidently/apparently is ""manifestement"" or ""de toute évidence""."
+yes	set_translation	D01_032	fr		possiblement	peut-être	105	possibly	"""possiblement"" is rare and often criticised in France; the everyday word for perhaps, maybe is ""peut-être""."
+yes	set_translation	D01_060	fr		typiquement	généralement	106	typically	"""typiquement"" means characteristically (sense D01_061); in the usual way, as is generally the case is ""généralement"" or ""en général""."
+yes	set_translation	D07_025	fr		dehors	sorti	105	out	"""dehors"" means outdoors/outside; ""she is out"" (not at home) is ""elle est sortie""."
+yes	set_translation	N02_081	fr		scarabée	coléoptère	125	beetle	scarabée is common in loose everyday use
+yes	set_translation	N02_174	fr		singe	grand singe	130	ape	Singe covers monkeys and apes alike, so it loses the contrast with monkeys that defines this entry.
+yes	set_translation	N04_041	fr		ecchymose	bleu	134	bruise	gender becomes masculine
+yes	set_translation	N07_047	fr		chambre	salle de séance	110	chamber	As a room, 'chambre' normally means a bedroom; a large room for formal meetings is a 'salle' (salle de séance, salle du conseil).
+yes	set_translation	N07_060	fr		clinique	centre médical	115	clinic	fine in Belgium/Canada, misleading for France
+yes	set_translation	N07_135	fr		réservoir	silo	114	bin	'Réservoir' is a tank for liquids or gas; bulk grain or coal is stored in a 'silo'.
+yes	set_translation	N08_085	fr		bassin	bassine	194	basin	gender becomes feminine
+yes	set_translation	N08_154	fr		paillasson	tapis	199	mat	'Paillasson' is only a doormat, while the definition covers any flat mat on a floor or other surface, including protective and decorative ones.
+yes	set_translation	N23_105	fr		humeur	bonne humeur	100	spirit	Humeur alone is neutral mood (it can be bad), so it does not express lively enthusiasm or good humor.
+yes	set_translation	N24_392	fr		gorgée	déglutition	133	swallow	gender stays feminine
+yes	set_translation	N38_049	fr		fleur de lis	lis	170	lily	gender becomes masculine
+yes	set_translation	N39_018	fr		chaise berçante	fauteuil à bascule	119	rocking chair	gender becomes masculine
+yes	set_translation	N41_274	fr		soin	guérison	134	healing	gender becomes feminine
+yes	set_translation	N42_035	fr		double dose	double	173	double	Double dose suggests a dose of medicine; a double measure of spirits is ordered as un double.
+yes	set_translation	N42_039	fr		sirop de fruits	sirop à l’eau	172	squash	'Sirop de fruits' is the undiluted concentrate; the drink made by diluting it is 'sirop à l’eau'.
+yes	set_translation	N47_027	fr		salle d’urgence	service des urgences	120	emergency room	gender becomes masculine
+yes	set_translation	N47_112	fr		surface extérieure du toit	toit	120	rooftop	gender becomes masculine
+yes	set_translation	N50_472	fr		but	idée principale	152	point	'But' means goal or aim; it does not name the central meaning of a remark.
+yes	set_translation	N65_108	fr		espace	travée	110	bay	gender becomes feminine
+yes	set_translation	N75_020	fr		pièce d’un centime	pièce d’un cent	176	cent	The US/Canadian cent is called 'cent' in French; 'centime' is the subdivision of the euro or franc.
+yes	set_translation	N80_095	fr		foudre	éclair	135	lightning	gender becomes masculine, countable
+yes	set_translation	V03_008	fr		briser	se briser	179	shatter	facts must change: reflexive, être
+yes	set_translation	V04_076	fr		contraster	mettre en contraste	151	contrast	'Contraster' is normally intransitive (to be in contrast with); it does not mean comparing things to show their differences.
+yes	delete_translation	V12_132	fr		stationner		153	station	reviewers disagreed; one suggestion: poster
+yes	set_translation	V18_002	fr		border	être limitrophe de	152	border	Border means to line or edge something (trees along a road); sharing a boundary with a place is être limitrophe de or avoir une frontière avec.
+yes	set_translation	V18_019	fr		contribuer ensemble	se conjuguer	152	combine	facts must change: reflexive, être, conjugué
+yes	delete_translation	A03_027	fr		recourbé		101	curly	reviewers disagreed; one suggestion: bouclé
+yes	set_translation	A14_028	fr		rapide	précipité	106	hasty	"""rapide"" is only fast and loses the idea of haste; a hasty action or departure is ""précipité"". Comparative and superlative would change with it."
+yes	set_translation	A31_086	fr		habituel	typique	106	typical	"""habituel"" means usual or customary; a representative example of a kind is ""typique""."
+yes	set_translation	N07_076	fr		parking	parking à étages	114	parking garage	'Parking' covers any car park, including an open-air lot; the multi-storey building is a 'parking à étages'.
+yes	set_translation	N07_113	fr		structure de protection	cage de protection	114	cage	'Structure de protection' is a vague paraphrase; French uses 'cage' for this sense too.
+yes	set_translation	N08_347	fr		article	élément	199	item	'Article' mainly suggests merchandise or a list entry; an individual unit considered separately from a group is 'élément'.
+yes	set_translation	N11_068	fr		chaîne	chaîne de montagnes	135	range	'Chaîne' alone reads as a chain or TV channel; the mountain sense is taught as 'chaîne de montagnes'.
+yes	set_translation	N13_035	fr		quai	ponton	115	dock	A 'quai' runs along the shore; a structure extending into the water for mooring boats is a 'ponton', 'appontement' or 'jetée'.
+yes	set_translation	N38_014	fr		brin	brin d’herbe	170	blade	'Brin' alone is any strand or sprig; a blade of grass is 'brin d’herbe'.
+yes	set_translation	N42_049	fr		boisson pression	pression	173	draught	feminine: une pression
+yes	delete_translation	N47_018	fr		rampe		120	railing	reviewers disagreed; one suggestion: rambarde
+yes	set_translation	N64_104	fr		monde	globe	135	globe	'Monde' means the world and does not name the planet; 'le globe' matches both parts of the definition.
+yes	set_translation	N74_002	fr		toile	toile d’araignée	170	web	'Toile' alone reads as canvas or cloth; a spider's web is 'toile d’araignée'.
+yes	delete_translation	N75_023	fr		billet ou pièce d’un dollar		176	dollar	reviewers disagreed; one suggestion: dollar
+yes	set_translation	V20_009	fr		rivaliser	concourir	153	compete	Rivaliser (avec) means to vie with or rival someone; taking part in a contest is concourir or participer à une compétition.
+yes	set_fact	V18_007	fr	verb_reflexivity	non_reflexive	inherently_reflexive	152	total	use the schema's own value for pronominal verbs
+yes	set_fact	V01_037	lt	3s_past	slėpo	slėpė	160	hide	Principal parts are slėpti, slepia, slėpė; the generated present/past forms are wrong as a result.
+yes	set_fact	V01_054	lt	3s_past	paslyo	paslydo	190	slip	The root consonant d is missing: paslysti, paslysta, paslydo; the generated past forms are wrong as a result.
+yes	set_fact	V01_074	lt	3s_past	apvero	apvertė	185	flip	Principal parts are apversti, apverčia, apvertė; the generated present/past forms are wrong as a result.
+yes	set_fact	V01_077	lt	3s_past	masaavo	masažavo	179	massage	The letter ž was lost from the stem: masažuoja, masažavo; the generated present/past forms are wrong as a result.
+yes	set_fact	V07_027	lt	3s_past	gyjo	gijo	134	heal	The past of 'gyti' has a short vowel: gyti, gyja, gijo; all generated past forms are wrong as a result.
+yes	set_fact	V01_037	lt	3s_present	slėpa	slepia	160	hide	Principal parts are slėpti, slepia, slėpė; the generated present/past forms are wrong as a result.
+yes	set_fact	V01_069	lt	3s_present	rinka	renka	140	collect	"The present stem has e: rinkti, renka, rinko; rinka is the noun ""market"", and the generated present forms are wrong as a result."
+yes	set_fact	V01_074	lt	3s_present	apversta	apverčia	185	flip	Principal parts are apversti, apverčia, apvertė; the generated present/past forms are wrong as a result.
+yes	set_fact	V01_077	lt	3s_present	masauoja	masažuoja	179	massage	The letter ž was lost from the stem: masažuoja, masažavo; the generated present/past forms are wrong as a result.
+yes	set_fact	V01_241	lt	3s_present	sur renka	surenka	153	gather	A stray space splits the word; the generated present forms are wrong as a result.
+yes	set_fact	V08_160	lt	3s_present	išvadavo	išvaduoja	153	rid	'Išvadavo' is the past tense; the present is 'išvaduoja', and all generated present forms are wrong as a result.
+yes	set_fact	V17_018	lt	3s_present	siautėja	siaučia	135	rage	siautėja belongs to the different verb siautėti; siausti has present siaučia, and the generated present forms are wrong as a result.
+yes	set_fact	V18_012	lt	3s_present	sieja	siejasi	152	relate	The reflexive ending is missing: sietis, siejasi, siejosi; sieja is from non-reflexive sieti.
+yes	set_fact	V19_001	lt	3s_present	nesiseka	nepasiseka	152	fail	'Nesiseka' is the present of 'nesisekti'; the present of the prefixed verb 'nepasisekti' is 'nepasiseka', and the generated present forms are wrong as a result.
+yes	set_fact	N19_243	lt	countability	countable	uncountable	140	reception	Signalo priėmimas as the quality of reception is not counted.
+yes	set_fact	N19_369	lt	countability	countable	uncountable	103	looks	Plural is grammatical but not normally used.
+yes	set_fact	N23_106	lt	countability	countable	uncountable	100	alarm	'Nerimas' (anxiety) is a mass noun and is not counted.
+yes	set_fact	N23_118	lt	countability	countable	uncountable	100	dislike	'Nemėgimas' is an abstract verbal noun that is not counted.
+yes	set_fact	N52_001	lt	countability	countable	uncountable	140	internet	Internetas names a single global system and is not counted; the plural is not in normal use.
+yes	sync_forms	N47_027	lt				120	emergency room	'Priimamasis' is a nominalized definite participle and declines pronominally; every stored form except the nominative singular uses a nonexistent -is noun paradigm.
+yes	set_fact	N02_191	lt	grammatical_gender	masculine	feminine	126	koala	'Koala' is a feminine noun in Lithuanian (gen. sg. koalos, 'pilkoji koala').
+yes	set_fact	N03_023	lt	grammatical_gender	masculine	feminine	160	ankle	Standard: kulkšnis, kulkšnies (feminine); masculine use is at most a variant.
+yes	set_fact	N07_092	lt	grammatical_gender	feminine	masculine	114	nursing home	The head noun 'namai' is masculine.
+yes	set_fact	N08_419	lt	grammatical_gender	feminine	masculine	120	wallpaper	Tapetai is a masculine plural noun (gražūs tapetai, gen. tapetų).
+yes	set_fact	N14_061	lt	grammatical_gender	feminine	masculine	180	powder	Milteliai is a masculine plural noun (diminutive of miltai).
+yes	set_fact	N18_082	lt	grammatical_gender	masculine	feminine	194	diagram	Diagrama is a feminine -a noun (gen. diagramos).
+yes	set_fact	N47_007	lt	grammatical_gender	feminine	masculine	120	stairs	'Laiptai' (laiptų, laiptams) is masculine.
+yes	set_fact	N76_068	lt	grammatical_gender	feminine	masculine	176	duty	'Muitas' ends in -as and is masculine.
+yes	set_fact	N80_015	lt	grammatical_gender	masculine	feminine	135	fire	Ugnis is a feminine i-stem noun (ugnis, ugnies).
+yes	set_fact	N54_135	lt	number_type	regular	plurale_tantum	133	gas	The head noun 'dujos' is plural-only in Lithuanian; there is no singular in this sense.
+yes	set_fact	N05_039	lt	number_type	regular	plurale_tantum	165	cereal	Singular javas exists, but the word is used mainly in the plural.
+yes	set_fact	N07_092	lt	number_type	regular	plurale_tantum	114	nursing home	'Senelių namai' in this sense is used only in the plural; a singular 'senelių namas' does not mean a nursing home.
+yes	set_fact	N14_051	lt	number_type	regular	plurale_tantum	184	yarn	'Siūlai' is stored in the plural (singular 'siūlas' is a single thread), so 'regular' does not match the stored form.
+yes	set_fact	N14_063	lt	number_type	singulare_tantum	regular	179	steam	Garas has a common plural, garai, and the plural forms are stored, contradicting singulare_tantum.
+yes	set_translation	A14_030	lt		prog occasioninis	proginis	106	occasional	"Corrupted text mixing Lithuanian and English; the adjective is ""proginis""."
+yes	set_translation	A31_157	lt		neįtikėtinas	mažai tikėtinas	106	unlikely	"""Neįtikėtinas"" means ""incredible, unbelievable""; low probability is ""mažai tikėtinas""."
+yes	set_translation	N03_051	lt		kojos nago	kojos nagas	160	toenail	'Nago' is the genitive singular; the dictionary form is the nominative 'kojos nagas'.
+yes	set_translation	N03_075	lt		protinio dantis	protinis dantis	160	wisdom tooth	'Protinio' is a genitive that does not fit here; the term is 'protinis dantis' with an agreeing nominative adjective.
+yes	set_translation	N07_047	lt		rūmai	posėdžių salė	110	chamber	'Rūmai' means a palace or an institution (chamber of commerce), not a room for formal meetings; also, if 'rūmai' is kept, its stored gender 'feminine' is wrong (it is masculine, plural-only).
+yes	set_translation	N07_127	lt		tvartas	aptvaras	120	pen	'Tvartas' is a roofed livestock building (cowshed), not a small enclosure; a pen is 'aptvaras' or 'gardas'.
+yes	set_translation	N13_035	lt		prieplaukos	prieplauka	115	dock	The plural is stored for a countable noun with a normal singular, prieplauka.
+yes	set_translation	N38_014	lt		pelis	žolės stiebelis	170	blade	Pelis is not a Lithuanian word for a blade of grass and looks like a corrupt form.
+yes	respell_translation	N57_017	lt		ausine	ausinė	185	earbud	Missing dot: the nominative is 'ausinė'; 'ausine' is the instrumental/vocative form.
+yes	set_translation	V01_239	lt		paveikti	statyti į pavojų	153	expose	Kelti pavojų is an alternative.
+yes	respell_translation	V12_140	lt		pavytI	pavyti	145	catch up	The final letter is a capital 'I' instead of 'i'.
+yes	set_translation	V18_106	lt		skaitytis	būti laikomam	153	count	"skaitytis means ""to reckon with"" or ""to be read""; in the sense ""count as"" it is a nonstandard calque, and the standard expression is būti laikomam."
+yes	set_translation	A05_506	lt		patogus	praktiškas	106	practical	Patogus means comfortable or convenient; useful because sensible and effective is praktiškas.
+yes	set_translation	A17_068	lt		lankstesnis	lankstus	106	relaxed	The comparative fits 'less strict than before' but is not a lemma.
+yes	set_translation	A18_146	lt		šviesiaplaukis	šviesus	103	blond	"The definition describes hair, but ""šviesiaplaukis"" means ""fair-haired"" and describes a person; blond hair is ""šviesūs plaukai""."
+yes	set_translation	A19_108	lt		linksminamas	pralinksmėjęs	100	amused	"The present passive participle means ""being entertained by someone"", not feeling amused at something."
+yes	set_translation	A21_110	lt		vidinis	giliausias	106	innermost	"Vidinis only means ""inner/internal""; the superlative sense ""farthest inside"" is lost."
+yes	set_translation	A30_030	lt		beprotis	pamišęs	134	insane	"""Beprotis"" is primarily a noun (""madman""), and the generated adjectival forms ""bepročiam, bepročiame"" conflict with its noun forms bepročiui, beprotyje."
+yes	set_translation	A31_114	lt		didelis	pernelyg didelis	106	steep	"Plain ""didelis"" means only ""big, high"" and loses the defining idea of unreasonably high."
+yes	set_translation	A31_121	lt		visiškai nemokantis	beviltiškas	106	hopeless	"A literal ""completely not knowing how""; a person hopeless at something is naturally ""beviltiškas""."
+yes	set_translation	D01_010	lt		vienam	vienas	105	alone	"Vienam is the dative form, used only in certain constructions; the dictionary form for ""alone"" is vienas/viena, agreeing with the subject."
+yes	set_translation	D01_061	lt		būdingu būdu	tipiškai	105	typically	"Būdingu būdu is a stilted calque; ""typically (English)"" is tipiškai or būdingai."
+yes	set_translation	D10_004	lt		pilnai	visiškai	105	fully	"Pilnai for ""completely"" is a usage criticised as non-standard in Lithuanian; the standard word is visiškai."
+yes	set_translation	I99_024	lt		nuoširdžiai	atvirai sakant	100	honestly	'Nuoširdžiai' means 'sincerely, in a sincere manner' and is not used as an exclamation or sentence adverb of annoyance or frankness.
+yes	set_translation	N01_411	lt		geradaris	angelas	100	angel	'Geradaris' is a benefactor; Lithuanian uses 'angelas' in the same figurative, affectionate way as English.
+yes	set_translation	N02_069	lt		naminiai paukščiai	naminis paukštis	130	fowl	The definition is one bird and the phrase has an ordinary singular, so the dictionary form is 'naminis paukštis'.
+yes	set_translation	N02_174	lt		beždžionė	žmogbeždžionė	130	ape	'Beždžionė' is the general word for monkey, while the definition is the tailless apes contrasted with monkeys.
+yes	set_translation	N03_053	lt		prieglobstis	skreitas	160	lap	Prieglobstis does have an older literal lap sense; everyday speech says ant kelių.
+yes	set_translation	N07_076	lt		automobilių stovėjimo aikštelė	daugiaaukštė automobilių stovėjimo aikštelė	114	parking garage	'Automobilių stovėjimo aikštelė' is an open parking lot; the entry is a multi-storey building.
+yes	set_translation	N08_084	lt		šviesa	šviestuvas	194	light	Šviesa is light as illumination (the separate 'visible radiation' sense); the device that gives light is šviestuvas or lempa.
+yes	set_translation	N08_099	lt		ornamentas	puošmena	195	ornament	Lithuanian ornamentas is a decorative pattern or motif, not a decorative object.
+yes	set_translation	N08_156	lt		dėžė	šiukšliadėžė	199	bin	Dėžė is simply a box or crate; a lidded bin, especially for waste, is šiukšliadėžė.
+yes	set_translation	N08_258	lt		užrašų knygelė	darbo kalendorius	199	agenda	Užrašų knygelė is a plain notebook (and is used for 'notebook' here); it does not convey a planner for appointments.
+yes	set_translation	N08_382	lt		prekybos kioskas	prekystalis	115	stall	Kioskas is an enclosed kiosk or booth; a market table or stand for selling goods is prekystalis.
+yes	set_translation	N13_028	lt		kelias	takas	135	path	Kelias is a road or way in general; a track for walking is takas.
+yes	set_translation	N14_040	lt		puta	putplastis	184	foam	Singular 'puta' is a fleck of froth; the cushioning and insulation material is 'putplastis' (masculine).
+yes	set_translation	N14_069	lt		skystis	fluidas	180	fluid	Takioji medžiaga is the native term.
+yes	set_translation	N14_071	lt		sluoksnis	pluta	180	crust	Sluoksnis means just a layer; a hard outer crust is pluta (šašas on a wound).
+yes	set_translation	N23_012	lt		drovumas	sumišimas	100	embarrassment	'Drovumas' is shyness, a character trait, not the feeling of embarrassment in a situation.
+yes	set_translation	N23_124	lt		meilė	prieraišumas	100	affection	'Meilė' is love, stronger than the liking or fondness defined here.
+yes	delete_translation	N23_133	lt		atsiskyrimas		100	isolation	reviewers disagreed; one suggestion: atskirties jausmas
+yes	set_translation	N24_045	lt		ryšys	sujungimas	196	connection	Ryšys is a link or relationship, not the act of joining things together.
+yes	delete_translation	N24_351	lt		neatidėliotina medicinos pagalba		134	emergency	reviewers disagreed; one suggestion: skubus medicininis atvejis
+yes	set_translation	N24_552	lt		proga	kartas	196	occasion	Proga is an opportunity or special occasion (the other senses); a particular instance when something happens is kartas.
+yes	set_translation	N30_139	lt		gėlynas	lysvė	165	bed	Gėlynas is only a flower bed; the definition also covers vegetables, for which the word is lysvė.
+yes	set_translation	N39_014	lt		virtuvės paviršius	stalviršis	119	counter	'Virtuvės paviršius' (kitchen surface) is a literal rendering; the worktop is called 'stalviršis'.
+yes	set_translation	N42_011	lt		kokteilinis gėrimas	glotnutis	172	smoothie	The phrase reads as 'cocktail-type drink' and is not used for a smoothie; the established Lithuanian term is 'glotnutis'.
+yes	set_translation	N42_021	lt		porto	portveinas	173	port	The Lithuanian dictionary word for port wine is 'portveinas'; bare 'porto' is not a noun and occurs only in 'porto vynas'.
+yes	set_translation	N42_040	lt		tamsus alus	stautas	173	stout	'Tamsus alus' means any dark beer; the specific style stout is 'stautas'.
+yes	set_translation	N47_112	lt		stogo išorinis paviršius	stogas	120	rooftop	'Stogo išorinis paviršius' is a word-for-word definition, not a term anyone uses; Lithuanian simply says 'stogas'.
+yes	set_translation	N52_018	lt		pakaitalas	įpėdinis	140	successor	Pakaitalas is a substitute or surrogate (e.g. a sugar substitute), not a newer version that succeeds an older product.
+yes	set_translation	N57_016	lt		nuotolinis valdymo pultas	nuotolinio valdymo pultas	185	remote	The set term is 'nuotolinio valdymo pultas' (genitive: panel of remote control); 'nuotolinis valdymo pultas' wrongly makes the panel itself 'remote', and N57_019 already has the right form.
+yes	set_translation	N59_118	lt		teisė pasirinkti	opcionas	176	option	'Teisė pasirinkti' means the right to choose; the time-limited right to buy or sell is 'opcionas' (masculine).
+yes	set_translation	N65_140	lt		tarpas tarp eilių	praėjimas tarp eilių	120	aisle	Tarpas is just a gap or spacing between rows; the passage people walk along is praėjimas.
+yes	set_translation	N71_001	lt		keptuvė	kepimo plokštė	109	griddle	'Keptuvė' is a frying pan; a flat cooking surface heated from below is a 'kepimo plokštė'.
+yes	set_translation	N76_083	lt		lažybos	statymas	176	bet	'Lažybos' is the wager or betting itself; the amount staked is 'statymas' (masculine, regular number).
+yes	set_translation	V01_088	lt		krūsnuoti	krauti į krūvą	140	stack	Rare at best; principal parts would be krūsnuoja, krūsnavo.
+yes	set_translation	V01_091	lt		atsimušti	užsigauti kojos pirštą	194	stub	atsimušti alone means to hit against or bounce off something and says nothing about hurting a toe.
+yes	set_translation	V04_062	lt		suprasti	interpretuoti	150	interpret	'Suprasti' is simply 'to understand' and does not convey assigning a meaning or explaining.
+yes	delete_translation	V04_072	lt		susidurti su		100	face	reviewers disagreed; one suggestion: stoti į akistatą su
+yes	set_translation	V09_138	lt		pripažinti	patvirtinti	151	acknowledge	'Pripažinti' means to admit or recognize as true/valid, not to signal that something was noticed or received.
+yes	set_translation	V09_248	lt		priekaištauti	burbėti	152	fuss	'Priekaištauti' means to reproach someone, not to grumble or complain about something minor.
+yes	set_translation	V09_321	lt		paraidžiui ištarti arba parašyti	pasakyti paraidžiui	153	spell	The entry is an explanatory paraphrase ('to pronounce or write letter by letter') rather than a usable translation.
+yes	set_translation	V18_031	lt		susidaryti	susidėti iš	152	consist	"susidaryti chiefly means ""to form, arise""; the ordinary verb for being made up of parts is susidėti iš."
+yes	set_translation	V18_084	lt		panašėti į	būti panašiam į	152	resemble	"panašėti (panašėja) is normally understood as ""to become similar""; the state of resembling is būti panašiam į (or panėšėti į)."
+yes	set_translation	V19_012	lt		sudvejojant stabtelėti	stabtelėti	152	pause	The -ant form 'sudvejojant' cannot refer to the subject of 'stabtelėti' (that needs 'sudvejojus'/'sudvejojęs'), and the phrase is not a natural dictionary entry.
+yes	set_translation	A17_158	lt		tinkamas	pribrendęs	106	ripe	"""Tinkamas"" means just ""suitable"" and loses the idea of having matured to readiness."
+yes	set_translation	A18_173	lt		nutrenktas elektra	nutrenktas elektros	133	shocked	The agent of a Lithuanian passive participle is normally in the genitive (elektros), not the instrumental.
+yes	set_translation	A21_049	lt		vakarinis	vakarų krypties	120	westward	"Vakarinis means ""western""; it does not express movement or direction toward the west."
+yes	set_translation	A31_117	lt		painus	klaidinantis	106	confusing	"""Painus"" means ""intricate, hard to follow"" (the other sense); something liable to cause mistakes is ""klaidinantis""."
+yes	set_translation	D09_084	lt		labai	nepaprastai	105	wildly	"Plain labai (""very"") loses the sense of an extreme, unreasonable degree."
+yes	set_translation	D10_015	lt		kruopščiai	kaip reikiant	105	properly	"Kruopščiai means meticulously or painstakingly, not ""to the degree needed""."
+yes	set_translation	N02_080	lt		drugys	naktinis drugys	125	moth	'Drugys' covers butterflies as well as moths; the mostly nocturnal insect is distinguished as 'naktinis drugys'.
+yes	set_translation	N07_200	lt		tvora	mūrinė tvora	110	wall	'Tvora' alone is understood as a fence, whereas the entry is a solid stone, brick or concrete wall.
+yes	set_translation	N22_023	lt		norma	rodiklis	162	rate	Dažnis or sparta when the rate is a frequency or speed.
+yes	set_translation	N23_045	lt		nuotaika	atmosfera	100	atmosphere	'Nuotaika' is primarily a person's mood; the mood or character of a place is normally 'atmosfera'.
+yes	set_translation	N23_119	lt		noras	didelis noras	100	eagerness	Bare 'noras' is just a wish or desire and lacks the strong, enthusiastic quality of eagerness.
+yes	set_translation	N24_019	lt		judesys	judėjimas	196	motion	Judesys is a single movement or gesture; the process of moving is judėjimas.
+yes	set_translation	N24_024	lt		susitikimas	susirinkimas	196	meeting	Susitikimas is an encounter or appointment; an assembly for discussion or decisions is susirinkimas.
+yes	set_translation	N42_036	lt		maraschino likeris	maraskino likeris	173	maraschino liqueur	The adapted Lithuanian spelling is with -sk- (maraskinas); the Italian spelling is left unadapted here.
+yes	delete_translation	N42_039	lt		vaisių sirupas		172	squash	reviewers disagreed; one suggestion: vaisių sirupo gėrimas
+yes	set_translation	N47_012	lt		aikštelė	laiptų aikštelė	120	landing	'Aikštelė' alone is normally taken as a playground, court or parking area; the stair landing is 'laiptų aikštelė'.
+yes	set_translation	N47_026	lt		laukimo kambarys	laukiamasis	120	waiting room	'Laukimo kambarys' is a literal rendering; the established word in clinics and offices is 'laukiamasis'.
+yes	set_translation	N47_041	lt		lipdinys	apvadas	120	molding	'Lipdinys' is a modeled or sculpted piece (stucco ornament at most), not a decorative trim strip.
+yes	set_translation	N71_002	lt		puodas	prikaistuvis	109	saucepan	'Puodas' is a pot; a deep pan with one long handle is specifically 'prikaistuvis'.
+yes	set_translation	N71_008	lt		lazdelės	valgymo lazdelės	199	chopsticks	Bare 'lazdelės' means small sticks in general; without context the utensil needs 'valgymo' or 'valgomosios'.
+yes	set_translation	N76_123	lt		įnašas	indėlis	176	deposit	Įnašas is defensible for the act of paying in; indėlis is the bank word.
+yes	set_translation	V03_027	lt		sugadinti	sudeginti	140	fry	'Sugadinti' is just 'to damage' and loses the heat/current meaning; a fried device is 'sudegintas'.
+yes	set_translation	V06_026	lt		areštuoti	išieškoti iš darbo užmokesčio	175	garnish	Areštuoti lėšas is a real legal use, but the bare verb reads as arrest.
+yes	set_translation	V09_189	lt		tvirtinti	prisiekti	151	swear	'Tvirtinti' is only 'to assert'; the emphatic assurance 'I swear it is true' is 'prisiekti'.
+yes	set_translation	V09_190	lt		įsipareigoti	prisiekti	151	swear	Įsipareigoti fits 'formally undertake' but loses the solemn promise.
+yes	set_fact	V01_184	lt	verb_reflexivity	non_reflexive	inherently_reflexive	145	face	Reflexive -si- after the prefix.
+yes	set_fact	V01_310	lt	verb_reflexivity	non_reflexive	inherently_reflexive	153	seize	Reflexive -si- after the prefix.
+yes	set_fact	V04_139	lt	verb_reflexivity	non_reflexive	inherently_reflexive	150	depend	Reflexive -si- after the prefix.
+yes	set_fact	V04_169	lt	verb_reflexivity	non_reflexive	inherently_reflexive	150	fancy	Reflexive -si- after the prefix.
+yes	set_fact	V04_171	lt	verb_reflexivity	non_reflexive	inherently_reflexive	152	resist	Reflexive -si- after the prefix.
+yes	set_fact	V06_038	lt	verb_reflexivity	non_reflexive	inherently_reflexive	175	assume	Reflexive -si- after the prefix.
+yes	set_fact	V06_055	lt	verb_reflexivity	non_reflexive	inherently_reflexive	153	acquire	Reflexive -si- after the prefix.
+yes	set_fact	V06_106	lt	verb_reflexivity	non_reflexive	inherently_reflexive	176	earn	Reflexive -si- after the prefix.
+yes	set_fact	V06_130	lt	verb_reflexivity	non_reflexive	inherently_reflexive	153	bear	Reflexive -si- after the prefix.
+yes	set_fact	V18_036	lt	verb_reflexivity	non_reflexive	inherently_reflexive	152	deserve	Reflexive -si- after the prefix.
+yes	set_fact	V18_037	lt	verb_reflexivity	non_reflexive	inherently_reflexive	152	deserve	Reflexive -si- after the prefix.
+yes	set_fact	V18_080	lt	verb_reflexivity	non_reflexive	inherently_reflexive	152	resist	Reflexive -si- after the prefix.
+yes	set_fact	V20_147	lt	verb_reflexivity	non_reflexive	inherently_reflexive	151	decline	Reflexive -si- after the prefix.
+yes	set_fact	V12_129	lt	verb_reflexivity	non_reflexive	inherently_reflexive	153	take	Reflexive -si- after the prefix. A plain counterpart exists, so use a more precise value if the schema has one.
+yes	set_fact	V12_137	lt	verb_reflexivity	non_reflexive	inherently_reflexive	145	take	Reflexive -si- after the prefix. A plain counterpart exists, so use a more precise value if the schema has one.
+yes	set_fact	V12_141	lt	verb_reflexivity	non_reflexive	inherently_reflexive	145	move in	Reflexive -si- after the prefix. A plain counterpart exists, so use a more precise value if the schema has one.
+yes	set_fact	V19_001	lt	verb_reflexivity	non_reflexive	inherently_reflexive	152	fail	Reflexive -si- after the prefix.
+yes	set_fact	V19_002	lt	verb_reflexivity	non_reflexive	inherently_reflexive	152	abandon	Reflexive -si- after the prefix.
+yes	set_fact	N07_089	zh	measure_words	座美术馆	座	115	art gallery	The field contains the noun as well as the measure word; only 座 belongs here.
+yes	set_fact	N02_232	zh	measure_words	匹	只	127	seahorse	海马 is a small fish counted with 只; 匹 is for horses and is only used jokingly here.
+yes	set_fact	N08_053	zh	measure_words	封	个	195	envelope	封 counts letters (一封信); an envelope is 一个信封.
+yes	set_fact	N16_015	zh	measure_words	剂	个	134	dose	一剂剂量 is ungrammatical doubling; 剂 counts medicine (一剂药), while 剂量 takes 个 or 种.
+yes	set_fact	N27_007	zh	measure_words	群	个	170	school	鱼群 already contains 群, so 一群鱼群 is redundant; the classifier is 个.
+yes	set_fact	N52_018	zh	measure_words	位	个	140	successor	The translation 后继者 itself also suggests a person.
+yes	set_fact	N63_103	zh	measure_words	方		176	other party	对方 behaves like a pronoun and takes no measure word; 一方对方 is ungrammatical.
+yes	set_fact	N75_012	zh	measure_words	个		194	euro	欧元 is itself the counting unit and follows the number directly (一欧元), not 一个欧元.
+yes	set_fact	N75_022	zh	measure_words	美元		176	dollar	美元 is listed as its own measure word (一美元美元); it follows the number directly with no measure word.
+yes	set_fact	N75_023	zh	measure_words	元	张	176	dollar	Then alternates should be 枚 only.
+yes	set_fact	N80_094	zh	measure_words	声	阵	136	laughter	一声笑声 repeats 声 and is unnatural; 笑声 is counted with 阵.
+yes	set_fact	N03_035	zh	measure_words	节	条	160	spine	节 counts individual vertebrae or segments, not a whole spine.
+yes	set_fact	N08_028	zh	measure_words	台	个	199	stapler	台 is possible but not the usual choice.
+yes	set_fact	N11_052	zh	measure_words	层	块	135	ground	一层地面 is not how ground is counted; 块 or 片 is used.
+yes	set_fact	N14_061	zh	measure_words	份	种	180	powder	份 (portion, serving) is not the normal measure word for 粉末; 种, 包 or 撮 is used.
+yes	set_fact	N22_017	zh	measure_words	份	个	162	weight	一份重量 is only figurative; 份 is not a normal measure word for a physical weight.
+yes	set_fact	N22_140	zh	measure_words	笔		162	penny	一分钱 already contains its own measure word, so 一笔一分钱 is impossible.
+yes	set_fact	N22_210	zh	measure_words	项	个	162	cap	上限 is counted with 个; 一项上限 is unnatural.
+yes	set_fact	N38_007	zh	measure_words	份	粒	170	pollen	份 (portion) is not used for pollen; 粒 or 层 is.
+yes	set_fact	N47_059	zh	measure_words	层		120	downstairs	楼下 is a place word that takes no measure word; 一层楼下 is ungrammatical.
+yes	set_fact	N52_107	zh	measure_words	项		140	telecommunications	电信 is an uncountable field and is not counted directly; 项 goes with 电信业务 or 电信技术.
+yes	set_fact	N05_012	zh	measure_words_alternates	株, 颗	株	165	pine	颗 is for small round things and is a common miswriting of 棵; it cannot count trees.
+yes	set_fact	N14_021	zh	measure_words_alternates	砖	个	180	brick	砖 is the noun itself, not a measure word.
+yes	set_fact	N39_016	zh	measure_words_alternates	个, 套餐	个	119	dining table	套餐 means set meal and is not a measure word.
+yes	set_fact	N42_011	zh	measure_words_alternates	碗, 杯子	碗	172	smoothie	"杯子 is the noun ""cup"", not a measure word."
+yes	set_fact	N42_016	zh	measure_words_alternates	瓶, 杯子	瓶	173	rum	"杯子 is the noun ""cup"", not a measure word."
+yes	set_fact	N42_035	zh	measure_words_alternates	杯, 杯子	杯	173	double	"杯子 is the noun ""cup"", not a measure word."
+yes	set_fact	N52_109	zh	measure_words_alternates	名	款	140	editor	名 counts people, but 编辑器 is only the software tool.
+yes	set_fact	N63_103	zh	measure_words_alternates	个	none	176	other party	一个对方 is ungrammatical; 对方 takes no measure word.
+yes	set_fact	N02_072	zh	measure_words_alternates	头	none	130	guinea pig	头 is for large livestock and big animals, not a small rodent such as 豚鼠.
+yes	set_fact	N02_182	zh	measure_words_alternates	头	none	130	pony	Horses take 匹; 头 is not standard for 矮种马.
+yes	set_fact	N03_104	zh	measure_words_alternates	把, 个	把, 撮	160	beard	个 is not used to count beards or beard hairs; 把 and 撮 are.
+yes	set_fact	N03_195	zh	measure_words_alternates	个	none	103	eyelash	睫毛 is counted with 根; 一个睫毛 is not idiomatic.
+yes	set_fact	N05_013	zh	measure_words_alternates	株, 个	株	165	palm	一个棕榈树 is wrong; trees are counted with 棵 or 株.
+yes	set_fact	N05_030	zh	measure_words_alternates	棵, 个	棵	165	rhubarb	个 is not used for the rhubarb plant; plants are counted with 株 or 棵.
+yes	set_fact	N05_070	zh	measure_words_alternates	株, 个	株, 枝	165	lily	一个百合 is unnatural; lilies are counted with 株, 朵 or 枝.
+yes	set_fact	N07_113	zh	measure_words_alternates	架, 笼	none	114	cage	架 and 笼 are not measure words for 防护架; it is counted with 个.
+yes	set_fact	N07_119	zh	measure_words_alternates	座, 台	座	110	platform	台 counts machines and performances; 一台平台 is not idiomatic.
+yes	set_fact	N08_041	zh	measure_words_alternates	座	none	194	seat	座 counts buildings and mountains; 一座座位 is wrong.
+yes	set_fact	N08_368	zh	measure_words_alternates	盏	none	109	globe	盏 counts lamps, not lampshades (灯罩).
+yes	set_fact	N11_027	zh	measure_words_alternates	股, 个	股	135	wind	一个风 is wrong; wind is counted with 阵, 股 or 场.
+yes	set_fact	N11_116	zh	measure_words_alternates	股, 个	股	135	breeze	一个微风 is wrong; a breeze is counted with 阵, 股 or 缕.
+yes	set_fact	N14_002	zh	measure_words_alternates	个	none	179	metal	金属 as a material is not counted with 个.
+yes	set_fact	N14_004	zh	measure_words_alternates	块, 根, 个	块, 根	179	steel	钢 as a material is not counted with 个.
+yes	set_fact	N14_008	zh	measure_words_alternates	个	none	179	silver	银 as a material is not counted with 个.
+yes	set_fact	N14_014	zh	measure_words_alternates	朵, 个	朵	180	cotton	棉花 is not counted with 个.
+yes	set_fact	N14_019	zh	measure_words_alternates	个	none	180	marble	大理石 as a material is not counted with 个.
+yes	set_fact	N14_028	zh	measure_words_alternates	片, 个	片	179	tin	锡 as a material is not counted with 个.
+yes	set_fact	N14_057	zh	measure_words_alternates	个	none	179	chemical	一个化学品 is unnatural; substances are counted with 种.
+yes	set_fact	N14_065	zh	measure_words_alternates	个	none	184	fossil fuel	一个化石燃料 is unnatural; fuels are counted with 种.
+yes	set_fact	N14_069	zh	measure_words_alternates	个	none	180	fluid	一个流体 is unnatural; fluids are counted with 种 or 股.
+yes	set_fact	N14_087	zh	measure_words_alternates	个	none	179	gas	一个气体 is unnatural; gases are counted with 种 or 股.
+yes	set_fact	N22_013	zh	measure_words_alternates	组, 群	none	162	group	组 and 群 are themselves words for a group and do not count the noun 组 (一群组 is wrong).
+yes	set_fact	N24_831	zh	measure_words_alternates	项	次	196	pollution	项 counts projects or items and does not go with 污染.
+yes	set_fact	N24_884	zh	measure_words_alternates	个	none	145	return	一个返回 is ungrammatical for the act of returning; only 次 fits.
+yes	set_fact	N28_163	zh	measure_words_alternates	袋, 份, 个	袋	195	garbage	份 and 个 are not normal measure words for 垃圾.
+yes	set_fact	N38_008	zh	measure_words_alternates	棵	截, 段	170	trunk	棵 counts whole trees, not the trunk 树干.
+yes	set_fact	N42_005	zh	measure_words_alternates	杯, 个	杯	173	wine	个 is not used to count wine.
+yes	set_fact	N42_015	zh	measure_words_alternates	瓶, 个	瓶	173	vodka	个 is not used to count vodka.
+yes	set_fact	N42_019	zh	measure_words_alternates	瓶, 罐, 个	瓶, 罐	172	cider	个 is not used to count cider.
+yes	set_fact	N47_034	zh	measure_words_alternates	孔	none	120	power outlet	孔 counts the holes in a socket (五孔插座), not sockets.
+yes	set_fact	N52_005	zh	measure_words_alternates	个	none	140	programming	编程 is an activity and cannot be counted with 个.
+yes	set_fact	N52_084	zh	measure_words_alternates	项	none	140	menu	项 counts the items inside a menu, not menus.
+yes	set_fact	N52_107	zh	measure_words_alternates	个	none	140	telecommunications	一个电信 is not said; 电信 is an uncountable field.
+yes	set_fact	N57_010	zh	measure_words_alternates	个, 台	个	185	screen	台 counts whole machines such as a 显示器, not a 屏幕 surface.
+yes	set_fact	N57_016	zh	measure_words_alternates	台	只	185	remote	The main point is removing 台.
+yes	set_fact	N57_019	zh	measure_words_alternates	台	只	185	remote control	The main point is removing 台.
+yes	set_fact	N74_001	zh	measure_words_alternates	窝	none	170	nest	窝 counts broods or litters (一窝小鸟), not the nest 巢 itself.
+yes	set_fact	N75_022	zh	measure_words_alternates	个	none	176	dollar	Standard Chinese says 一美元, not 一个美元.
+yes	set_fact	N76_057	zh	measure_words_alternates	项	none	176	appreciation	项 does not count 升值; only 次 is natural.
+yes	set_fact	N76_095	zh	measure_words_alternates	项, 个	项	176	fund	资金 is not counted with 个.
+yes	set_fact	N80_094	zh	measure_words_alternates	阵, 个	串, 片	136	laughter	Assumes 阵 becomes the main measure word (zh-078).
+yes	set_fact	N80_101	zh	measure_words_alternates	个	阵	136	scream	一个尖叫 is unnatural; screams are counted with 声 or 阵.
+yes	set_fact	N14_011	zh	measure_words_portions	杯, 瓶	none	179	glass	杯 and 瓶 are containers for liquids; 一杯玻璃 confuses the material with a drinking glass.
+yes	set_fact	N43_015	zh	measure_words_portions	壶	none	109	kettle	壶 measures the liquid in a kettle, not kettles; 一壶水壶 is ungrammatical.
+yes	set_fact	N14_042	zh	measure_words_portions	瓶, 碗, 盒	瓶, 盒	180	ink	碗 is not a natural portion for writing or printing ink.
+yes	set_fact	N24_067	zh	measure_words_portions	方式	none	196	transport	"方式 is the noun ""method"", not a measure word."
+yes	set_fact	N76_103	zh	measure_words_portions	月	none	176	maintenance	月 is a unit of time, not a measure word or portion for 赡养费.
+yes	set_fact	N80_025	zh	measure_words_portions	单位	none	162	pressure	"单位 is the noun ""unit"", not a measure word for 压力."
+yes	set_translation	D01_029	zh		显然	似乎	105	apparently	显然 means 'obviously'; the definition 'as far as one knows; seemingly' needs 似乎 or 看来.
+yes	set_translation	D01_054	zh		宁可	相当	105	rather	宁可 means 'would rather'; the leading sense and example here ('somewhat', 'rather difficult') are 相当.
+yes	set_translation	D18_040	zh		往心里	在个人层面上	100	personally	"往心里 is a fragment of 往心里去 (""take to heart"") and does not mean ""on a personal level"" by itself."
+yes	set_translation	V04_022	zh		期待	预料	150	expect	期待 means to look forward to something hopefully; regarding something as likely is 预料 or 预计.
+yes	set_translation	A03_027	zh		弯曲的	卷曲的	101	curly	弯曲的 means bent or curved; a shape made of loops or spirals is 卷曲的.
+yes	set_translation	A06_034	zh		英俊	好看	103	good-looking	英俊 describes only men, while good-looking applies to any person.
+yes	set_translation	A17_111	zh		受伤的	瘀伤的	134	bruised	受伤的 means 'injured' in general and loses the discolored, unbroken-skin meaning.
+yes	set_translation	A17_140	zh		受困的	受折磨的	134	stricken	受困的 means 'trapped, stranded', not afflicted by illness, fear, grief or poverty.
+yes	set_translation	A21_082	zh		直接的	紧邻的	106	immediate	直接的 means 'direct' (the causal sense, a separate entry); closest in space, directly next to something, is 紧邻的.
+yes	set_translation	A30_008	zh		无依无靠	无法自理的	134	helpless	无依无靠 means having no family or support to rely on, not being unable to care for oneself.
+yes	set_translation	A31_192	zh		犹豫	没有把握的	106	uncertain	犹豫 means 'hesitant, wavering'; not being sure about something is 没有把握 or 不确定.
+yes	set_translation	D01_004	zh		很糟地	糟糕地	105	badly	很糟地 is not idiomatic Chinese; the usual adverbial form is 糟糕地.
+yes	set_translation	D01_015	zh		反而	作为替代	105	instead	反而 means 'on the contrary, contrary to expectation', not 'as a replacement or alternative'.
+yes	set_translation	D01_061	zh		具有典型特点地	典型地	105	typically	A literal construction no native speaker uses; the adverb is 典型地.
+yes	set_translation	D01_212	zh		社交地	在社交上	106	socially	社交 does not take 地 as an adverb; Chinese says 在社交上 or 在社交方面.
+yes	set_translation	D01_311	zh		亲自	用身体	105	physically	肢体上 or 动手 may be needed in context.
+yes	set_translation	D09_014	zh		大不相同	大大地	106	widely	相差很大 is the usual rendering of 'differ widely'.
+yes	set_translation	D09_077	zh		显然地	明显地	105	distinctly	显然(地) means 'obviously, evidently'; 'to a noticeable degree' is 明显地.
+yes	set_translation	D15_036	zh		官方说法是	据官方说法	105	officially	This is an unfinished clause ('the official account is'), not an adverbial; 据官方说法 works as one.
+yes	set_translation	N03_052	zh		毛皮	皮毛	160	fur	毛皮 is mainly a pelt or fur as a material; the hair coat on a living animal is 皮毛 or 毛 (一身皮毛).
+yes	set_translation	N03_054	zh		臀部	髋部	133	hip	臀部 means the buttocks, not the projecting part at each side of the pelvis.
+yes	set_translation	N05_016	zh		谷物	谷粒	165	grain	谷物 is cereal or grain as a class of crop; a single small seed is 谷粒.
+yes	set_translation	N05_028	zh		辣椒	卡宴辣椒	165	cayenne	辣椒 is any chili pepper; the cayenne variety is 卡宴辣椒.
+yes	set_translation	N07_047	zh		会议室	会议厅	110	chamber	会议室 is an ordinary meeting room; a large chamber for formal proceedings is 会议厅 or 议事厅.
+yes	set_translation	N08_078	zh		框架	边框	194	frame	框架 is a structural or conceptual framework; the frame around a picture or mirror is 边框/框子.
+yes	set_translation	N08_101	zh		别针	大头针	195	pin	别针 is typically a safety pin or brooch-type pin; a thin pointed piece of metal is 大头针.
+yes	set_translation	N08_229	zh		容器	储罐	109	tank	容器 means any container; a large tank for liquid or gas is 储罐.
+yes	set_translation	N08_393	zh		磁带盒	磁带	185	cassette	磁带盒 is the storage case for a tape; the cassette itself is 磁带 (盒式磁带).
+yes	set_translation	N14_029	zh		电线	金属丝	179	wire	电线 is electrical wiring; a thin flexible strand of metal is 金属丝.
+yes	set_translation	N14_088	zh		蹼	网状物	180	web	蹼 is the webbing between the toes of ducks or frogs, not a weblike structure resembling a spider's web.
+yes	set_translation	N14_202	zh		含水量	水分	180	moisture	含水量 is the moisture content (an amount or percentage), not the water present in a substance, which is 水分.
+yes	set_translation	N22_016	zh		片	块	162	piece	measure_words and portions would need to change with it.
+yes	set_translation	N22_029	zh		集合	套	162	set	套 also serves as a measure word; 组 is an alternative.
+yes	set_translation	N23_105	zh		情绪	兴致	100	spirit	情绪 is neutral emotion or mood, not lively enthusiasm or good humour.
+yes	set_translation	N23_116	zh		烦恼	恼火	100	annoyance	烦恼 is worry or vexation over problems, not mild anger at someone or something.
+yes	set_translation	N24_002	zh		结束	结尾	196	end	"结束 is mainly the verb ""to finish""; the noun for the final part of something is 结尾."
+yes	set_translation	N24_019	zh		动作	运动	196	motion	动作 is a bodily action or gesture; the process of moving or being moved is 运动.
+yes	set_translation	N24_052	zh		分配	分发	196	distribution	分配 means allocating or assigning shares; delivering something to many recipients is 分发.
+yes	set_translation	N24_346	zh		圆满成功	成功	196	success	"圆满成功 is a set phrase meaning ""complete success""; the plain word for success is 成功."
+yes	set_translation	N24_715	zh		修复	保护	196	conservation	修复 means repair or restoration, whereas this sense is preserving something in its existing condition (文物保护).
+yes	set_translation	N27_011	zh		群	虫群	125	swarm	"Bare 群 just means ""group"" or serves as a classifier; it does not convey a swarm of insects as a noun."
+yes	set_translation	N28_160	zh		一包	小包	195	pack	"一包 is a numeral plus measure word (""one pack of""), not a noun in dictionary form."
+yes	set_translation	N43_001	zh		果汁机	搅拌机	109	blender	果汁机 is the Taiwan term for a blender; mainland usage is 搅拌机 or 料理机.
+yes	set_translation	N43_017	zh		暖气机	取暖器	109	heater	暖气机 is not the usual mainland word; a space-heating appliance is 取暖器 (or 电暖器).
+yes	delete_translation	N47_090	zh		机舱		120	cabin	reviewers disagreed; one suggestion: 舱室
+yes	set_translation	N47_112	zh		屋顶外表面	屋顶	120	rooftop	屋顶外表面 is a literal paraphrase of the definition, not a word; Chinese says 屋顶 or 楼顶.
+yes	set_translation	N57_011	zh		摄影机	摄像机	185	video camera	摄影机 is mainly a film/cinema camera in mainland usage; a device recording video and sound is 摄像机.
+yes	set_translation	N57_018	zh		手机	电话	185	phone	手机 is only a mobile phone, while the definition covers any phone.
+yes	set_translation	N64_002	zh		月亮	卫星	135	moon	月亮 is right for Earth's moon only; the definition is the general class.
+yes	set_translation	N64_104	zh		世界	地球	135	globe	"世界 means ""world""; the Earth considered as a planet is 地球."
+yes	set_translation	N71_001	zh		煎锅	铁板	109	griddle	煎锅 is a frying pan; a griddle is a flat plate or surface heated from below.
+yes	set_translation	N71_002	zh		炖锅	长柄锅	109	saucepan	炖锅 is a stew pot for slow cooking; a saucepan with one long handle is 长柄锅.
+yes	set_translation	N75_013	zh		一分钱	美分	176	penny	一分钱 is a number phrase normally understood as 0.01 yuan; the US/Canadian unit is 美分 or 分.
+yes	set_translation	N76_049	zh		分期付款	分期款	176	installment	分期付款 is the method of paying by installments, not one of the individual payments.
+yes	set_translation	N76_113	zh		信用	信贷	176	credit	信用 is mainly creditworthiness or trust; the borrowing arrangement is 信贷, which also fits the stored measure word 笔 (一笔信用 is wrong).
+yes	set_translation	N76_114	zh		捐赠款物	捐赠	175	donation	捐赠款物 is an official-document compound, not an everyday dictionary word for a donation.
+yes	set_translation	V01_024	zh		掉下	使掉落	145	drop	掉下 is intransitive ('fall down'), while the definition is the transitive 'let something fall'.
+yes	set_translation	V01_200	zh		采取行动	作出反应	153	respond	采取行动 means only 'take action' and drops the idea of reacting to a situation or request.
+yes	set_translation	V01_236	zh		附上	连接	153	attach	附上 means to enclose or append (a file, a note) and does not cover physically joining one thing to another.
+yes	set_translation	V04_107	zh		忽视	无视	152	ignore	忽视 chiefly means to neglect or overlook; deliberately refusing to pay attention is 无视 (or 不理).
+yes	set_translation	V04_109	zh		接受	轻信	152	swallow	接受 is plain 'accept' and loses the defining idea of believing something without questioning it.
+yes	set_translation	V04_144	zh		往往	倾向于	150	tend	往往 is an adverb ('often, usually'), not a verb meaning 'tend to'.
+yes	set_translation	V06_129	zh		换乘	换	153	change	换乘 only covers changing vehicles, but the definition also covers exchanging one item for another; 换 covers both.
+yes	set_translation	V07_014	zh		精炼	完善	179	refine	精炼 is refining oil or metal, or concise wording; improving something by small changes is 完善 or 改进.
+yes	set_translation	V08_070	zh		使有别	使与众不同	152	distinguish	使有别 is a truncated fragment (it needs 于 plus an object) and not a usable expression.
+yes	set_translation	V08_160	zh		摆脱	使摆脱	153	rid	摆脱 is to free oneself from something; this sense is freeing someone or something else, which needs a causative.
+yes	set_translation	V09_284	zh		劝促	鼓励	151	encourage	劝促 is a rare word that learners will not meet; the everyday verb for encouraging someone to do something is 鼓励.
+yes	delete_translation	V11_014	zh		消逝		179	vanish	reviewers disagreed; one suggestion: 消失
+yes	set_translation	V12_132	zh		驻扎	派驻	153	station	驻扎 is what troops do when they are stationed somewhere; assigning someone to a post is 派驻.
+yes	set_translation	V17_021	zh		倾盆大雨	下倾盆大雨	135	pour	倾盆大雨 is a noun phrase ('torrential rain'); the verb sense needs 下.
+yes	set_translation	V18_014	zh		安排	置于	152	place	安排 means 'arrange, plan' and does not express putting something into a category, rank or situation.
+yes	set_translation	V18_027	zh		使得	容许	152	permit	使得 means 'cause, make (so that)', not 'permit, make possible'.
+yes	delete_translation	V19_025	zh		设法		153	manage	reviewers disagreed; one suggestion: 设法做到
+yes	set_translation	D01_013	zh		将近	几乎	105	nearly	将近 is used mainly before numbers, amounts and times; the general adverb 'almost' is 几乎.
+yes	set_translation	D01_070	zh		意外地	无意中	106	accidentally	意外地 is commonly read as 'unexpectedly, surprisingly'; 'unintentionally, not deliberately' is 无意中 or 不小心.
+yes	set_translation	D01_073	zh		美丽地	优美地	106	beautifully	美丽 is rarely used adverbially; 优美地 is the natural form.
+yes	set_translation	D01_202	zh		大声地	出声地	105	aloud	大声朗读 is common for 'read aloud', but the definition is only 'audibly'.
+yes	set_translation	D01_302	zh		不同地	以不同方式	105	differently	不同地 is a word-for-word rendering rarely used in Chinese; the manner sense is said 以不同方式.
+yes	set_translation	D15_023	zh		自然地	自然	105	naturally	自然地 means 'in a natural manner'; the sentence adverb for a logical or inevitable result is 自然 (or 自然而然地).
+yes	set_translation	N01_230	zh		金发人	金发的人	103	blond	金发人 is not an established word; natural Chinese is 金发的人.
+yes	set_translation	N01_387	zh		骗子	说谎者	100	liar	骗子 is often used for 'liar' in speech but primarily means swindler.
+yes	set_translation	N01_468	zh		红发人	红发的人	103	redhead	红发人 is not an established word; natural Chinese is 红发的人.
+yes	set_translation	N02_080	zh		蛾	飞蛾	125	moth	Bare 蛾 is mostly a bound or technical form; the everyday word is 飞蛾 or 蛾子.
+yes	set_translation	N02_082	zh		水牛	非洲水牛	125	buffalo	Plain 水牛 normally means the domestic Asian water buffalo, while this entry is the wild African species.
+yes	set_translation	N02_216	zh		蝇	苍蝇	127	fly	Same pattern as 蛾 (zh-000).
+yes	set_translation	N03_106	zh		须毛	胡须	125	beard	须毛 is a rare technical word; the everyday word for a goat's or similar animal's beard is 胡须.
+yes	set_translation	N08_092	zh		绳索	细绳	195	cord	绳索 suggests heavy rope or cable, while this is a thin string or cord.
+yes	set_translation	N08_122	zh		淋浴帘	浴帘	199	shower curtain	The everyday word for a shower curtain is 浴帘.
+yes	set_translation	N08_358	zh		纸张	纸	195	sheet	纸张 is a collective noun for paper; a single sheet is 一张纸, not 一张纸张.
+yes	set_translation	N18_082	zh		图表	示意图	194	diagram	图表 is mainly a statistical chart or table; a drawing showing how something is arranged or works is 示意图.
+yes	set_translation	N19_243	zh		信号接收	信号	140	reception	次 would also not fit 信号.
+yes	set_translation	N22_216	zh		充足	大量	162	plenty	充足 is an adjective (sufficient), not a noun for a large amount.
+yes	set_translation	N23_108	zh		奉献	忠诚	100	devotion	奉献 means giving or sacrificing oneself for something, not a feeling of love or loyalty.
+yes	set_translation	N23_119	zh		热切	渴望	100	eagerness	热切 is an adjective/adverbial (热切地) and is not naturally used as a noun for a strong desire.
+yes	set_translation	N24_016	zh		运动	移动	196	movement	As a countable noun (一次运动) 运动 reads as sport or a campaign; changing position is 移动.
+yes	set_translation	N24_552	zh		时刻	场合	196	occasion	时刻 is a moment in time; an occasion on which something happens is 场合.
+yes	set_translation	N41_258	zh		接种疫苗	疫苗接种	134	vaccination	"接种疫苗 is a verb-object phrase (""to get vaccinated""); the noun for the procedure is 疫苗接种."
+yes	set_translation	N42_036	zh		樱桃酒	马拉斯奇诺樱桃利口酒	173	maraschino liqueur	樱桃酒 is generic cherry wine or brandy (also Kirsch), not this specific sweet liqueur.
+yes	set_translation	N43_006	zh		烘衣机	烘干机	109	dryer	Understood on the mainland, but 烘干机/干衣机 is usual.
+yes	set_translation	N50_473	zh		聊几句	几句话	152	word	"聊几句 is a verb phrase (""to chat a little""), but the entry is a noun."
+yes	set_translation	N57_017	zh		耳塞	入耳式耳机	185	earbud	耳塞 is used for earbuds but is ambiguous with earplugs.
+yes	set_translation	N65_116	zh		专柜	商品部	115	department	专柜 is a single brand or product counter, not a whole department of a store.
+yes	set_translation	N74_020	zh		木头	原木	170	log	木头 means wood in general; a cut section of trunk is 原木 or 圆木.
+yes	set_translation	N76_022	zh		赔偿金	和解金	176	settlement	赔偿金 is compensation or damages in general; money paid under an agreement settling a dispute is 和解金.
+yes	set_translation	N80_074	zh		猛烈	猛烈程度	135	violence	猛烈 is an adjective (violent, fierce); the noun entry needs a noun such as 猛烈程度.
+yes	set_translation	V01_091	zh		撞到	撞到脚趾	194	stub	撞到 alone is just 'bump into'; the stubbed toe, which defines this verb, is missing.
+yes	set_translation	V01_239	zh		使遭受	使暴露于	153	expose	使遭受 says the harm is actually suffered, while the definition is leaving someone vulnerable to it.
+yes	set_translation	V03_006	zh		粉碎	砸碎	120	smash	粉碎 as a verb is mostly industrial grinding or figurative (粉碎阴谋); violently smashing an object is 砸碎 or 打碎.
+yes	set_translation	V03_008	zh		打碎	碎裂	179	shatter	打碎 is transitive (someone breaks something), while the definition describes a thing breaking into pieces.
+yes	set_translation	V04_079	zh		预先判断	产生偏见	150	prejudice	预先判断 is neutral prejudging and loses the unfairness that defines this sense.
+yes	set_translation	V04_170	zh		但愿	祈祷	150	pray	但愿 is a subjectless 'if only / I hope' opener and cannot serve as an ordinary verb (他祈祷不要下雨, not 他但愿).
+yes	set_translation	V08_011	zh		替换	代替	109	replace	替换 is to swap one thing for another; taking the place of something is 代替 or 取代.
+yes	set_translation	V11_015	zh		浮现	出现	170	emerge	浮现 is mostly used of images, memories or expressions; the general verb for coming into view or existence is 出现.
+yes	set_translation	V12_133	zh		降低	放低	145	lower	降低 mainly means reducing a level, price or degree; physically moving something down is 放低 or 降下.
+yes	set_translation	V12_142	zh		改道	使改道	145	divert	改道 is normally intransitive (to change route); the definition is causing something else to change course.
+yes	delete_translation	V18_037	zh		值得		152	deserve	reviewers disagreed; one suggestion: 应得
+yes	set_translation	V20_028	zh		使受益	造福	153	bless	使受益 is a literal gloss; the established verb for bringing benefit or happiness to someone is 造福.
+yes	set_fact	N02_232	zh	measure_words_alternates	只, 条, 个	条, 个	127	seahorse	follows from measure_words
+yes	set_fact	N08_053	zh	measure_words_alternates	个	none	195	envelope	follows from measure_words
+yes	set_fact	N52_018	zh	measure_words_alternates	个	none	140	successor	follows from measure_words
+yes	set_fact	N75_023	zh	measure_words_alternates	张, 枚	枚	176	dollar	follows from measure_words
+yes	set_fact	N08_028	zh	measure_words_alternates	个	none	199	stapler	follows from measure_words
+yes	set_fact	N22_017	zh	measure_words_alternates	个	none	162	weight	follows from measure_words
+yes	delete_translation	A18_173	es		electrocutado		133	shocked	'electrocutado' standardly means killed by electric current, whereas the sense is merely having received a shock ('que ha recibido una descarga eléctrica').
+yes	delete_translation	V17_018	es		desatarse		135	rage	"""Desatarse"" means to break out (the start of a storm or fight), whereas the definition is to continue with great force; Spanish has no single exact verb (hacer estragos, azotar con furia, bramar depending on subject)."
+yes	delete_translation	A17_180	es-419		de edad		106	aged	'de edad' on its own means elderly ('una persona de edad'); 'aged 30' is 'de 30 años', so the bare phrase misleads.
+yes	delete_translation	A18_173	es-419		electrocutado		133	shocked	'electrocutado' standardly means killed by electric current, whereas the sense is merely having received a shock ('que ha recibido una descarga eléctrica').
+yes	delete_translation	V17_018	es-419		desatarse		135	rage	"""Desatarse"" means to break out (the start of a storm or fight), whereas the definition is to continue with great force; Spanish has no single exact verb (hacer estragos, azotar con furia, bramar depending on subject)."
+yes	delete_translation	A21_107	lt		vykstantis į išorę		106	outward	"The phrase reads as ""taking place toward the outside"" and does not work for an outward journey or flight away from home."
+yes	set_definition	D01_034	en		in a different way; if not.	"If not; or else (e.g., ""Hurry, otherwise we will be late"")."	105	otherwise	one sense only; written by Claude, not reviewed
+yes	set_definition	D01_049	en		"in this way; as a result; therefore; consequently (e.g., ""thus proving"", ""thus far"")."	As a result of this; therefore.	105	thus	one sense only; written by Claude, not reviewed
+yes	set_definition	N52_002	en		a system for sending and receiving digital messages over the internet; a message sent or received using such a system	A message sent from one computer or phone to another over the internet.	140	email	one sense only; written by Claude, not reviewed
+yes	set_definition	N06_082	en		A marine or freshwater crustacean of the infraorder Brachyura, having a short, broad body covered by a hard shell (carapace), five pairs of legs (the front pair often modified as pincers), and moving sideways	The meat of a crab, eaten as food.	410	crab	one sense only; written by Claude, not reviewed
+yes	set_definition	N06_083	en		A large marine crustacean with a hard protective exoskeleton, five pairs of legs including large front claws, and a segmented body and tail, often caught for food	The meat of a lobster, eaten as food.	410	lobster	one sense only; written by Claude, not reviewed
+yes	delete_translation	D01_049	lt		taip		105	thus	"means ""in this way""; the sense is now ""therefore"""
+yes	delete_translation	N52_002	lt		el. paštas		140	email	means the email system; the sense is now a single message
+yes	set_fact	N42_014	es-419	plural		whiskys	173	whiskey	loanword plural
+yes	set_fact	N42_014	es-419	plural_status		override	173	whiskey	loanword plural
+yes	set_fact	N42_037	es-419	plural		brandis	173	brandy	loanword plural
+yes	set_fact	N42_037	es-419	plural_status		override	173	brandy	loanword plural
+yes	sync_forms	A01_008	es				101	miniature	form rules corrected
+yes	sync_forms	V07_016	es				170	raise	form rules corrected
+yes	sync_forms	V07_022	es				278	breed	form rules corrected
+yes	sync_forms	V12_017	es				145	lead	form rules corrected
+yes	sync_forms	V20_125	es				1320	rear	form rules corrected
+yes	sync_forms	A01_008	es-419				101	miniature	form rules corrected
+yes	sync_forms	A14_024	es-419				106	lightning	form rules corrected
+yes	sync_forms	N02_237	es-419				127	centipede	form rules corrected
+yes	sync_forms	V07_016	es-419				170	raise	form rules corrected
+yes	sync_forms	V12_017	es-419				145	lead	form rules corrected
+yes	sync_forms	V01_180	fr				415	dry	form rules corrected
+yes	sync_forms	V01_390	fr				1321	lick	form rules corrected
+yes	sync_forms	V01_501	fr				1060	sin	form rules corrected
+yes	sync_forms	V02_079	fr				1320	integrate	form rules corrected
+yes	sync_forms	V06_086	fr				1070	mortgage	form rules corrected
+yes	sync_forms	V06_137	fr				299	delegate	form rules corrected
+yes	sync_forms	V08_042	fr				415	dry	form rules corrected
+yes	sync_forms	V12_068	fr				1301	penetrate	form rules corrected
+yes	sync_forms	V12_069	fr				1320	penetrate	form rules corrected
+yes	sync_forms	V18_074	fr				1320	incorporate	form rules corrected
+yes	sync_forms	V20_012	fr				100	mark	form rules corrected
+yes	sync_forms	V20_077	fr				1034	integrate	form rules corrected
+yes	sync_forms	V20_079	fr				215	celebrate	form rules corrected
+yes	sync_forms	A05_508	lt				150	superior	form rules corrected
+yes	sync_forms	A07_002	lt				1030	senior	form rules corrected
+yes	sync_forms	A07_033	lt				100	minor	form rules corrected
+yes	sync_forms	A15_014	lt				225	previous	form rules corrected
+yes	sync_forms	A17_068	lt				106	relaxed	form rules corrected
+yes	sync_forms	N02_032	lt				130	beast	form rules corrected
+yes	sync_forms	N03_021	lt				160	thigh	form rules corrected
+yes	sync_forms	N03_178	lt				160	breast	form rules corrected
+yes	sync_forms	N05_012	lt				165	pine	form rules corrected
+yes	sync_forms	N11_024	lt				135	cloud	form rules corrected
+yes	sync_forms	V13_063	lt				145	trip	form rules corrected
+yes	sync_forms	A17_180	lt				106	aged	not declined as an adjective
+yes	sync_forms	A17_143	lt				106	unemployed	not declined as an adjective

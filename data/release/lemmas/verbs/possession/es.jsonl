@@ -17,7 +17,7 @@
 {"guid": "V06_018", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "gastado"}]}
 {"guid": "V06_019", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "privado"}]}
 {"guid": "V06_020", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "proporcionado"}]}
-{"guid": "V06_021", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "requerido"}]}
+{"guid": "V06_021", "forms": [{"grammatical_form": "verb/es_infinitive", "text": "requerir", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "requerido"}]}
 {"guid": "V06_022", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "promediado"}]}
 {"guid": "V06_023", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "contenido"}]}
 {"guid": "V06_024", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "costado"}]}
@@ -62,7 +62,7 @@
 {"guid": "V06_063", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "puesto en libertad condicional"}]}
 {"guid": "V06_064", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "conseguido"}]}
 {"guid": "V06_065", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "empleado"}]}
-{"guid": "V06_066", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}, {"fact_type": "past_participle", "fact_value": "permitido"}]}
+{"guid": "V06_066", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}, {"fact_type": "past_participle", "fact_value": "podido"}]}
 {"guid": "V06_067", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "debido"}]}
 {"guid": "V06_068", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "reembolsado"}]}
 {"guid": "V06_069", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "comprado"}]}
@@ -70,7 +70,7 @@
 {"guid": "V06_071", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "retirado"}]}
 {"guid": "V06_072", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "reservado"}]}
 {"guid": "V06_073", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "renunciado"}]}
-{"guid": "V06_074", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "suscrito"}]}
+{"guid": "V06_074", "forms": [{"grammatical_form": "verb/es_infinitive", "text": "suscribirse", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "suscrito"}]}
 {"guid": "V06_075", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "dotado"}]}
 {"guid": "V06_076", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "proporcionado"}]}
 {"guid": "V06_077", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "confiscado"}]}
@@ -84,7 +84,7 @@
 {"guid": "V06_085", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "destinado"}]}
 {"guid": "V06_086", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "hipotecado"}]}
 {"guid": "V06_087", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "otorgado"}]}
-{"guid": "V06_088", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "conferido"}]}
+{"guid": "V06_088", "forms": [{"grammatical_form": "verb/es_infinitive", "text": "conferir", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "conferido"}]}
 {"guid": "V06_089", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "conseguido"}]}
 {"guid": "V06_090", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "apropiado"}]}
 {"guid": "V06_091", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "beneficiado"}]}
@@ -107,14 +107,14 @@
 {"guid": "V06_108", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "recaudado"}]}
 {"guid": "V06_109", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "contribuido"}]}
 {"guid": "V06_110", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "contribuido"}]}
-{"guid": "V06_111", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "conferido"}]}
+{"guid": "V06_111", "forms": [{"grammatical_form": "verb/es_infinitive", "text": "conferir", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "conferido"}]}
 {"guid": "V06_112", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "comercializado"}]}
 {"guid": "V06_113", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "conseguido"}]}
 {"guid": "V06_114", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "prestado"}]}
 {"guid": "V06_115", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "despojado"}]}
 {"guid": "V06_129", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "cambiado"}]}
 {"guid": "V06_130", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "asumido"}]}
-{"guid": "V06_131", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "devuelto"}]}
+{"guid": "V06_131", "forms": [{"grammatical_form": "verb/es_infinitive", "text": "devolver", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "devuelto"}]}
 {"guid": "V06_134", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "ahorrado"}]}
 {"guid": "V06_135", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "recomprado"}]}
 {"guid": "V06_137", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "delegado"}]}

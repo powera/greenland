@@ -1,0 +1,572 @@
+apply	action	guid	language	field	old_value	new_value	level	english	note
+yes	set_concept_fact	N35_093		concreteness	abstract	physical	302	brother-in-law	A brother-in-law is a person, and every other relative here is 'physical'.
+yes	set_concept_fact	N35_094		concreteness	abstract	physical	302	sister-in-law	A sister-in-law is a person, and every other relative here is 'physical'.
+yes	set_definition	A20_029	en		The principal continental landmass, especially when contrasted with an outlying territory, island, or overseas possession.	Relating to or located on the principal landmass of a country or continent, rather than its outlying islands or territories.	350	mainland	The entry is an adjective but the definition is a noun phrase defining the landmass itself.
+yes	set_definition	N01_169	en		A person traveling in a vehicle who is carried as cargo or transported commercially, especially in contrast to freight or goods.	A person who travels in a vehicle, ship, or aircraft without operating it.	310	passenger	Once corrected this duplicates N01_168; merging is better.
+yes	set_definition	N02_244	en		A very large deer of the genus Cervus, especially the wapiti of North America or the red deer called an elk in Europe.	A very large deer, Cervus canadensis, native to North America and parts of Asia; also called a wapiti.	331	elk	"In Europe ""elk"" means the moose, Alces alces."
+yes	set_definition	N02_277	en		A very large vulture native to South America, especially the Andean condor.	A very large vulture native to the Americas, especially the Andean condor or the California condor.	332	condor	The California condor is native to North America, so condors are not only South American.
+yes	set_definition	N21_047	en		经济学中用于满足需要或欲望的有形产品，与服务相对。	In economics, tangible products that satisfy needs or wants, as distinguished from services.	329	goods	The definition of the other sense, N28_013, is also in Chinese.
+yes	set_definition	A05_063	en		living in nature; uncontrolled	Living or growing in nature; not tamed or cultivated by people.	320	wild	"Joins ""living in nature"" with ""uncontrolled"", which is a different sense and is covered by A16_319."
+yes	set_definition	A05_152	en		simple or basic; without decoration; clear or obvious; ordinary in appearance.	Simple and without decoration.	320	plain	Runs together three senses: undecorated, clear or obvious (plain to see), and ordinary-looking (of a person).
+yes	set_definition	A05_163	en		sleeping; in a state of sleep; inactive or dormant; numb.	Sleeping; in a state of sleep.	318	asleep	"Combines the basic sense with two others, ""dormant"" and ""numb"" (of a limb), which need different words in many languages."
+yes	set_definition	A05_367	en		In digital information and access, consistently trustworthy and dependable as a source of information.	Able to be trusted or depended on; consistently good in quality or performance.	341	reliable	"""Reliable"" is not limited to digital information, and this entry is the only sense of the word, so the restriction misleads."
+yes	set_definition	A05_368	en		In digital information and access, describing information that is closely connected to the user's query, needs, or matter being considered.	Closely connected to the subject, question, or situation being considered.	341	relevant	"""Relevant"" is not limited to digital information or user queries, and this entry is the only sense of the word, so the restriction misleads."
+yes	set_definition	A16_283	en		Experiencing romantic, emotional, or sexual attraction to people of the same sex; especially, describing a man who is attracted to men, or a person who is not heterosexual.	Sexually or romantically attracted to people of the same sex, especially describing a man who is attracted to men.	359	gay	"""A person who is not heterosexual"" is too broad (it would include bisexual or asexual people) and contradicts the first clause."
+yes	set_definition	A17_019	en		Having used all of something, especially money, energy, or time; exhausted or depleted.	Completely used up, with no energy, power, or usefulness left; exhausted.	360	spent	Generated 'spenter/spentest' are also wrong.
+yes	set_definition	A17_059	en		Protected in a digital information system against unauthorized access.	Protected against attack, theft, or unauthorized access.	341	secure	The definition limits the word to digital systems, although buildings, borders and doors are secure in the same sense.
+yes	set_definition	A18_065	en		curved or crooked; determined or set on; inclined or disposed.	Curved or crooked; not straight.	370	bent	"Merges the physical sense with the separate sense ""determined"" (bent on); the subtype is physical property."
+yes	set_definition	A18_092	en		Containing many bones or having bones that are prominent, especially in meat or fish.	Containing many bones, as some fish and cuts of meat do.	355	bony	"""Having bones that are prominent"" is the other sense (A18_091) and does not describe bony fish or meat."
+yes	set_definition	A19_109	en		Experiencing or displaying detached, tolerant interest or mild approval, often with a hint of irony rather than laughter.	Showing that one finds something funny or entertaining, as in an amused smile or look.	303	amused	Close to A19_108; merging is also reasonable.
+yes	set_definition	A24_094	en		Having sexual relations without an expectation of a committed or lasting relationship.	(Of sex or a sexual relationship) involving no expectation of commitment or a lasting relationship.	379	casual	"""Casual"" describes the sex or relationship, not a person ""having sexual relations""."
+yes	set_definition	A30_054	en		In physical appearance, having myopia, so that near objects are seen clearly but distant ones are not.	Able to see near objects clearly but not distant ones; having myopia.	383	short-sighted	"Myopia is an eyesight condition, so ""in physical appearance"" is false."
+yes	set_definition	A31_008	en		Giving users an inaccurate impression about the content, source, or reliability of digital information.	Giving a wrong idea or a false impression.	341	misleading	The definition limits an ordinary general word to digital information, which is not part of its meaning.
+yes	set_definition	A31_009	en		In digital information and access, describing information or data that is correct and free from errors.	Correct and free from errors.	341	accurate	The definition limits an ordinary general word to digital information, which is not part of its meaning.
+yes	set_definition	N01_077	en		a person whom one does not know; a foreigner or outsider.	A person whom one does not know.	310	stranger	'Foreigner' is not what 'stranger' means in current English and is a classic learner confusion; 'foreigner' is a separate entry.
+yes	set_definition	N01_367	en		A person who regularly visits or uses a particular business or service, especially one regarded as a familiar or habitual patron.	A person who buys goods or services from a business.	312	customer	Corrected, it duplicates N01_366; removing this entry is better.
+yes	set_definition	N01_469	en		In titles and forms of address, a woman who belongs to a religious community and has taken vows.	A woman who belongs to a religious community and has taken vows.	316	nun	'Nun' is not a title or form of address ('Sister' is), so the opening phrase is false.
+yes	set_definition	N14_111	en		Natural gas used as a fuel for heating, cooking, or producing energy.	A flammable gas, consisting mainly of methane, found underground and used as a fuel for heating, cooking, or producing energy.	381	natural gas	The definition is circular: it defines natural gas as 'natural gas used as a fuel'.
+yes	set_definition	N14_118	en		Tissue paper is soft, thin paper used for wiping, wrapping, or absorbing liquids.	Very thin, soft paper used for wrapping and protecting delicate items.	381	tissue paper	"The variant ""tissue"" mostly suggests the wiping product."
+yes	set_definition	N20_070	en		In social relationships, a belief about what another person will or should do.	A belief about what will happen or about what someone should do.	312	expectation	Expectation is not limited to social relationships or to other people; the definition is unnaturally narrow.
+yes	set_definition	N20_071	en		A belief in a social setting that one can handle interactions or relationships successfully.	A belief in one's own ability to do things well or deal with situations successfully.	312	confidence	Confidence is not limited to social settings or interactions; the definition is unnaturally narrow.
+yes	set_definition	N21_133	en		The arts and related intellectual activities considered collectively as a field or subject of public life.	Creative activities such as music, theater, literature, and painting, considered collectively as a field of public life.	391	the arts	Also a duplicate of N10_030 (see en-053).
+yes	set_definition	N22_020	en		two individuals together; a small number of	Two people or things considered together.	380	couple	Two senses are merged, and 'a small number of' is an unfinished phrase that defines 'a couple of', not the noun.
+yes	set_definition	N24_119	en		An event, action, or piece of music that comes before and introduces another, usually more important, event or work.	An event or action that comes before and introduces another, usually more important, event.	330	prelude	The definition also includes the musical sense, which is a separate entry (N10_039).
+yes	set_definition	N36_149	en		A person responsible for guiding the artistic or dramatic production of a film, play, or television program.	A person who directs the making of a film, guiding its artistic and dramatic elements.	311	film director	A film director directs films; plays and television programs belong to the general word director.
+yes	set_definition	N36_178	en		A person who works in an office, store, or other organization, performing administrative tasks such as keeping records, handling correspondence, or assisting customers.	A person who works in an office performing administrative tasks such as keeping records and handling correspondence.	305	clerk	Including stores and assisting customers makes this overlap with N36_181, the shop clerk sense.
+yes	set_definition	N36_262	en		A person who reads aloud to others, or a person employed to read and assess manuscripts or other texts.	A person employed to read and assess manuscripts or other texts.	310	reader	Fits the occupation subtype and stays distinct from N01_461.
+yes	set_definition	N41_260	en		The act of people in a social relationship working together toward a shared goal.	The act of working together with others toward a shared goal.	312	cooperation	Cooperation is not limited to people in a social relationship; companies, countries and strangers cooperate too.
+yes	set_definition	N48_027	en		A military officer rank, or the person in command of a ship or aircraft.	An officer's rank in the armed forces, such as the army rank between lieutenant and major.	316	captain	Commander of a ship or aircraft is a separate sense.
+yes	set_definition	N48_028	en		A man who holds a title of honour, or an armoured mounted soldier of the Middle Ages.	A man given a title of honor by a monarch, used with 'Sir' before his name.	316	knight	Joins two senses, the modern title-holder and the medieval mounted soldier, and uses British spellings ('honour', 'armoured'); the sense label is 'title'.
+yes	set_definition	N50_278	en		In digital information and access, a headline is the title displayed for a news report.	The title of a news report or article, usually printed or displayed in large type.	341	headline	A headline is not limited to digital information; the category label has leaked into the definition.
+yes	set_definition	N50_279	en		In digital information and access, an unverified story or claim that circulates among people, often through online platforms.	An unverified story or claim that circulates among people.	341	rumor	A rumor is not limited to digital information; the category label has leaked into the definition.
+yes	set_definition	N50_280	en		False or inaccurate information shared or encountered in digital information systems, whether or not it is shared intentionally.	False or inaccurate information, whether or not it is shared intentionally.	341	misinformation	Misinformation is not limited to digital systems; the category label has leaked into the definition.
+yes	set_definition	N52_067	en		The amount of digital data that a computer, device, or system can hold.	The keeping of digital data on a computer, device, or other medium so that it can be used later.	381	data storage	'Data storage' is the keeping of data; the amount a device can hold is storage capacity.
+yes	set_definition	N54_150	en		A failure in a social relationship to understand what another person means or intends correctly.	A failure to understand correctly what another person means or intends.	312	misunderstanding	A misunderstanding is not limited to a social relationship; the inserted context makes the definition too narrow and awkward.
+yes	set_definition	N54_374	en		The ending of a marriage or partnership in which the people involved live apart, especially while remaining legally married.	An arrangement in which a married couple or partners live apart, especially while remaining legally married.	312	separation	Calling it the ending of a marriage contradicts 'while remaining legally married'.
+yes	set_definition	N64_003	en		a celestial body moving in an elliptical orbit around a star; the Earth.	A large, round celestial body that orbits a star and does not produce its own light.	384	planet	"It adds a second sense (""the Earth""), and the rest is broad enough to include asteroids and comets."
+yes	set_definition	N66_053	en		A relationship between quantities in which one quantity varies according to another, especially a mathematical ratio.	In mathematics, an equality between two ratios, as in 1/2 = 4/8.	380	proportion	A quantity varying according to another describes any function; a mathematical proportion is an equality of ratios or a constant ratio between quantities.
+yes	set_definition	N69_021	en		An adaptation or rendition of a creative work, such as a song, film, story, or text.	A new version of a creative work, such as a song, film, story, or text, changed to suit a different form, audience, or purpose.	391	adaptation	"The definition is circular: it defines ""adaptation"" as ""an adaptation""."
+yes	set_definition	N77_003	en		The smallest unit of a chemical compound that retains the compound’s chemical properties, consisting of two or more atoms bonded together.	The smallest unit of a substance that retains the substance's chemical properties, consisting of two or more atoms bonded together.	314	molecule	Limiting molecules to compounds wrongly excludes molecules of elements such as O2 and N2.
+yes	set_definition	V04_203	en		In discussions of complex feelings, to occupy someone's thoughts persistently and intensely.	To occupy someone's thoughts persistently and intensely.	303	obsess	The definition carries a leftover topic phrase that is not part of the meaning and wrongly narrows the word.
+yes	set_definition	V06_074	en		In digital information and access, to sign up to receive content regularly or to obtain ongoing access to a service, often for a fee.	To sign up to receive content regularly or to have ongoing access to a service, often for a fee.	341	subscribe	The definition carries a leftover topic phrase that is not part of the meaning and wrongly narrows the word.
+yes	set_definition	V06_136	en		To give up something valued in order to achieve or protect something more important in life, risk, or well-being.	To give up something valued in order to achieve or protect something more important.	300	sacrifice	The definition carries a leftover topic phrase that is not part of the meaning and wrongly narrows the word.
+yes	set_definition	V08_034	en		To make a person, muscle, or situation nervous, strained, or less relaxed.	To make a muscle or part of the body tight and stiff, often because of nervousness or effort.	321	tense	The transitive verb is used of muscles or the body; one does not 'tense' a situation, and making a person nervous is not its normal meaning.
+yes	set_definition	V08_206	en		To cause someone to have a particular reaction, response, or consequence, especially criticism, attention, or punishment.	To draw or receive a particular reaction, such as attention, interest, or criticism.	321	attract	The subject of 'attract criticism' receives the reaction; 'cause someone to have a consequence or punishment' reverses the roles.
+yes	set_definition	V16_034	en		In life, risk, and well-being, to die or cause someone to die by submersion in water.	To die, or cause someone to die, by being underwater and unable to breathe.	300	drown	The opening 'In life, risk, and well-being' is a leaked topic label and not part of the meaning.
+yes	set_definition	V20_026	en		To hold someone responsible for a fault or wrongdoing in a social relationship.	To hold someone responsible for a fault or wrongdoing.	312	blame	The definition carries a leftover topic phrase that is not part of the meaning and wrongly narrows the word.
+yes	set_definition	V20_027	en		To help someone in a social relationship feel less distressed or upset.	To help someone feel less distressed or upset.	312	comfort	The definition carries a leftover topic phrase that is not part of the meaning and wrongly narrows the word.
+yes	set_definition	V20_160	en		To punish someone in a relationship or social interaction in return for a wrong they have done.	To punish or harm someone in return for a wrong done to oneself or to another person.	312	avenge	"The person punished is not limited to someone ""in a relationship or social interaction""; vengeance is typically taken for a wrong done to oneself or another."
+yes	set_definition	A03_019	en		Having or relating to four sides, four angles, or four corresponding parts.	Having four sides and four angles.	370	quadrilateral	"""Quadrilateral"" means four-sided; ""four corresponding parts"" is not part of its meaning."
+yes	set_definition	A05_172	en		thin or delicate; consisting of small particles; subtle	Very thin or made up of very small pieces; not coarse, as in fine thread or fine sand.	318	fine	"Adds ""subtle"" (a fine distinction), an abstract sense separate from physical thinness."
+yes	set_definition	A05_209	en		relating to the body or to material things.	Relating to the body rather than the mind.	318	physical	"Joins two senses, ""of the body"" and ""of material things"", that many languages translate differently."
+yes	set_definition	A14_026	en		Occurring, appearing, or being done once every week or once a week.	Occurring, appearing, or being done once a week.	324	weekly	The generated forms weeklier/weekliest are also wrong.
+yes	set_definition	A15_038	en		Younger in age or lower in rank, status, or experience than another person, often used to distinguish someone from an older person with the same name.	Lower in rank, status, or experience than another person.	310	junior	"Joins the rank sense with the ""Jr."" sense for the younger of two people with the same name."
+yes	set_definition	A30_053	en		In descriptions of physical appearance, having an unusually large amount of body fat, to a degree that is unhealthy.	Having an unusually large amount of body fat, to a degree that is unhealthy.	383	obese	"""Obese"" is a health term, and the topic label ""in descriptions of physical appearance"" wrongly restricts it."
+yes	set_definition	A30_067	en		Having had little or no sleep, as in a sleepless night.	Having or marked by little or no sleep, as in a sleepless night.	300	sleepless	"The definition describes a person but the example describes a night, which cannot have ""had little or no sleep""."
+yes	set_definition	C99_038	en		"despite the fact that; although; however; even if (e.g., ""though it was raining"", ""strange though it may seem"")."	"Despite the fact that; although (e.g., ""though it was raining"", ""strange though it may seem"")."	304	though	'However' glosses the adverb use of 'though' and 'even if' is a different meaning; the conjunction means 'although'.
+yes	set_definition	N02_162	en		A large marine fish with a mild-flavored white flesh, especially one of the fishes of the family Gadidae; also, its flesh used as food.	A large marine fish of the family Gadidae, with mild-flavored white flesh that is eaten as food.	333	cod	The definition joins two senses, the animal and its flesh as food, in an animal entry.
+yes	set_definition	N02_253	en		A large cat with a black coat, especially a leopard with melanism, in zoology.	A large cat with a black coat, especially a black leopard or jaguar.	331	panther	The trailing 'in zoology' is stray context, and black jaguars are also called panthers.
+yes	set_definition	N02_272	en		A seabird in the genus *Fratercula*, known for its black-and-white plumage and large, brightly colored beak.	A seabird in the genus Fratercula, known for its black-and-white plumage and large, brightly colored beak.	332	puffin	Literal Markdown asterisks around the genus name will show in plain text.
+yes	set_definition	N02_276	en		A large, brightly coloured parrot native to Central and South America.	A large, brightly colored parrot native to Central and South America.	332	macaw	UK spelling 'coloured' where the data uses US spelling.
+yes	set_definition	N02_278	en		A large tropical American lizard, especially one of the genus *Iguana*, with a crest of spines along its back.	A large tropical American lizard, especially one of the genus Iguana, with a crest of spines along its back.	332	iguana	Literal Markdown asterisks around the genus name will show in plain text.
+yes	set_definition	N02_281	en		A very large South American snake, especially one of the genus *Eunectes*, that lives in or near water.	A very large South American snake, especially one of the genus Eunectes, that lives in or near water.	332	anaconda	Literal Markdown asterisks around the genus name will show in plain text.
+yes	set_definition	N02_285	en		A marine fish of the genus *Scomber*, known for its blue-green back marked with dark stripes.	A marine fish of the genus Scomber, known for its blue-green back marked with dark stripes.	333	mackerel	Literal Markdown asterisks around the genus name will show in plain text.
+yes	set_definition	N02_287	en		A large ocean fish in the billfish family, known for its long, flat, swordlike snout.	A large ocean fish known for its long, flat, swordlike snout.	333	swordfish	The swordfish is the only member of its own family, Xiphiidae; billfish is a wider group, not a family.
+yes	set_definition	N02_291	en		A large social wasp in the genus *Vespa*, often nesting in trees or buildings.	A large social wasp in the genus Vespa, often nesting in trees or buildings.	333	hornet	Literal Markdown asterisks around the genus name will show in plain text.
+yes	set_definition	N02_292	en		A large, hairy bee of the genus *Bombus*, known for its robust body and often brightly banded coloring.	A large, hairy bee of the genus Bombus, known for its robust body and often brightly banded coloring.	333	bumblebee	Literal Markdown asterisks around the genus name will show in plain text.
+yes	set_definition	N03_202	en		A coloured mark on the skin that a person is born with.	A colored mark on the skin that a person is born with.	383	birthmark	"""Coloured"" is British spelling in data that uses US spelling."
+yes	set_definition	N03_206	en		In physical appearance, the bone below the eye that gives shape to the cheek.	The bone below the eye that gives shape to the cheek.	383	cheekbone	"A cheekbone is a bone, not something that exists ""in physical appearance""; the category label has leaked in."
+yes	set_definition	N17_304	en		A combination of parts or elements produced by synthesizing them.	Something formed by combining different parts, ideas, or elements into a whole.	380	synthesis	"The definition is circular, explaining ""synthesis"" by ""synthesizing""."
+yes	set_definition	N18_061	en		A stripe worn on a uniform as a symbol of rank, service, or achievement.	A strip of cloth, often V-shaped, worn on a uniform as a symbol of rank, service, or achievement.	310	stripe	The definition is circular: it defines 'stripe' as a stripe.
+yes	set_definition	N20_040	en		A feeling or understanding of something (a sense of humour, a sense of urgency).	A feeling or understanding of something (a sense of humor, a sense of urgency).	300	sense	British spelling 'humour' in US-spelled data.
+yes	set_definition	N21_014	en		fiction set in imagined futures or worlds	Fiction based on imagined scientific or technological developments, often set in the future, in space, or on other worlds.	329	science fiction	The definition omits the science or technology element and would equally describe fantasy.
+yes	set_definition	N21_035	en		Plural of art: practical skills, techniques, or fields of knowledge, especially those requiring study or training.	Practical skills, techniques, or fields of knowledge, especially those requiring study or training.	329	arts	'Plural of art:' is a grammatical note, not part of the meaning.
+yes	set_definition	N23_064	en		A feeling of excitement and mystery associated with love, or an idealized love relationship.	A feeling of excitement and mystery associated with love.	303	romance	"The second half (""an idealized love relationship"") repeats the separate sense N54_174."
+yes	set_definition	N24_360	en		In social relationships, an agreement reached when people each give up something to resolve a disagreement.	An agreement reached when people each give up something to resolve a disagreement.	312	compromise	The opening 'In social relationships' is a topic label that wrongly narrows the word; compromises are equally political or commercial.
+yes	set_definition	N36_079	en		a person who drives a lorry for a living	a person who drives a truck for a living	311	truck driver	Uses British 'lorry' to define the American term 'truck driver'.
+yes	set_definition	N37_019	en		A straight line that touches a curve at exactly one point without crossing it there.	A straight line that touches a curve at a point and has the same direction as the curve there.	370	tangent	A tangent may meet the curve again elsewhere and can cross it at an inflection point, so the definition holds only for simple curves such as circles.
+yes	set_definition	N41_224	en		The activity of raising or breeding a particular plant, crop, or organism, especially for a specific purpose.	The activity of raising a particular plant or crop, especially for a specific purpose.	391	growing	'Growing' is said of plants and crops, not of breeding organisms generally.
+yes	set_definition	N48_035	en		A noblewoman who holds the rank of countess in a system of titles and ranks, or the wife of a count or earl.	A noblewoman who is the wife of a count or earl, or who holds an equal rank in her own right.	316	countess	The definition is circular: it explains 'countess' as holding 'the rank of countess'.
+yes	set_definition	N66_051	en		A measure or mathematical theory of random events and their likelihoods.	The branch of mathematics that studies random events and how likely they are to occur.	380	probability	The definition joins two senses, the measure and the theory; the measure is already covered by N22_172.
+yes	set_definition	N69_014	en		a broadcast programme of interviews and discussion	a broadcast program of interviews and discussion	330	talk show	"""Programme"" is British spelling in data that uses US spelling."
+yes	set_definition	N69_099	en		A photograph, or a single continuous view or scene in a film.	A photograph.	330	shot	"It joins two senses, a still photograph and a continuous piece of film; the sense label is ""photograph""."
+yes	set_definition	N77_004	en		A constituent of matter or energy studied in physics, such as an electron, proton, or photon.	A particle smaller than an atom, such as an electron, proton, or photon.	381	subatomic particle	The definition leaves out the defining property, being smaller than an atom.
+yes	set_definition	V01_073	en		to bend or tighten a muscle.	To tighten a muscle, often by bending the part of the body it moves.	319	flex	Joints and limbs are bent, not muscles; a muscle is tightened.
+yes	set_definition	V01_272	en		To transfer data from another computer or system to your device in digital information access.	To transfer data from another computer or system to your own device.	341	download	The definition carries a leftover topic phrase that is not part of the meaning and wrongly narrows the word.
+yes	set_definition	V01_654	en		To secure something in everyday use by fastening it with a lock or key.	To secure something by fastening it with a lock or key.	319	lock	The definition carries a leftover topic phrase that is not part of the meaning and wrongly narrows the word.
+yes	set_definition	V01_656	en		To bite at something repeatedly, especially with the front teeth, as an everyday action.	To bite at something repeatedly, especially with the front teeth.	319	gnaw	The definition carries a leftover topic phrase that is not part of the meaning and wrongly narrows the word.
+yes	set_definition	V09_172	en		To express regret to someone for a wrong or hurtful action in a social relationship.	To express regret to someone for a wrong or hurtful action.	312	apologize	The definition carries a leftover topic phrase that is not part of the meaning and wrongly narrows the word.
+yes	set_definition	V09_317	en		To praise someone excessively or insincerely in a social interaction or relationship, often to gain their favor.	To praise someone excessively or insincerely, often to gain their favor.	312	flatter	The definition carries a leftover topic phrase that is not part of the meaning and wrongly narrows the word.
+yes	set_definition	V09_318	en		To speak angrily to someone in a relationship or social interaction because they have done something wrong.	To speak angrily to someone because they have done something wrong.	312	scold	The definition carries a leftover topic phrase that is not part of the meaning and wrongly narrows the word.
+yes	set_definition	V14_089	en		To act dishonestly in a relationship or social interaction to gain an advantage, such as by breaking agreed rules in a game or test.	To act dishonestly to gain an advantage, such as by breaking the rules in a game or test.	312	cheat	The definition carries a leftover topic phrase that is not part of the meaning and wrongly narrows the word.
+yes	set_definition	V20_036	en		To treat or penalize a person or group unfairly or excessively, especially as retaliation or for an action that should not warrant such treatment.	To treat a person or group harshly or unfairly, as if they had done something wrong.	312	punish	A real extended use (a tax that punishes the poor), but the stored wording is confused.
+yes	delete_variant	N02_119	en	equivalent	larvae		381	larva	'larvae' should be stored as the plural; the generated 'larvas' is also wrong.
+yes	delete_variant	N11_110	en	equivalent	element		381	elements	Generated 'elements's' is also wrong; it should be elements'.
+yes	delete_variant	A08_011	en	spelling	National		360	national	"Capitalized ""National"" is only the form used inside proper names, not a spelling variant of the adjective."
+yes	delete_variant	N17_357	en	equivalent	scent		391	odor	"""Scent"" usually suggests a pleasant or distinctive smell, so it is not equivalent to ""odor"", defined here as especially unpleasant."
+yes	delete_variant	N17_576	en	abbreviation	PhD		329	doctorate	"""PhD"" abbreviates ""Doctor of Philosophy"", one kind of doctorate, and is not an abbreviation of ""doctorate""."
+yes	delete_variant	N22_043	en	spelling	sea-level		380	sea level	The hyphenated form is only used attributively (sea-level rise), not as a spelling of the noun.
+yes	set_fact	V01_300	en	verb_transitivity	transitive	intransitive	319	breeze	"In this sense ""breeze"" takes no direct object: one breezes through a test, not ""breezes a test""."
+yes	set_fact	V01_488	en	verb_transitivity	ambitransitive	intransitive	319	shelter	To take cover has no direct object; the transitive use is the separate entry V01_487.
+yes	set_fact	V20_159	en	verb_transitivity	ambitransitive	intransitive	312	break up	"In the romantic sense one breaks up ""with"" someone; it takes no direct object."
+yes	set_fact	V01_109	en	verb_transitivity	ambitransitive	transitive	370	combat	The sense defined (fight against something harmful) always takes a direct object: combat crime, combat disease.
+yes	set_fact	V08_078	en	verb_transitivity	intransitive	ambitransitive	321	gain	'Gain weight / five pounds' is the usual pattern; bare 'the baby is gaining' also exists.
+yes	sync_forms	N01_165	es				310	furry	es-419 has the same problem
+yes	set_fact	N36_075	es	grammatical_gender	masculine	common	305	flight attendant	variants already show both genders, so the effect is small
+yes	set_fact	V01_481	es	past_participle	formateado	dado	319	format	es-419 has the same problem
+yes	set_fact	V01_106	es	past_participle	hecho dieta	hecho	319	diet	"The participle is ""hecho""; the object ""dieta"" is not part of it, and other phrases in the data store only the participle."
+yes	set_fact	A18_024	es	superlative	amplísimo	el más amplio	318	broad	"""Amplísimo"" is the absolute superlative (""very broad""), not ""broadest"", which is ""el más amplio""."
+yes	set_translation	A05_119	es		adecuado	verdadero	318	proper	"""Adecuado"" means suitable, but the definition is ""truly what something is said to be"" (a proper doctor), which is ""verdadero""."
+yes	set_translation	A16_033	es		decisivo	decidido	359	decisive	"""Decisivo"" means deciding an outcome (a decisive goal); a person who makes decisions quickly and firmly is ""decidido""."
+yes	set_translation	N01_094	es		portero	mozo de equipajes	310	porter	the variants need to change too: moza / mozo de equipajes
+yes	set_translation	N02_244	es		alce	uapití	331	elk	'Alce' is the moose (Alces alces); the definition describes Cervus, the wapiti, in Spanish 'uapití' (also spelled 'wapití').
+yes	set_translation	N36_001	es		contador	contable	305	accountant	"both gender variants become ""contable"""
+yes	set_translation	N36_264	es		mayor	comandante	316	major	In the Spanish army the rank between capitán and teniente coronel is 'comandante'; 'mayor' is the Latin American name.
+yes	set_translation	N54_009	es		oportunidad	posibilidad	300	chance	The definition is a probability of something happening; 'oportunidad' is a favorable opportunity.
+yes	set_translation	A01_034	es		relleno	regordete	383	plump	"""rellenito"" is also good for people; es-419 has the same problem"
+yes	set_translation	A01_061	es		menuda	menudo	383	petite	"The dictionary form is the masculine ""menudo""; storing ""menuda"" also makes the rules give ""menuda/menudas"" as the masculine forms."
+yes	set_translation	A04_004	es		afelpado	peludo	360	furry	"""Afelpado"" describes plush-like fabric; an animal with a soft, dense coat is ""peludo""."
+yes	set_translation	A05_268	es		promedio	medio	320	average	"In Spain the ordinary adjective is ""medio"" (temperatura media, el español medio); attributive ""promedio"" is chiefly Latin American."
+yes	set_translation	A09_190	es		primario	elemental	318	elementary	"""Primario"" means primary (school stage) or primary in order; a beginner or introductory level is ""nivel elemental""."
+yes	set_translation	A18_265	es		punto muerto	neutro	355	neutral	"""Punto muerto"" is a noun phrase naming the gear position, not an adjective, and does not cover ""not producing an effect""; the adjective is ""neutro""."
+yes	set_translation	A23_010	es		floreciente	en flor	340	flowering	'Floreciente' is normally understood as flourishing or prosperous; a plant in bloom is 'en flor'.
+yes	set_translation	A24_002	es		orgánico	ecológico	379	organic	In Spain organic food and farming are 'ecológico' (agricultura ecológica); 'orgánico' in this sense is Latin American usage.
+yes	set_translation	D01_215	es		marcadamente	llamativamente	324	boldly	'Marcadamente' means 'markedly, to a noticeable degree', not in a striking or assertive way.
+yes	set_translation	N01_518	es		sobreviviente	superviviente	300	survivor	"The normal word in Spain is ""superviviente""; ""sobreviviente"" is the Latin American preference."
+yes	delete_translation	N02_095	es		bagre		333	catfish	reviewers disagreed; one suggestion: pez gato
+yes	respell_translation	N10_089	es		video	vídeo	330	video	Spain stresses and writes vídeo (plural vídeos); unaccented video is the Latin American form.
+yes	set_translation	N19_256	es		interés	chispa	370	spice	'Interés' only means interest; the lively, exciting element is 'chispa' (or 'sal', as in 'la sal de la vida').
+yes	set_translation	N19_405	es		artesanía	maestría artesanal	330	craftsmanship	es-419 has the same problem
+yes	set_translation	N23_064	es		romance	romanticismo	303	romance	Spanish romance is a love affair, not the feeling or atmosphere of love, which is romanticismo.
+yes	set_translation	N24_360	es		compromiso	solución de compromiso	312	compromise	On its own, 'compromiso' is read as commitment or obligation (a false friend of 'compromise'); the agreement by mutual concessions is 'solución de compromiso'.
+yes	set_translation	N36_164	es		comediante	cómico	330	comic	In Spain 'comediante' chiefly means an actor or someone who puts on an act; a performer who makes people laugh is 'cómico' or 'humorista'.
+yes	set_translation	N36_178	es		empleado	administrativo	305	clerk	'Empleado' means any employee; a worker doing records and correspondence is 'administrativo' in Spain.
+yes	set_translation	N36_271	es		comisionado	comisario	316	commissioner	In Spain a police chief or a member of a body such as the European Commission is 'comisario'; 'comisionado' for a police head is Latin American usage.
+yes	set_translation	N36_317	es		comediante	humorista	330	comedian	In Spain 'comediante' chiefly means an actor or someone who puts on an act; a professional comedian is 'humorista' or 'cómico'.
+yes	set_translation	N54_255	es		dificultades	dificultad	391	difficulty	"plural is common in this sense, but the lemma and generated singular should be ""dificultad"""
+yes	set_translation	N69_043	es		romance	género romántico	330	romance	As a literary term romance means a traditional ballad, and otherwise a love affair; the genre is género romántico.
+yes	set_translation	V01_042	es		encontrar	encontrarse	319	meet	verb_reflexivity and forms must change too
+yes	set_translation	V01_684	es		pisotear	dar una patada en el suelo	319	stamp	"""pisotear"" means to trample something underfoot, not to bring the foot down hard and loudly."
+yes	set_translation	V01_685	es		descargar el inodoro	tirar de la cadena	319	flush	"The everyday expression in Spain is ""tirar de la cadena""; ""descargar el inodoro"" sounds like a technical or translated phrase."
+yes	set_translation	V01_714	es		peinar o combinar prendas	arreglar	330	style	the es-419 row has the same gloss
+yes	set_translation	V16_042	es		temblar	contraerse	319	twitch	temblar is used of an eyelid, but in general means tremble
+yes	set_translation	V16_043	es		jadear	inhalar bruscamente	319	gasp	jadear is to pant; the es-419 row has the same problem
+yes	set_translation	A01_062	es		desgarbado	larguirucho	383	lanky	es-419 has the same problem
+yes	set_translation	A05_157	es		mayor	importante	320	major	"As a bare adjective ""mayor"" is read as bigger or older; ""a major problem"" is ""un problema importante""."
+yes	set_translation	A05_273	es		ordinario	corriente	318	ordinary	"In everyday Peninsular use ""ordinario"" often means coarse or vulgar, so it misleads for ""normal, not special""; ""corriente"" is the neutral word."
+yes	set_translation	A05_512	es		exclusivo de	único	320	unique	"The entry ends in a dangling preposition and so is not a dictionary form; ""único"" covers being the only one within a group."
+yes	set_translation	A06_037	es		misterioso	místico	390	mystical	misterioso is only mysterious; místico also has this wider sense
+yes	set_translation	A06_115	es		glamoroso	glamuroso	383	glamorous	both spellings are valid, but glamuroso is clearly the usual one in Spain
+yes	set_translation	A16_046	es		cruel	poco amable	359	unkind	cruel is too strong
+yes	set_translation	A16_160	es		terco	díscolo	359	contrary	terco is stubborn, not disobedient or oppositional
+yes	set_translation	A16_325	es		confiable	de confianza	359	trustworthy	fiable is also good
+yes	set_translation	A17_139	es		nivoso	nevoso	379	snowy	'Nivoso' is a very rare literary variant; the standard adjective for a climate or season with much snow is 'nevoso'.
+yes	set_translation	A18_295	es		rechoncho	bajo y fornido	383	stocky	rechoncho suggests fat rather than solid
+yes	set_translation	A24_007	es		responsable	ético	379	ethical	responsable is used in set phrases (consumo responsable) but by itself means responsible
+yes	set_translation	D01_177	es		justamente	con justicia	324	fairly	the sense exists, but the everyday meaning is precisely
+yes	set_translation	N11_110	es		elementos naturales	elementos	381	elements	For exposure to the weather Spanish says 'los elementos'; 'elementos naturales' reads as natural components or features.
+yes	set_translation	N15_159	es		mineral nutriente	nutriente mineral	381	mineral nutrient	The established term is nutriente mineral, with nutriente as the head noun.
+yes	set_translation	N41_515	es		transmisión en continuo	streaming	341	streaming	Speakers in Spain say 'streaming'; the calque is a style-guide recommendation that is rarely used.
+yes	set_translation	N54_428	es		membresía	pertenencia	312	membership	'Membresía' is chiefly Latin American; in Spain belonging to a group is usually 'pertenencia' or 'afiliación'.
+yes	set_translation	N66_094	es		residuo	resto	380	remainder	In Spain the remainder of a division is taught and normally called 'resto'; 'residuo' is the usual Latin American school term.
+yes	set_translation	N70_016	es		rompecabezas	puzle	330	jigsaw puzzle	In Spain the everyday word for a jigsaw is 'puzle'; 'rompecabezas' is understood but is mainly the Latin American term or a brain-teaser.
+yes	set_translation	V01_120	es		tostarse	tostar	319	bake	verb_reflexivity and forms must change too
+yes	set_translation	V01_680	es		colgar	enganchar	319	hook	"""colgar"" covers only the hanging half of the definition"
+yes	set_translation	V08_266	es		mejorar	actualizar	341	upgrade	"""mejorar"" means to improve something, not to replace it with a newer version."
+yes	set_translation	V09_013	es		discutir	hablar de	329	discuss	the neutral sense exists but is mostly formal in Spain
+yes	set_translation	V17_041	es		hacer tic-tac	hacer tictac	319	tick	es-419 has the same spelling
+yes	set_translation	V20_029	es		mandar	mangonear	312	boss	"""mandar"" is neutral (to be in charge, or to send) and loses the overbearing sense of the definition."
+yes	set_fact	V08_026	es	verb_reflexivity	non_reflexive	optionally_reflexive	321	double	check that this value is allowed
+yes	sync_forms	N01_165	es-419				310	furry	the es row has the same form
+yes	set_fact	V01_481	es-419	past_participle	formateado	dado	319	format	the es row has the same fact
+yes	set_translation	A16_033	es-419		decisivo	decidido	359	decisive	"""Decisivo"" means deciding an outcome (a decisive goal); a person who makes decisions quickly and firmly is ""decidido""."
+yes	set_translation	A19_026	es-419		asqueroso	asqueado	303	disgusted	'Asqueroso' means disgusting (causing disgust); a person who feels disgust is 'asqueado'.
+yes	set_translation	N02_244	es-419		alce	uapití	331	elk	'Alce' is the moose (Alces alces); the definition describes Cervus, the wapiti, in Spanish 'uapití' (also spelled 'wapití').
+yes	set_translation	A01_034	es-419		relleno	regordete	383	plump	the es row has the same word
+yes	set_translation	A01_061	es-419		de baja estatura y complexión delgada	menudo	383	petite	the stored text is a paraphrase of the definition
+yes	set_translation	A04_004	es-419		afelpado	peludo	360	furry	"""Afelpado"" describes plush-like fabric; an animal with a soft, dense coat is ""peludo""."
+yes	set_translation	A05_541	es-419		penoso	deprimente	320	miserable	penoso mainly reads as embarrassing or shy in Mexico
+yes	set_translation	A09_190	es-419		primario	elemental	318	elementary	"""Primario"" means primary (school stage) or primary in order; a beginner or introductory level is ""nivel elemental""."
+yes	set_translation	A17_139	es-419		nevado	nevoso	379	snowy	'Nevado' means covered with snow, which is the separate sense A17_138; a climate or season with frequent snowfall is 'nevoso'.
+yes	set_translation	A18_265	es-419		punto muerto	neutro	355	neutral	"""Punto muerto"" is a noun phrase naming the gear position, not an adjective, and does not cover ""not producing an effect""; the adjective is ""neutro""."
+yes	set_translation	A23_010	es-419		floreciente	en flor	340	flowering	'Floreciente' is normally understood as flourishing or prosperous; a plant in bloom is 'en flor'.
+yes	set_translation	D01_215	es-419		marcadamente	llamativamente	324	boldly	es has the same problem
+yes	set_translation	N02_275	es-419		troglodita	chivirín	332	wren	'Troglodita' is understood as 'caveman' or 'brute'; the usual Mexican name for a wren is 'chivirín'.
+yes	set_translation	N19_256	es-419		interés	chispa	370	spice	'Interés' only means interest; the lively, exciting element is 'chispa' (or 'sal', as in 'la sal de la vida').
+yes	set_translation	N19_405	es-419		artesanía	maestría artesanal	330	craftsmanship	'Artesanía' means handicrafts or the craft itself, not the skill and care with which something is made.
+yes	set_translation	N23_114	es-419		subidón	oleada de euforia	303	rush	Subidón is a Peninsular colloquialism not in ordinary use in Mexico or most of Latin America.
+yes	set_translation	N26_094	es-419		establecimiento	establishment	309	establishment	"In Mexico and most of Latin America ""establecimiento"" is read as a business premises or the act of establishing (other senses of this word); the ruling elite is ""el establishment"" or ""la clase dirigente""."
+yes	set_translation	N36_099	es-419		comandante	capitán de fragata	311	commander	The naval rank just below captain is 'capitán de fragata' in Mexico and most Latin American navies; 'comandante' is a commanding officer or an army or air force rank.
+yes	set_translation	N36_178	es-419		empleado	oficinista	305	clerk	'Empleado' means any employee; a clerical worker is 'oficinista'.
+yes	set_translation	N48_010	es-419		joven señor	señorito	315	master	"""Joven señor"" is a literal calque, not an established Spanish title; the traditional title for a young master is ""señorito""."
+yes	set_translation	N54_012	es-419		condena	perdición	300	doom	'Condena' is a judicial sentence or condemnation, not ruin or a terrible fate.
+yes	set_translation	N54_255	es-419		dificultades	dificultad	391	difficulty	This is the plural of an ordinary countable noun, so the generated singular 'dificultades' is also wrong.
+yes	set_translation	N69_043	es-419		romance	género romántico	330	romance	As a literary term romance means a traditional ballad, and otherwise a love affair; the genre is género romántico.
+yes	set_translation	V01_086	es-419		saltar a la pata coja	brincar	309	skip	Peninsular phrase, and it means hopping on one leg
+yes	delete_translation	V01_684	es-419		pisotear		319	stamp	reviewers disagreed; one suggestion: dar una patada en el suelo
+yes	set_translation	V01_714	es-419		peinar o combinar prendas	arreglar	330	style	"""peinar"" if the entry is limited to hair"
+yes	set_translation	V16_042	es-419		temblar	contraerse	319	twitch	temblar is used of an eyelid, but in general means tremble
+yes	set_translation	V16_043	es-419		jadear	inhalar bruscamente	319	gasp	es has the same problem
+yes	set_translation	A01_062	es-419		desgarbado	larguirucho	383	lanky	"""Desgarbado"" only means ungainly and says nothing about being tall and thin; ""larguirucho"" is the exact equivalent."
+yes	set_translation	A05_512	es-419		exclusivo de	único	320	unique	"The entry ends in a dangling preposition and so is not a dictionary form; ""único"" covers being the only one within a group."
+yes	set_translation	A16_046	es-419		cruel	poco amable	359	unkind	cruel is too strong
+yes	set_translation	A16_160	es-419		terco	díscolo	359	contrary	terco is stubborn, not disobedient or oppositional
+yes	set_translation	A18_079	es-419		dolorido	adolorido	355	sore	"The everyday word in Mexico and most of Latin America is ""adolorido""; ""dolorido"" sounds Peninsular or literary."
+yes	set_translation	A24_007	es-419		responsable	ético	379	ethical	responsable is used in set phrases (consumo responsable) but by itself means responsible
+yes	delete_translation	D01_177	es-419		justamente		324	fairly	reviewers disagreed; one suggestion: de manera justa
+yes	set_translation	N11_110	es-419		elementos naturales	elementos	381	elements	For exposure to the weather Spanish says 'los elementos'; 'elementos naturales' reads as natural components or features.
+yes	set_translation	N15_159	es-419		mineral nutriente	nutriente mineral	381	mineral nutrient	The established term is nutriente mineral, with nutriente as the head noun.
+yes	set_translation	N23_064	es-419		romance	romanticismo	303	romance	romance fits only the second half of the definition (idealized relationship), not the feeling
+yes	set_translation	N26_143	es-419		discográfica	disquera	330	record label	discográfica is understood, but disquera is the Mexican word
+yes	set_translation	N36_293	es-419		trabajador	obrero	311	laborer	'Trabajador' covers any worker; 'obrero' expresses the manual-labour sense defined here.
+yes	set_translation	N36_313	es-419		dueño de una tienda	tendero	311	shopkeeper	"also covers ""runs"", which ""dueño"" does not"
+yes	respell_translation	N48_004	es-419		Señora	señora	315	Mrs.	The full word is written in lower case in Spanish, also before a surname (la señora García); only the abbreviation Sra. is capitalized.
+yes	set_translation	V01_120	es-419		asolearse	asolear	319	bake	The reflexive verb means to sunbathe or tan oneself, whereas the definition is transitive: exposing someone or something to strong heat or sun.
+yes	set_translation	V01_680	es-419		colgar	enganchar	319	hook	colgar covers only the hanging half of the definition
+yes	set_translation	V01_685	es-419		descargar el inodoro	jalar la cadena	319	flush	the stored phrase is understood but stiff
+yes	set_translation	V17_041	es-419		hacer tic-tac	hacer tictac	319	tick	the es row has the same spelling
+yes	set_translation	V20_029	es-419		mandar	mandonear	312	boss	"""mandar"" is neutral (to be in charge, or to send) and loses the overbearing sense of the definition."
+yes	set_fact	V08_094	fr	auxiliary_verb	être	avoir	321	swell	"""Enfler"" forms its compound tenses with avoir (sa cheville a enflé); ""est enflé"" is only a resultant state."
+yes	set_fact	N35_112	fr	grammatical_gender	masculine	feminine	312	union	Union is feminine (une union).
+yes	set_fact	V08_095	fr	past_participle	enflé	fait	321	swell	"In ""faire enfler"" the conjugated head verb is ""faire"", so the perfect is ""a fait enfler"", not ""enflé""."
+yes	set_translation	A05_119	fr		approprié	véritable	318	proper	'Approprié' means 'suitable'; the definition is 'truly what something is said to be' (a proper meal), which is 'véritable' or 'vrai'.
+yes	set_translation	A16_033	fr		décisif	décidé	359	decisive	"""Décisif"" describes something that settles an outcome; a person who decides quickly and firmly is ""décidé""."
+yes	delete_translation	D01_085	fr		doucement		324	smoothly	reviewers disagreed; one suggestion: uniformément
+yes	set_translation	D15_029	fr		inattendu	de façon inattendue	324	unexpectedly	'Inattendu' is an adjective ('unexpected'); this entry is an adverb.
+yes	set_translation	N20_036	fr		fausseté	idée fausse	390	fallacy	Fausseté is the quality of being false, or duplicity, not a mistaken belief someone holds.
+yes	set_translation	N36_317	fr		comédien	humoriste	330	comedian	False friend: a comédien is an actor; someone who makes people laugh for a living is a humoriste.
+yes	set_translation	N54_152	fr		limite personnel	limite personnelle	312	boundary	'Limite' is feminine, so the adjective must be 'personnelle'.
+yes	set_translation	V08_025	fr		faire en moyenne	calculer la moyenne	321	average	The past_participle fact would become 'calculé'.
+yes	delete_translation	V16_043	fr		haleter		319	gasp	reviewers disagreed; one suggestion: inspirer brusquement
+yes	set_translation	A01_061	fr		menue	menu	383	petite	The dictionary form is masculine 'menu'; storing the feminine makes the generated masculine forms 'menue/menues' wrong (should be menu, menue, menus, menues).
+yes	set_translation	A01_064	fr		fort de corpulence	de forte corpulence	383	heavyset	The idiomatic expression is 'de forte corpulence'.
+yes	set_translation	A05_253	fr		catalyseur	catalytique	380	catalytic	'Catalyseur' is primarily a noun, and the generated feminine 'catalyseuse' is not in normal use; the adjective is 'catalytique' (un rôle catalytique).
+yes	set_translation	A05_400	fr		virtuel	quasi	318	virtual	For 'almost, in practical effect' (a virtual certainty) French uses 'quasi' (une quasi-certitude); 'virtuel' suggests digital or merely potential.
+yes	set_translation	A06_043	fr		glorieux	splendide	379	glorious	"""glorieux"" means full of or bringing glory, which fits the sense A16_069; for very beautiful or splendid French says ""splendide""."
+yes	set_translation	A16_030	fr		musical	musicien	359	musical	"For a person gifted for music French uses the adjective ""musicien""; ""musical"" describes sounds, events or an ear for music."
+yes	set_translation	A16_044	fr		espiègle	vilain	359	naughty	"""Espiègle"" is an affectionate word for playful mischief and does not cover bad or disobedient behaviour; a naughty child is ""vilain""."
+yes	set_translation	A16_065	fr		inconsidéré	sans égards	359	careless	"""Inconsidéré"" means rash or ill-considered and is said of acts or words; it does not mean thoughtless of other people."
+yes	set_translation	A16_197	fr		de cœur	au cœur	359	hearted	"Compounds in -hearted are rendered ""au cœur + adjective"" (au cœur tendre); ""de cœur"" does not carry that meaning."
+yes	set_translation	A16_206	fr		inapte	indigne	359	unfit	"""Inapte"" means lacking the ability or physical fitness; moral unsuitability or undeservingness is ""indigne""."
+yes	set_translation	A16_285	fr		ignorant	innocent	359	innocent	"""Ignorant"" suggests an uneducated person and loses the idea of having no part in a wrongdoing."
+yes	set_translation	A17_183	fr		pur	non dissimulé	379	naked	"""pur"" means pure or sheer; it does not express being openly exposed or without disguise."
+yes	set_translation	A18_141	fr		fourrureux	couvert de fourrure	355	furry	"""Fourrureux"" is not an established French word."
+yes	set_translation	A18_265	fr		point mort	au point mort	355	neutral	"""Point mort"" is a noun (the neutral gear); the adjectival use is ""au point mort""."
+yes	set_translation	A19_047	fr		impatient de	avide	303	desperate	"The entry carries a dangling preposition, and ""impatient"" means unable to wait rather than wanting something extremely strongly."
+yes	set_translation	A29_012	fr		remarquable	perceptible	355	noticeable	'Remarquable' is normally understood as 'remarkable, outstanding', not as easy to perceive.
+yes	set_translation	C99_046	fr		où que	partout où	304	wherever	'Où que' (+ subjunctive) means 'no matter where'; 'in every place in which' is 'partout où'.
+yes	set_translation	D01_225	fr		follement	de façon incontrôlée	324	wildly	'Follement' mostly means madly/extremely (follement amoureux), which is the intensity sense, not uncontrolled or disorderly behaviour.
+yes	set_translation	N01_077	fr		étranger	inconnu	310	stranger	Gender variants must change too: inconnu / inconnue.
+yes	set_translation	N02_296	fr		ver luisant	luciole	333	firefly	'Ver luisant' is the glow-worm (wingless female); the flying firefly is 'luciole'.
+yes	set_translation	N10_012	fr		montagne russe	montagnes russes	330	roller coaster	The ride is always plural in French (les montagnes russes); the singular is not used in this sense.
+yes	set_translation	N10_136	fr		graphisme	graphismes	341	graphics	Computer images are les graphismes in the plural; singular graphisme means graphic design or a drawing style.
+yes	set_translation	N23_063	fr		misère	détresse	303	misery	misère primarily means extreme poverty in modern French; emotional misery is détresse.
+yes	set_translation	N23_064	fr		romance	romantisme	303	romance	French romance is a love affair, love story or sentimental song; the romantic feeling or atmosphere is romantisme.
+yes	set_translation	N36_075	fr		agent de bord	steward	305	flight attendant	Female variant: hôtesse de l'air.
+yes	delete_translation	N36_177	fr		président du conseil		305	chairman	reviewers disagreed; one suggestion: président
+yes	set_translation	N36_178	fr		employé	employé de bureau	305	clerk	Employé alone means any employee; the clerical worker defined here is an employé de bureau.
+yes	set_translation	N36_222	fr		brancardier	aide-soignant	305	orderly	A brancardier only moves patients on stretchers; the worker who helps nurses with basic patient care is an aide-soignant.
+yes	set_translation	N48_008	fr		seigneur	lord	315	Lord	The British title of nobility is lord in French; seigneur is a feudal lord or God.
+yes	set_translation	N50_274	fr		excuse	excuses	312	apology	An apology is normally the plural excuses (présenter ses excuses); the singular mostly means a pretext or justification.
+yes	set_translation	N50_280	fr		désinformation	mésinformation	341	misinformation	désinformation implies deliberate deception, while the definition covers false information shared with or without intent.
+yes	set_translation	N54_106	fr		actualité	usage courant	391	currency	'Actualité' means topicality or current events, not being widely used or generally accepted.
+yes	set_translation	N54_119	fr		milieu naturel	élément	391	element	The French idiom is the same as the English, 'être dans son élément'; 'milieu naturel' reads as a natural habitat.
+yes	set_translation	N54_308	fr		déficience	carence	391	deficiency	'Déficience' is an impairment or insufficiency of function (the other sense); a lack of something needed is 'carence' or 'manque'.
+yes	set_translation	V01_714	fr		coiffer ou composer une tenue	coiffer	330	style	Two alternative translations are joined with 'ou' in one field; it is not a usable vocabulary item.
+yes	set_translation	V03_062	fr		craquer	se fissurer	319	crack	'Craquer' is mainly to make a cracking noise or give way; splitting without coming apart is 'se fissurer' or 'se fêler'.
+yes	set_translation	V06_018	fr		a dépensé	dépensé	360	spent	The stored text is a third-person singular passé composé, not a citation form; the participle covers the entry.
+yes	set_translation	V11_010	fr		appartenir	être à sa place	329	belong	'Appartenir' expresses ownership or membership, not being in the right place or environment.
+yes	set_translation	A04_004	fr		duveteux	à fourrure	360	furry	"""Duveteux"" means downy or fluffy (down, peach skin), not having a coat of fur."
+yes	set_translation	A09_008	fr		académique	universitaire	360	academic	"""Académique"" in the sense of education is an English-influenced use in France, where ""universitaire"" or ""scolaire"" is normal."
+yes	delete_translation	A16_303	fr		affirmé		359	assertive	reviewers disagreed; one suggestion: assertif
+yes	set_translation	A17_149	fr		atteint	fragilisé	379	damaged	"Used alone, ""atteint"" suggests affected by an illness; a weakened reputation, confidence or relationship is ""fragilisé""."
+yes	set_translation	A18_318	fr		étanche	hermétique	381	airtight	"""Étanche"" alone is usually understood as watertight; ""hermétique"" expresses airtight."
+yes	set_translation	A19_039	fr		amusant	loufoque	359	silly	"""amusant"" means funny or entertaining and loses the idea of playful foolishness."
+yes	set_translation	A19_126	fr		affectueux	attaché	303	fond	"""affectueux"" describes someone who shows affection; being fond of someone is ""être attaché à quelqu'un""."
+yes	set_translation	A29_014	fr		vivace	saisissant	355	vivid	'Vivace' means long-lasting or hardy; it fits an enduring memory but not a lifelike description or dream.
+yes	set_translation	N02_266	fr		fringille	pinson	332	finch	'Fringille' is a rare technical term; the everyday word for a finch is 'pinson'.
+yes	set_translation	N15_159	fr		minéral nutritif	nutriment minéral	381	mineral nutrient	The usual term is nutriment minéral (or élément minéral); minéral nutritif reads as a calque.
+yes	set_translation	N21_159	fr		matière secondaire	mineure	329	minor	A university minor is called a mineure; matière secondaire suggests a subject of lesser importance.
+yes	set_translation	N24_894	fr		rebondissement inattendu	rebondissement	330	twist	"""Rebondissement"" already means an unexpected plot development, so ""inattendu"" is redundant."
+yes	set_translation	N36_081	fr		coach personnel	coach sportif	311	personal trainer	Variants would become coach sportif / coach sportive.
+yes	set_translation	N36_180	fr		commis comptable	aide-comptable	305	clerk	Commis comptable is mainly Canadian usage; the usual term in France is aide-comptable.
+yes	set_translation	N41_078	fr		session	séance	360	session	'Session' is possible for training or recording, but 'séance' covers all the examples.
+yes	set_translation	N41_239	fr		réunion sociale	réunion amicale	391	social	'Réunion sociale' is a calque; 'social' in French suggests social or labour affairs, not an informal get-together.
+yes	set_translation	N52_067	fr		stockage de données	capacité de stockage	381	data storage	"The definition is the amount of data a device can hold, whereas ""stockage de données"" is primarily the activity of storing data."
+yes	set_translation	N54_255	fr		difficultés	difficulté	391	difficulty	The plural is stored as the headword, so the generated singular is wrongly 'difficultés'; the singular also fits this sense (être en difficulté).
+yes	set_translation	N66_051	fr		probabilités	probabilité	380	probability	The theory is 'les probabilités', but the measure is singular and the generated singular is wrong.
+yes	set_translation	N69_043	fr		roman sentimental	romance	330	romance	roman sentimental is only a novel, while the definition is a genre that includes film and other art; la romance is the current genre name.
+yes	set_translation	V01_044	fr		convenir	aller	319	fit	For being the right size or shape French says 'aller (à quelqu’un)'; 'convenir' means to suit or be suitable.
+yes	respell_translation	V09_179	fr		dire «à tes souhaits»	dire « à tes souhaits »	312	bless	French guillemets require (non-breaking) spaces inside them.
+yes	set_translation	V09_336	fr		réprimander officiellement	réprimander	312	reprimand	The adverb is a gloss of the definition; 'réprimander' alone already means this and is the normal word.
+yes	set_translation	V13_070	fr		tomber en roulant	dégringoler	319	tumble	The phrase is a literal gloss; 'dégringoler' or 'culbuter' is the natural verb.
+yes	set_translation	V20_026	fr		blâmer	tenir pour responsable	312	blame	'Blâmer' primarily means to condemn or disapprove of, not to hold someone responsible for a fault.
+yes	set_fact	V08_162	fr	verb_reflexivity	non_reflexive	inherently_reflexive	321	fade	"The lemma is the reflexive ""s'estomper"" with auxiliary être, and the other reflexive lemmas are marked inherently_reflexive."
+yes	set_fact	V08_015	fr	verb_reflexivity	non_reflexive	optionally_reflexive	321	expand	The 'become' half of the definition needs the reflexive form.
+yes	set_fact	V08_154	fr	verb_reflexivity	non_reflexive	optionally_reflexive	321	damp	The 'become' half of the definition needs the reflexive form.
+yes	set_fact	V08_156	fr	verb_reflexivity	non_reflexive	optionally_reflexive	321	dull	The 'become' half of the definition needs the reflexive form.
+yes	set_fact	V08_171	fr	verb_reflexivity	non_reflexive	optionally_reflexive	321	relax	The 'become' half of the definition needs the reflexive form.
+yes	set_fact	V01_039	lt	3s_past	uždengo	uždengė	311	cover	3s_present is wrong too: uždengia
+yes	set_fact	V01_043	lt	3s_past	prisijungo	prisijungė	319	join	3s_present prisijunga is also wrong: prisijungia
+yes	set_fact	V01_063	lt	3s_past	spiro	spyrė	309	kick	3s_present is wrong too: spiria
+yes	set_fact	V01_065	lt	3s_past	bloavo	blokavo	319	block	"The stem has lost its ""k"": the forms are blokuoja, blokavo. Also breaks the generated past forms."
+yes	set_fact	V01_068	lt	3s_past	drožo	drožė	330	carve	The principal parts are drožti, drožia, drožė. Also breaks the generated past forms.
+yes	set_fact	V01_085	lt	3s_past	galąo	galando	319	sharpen	The principal parts are galąsti, galanda, galando. Also breaks the generated past forms.
+yes	set_fact	V01_124	lt	3s_past	mirkyti	mirkė	319	soak	The infinitive is stored in place of the past tense; the principal parts are mirkyti, mirko, mirkė.
+yes	set_fact	V01_039	lt	3s_present	uždenga	uždengia	311	cover	3s_past uždengo is also wrong: uždengė
+yes	set_fact	V01_043	lt	3s_present	prisijunga	prisijungia	319	join	3s_past is wrong too: prisijungė
+yes	set_fact	V01_044	lt	3s_present	tika	tinka	319	fit	"The present of ""tikti"" has a nasal infix: tinka; all generated present forms are wrong as a result."
+yes	set_fact	V01_063	lt	3s_present	spira	spiria	309	kick	3s_past spiro is also wrong: spyrė
+yes	set_fact	V01_065	lt	3s_present	blouoja	blokuoja	319	block	"The stem has lost its ""k"": the forms are blokuoja, blokavo. Also breaks the generated present forms."
+yes	set_fact	V01_068	lt	3s_present	droža	drožia	330	carve	3s_past is wrong too (lt-119)
+yes	set_fact	V01_085	lt	3s_present	galąsta	galanda	319	sharpen	The principal parts are galąsti, galanda, galando. Also breaks the generated present forms.
+yes	set_fact	V20_112	lt	3s_present	apsaugoja	apsaugo	312	shelter	"The present of ""apsaugoti"" is ""apsaugo"" (as on V01_150), so all generated present forms are wrong."
+yes	sync_forms	N35_107	lt				302	half-sister	whole paradigm: netikra sesuo, netikros sesers, netikrai seseriai, netikrą seserį...
+yes	delete_translation	A13_001	lt		akimirksnis		380	instantaneous	reviewers disagreed; one suggestion: momentalus
+yes	set_translation	A16_160	lt		prieštaringas	nesukalbamas	359	contrary	'prieštaringas' means contradictory or controversial, not wilfully uncooperative.
+yes	set_translation	A16_283	lt		gėjus	homoseksualus	359	gay	'gėjus' is a noun meaning a gay man, not an adjective, and it does not cover the wider sense in the definition.
+yes	set_translation	A18_022	lt		ankštas	tvirtai priveržtas	355	tight	'ankštas' means cramped or tight-fitting, not firmly fastened.
+yes	set_translation	A18_030	lt		blauskus	blausus	355	dim	'blauskus' is not a standard word; the adjective for dim light is 'blausus', so all generated forms are wrong too.
+yes	set_translation	A18_041	lt		budrus	nemiegantis	355	awake	'budrus' means vigilant or alert, not simply not asleep.
+yes	set_translation	A18_297	lt		plačiapečis	plačiapetis	383	broad-shouldered	feminine plačiapetė
+yes	set_translation	A19_026	lt		pasibjaustinąs	pasibjaurėjęs	303	disgusted	'Pasibjaustinąs' is not a Lithuanian word; the participle of 'pasibjaurėti' is 'pasibjaurėjęs'.
+yes	set_translation	A20_017	lt		miestmetropolio	didmiesčio	350	metropolitan	'Miestmetropolio' is not a Lithuanian word; the normal attributive is the genitive 'didmiesčio'.
+yes	set_translation	A29_050	lt		bukus	bukas	355	dull	The standard adjective is bukas (bukas skausmas), not the u-stem bukus; all generated forms follow the wrong stem.
+yes	set_translation	A29_074	lt		blankus	prėskas	355	bland	blankus means pale, dim or colourless; food lacking taste is prėskas.
+yes	delete_translation	D01_225	lt		sulaikiamai		324	wildly	reviewers disagreed; one suggestion: nevaldomai
+yes	set_translation	N02_268	lt		martinžveklis	tulžys	332	kingfisher	Martinžveklis is not a Lithuanian word (it looks like a calque of French martin-pêcheur); the kingfisher is tulžys.
+yes	set_translation	N03_199	lt		barzdo šereliai	barzdos šereliai	383	stubble	The genitive of barzda is barzdos; barzdo is not a form of the word.
+yes	set_translation	N10_006	lt		freskė	freska	330	mural	The standard Lithuanian word is freska (gen. freskos); freskė is not a standard form, so all generated forms are wrong too.
+yes	set_translation	N19_011	lt		darbštumas	efektyvumas	370	efficiency	'Darbštumas' means industriousness (being hard-working), not efficient, well-organized working.
+yes	set_translation	N36_070	lt		paramedikai	paramedikas	311	paramedic	This is the nominative plural; the dictionary form is the singular paramedikas, as in the masculine variant.
+yes	set_translation	V01_084	lt		gražyti	grandyti	319	scrape	Facts: grando, grandė
+yes	set_translation	V02_010	lt		amatinti	meistrauti	330	craft	facts must be replaced too
+yes	delete_translation	V04_016	lt		stebėtis		310	wonder	reviewers disagreed; one suggestion: norėti sužinoti
+yes	set_translation	V08_025	lt		sverti vidutiniškai	apskaičiuoti vidurkį	321	average	'Sverti vidutiniškai' means 'to weigh on average', not to calculate a mean.
+yes	set_translation	V20_038	lt		pagerbti tostą	pakelti taurę	312	toast	Facts: pakelti, pakelia, pakėlė
+yes	set_translation	A01_062	lt		lieknas ir aukštas	ištįsęs	383	lanky	lieknas ir aukštas ('slim and tall') is complimentary and loses the awkwardness; ištįsęs is the usual word for lanky.
+yes	set_translation	A04_004	lt		švelniai plaukuotas	pūkuotas	360	furry	'švelniai plaukuotas' (softly hairy) is not a natural collocation; soft and furry is 'pūkuotas'.
+yes	set_translation	A05_119	lt		tinkamas	tikras	318	proper	tinkamas means 'suitable'; the definition 'truly what something is said to be' is tikras.
+yes	set_translation	A05_182	lt		ypatingas	konkretus	320	particular	ypatingas means special or exceptional; singling out one individual from a group is konkretus (or tam tikras).
+yes	set_translation	A05_189	lt		švelnus	trapus	318	delicate	švelnus means soft or gentle and does not convey 'easily broken or damaged', which is trapus.
+yes	set_translation	A05_512	lt		būdingas tik	unikalus	320	unique	būdingas tik ('characteristic only of') is an unfinished phrase, not a dictionary form, and does not say 'the only one of its kind'.
+yes	set_translation	A05_559	lt		žavus	nepaprastai įdomus	320	fascinating	žavus means charming or lovely and loses the main sense, 'extremely interesting'.
+yes	set_translation	A06_046	lt		įdomus	gyvas	379	lively	'Įdomus' is simply 'interesting'; a lively style or presentation is 'gyvas'.
+yes	set_translation	A06_095	lt		sudėtingas	įmantrus	379	fancy	'Sudėtingas' means complex or difficult and loses the sense of elaborate and out of the ordinary.
+yes	set_translation	A16_028	lt		aštrus	nuovokus	359	sharp	Said of a person, bare 'aštrus' suggests harsh or cutting; the mental sense needs 'aštraus proto' or 'nuovokus'.
+yes	set_translation	A16_046	lt		nemandagus	negeras	359	unkind	'nemandagus' means impolite, not unkind.
+yes	set_translation	A16_065	lt		neapdairus	nejautrus	359	careless	'neapdairus' means imprudent or incautious, not inconsiderate toward other people.
+yes	set_translation	A16_196	lt		meistriškas	nagingas	359	handy	'meistriškas' means masterly, mostly of work or performance; a person good with their hands is 'nagingas'.
+yes	set_translation	A16_197	lt		širdingas	-širdis	359	hearted	'širdingas' means cordial; the combining sense '-hearted' is '-širdis' (geraširdis, kietaširdis).
+yes	set_translation	A16_199	lt		linksmas	turintis humoro jausmą	359	humorous	'linksmas' means cheerful or merry, not having a sense of humor.
+yes	set_translation	A16_278	lt		konkurencingas	linkęs varžytis	359	competitive	'konkurencingas' means able to compete (in a market), not eager to win.
+yes	set_translation	A16_303	lt		ryžtingas	asertyvus	359	assertive	ryžtingas is decisive/resolute (A16_033)
+yes	set_translation	A16_307	lt		bendraujantis	komunikabilus	359	gregarious	'bendraujantis' is the participle 'communicating'; it does not naturally mean fond of company.
+yes	set_translation	A17_066	lt		tvarkingas	ką tik išlygintas	379	crisp	fits clothing better than paper
+yes	set_translation	A17_159	lt		pasirengęs	pribrendęs	379	ripe	'Pasirengęs' means deliberately prepared or willing; being ripe for an event is 'pribrendęs'.
+yes	set_translation	A18_265	lt		neutralioji pavara	neutralus	355	neutral	'neutralioji pavara' is a noun phrase meaning 'neutral gear', but the entry is an adjective.
+yes	set_translation	A18_295	lt		tvirtai sudėtas	kresnas	383	stocky	'tvirtai sudėtas' only means solidly built and omits 'short'; the exact word is 'kresnas'.
+yes	set_translation	A19_028	lt		palengvėjęs	pajutęs palengvėjimą	303	relieved	'Palengvėjęs' means 'having become lighter or easier'; it does not describe a person who feels relief.
+yes	set_translation	A19_046	lt		beviltiškas	desperatiškas	303	desperate	"beviltiškas of a person reads as ""hopeless case"""
+yes	set_translation	A19_048	lt		beviltiškas	desperatiškas	303	desperate	'Beviltiškas' describes something with no chance of success; a reckless act driven by despair is 'desperatiškas'.
+yes	set_translation	A19_109	lt		patenkintas	pralinksmintas	303	amused	"does not carry the irony, but closer than ""satisfied"""
+yes	set_translation	A19_148	lt		apmaudus	apkartęs	303	bitter	'Apmaudus' normally describes a vexing or regrettable thing, not a person embittered by unfair treatment.
+yes	set_translation	A29_011	lt		vaizdingas	natūralistinis	355	graphic	vaizdingas means picturesque or expressive, a positive word that does not suggest explicit, disturbing violence or sex.
+yes	set_translation	N01_069	lt		liaudis	žmonės	310	folk	Liaudis means the common people or the masses; people in general is žmonės.
+yes	set_translation	N01_238	lt		kontaktinis asmuo	sąlytį turėjęs asmuo	300	contact	Kontaktinis asmuo normally means a point of contact for inquiries; a person exposed to an infection is sąlytį turėjęs asmuo.
+yes	delete_translation	N02_117	lt		platintojas		381	carrier	reviewers disagreed; one suggestion: infekcijos nešiotojas
+yes	set_translation	N02_272	lt		mormonėlis	mormonas	332	puffin	The Lithuanian name of the puffin (Fratercula) is mormonas; the diminutive is not the established name.
+yes	set_translation	N02_278	lt		iguanas	iguana	332	iguana	The standard Lithuanian noun is feminine iguana (genitive iguanos), so the masculine form and its declension are wrong.
+yes	set_translation	N02_302	lt		daugiašimtkojis	tūkstantkojis	333	millipede	Daugiašimtkojis is not an established word; millipedes are popularly called tūkstantkojai (scientific class name dviporiakojai).
+yes	set_translation	N05_045	lt		žibuoklė	našlaitė	340	violet	The genus Viola, including pansies, is našlaitė in Lithuanian; žibuoklė is properly Hepatica, though loosely used for violets.
+yes	set_translation	N10_012	lt		kalneliai	linksmieji kalneliai	330	roller coaster	amerikietiški kalneliai is equally common
+yes	set_translation	N10_027	lt		tiražas	leidimas	330	edition	Tiražas is the print run (number of copies, the N28_008 sense), not a version issued in limited copies.
+yes	set_translation	N10_041	lt		duoklė	pagarbos ženklas	330	tribute	Duoklė is primarily the payment exacted by a ruler (the N76_025 sense); it means homage only in set figurative phrases.
+yes	set_translation	N19_006	lt		veikimas	našumas	370	performance	'Veikimas' means functioning or operation as such, not how well a person or machine performs.
+yes	set_translation	N19_382	lt		pranašumas	pradinis pranašumas	370	head start	'Pranašumas' is any advantage; the idea of starting earlier or being ahead at the start is lost.
+yes	set_translation	N22_044	lt		gyvenimo trukmė	tikėtina gyvenimo trukmė	380	life expectancy	'Gyvenimo trukmė' is lifespan; the statistical expectation is '(vidutinė) tikėtina gyvenimo trukmė'.
+yes	set_translation	N22_050	lt		dešimtainis skaičius	dešimtainė trupmena	380	decimal	A number written with a decimal point is 'dešimtainė trupmena'; 'dešimtainis skaičius' suggests a base-ten number.
+yes	set_translation	N23_024	lt		nerimavimas	nerimas	303	anxiety	Then remove the synonym nerimas
+yes	set_translation	N24_231	lt		srautas	eismo srautas	350	traffic	Bare 'srautas' means a flow or stream of anything; for vehicles or people on a route it needs 'eismo' or 'transporto'.
+yes	set_translation	N36_067	lt		sargas	valytojas	305	janitor	Sargas means a guard or watchman, not a person who cleans and maintains a building.
+yes	set_translation	N36_074	lt		kasėjas	kalnakasys	305	miner	Variants: kalnakasys, kalnakasė
+yes	set_translation	N36_147	lt		akademikas	dėstytojas	310	academic	mokslininkas would stress the scholar side
+yes	set_translation	N36_220	lt		prekių pirkėjas	pirkimų vadybininkas	311	buyer	Prekių pirkėjas reads as a customer buying goods, not the retail job of selecting stock for resale.
+yes	set_translation	N52_067	lt		duomenų saugykla	duomenų saugyklos talpa	381	data storage	'Duomenų saugykla' is the storage place or device, while the definition is the amount of data that can be held.
+yes	set_translation	N52_101	lt		papildoma įranga	parinktis	341	option	'Papildoma įranga' means additional equipment (as on a car) and does not cover a feature, service or selectable setting.
+yes	set_translation	N54_168	lt		fizinė ištvermė	fizinis pasirengimas	391	fitness	Fizinė ištvermė means physical endurance, only one part of fitness; being fit for an activity is fizinis pasirengimas.
+yes	set_translation	N69_032	lt		spektaklis	pastatymas	330	production	best for stage and film, weaker for television
+yes	set_translation	N69_068	lt		repuotas muzikos stilius	repas	330	rap	This is an awkward gloss meaning 'rapped music style'; the ordinary word is repas.
+yes	set_translation	N80_136	lt		garas	garai	381	fume	Singular garas means steam; harmful or strong-smelling fumes are the plural garai (benzino garai).
+yes	set_translation	V01_047	lt		taupyti	išsaugoti	319	save	Facts: išsaugo, išsaugojo
+yes	set_translation	V01_067	lt		šepetėliuoti	valyti šepečiu	330	brush	Facts: valyti, valo, valė
+yes	set_translation	V01_107	lt		užmesti masalą	uždėti masalą	340	bait	Facts: uždėti, uždeda, uždėjo
+yes	set_translation	V01_120	lt		kaitintis	kaitinti	319	bake	facts must be replaced too
+yes	set_translation	V01_481	lt		formuoti	formatuoti	319	format	facts must be replaced too
+yes	set_translation	V01_714	lt		formuoti šukuoseną ar derinti aprangą	formuoti šukuoseną	330	style	"The stored text is an explanatory gloss of two alternatives joined by ""ar"", not a usable translation."
+yes	set_translation	V06_018	lt		išleido	išleisti	360	spent	"A third-person past form is stored as the headword, although the infinitive fact is ""išleisti""; this also breaks the generated future."
+yes	set_translation	V13_069	lt		suklupinėti	suklupti	319	stumble	"The normal verb for stumbling is ""suklupti""; ""suklupinėti"" is a rare iterative form."
+yes	set_translation	V13_070	lt		griūti ir verstis	virsti kūliais	319	tumble	"""Griūti ir verstis"" is a literal gloss, not an expression Lithuanian speakers use for tumbling."
+yes	set_translation	V16_035	lt		raityti veidą	raukytis	303	grimace	'Raityti veidą' is not an idiomatic expression; grimacing from pain or disgust is 'raukytis' or 'perkreipti veidą'.
+yes	set_translation	V17_042	lt		atšilti	atitirpti	321	thaw	"""Atšilti"" means to become warm; becoming soft or liquid after being frozen is ""atitirpti""."
+yes	set_translation	V20_029	lt		vadovauti	komanduoti	312	boss	facts must be replaced too
+yes	set_translation	V20_157	lt		parinkti vaidmenims	parinkti aktorius	330	cast	"""Parinkti vaidmenims"" lacks its object and does not convey choosing actors on its own."
+yes	set_translation	A01_061	lt		smulki	smulkus	383	petite	Stored in the feminine; the dictionary form of the adjective is the masculine smulkus.
+yes	set_translation	A06_072	lt		spinduliuojantis	švytintis	383	radiant	Used alone, 'spinduliuojantis' reads as physically emitting radiation; a radiant face or person is 'švytintis'.
+yes	set_translation	A16_074	lt		gerbiamas	garbingas	359	respectable	'gerbiamas' means respected (or 'Dear' in letters); decent and worthy of respect is 'garbingas'.
+yes	set_translation	A17_149	lt		pakenktas	sugadintas	379	damaged	'Pakenkti' governs the dative, so the passive 'pakenktas' is awkward; a damaged reputation or relationship is 'sugadintas'.
+yes	set_translation	A17_153	lt		sugadintas	sudegęs	341	fried	'Sugadintas' is just 'damaged'; electronics fried by heat or current are 'sudegęs'.
+yes	set_translation	A18_141	lt		plaukuotas	pūkuotas	355	furry	kailiuotas is a more literal alternative
+yes	set_translation	A18_170	lt		gyvas	judrus	355	lively	Bare 'gyvas' is read as 'alive'; a bustling, busy place is 'judrus'.
+yes	set_translation	A19_124	lt		nekantrus	užsidegęs	303	eager	'Nekantrus' primarily means 'impatient' and does not convey enthusiasm or strong desire.
+yes	set_translation	N01_215	lt		interneto vartotojas, kuris skelbia įrašus	įrašo autorius	341	poster	This is an explanatory clause (an internet user who publishes posts), not a term; the person who posts is the įrašo autorius.
+yes	set_translation	N01_235	lt		nepriklausomas rinkėjas	nepartinis	310	independent	This means an independent voter only; a person not affiliated with a party is nepartinis.
+yes	set_translation	N01_265	lt		vadovas	bosas	310	boss	Vadovas is the neutral word for a manager or leader and loses the sense of dominating others, which bosas carries.
+yes	set_translation	N02_251	lt		mangustas	mangusta	331	mongoose	Standard form is feminine mangusta
+yes	set_translation	N03_197	lt		dredas	dredai	383	dreadlocks	The definition describes the hairstyle, which is the plural dredai; dredas is one single lock.
+yes	set_translation	N17_573	lt		karinis laipsnis	laipsnis	316	rank	Karinis limits the word to military rank, while the definition also covers police and other organizations.
+yes	set_translation	N24_916	lt		įžeidus ignoravimas	demonstratyvus ignoravimas	312	snub	'Įžeidus ignoravimas' is not an idiomatic collocation, and 'įžeidus' is often understood as 'easily offended'.
+yes	set_translation	N26_007	lt		studijų grupė	mokymosi grupė	309	study group	Studijų grupė normally means an administrative student cohort in a degree programme, not students who meet to prepare together.
+yes	set_translation	N54_033	lt		nedarbingumo atostogos	laikinasis nedarbingumas	300	sick leave	understandable, but not the usual term
+yes	set_translation	N69_043	lt		romantinis kūrinys	romantinis žanras	330	romance	The definition is of a genre, but kūrinys is a single work, and the phrase can also be read as a work of Romanticism.
+yes	set_translation	N69_112	lt		radijo ar televizijos laida	laida	330	program	This is an explanatory gloss ('radio or television program'); the everyday word is simply laida.
+yes	set_translation	V01_653	lt		trenkti	užtrenkti	319	slam	trenkti has this sense only with durimis/duris
+yes	set_translation	V04_203	lt		nepaliaujamai užvaldyti mintis	užvaldyti mintis	303	obsess	"Perfective ""užvaldyti"" (take hold of) does not combine with the durative adverb ""nepaliaujamai""."
+yes	set_translation	V08_165	lt		palaipsniui išnykti	palaipsniui pereiti	321	fade	facts must be replaced too
+yes	set_translation	V11_010	lt		priklausyti	būti savo vietoje	329	belong	Facts must change to būti
+yes	set_translation	V20_093	lt		rūpestingai prižiūrėti	pernelyg rūpintis	312	fuss	Facts become rūpintis, rūpinasi, rūpinosi, reflexive
+yes	set_fact	V01_272	lt	verb_reflexivity	non_reflexive	inherently_reflexive	341	download	Same value as prisijungti
+yes	set_fact	V06_074	lt	verb_reflexivity	non_reflexive	inherently_reflexive	341	subscribe	Same value as prisijungti
+yes	set_fact	V08_052	lt	verb_reflexivity	non_reflexive	inherently_reflexive	321	assume	pri-si-imti; same type as prisijungti (V01_043), already marked so. The generated forms shown are correct and must not change
+yes	set_fact	V14_049	lt	verb_reflexivity	non_reflexive	inherently_reflexive	341	log out	Same value as prisijungti
+yes	set_translation	A05_119	zh		适当的	真正的	318	proper	The definition is 'truly what something is said to be' (a proper meal, a proper doctor), which is 真正的; 适当的 means 'suitable, appropriate'.
+yes	set_translation	A16_197	zh		有心的	……心肠的	359	hearted	有心的 means thoughtful or intentional; the combining sense (kind-hearted, hard-hearted) is expressed with 心肠.
+yes	set_translation	N02_262	zh		豺	胡狼	331	jackal	In zoology 豺 is the dhole (Cuon alpinus); the jackal of Africa and Asia is 胡狼.
+yes	set_translation	N17_305	zh		现象	奇迹	380	phenomena	现象 is the 'observable event' sense (N24_113); it does not mean a remarkable person or thing.
+yes	set_translation	A04_004	zh		绒毛状的	毛茸茸的	360	furry	绒毛状的 means shaped like fluff or villi, a technical description, not covered in soft fur.
+yes	set_translation	A05_156	zh		单一的	单个的	320	single	单一的 means 'uniform, of only one kind'; it cannot be used for 'only one, not one of several' as in 'a single ticket'.
+yes	set_translation	A05_189	zh		精致的	娇嫩的	318	delicate	精致的 means 'exquisite, finely made' and does not carry the 'easily broken or damaged' part of the definition.
+yes	set_translation	A05_388	zh		压倒性的	难以承受的	318	overwhelming	压倒性的 describes a dominating majority or victory (the other sense, A01_026); something too intense to resist or manage is 难以承受的.
+yes	set_translation	A09_008	zh		学术的	学业的	360	academic	学术的 means scholarly, which is the separate entry A09_043; this sense concerns schooling and education.
+yes	set_translation	A09_218	zh		献给的	献给……的	359	dedicated	献给 needs an object, so 献给的 is ungrammatical by itself; the slot must be shown, as in the entry 以……为中心.
+yes	set_translation	A16_036	zh		男性的	有男子气概的	359	masculine	男性的 means male or of men; the sense is having qualities traditionally associated with men.
+yes	set_translation	A16_048	zh		严谨的	一丝不苟的	359	religious	严谨的 means rigorous or precise in thought and method, not devotedly regular about a practice.
+yes	set_translation	A16_185	zh		呵护的	保护欲强的	359	protective	呵护 is a verb (to cherish, take care of) and 呵护的 is not natural as a description of a protective person.
+yes	set_translation	A16_206	zh		不适任	不配的	359	unfit	不适任 is mainly Taiwan usage; it also means not competent for a post rather than undeserving because of conduct or character.
+yes	set_translation	A18_013	zh		沉默的	无声的	355	silent	沉默的 means not speaking; the definition is making no sound.
+yes	set_translation	A18_091	zh		骨瘦	瘦骨嶙峋的	355	bony	骨瘦 is not a free-standing word, only a fragment of 骨瘦如柴.
+yes	set_translation	A18_096	zh		支撑的	有支撑的	360	supported	支撑的 reads as supporting (active), not as being held up by something.
+yes	set_translation	A18_097	zh		供电的	动力驱动的	355	powered	供电的 means supplying electricity; the sense is being driven by or supplied with energy, including mechanical energy.
+yes	set_translation	A18_101	zh		肥厚的	肉乎乎的	340	fleshy	肥厚的 describes leaves, lips or tissue being thick, not a plump person's body.
+yes	set_translation	A19_123	zh		紧张	令人不安的	303	uneasy	紧张 normally means 'nervous' or 'tense', which reads as feeling unease rather than causing it as defined.
+yes	set_translation	A19_131	zh		热情	情感强烈的	303	intense	热情 means 'warm, enthusiastic', not having powerful, deeply felt emotions or conviction.
+yes	set_translation	A25_058	zh		古老的	过时的	390	archaic	古老的 means 'ancient, age-old', often approvingly, and does not say that something is outdated and no longer used.
+yes	set_translation	A25_118	zh		古着的	复古的	330	vintage	Usual rendering, though it can also mean retro-style
+yes	set_translation	A26_042	zh		刻度的	带刻度的	360	graduated	刻度 is the noun 'scale mark'; 'marked with graduations' needs 带刻度的 or 有刻度的.
+yes	set_translation	A29_011	zh		直白的	露骨的	355	graphic	直白的 means 'plain, straightforward' in wording; explicit and disturbing depiction of violence or sex is 露骨的.
+yes	set_translation	A29_053	zh		令人讨厌的	令人恶心的	355	nasty	令人讨厌的 means 'annoying, dislikeable'; disgusting to taste, smell or sight is 令人恶心的.
+yes	set_translation	D02_003	zh		幸运地	幸好	322	fortunately	As a comment on a welcome outcome Chinese uses 幸好 or 幸运的是; 幸运地 only describes the manner of an action.
+yes	set_translation	D02_050	zh		不幸地	遗憾的是	322	unfortunately	As a comment meaning 'regrettably' Chinese uses 遗憾的是 or 不幸的是; 不幸地 only describes the manner of an action.
+yes	set_translation	D18_025	zh		在社交上	在社会上	305	socially	在社交上 refers to socializing, which is another sense of this word; this one concerns social conventions and status, as in socially acceptable.
+yes	set_translation	N01_065	zh		人类	人	310	human	人类 is the collective humankind, while the definition is an individual person.
+yes	set_translation	N01_104	zh		掠夺者	侵害者	310	predator	掠夺者 is a plunderer who seizes property and does not suggest someone who preys on or sexually abuses vulnerable people.
+yes	set_translation	N01_109	zh		玩家	选手	310	player	玩家 is used for people playing video, board or card games, not for participants in sports and competitions, who are 选手.
+yes	set_translation	N02_259	zh		小袋鼠	沙袋鼠	331	wallaby	小袋鼠 reads as a small or baby kangaroo; the usual name for the wallaby is 沙袋鼠.
+yes	set_translation	N03_218	zh		鬼脸	痛苦的表情	303	grimace	鬼脸 is a funny face pulled on purpose to amuse or tease, not an expression of pain or disgust.
+yes	set_translation	N05_045	zh		紫罗兰	堇菜	340	violet	紫罗兰 is common loosely, but the definition names the genus Viola
+yes	set_translation	N10_093	zh		烟花	冲天炮	330	rocket	烟花 is fireworks in general, not the rocket type that shoots up into the air.
+yes	set_translation	N11_110	zh		自然环境	恶劣天气	381	elements	自然环境 means 'natural environment' and does not convey harsh forces of weather to which people are exposed.
+yes	set_translation	N17_416	zh		职业	职业生涯	360	career	职业 is an occupation; a career seen as a progression through working life is 职业生涯.
+yes	set_translation	N17_573	zh		军衔	级别	316	rank	军衔 is military rank only and cannot be used for police (警衔) or other organizations.
+yes	set_translation	N18_113	zh		标志	标志性人物	330	icon	标志 alone means a sign, logo or symbol and does not convey an admired famous figure.
+yes	set_translation	N22_092	zh		比分	分数	380	score	比分 is only the score between opposing sides in a match and cannot be used for a test score.
+yes	set_translation	N23_027	zh		恐怖	惊恐	303	terror	恐怖 mainly describes something terrifying (or terrorism); the feeling of extreme fear is 惊恐 or 恐惧.
+yes	delete_translation	N24_231	zh		人流		350	traffic	reviewers disagreed; one suggestion: 来往的车辆和行人
+yes	set_translation	N26_032	zh		社会	世界	309	world	社会 means society; the word for the world as all of humanity and civilization is 世界.
+yes	set_translation	N26_104	zh		最少人员	留守人员	309	skeleton	最少人员 is a literal rendering that is not a set term; staff kept on for essential duties are normally 留守人员.
+yes	set_translation	N35_104	zh		同父异母兄弟	同父异母或同母异父的兄弟	302	half-brother	The stored term means only a brother with the same father and a different mother; the definition allows either shared parent, and the half-sister entry covers both.
+yes	set_translation	N36_025	zh		技工	机修工	305	mechanic	技工 means any skilled technical worker; a person who repairs machinery and engines is 机修工.
+yes	set_translation	N36_271	zh		警务处处长	专员	316	commissioner	警务处处长 is specifically the title of the Hong Kong police chief and does not cover an official leading a commission; the general rendering is 专员.
+yes	set_translation	N41_078	zh		场次	时段	360	session	场次 is the number or slot of a showing or match, and does not work for a class, treatment or recording session.
+yes	set_translation	N48_027	zh		上尉、船长、机长	上尉	316	captain	A list is not a headword; 上尉 follows the sense label but drops the ship and aircraft part
+yes	set_translation	N50_091	zh		传输器	传递者	370	transmitter	传输器 is only a device, close to the other sense (N57_041), while this sense covers a person or thing that passes on a message or force.
+yes	set_translation	N52_067	zh		数据存储	存储容量	381	data storage	The definition is the amount of data a device can hold (capacity); 数据存储 is the storing of data.
+yes	set_translation	N54_009	zh		机会	可能性	300	chance	机会 mainly means opportunity; the probability of something happening is 可能性.
+yes	set_translation	N54_016	zh		存在	在场	300	presence	存在 means existence; being present in a particular place is 在场.
+yes	set_translation	N54_365	zh		空缺	空白	391	gap	空缺 usually means a job vacancy; a gap in knowledge or a record is 空白.
+yes	set_translation	N55_038	zh		会议期	会期	360	session	The established word for the session of a legislature or court is 会期; 会议期 is not a standard word.
+yes	set_translation	N66_053	zh		比例式	比例	380	proportion	比例式 is the written equation stating that two ratios are equal, not the proportional relationship or ratio itself, which is 比例.
+yes	set_translation	N69_013	zh		素描	草图	330	sketch	素描 is a monochrome drawing, often highly finished; a quick, rough drawing is 草图 or 速写.
+yes	set_translation	N69_014	zh		脱口秀节目	访谈节目	330	talk show	In current mainland usage 脱口秀 mostly means stand-up comedy; a programme of interviews and discussion is 访谈节目.
+yes	set_translation	N69_043	zh		爱情小说	爱情题材	330	romance	The entry is a genre across fiction, film and other art, but 爱情小说 means only a romance novel.
+yes	set_translation	N80_002	zh		沉默	寂静	300	silence	沉默 describes a person not speaking; complete absence of sound is 寂静.
+yes	set_translation	V01_044	zh		适合	合身	319	fit	适合 means 'be suitable for'; being the right size or shape is 合身.
+yes	set_translation	V01_048	zh		伤害	弄疼	319	hurt	Covers causing pain; feeling pain is 疼
+yes	set_translation	V01_071	zh		填充	装满	319	fill	填充 means to stuff or pad with filler (or fill in data); making something full is 装满.
+yes	set_translation	V01_086	zh		跳跃	蹦蹦跳跳	309	skip	跳跃 is simply 'jump/leap'; skipping along with light steps and hops is 蹦蹦跳跳.
+yes	set_translation	V01_105	zh		敲击	打鼓	319	drum	敲击 only means 'strike/tap' and loses the drum; playing a drum is 打鼓.
+yes	set_translation	V01_122	zh		筛选	过筛	319	sift	筛选 is normally 'screen/select' candidates or data; sifting flour or similar is 过筛.
+yes	set_translation	V01_240	zh		收治	强制送入	319	commit	收治 is what a hospital does when it admits and treats a patient, not officially sending someone to an institution.
+yes	set_translation	V01_712	zh		拧紧	收紧	321	tighten	拧紧 is only tightening by twisting (screws, lids), while the definition covers pulling, fastening or reducing looseness.
+yes	set_translation	V01_714	zh		做发型或搭配衣服	做造型	330	style	The text is an explanatory gloss with 'or' ('do hair or match clothes'), not a usable word; 做造型 is the natural term.
+yes	set_translation	V08_025	zh		平均为	求平均值	321	average	平均为 means 'to average (a figure)', which is the separate sense V06_022; calculating a mean is 求平均值.
+yes	set_translation	V08_098	zh		连接	结合	321	unite	连接 means to link things that stay separate, not to combine or blend them into one.
+yes	set_translation	V08_162	zh		褪色	变淡	321	fade	褪色 means only to lose color, which is the separate sense V08_166; this sense also covers light, strength and noticeability.
+yes	set_translation	V08_165	zh		渐隐	淡入淡出	321	fade	渐隐 is only a fade-out, but the definition covers fading in or out.
+yes	set_translation	V12_031	zh		避免	避开	300	avoid	避免 means to prevent something from happening; keeping away from a person or thing is 避开.
+yes	set_translation	V13_069	zh		绊了一下	踉跄	319	stumble	绊了一下 is an inflected clause with 了 ('tripped once'), not a dictionary form.
+yes	set_translation	V16_034	zh		溺水	淹死	300	drown	溺水 means to be in a drowning accident, which may be survived, and cannot take an object; the definition requires death.
+yes	set_translation	V16_035	zh		做鬼脸	龇牙咧嘴	303	grimace	做鬼脸 means to pull a funny face playfully, not to twist the face in pain or disgust.
+yes	set_translation	V16_043	zh		喘气	倒吸一口气	319	gasp	喘气 means to breathe or pant; a sudden loud intake of breath from shock is 倒吸一口气.
+yes	set_translation	V20_029	zh		指使	使唤	312	boss	指使 means to put someone up to doing something (often bad); ordering people about is 使唤.
+yes	set_translation	A03_019	zh		四边的	四边形的	370	quadrilateral	The normal adjective for 'quadrilateral' is 四边形的; 四边的 reads as 'of the four sides'.
+yes	set_translation	A05_543	zh		高效的	高产的	318	productive	高效的 means 'efficient'; producing a large output is 高产的.
+yes	set_translation	A05_626	zh		紧张	高强度的	318	intense	紧张的工作 is possible, but the bare word reads as nervous
+yes	set_translation	A06_095	zh		复杂的	花哨的	379	fancy	复杂的 means only 'complicated' and loses the sense of showy, more than plain elaborateness.
+yes	set_translation	A16_029	zh		温柔	贴心的	359	sweet	温柔 means gentle or tender rather than kind, thoughtful and endearing.
+yes	delete_translation	A16_158	zh		会		359	capable	reviewers disagreed; one suggestion: 做得出……的
+yes	set_translation	A16_183	zh		冒犯的	冒犯性的	359	offensive	冒犯 is a verb; the adjective for insulting words or behavior is 冒犯性的 or 无礼的.
+yes	delete_translation	A16_201	zh		最深处的		359	innermost	reviewers disagreed; one suggestion: 内心最深处的
+yes	set_translation	A16_218	zh		聪明的	才华横溢的	359	brilliant	聪明的 is just clever and loses the exceptional degree in the definition.
+yes	set_translation	A16_296	zh		敬业的	尽心尽力的	359	dedicated	敬业的 applies only to devotion to one's job, while the definition covers any purpose, activity or person.
+yes	delete_translation	A17_159	zh		很可能		379	ripe	reviewers disagreed; one suggestion: 极易遭受……的
+yes	set_translation	A17_161	zh		缺乏的	缺失的	379	absent	缺乏的 means 'lacking, in short supply', whereas the sense is something missing or not present at all.
+yes	delete_translation	A18_139	zh		晴朗		355	sunny	reviewers disagreed; one suggestion: 阳光明媚的
+yes	set_translation	A18_144	zh		彩色的	色彩的	330	chromatic	彩色的 means multicolored (as opposed to black and white), not relating to color.
+yes	set_translation	A18_244	zh		积极有力	剧烈的	355	energetic	积极有力 describes measures or responses; vigorous physical activity is 剧烈的.
+yes	set_translation	A18_247	zh		累人的	要命的	355	killer	累人的 means merely tiring and misses extremely difficult or painful.
+yes	set_translation	A19_126	zh		喜爱的	充满爱意的	303	fond	喜爱的 before a noun normally means 'favourite, liked', describing the thing liked rather than the person who feels affection.
+yes	set_translation	A21_146	zh		朝向的	朝向……的	310	oriented	朝向 needs an object here, so 朝向的 is incomplete by itself; the slot must be shown.
+yes	set_translation	N01_123	zh		寄生者	寄生虫	340	parasite	The usual figurative word for a person who lives off others is 寄生虫; 寄生者 is rare in this use.
+yes	set_translation	N01_523	zh		大一新生	新生	310	freshman	大一 limits the term to first-year university students, but the definition also includes high school.
+yes	set_translation	N02_252	zh		猩猩	红毛猩猩	331	orangutan	猩猩 is the formal zoological name but ambiguous in everyday use
+yes	set_translation	N03_217	zh		晒黑	晒黑的肤色	300	suntan	Same pattern as zh-015
+yes	set_translation	N08_415	zh		带	条带	370	band	带 is not normally used alone as a noun for a strip of material or color.
+yes	set_translation	N17_304	zh		融合	综合体	380	synthesis	融合 is the process of fusing or blending; this sense is the resulting combination.
+yes	delete_translation	N19_095	zh		适任性		370	fitness	reviewers disagreed; one suggestion: 适宜性
+yes	set_translation	N19_121	zh		晒黑	晒黑的肤色	383	tan	Same pattern as zh-132
+yes	set_translation	N19_306	zh		呈现	呈现方式	370	presentation	The definition is the way something is presented; bare 呈现 is mainly the verb 'to present, appear'.
+yes	set_translation	N19_382	zh		领先优势	先发优势	370	head start	领先优势 is a lead in general and misses the idea of starting before others.
+yes	delete_translation	N26_020	zh		陪审员		309	jury	reviewers disagreed; one suggestion: 陪审团成员
+yes	set_translation	N41_112	zh		建立联系	建立感情	380	bonding	建立联系 normally means making contact; forming a close emotional bond is 建立感情.
+yes	set_translation	N50_229	zh		研究成果	研究结果	391	findings	研究成果 means research achievements or output; the facts and conclusions found are 研究结果 or 调查结果.
+yes	set_translation	N50_279	zh		谣言	传言	341	rumor	谣言 implies the story is false or made up; an unverified story is 传言 or 传闻.
+yes	set_translation	N55_211	zh		电视或广播网	广播电视网	330	network	电视或广播网 is a literal 'TV or radio network' gloss; the natural term is 广播电视网.
+yes	set_translation	N69_032	zh		演出	作品	330	production	演出 is a live performance and does not cover a film or television production.
+yes	set_translation	N69_061	zh		片段	镜头段落	330	sequence	片段 is a clip or fragment; a film sequence of related shots is a (镜头)段落.
+yes	delete_translation	N69_077	zh		悬疑小说		330	mystery	reviewers disagreed; one suggestion: 悬疑作品
+yes	set_translation	N69_112	zh		广播或电视节目	节目	330	program	广播或电视节目 is a paraphrase of the definition ('radio or television programme'); the ordinary word is 节目.
+yes	set_translation	N70_014	zh		棋盘	国际象棋棋盘	330	chess board	棋盘 is any board for board games, in China most often xiangqi or go; the definition is specifically chess.
+yes	set_translation	V01_073	zh		屈曲	绷紧	319	flex	屈曲 is an anatomical term for joint flexion; tightening a muscle is 绷紧 in everyday language.
+yes	set_translation	V01_149	zh		挥动	摆动	319	swing	挥动 means to wave or brandish; moving something back and forth is 摆动.
+yes	set_translation	V01_433	zh		砰响	发出砰的一声	319	bang	砰响 is not an established verb; the natural expression is 发出砰的一声.
+yes	set_translation	V01_445	zh		扰动	弄乱	319	disturb	扰动 is a technical (physics) word; disturbing things that should stay in place is 弄乱.
+yes	set_translation	V01_481	zh		格式化	设置格式	319	format	格式化 is mainly understood as formatting a disk (the other sense, V01_482); arranging a layout is 设置格式.
+yes	set_translation	V01_673	zh		犒劳一下自己	犒劳自己	303	indulge	一下 ('a bit') is a conversational softener that does not belong in the dictionary form.
+yes	set_translation	V01_686	zh		在触摸屏上滑动手指	滑动	341	swipe	The translation spells out the definition; the ordinary interface term is 滑动.
+yes	set_translation	V07_005	zh		进步	取得进展	329	progress	进步 means to improve or become better; advancing toward a goal is 取得进展.
+yes	set_translation	V16_041	zh		耸耸肩	耸肩	319	shrug	耸耸肩 is a reduplicated form; the dictionary form is 耸肩.
+yes	set_translation	V20_030	zh		打扰	烦扰	312	bother	打扰 means to interrupt or disturb, which is the sense of V20_031, rather than to annoy.
+yes	set_translation	V20_035	zh		使受苦	折磨	312	punish	使受苦 is a stilted gloss rather than a natural verb.
+yes	set_translation	V20_083	zh		突然失联	玩消失	312	ghost	失联 suggests a person has gone missing or is unreachable, not that they deliberately cut contact; 玩消失 conveys this.
+yes	set_translation	V20_093	zh		精心照料	过分关心	312	fuss	精心照料 is wholly positive ('care for meticulously') and loses the idea of excessive attention.

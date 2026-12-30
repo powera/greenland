@@ -1,0 +1,506 @@
+apply	action	guid	language	field	old_value	new_value	level	english	note
+yes	set_definition	A05_233	en		Having the character or purpose of medicine, especially in a figurative or mildly disapproving sense; intended to cure rather than to be pleasant.	Having healing properties, or used as a medicine.	430	medicinal	Medicinal simply means healing or used as medicine; it is not especially figurative or disapproving, and this is the only sense of the word.
+yes	set_definition	N04_046	en		A hollow, rounded swelling on the skin, typically caused by friction or a burn and filled with fluid.	A small raised pocket of fluid on or under the skin; a blister.	450	bubble	"The stored text defines ""blister"". Better fix is editorial: change the headword to ""blister"" or remove the entry; the replacement only suits keeping ""bubble""."
+yes	set_definition	N28_013	en		物品或商品，尤其是可买卖、运输或消费的东西；通常为复数形式。	Things that are produced to be bought, sold, or transported; merchandise.	460	goods	Definition is in Chinese; the listed other sense N21_047 is in Chinese too.
+yes	set_definition	A12_047	en		The least amount or level of something that is required, permitted, or considered acceptable.	Being the smallest amount or level that is required, permitted, or possible.	420	minimum	The definition is a noun phrase that defines the noun 'minimum', not the adjective.
+yes	set_definition	A27_064	en		Controlled, managed, or paid for by a particular person or organization without an intermediary.	With no person or thing in between; without an intermediary.	420	direct	'Controlled, managed, or paid for by a person or organization' is not what 'direct' means; the core of the sense is only the absence of an intermediary.
+yes	set_definition	A28_008	en		Relating specifically to the scientific study of language.	Relating to language or the study of language.	430	linguistic	The ordinary sense is 'relating to language'; restricting it to linguistics as a science is too narrow, and no other sense is listed.
+yes	set_definition	N05_076	en		A drug in the illegal-drug context made from the hemp plant, or the plant itself, especially its psychoactive varieties.	A drug made from the dried leaves, flowers, or resin of the hemp plant, used for its psychoactive effects.	451	cannabis	Subtype nouns/plant would then need to change.
+yes	set_definition	N06_189	en		A small, usually round, baked food made from flour; in North American English, typically a soft, flaky bread served with meals.	A small, soft, flaky round bread, usually served warm with a meal.	410	biscuit	North American sense, matching the US spelling default; the cookie sense would be a separate entry.
+yes	set_definition	N16_786	en		An illegal-drug term for a highly addictive stimulant drug that speeds up activity in the brain and body and is often called meth.	A highly addictive, usually illegal stimulant drug that speeds up activity in the brain and body, often called meth.	451	methamphetamine	"""An illegal-drug term for"" is leaked prompt wording and wrong: methamphetamine is the standard name of the drug, not a slang term for it."
+yes	set_definition	N23_037	en		the act of closing the teeth on something or the wound resulting from it.	A wound made by the teeth of a person or animal, or by an insect.	450	bite	"Combines two senses, the act of biting and the resulting wound, and leaves out insect bites although the sense label is ""sting""."
+yes	set_definition	N41_468	en		An act or occasion of drinking, especially a serving of liquid or a social occasion involving alcoholic beverages.	An act or occasion of drinking, especially a social occasion involving alcoholic beverages.	436	drink	A serving of liquid is not an act or occasion, so the definition mixes two senses.
+yes	set_definition	N60_007	en		A round in a sports tournament in which eight competitors or teams play matches, usually to decide which four advance to the semifinals.	In a sports competition, a quarterfinal is one of the four matches that decide which competitors advance to the semifinals.	405	quarterfinal	"A quarterfinal is one of four matches; the round is ""the quarterfinals"", and the parallel entry ""semifinal"" is correctly defined as a match."
+yes	set_definition	N60_020	en		In sports, a hat trick is when one player scores three goals or points in a single game.	In sports such as soccer and ice hockey, a hat trick is when one player scores three goals in a single game.	405	hat trick	Scoring three points is not a hat trick; it means three goals (or a comparable set of three successes).
+yes	set_definition	N60_261	en		A pass that allows a student to proceed to the next grade, level, or examination stage, or a satisfactory result in an examination.	A successful result in an examination, test, or course.	436	pass	"The definition is circular (""A pass that allows..."") and mixes a permit-like thing with an examination result."
+yes	set_definition	V01_213	en		To carry out a medical treatment or procedure.	To give a medicine, treatment, or test to someone.	471	administer	To administer is to give a medicine or treatment to a patient; one does not administer a procedure such as an operation.
+yes	set_definition	V01_319	en		To throw someone or something forcefully, suddenly, or in a particular direction.	To throw someone or something in a particular direction with a quick, sudden movement.	471	toss	close to V01_317; merging is also reasonable
+yes	set_definition	V01_320	en		To guard, protect, or turn aside something harmful or unwanted.	"To turn aside or keep away something harmful or unwanted; used with ""off""."	471	ward	"It merges guarding with repelling, so it reads as protecting something harmful; the current use is ""ward off""."
+yes	set_definition	V01_478	en		To cover or distribute something with small spots or scattered objects.	To cover an area with many small, scattered spots or objects.	471	dot	"""Distribute something with small spots"" is not meaningful English; the sense is spots or objects scattered over an area."
+yes	set_definition	V01_695	en		To cut off the outer edges of a picture or shorten the top of someone's hair.	To cut off the outer edges of a picture or photograph.	471	crop	Combines two senses, and cropping hair means cutting it very short, not shortening the top.
+yes	set_definition	V02_069	en		To cause or bring about a particular outcome.	To have a particular outcome; used in the phrase “result in.”	470	result	'To cause or bring about' defines a transitive verb, but 'result' has this meaning only in 'result in'.
+yes	set_definition	V08_037	en		To formally end a marriage or partnership, or to begin living apart while remaining legally married.	To stop living together as a married couple or as partners, often while remaining legally married.	415	separate	"Formally ending a marriage is divorcing, not separating; the definition combines two different events and the first is false for ""separate""."
+yes	set_definition	V09_060	en		To ask for something firmly or insistently, especially because one believe it is owed or necessary.	To ask for something firmly or insistently, especially because one believes it is owed or necessary.	480	demand	Grammar error: 'one believe' should be 'one believes'.
+yes	set_definition	V09_145	en		To portray someone or something in a particular way, especially one that may be inaccurate or misleading.	To describe or show someone or something in a particular way, especially one that may be inaccurate or misleading.	481	portray	Circular: the definition uses 'portray' to define 'portray'.
+yes	set_definition	V09_291	en		To make a particular tone or sequence of tones when spoken or played; to pronounce or articulate.	To pronounce or articulate a letter, word, or other speech sound.	435	sound	Mixes producing tones when played (already covered by V01_549) with pronouncing, and the first half does not fit the transitive use.
+yes	set_definition	V09_294	en		To explain or give a reason for something; to explain why or how it happened.	To explain or give a reason for something; used in the phrase “account for.”	435	account	The definition does not show that this sense exists only with 'for', so it suggests the wrong 'account something'.
+yes	set_definition	V09_319	en		To suggest something unpleasant indirectly in formal communication, often to influence how others think about someone or something.	To suggest something unpleasant indirectly, often to influence how others think about someone or something.	481	insinuate	'In formal communication' is false: insinuating is not limited to formal contexts.
+yes	set_definition	V13_009	en		To spin rapidly while moving through the air.	To turn around a central point or axis.	471	rotate	"""Rotate"" implies neither rapid motion nor moving through the air."
+yes	set_definition	A05_110	en		insane or wildly impractical	Foolish or wildly impractical; not sensible.	430	crazy	Joins two senses, mentally ill and wildly impractical, in one definition.
+yes	set_definition	A25_006	en		Occurring, active, or happening during the night.	Occurring or happening during the night.	429	nocturnal	'Active' during the night repeats the separate animal sense A23_004.
+yes	set_definition	N08_376	en		A cannabis cigarette, typically made by rolling cannabis in paper, used as an illegal drug.	A cannabis cigarette, typically made by rolling cannabis in paper.	451	joint	"""Used as an illegal drug"" is not part of the meaning and is untrue where cannabis is legal."
+yes	set_definition	N15_194	en		An illegal-drug term for a highly pure form of cocaine that is processed into small, smokable rocks.	A form of cocaine processed into small rocks that are smoked, used as an illegal drug.	451	crack	"The definition describes the word (""a term for"") rather than the drug, and crack is not necessarily highly pure."
+yes	set_definition	N41_062	en		A game played by two teams of eleven players who try to score by kicking or otherwise propelling a ball into the opposing team's goal; in many countries, this refers to association football (soccer).	A game played by two teams of eleven players who try to kick or head a ball into the opposing team's goal; also called soccer.	405	football	"""Kicking or otherwise propelling"" and ""in many countries"" blur soccer with American football, so the sense is not fixed."
+yes	set_definition	N54_450	en		The condition of being in good or working order, especially as expressed in the phrase “in good repair.”	The condition something is in, especially how well it has been maintained, as in “in good repair” or “in poor repair.”	436	repair	"In this sense ""repair"" is neutral about quality, since ""in poor repair"" is equally normal."
+yes	set_definition	N58_041	en		A card, document, or other item used to prove a person's identity.	An official card used to prove a person's identity.	436	ID card	"An ID card is always a card; ""document, or other item"" describes identification in general."
+yes	set_definition	N59_054	en		A search operation performed by police or another authority to find concealed items or evidence.	An official examination of a person, place, or vehicle by police or another authority to find concealed items or evidence.	460	search	"The definition is circular: it explains ""search"" as ""a search operation""."
+yes	set_definition	N60_262	en		A place in a race or competition where a participant begins, or the beginning signal or event for a race.	The place where a race begins.	436	start	It combines two senses, the starting place and the starting signal or event, which translate differently.
+yes	set_definition	N67_054	en		A grammatical category of a verb that indicates how an action or state is presented, such as as factual, possible, commanded, or wished for.	A grammatical category of a verb that indicates whether an action or state is presented as factual, possible, commanded, or wished for.	440	mood	"""such as as factual"" reads as a doubled-word typo."
+yes	set_definition	V01_556	en		To arrange or mark something in a line, or to form a line along or around something.	To form a row along the edge or side of something.	435	line	"Merges arranging in a line, marking with a line (V01_557) and forming a row along something; only the last is a distinct sense of ""line""."
+yes	set_definition	V01_557	en		To mark, draw, or form a long, narrow stroke or boundary on a surface.	To mark a surface, such as paper, with lines.	435	line	"The object of ""line"" is the surface that gets the lines, not the stroke that is drawn."
+yes	set_definition	V06_062	en		To give official permission for an activity, product, or person, usually subject to specified conditions.	To give official permission for something, or for someone to do something.	481	authorize	"""Usually subject to specified conditions"" describes licensing; authorization is not usually conditional."
+yes	set_definition	V06_121	en		To provide a building or other venue for an event, organization, or activity.	To contain or provide space for an organization, collection, or activity.	435	house	"A building houses an organization or collection; providing a venue for an event is ""host"", not ""house""."
+yes	set_definition	V06_149	en		To devote your time or effort to a person or purpose, or formally offer a work to someone.	To devote your time or effort to a person or purpose.	481	dedicate	"Combines two senses: devoting effort, and formally addressing a work to someone; the sense label is ""devote""."
+yes	set_definition	V07_036	en		To develop or change in a particular direction, or to become increasingly common or popular.	To develop or change in a particular direction over time.	470	trend	It joins two senses, changing in a direction and becoming popular, which other languages translate with different verbs.
+yes	set_definition	V09_007	en		to cry out or shout; to summon by name.	To cry out or shout, often to attract someone's attention.	460	call	Joins two senses: shouting, and summoning someone by name; the sense label is only 'shout'.
+yes	set_definition	V18_087	en		To be responsible for or explain the presence, absence, or use of something; to keep track of it.	"To know or be able to explain where someone or something is or how something was used; used with ""for""."	435	account	"Transitivity is also wrong: only ""account for""."
+yes	delete_variant	V01_213	en	equivalent	performed		471	administer	"Garbage forms such as ""performeded"". ""perform"" would be the correct base form, but it is not equivalent once the definition is corrected (en-276), so deleting is safer."
+yes	delete_variant	V07_021	en	equivalent	forming		470	shape	"""forming"" is a participle stored as a base form, so its inflections are non-words such as ""forminged"" and ""formings""."
+yes	delete_variant	V09_118	en	equivalent	aired		481	broadcast	'Aired' is stored as the infinitive, but it is the past form of 'air'.
+yes	delete_variant	N01_195	en	equivalent	citizen		421	community member	A citizen is defined by legal nationality or residence, so it is not equivalent to a person active in a community.
+yes	delete_variant	N06_219	en	equivalent	olives		410	olive	"""olives"" is the regular plural of ""olive"", not an equivalent term, and it is stored as a singular."
+yes	delete_variant	N08_225	en	equivalent	delight		416	treat	"A delight is a feeling or source of great pleasure, not something given as a reward or indulgence, so it is not equivalent to ""treat""."
+yes	delete_variant	V06_061	en	equivalent	rule		481	dominate	Dominating means having decisive influence or prominence; ruling means governing, so the two are not equivalent.
+yes	delete_variant	V09_113	en	equivalent	report		481	report to	'Report' without 'to' is not interchangeable with 'report to' (I report to her, not 'I report her', which means something else).
+yes	delete_variant	V10_026	en	equivalent	refer		481	consult	"""Refer"" matches ""consult"" only with ""to""; ""refer a dictionary"" is wrong."
+yes	delete_variant	V01_177	en	equivalent	allocate		415	distribute	To allocate is to assign shares, not to hand out or deliver them as this definition says.
+yes	delete_variant	V02_039	en	equivalent	tint		415	color	'Tint' means to color slightly, so it is not equivalent to 'color'.
+yes	delete_variant	V18_021	en	equivalent	support		471	sustain	Supporting something is helping it, not keeping it going at a level over time, so it is not an equivalent of sustain.
+yes	set_fact	V09_084	en	verb_transitivity	transitive	intransitive	475	apply	In the sense of making a formal request the verb is intransitive (apply for a job); 'apply a job' is wrong.
+yes	set_fact	V09_294	en	verb_transitivity	transitive	intransitive	435	account	In this sense the verb is used only as 'account for something'; it takes no direct object.
+yes	set_fact	V01_549	en	verb_transitivity	transitive	ambitransitive	435	sound	The definition covers producing a sound (the bell sounded) as well as causing one (sound the horn).
+yes	set_fact	V04_067	en	verb_transitivity	transitive	intransitive	485	approve	"""approve of""."
+yes	set_fact	V04_186	en	verb_transitivity	transitive	intransitive	435	account	"Only ""account for""."
+yes	set_fact	V09_044	en	verb_transitivity	ambitransitive	transitive	480	address	In this sense 'address' always takes the person or audience as its object.
+yes	set_fact	V09_082	en	verb_transitivity	ditransitive	transitive	475	introduce	'Introduce' takes one object plus 'to' (introduce her to him); it does not take two objects.
+yes	set_fact	V09_236	en	verb_transitivity	transitive	ambitransitive	480	beg	Asking earnestly for something is usually 'beg for help', without a direct object, though 'beg forgiveness' also occurs.
+yes	set_fact	V12_036	en	verb_transitivity	intransitive	ambitransitive	470	approach	"""Approach"" in this sense normally takes a direct object (approach the house) and can also stand alone."
+yes	set_fact	V14_034	en	verb_transitivity	intransitive	ambitransitive	415	marry	"The defined use, to become joined to someone, takes a direct object (she married him), and ""they married"" is intransitive."
+yes	set_fact	V14_037	en	verb_transitivity	intransitive	transitive	475	succeed	In the sense of following someone in an office the verb takes a direct object (she succeeded him as director).
+yes	set_fact	V18_085	en	verb_transitivity	ambitransitive	intransitive	435	stretch	In the sense of extending over a distance or period the verb takes no object (the road stretches for miles).
+yes	set_fact	V18_087	en	verb_transitivity	transitive	intransitive	435	account	"The sense exists only as ""account for""; ""account"" takes no direct object here."
+yes	set_fact	V18_088	en	verb_transitivity	transitive	intransitive	435	account	"The sense exists only as ""account for""; ""account"" takes no direct object here."
+yes	set_fact	V18_092	en	verb_transitivity	transitive	intransitive	435	range	"""range over / from ... to""."
+yes	set_fact	V18_093	en	verb_transitivity	intransitive	ambitransitive	435	trail	In the sense of being behind in a competition it also takes an object (they trail the leaders by two points).
+yes	set_fact	V20_005	en	verb_transitivity	transitive	intransitive	481	impose	In the sense of making unfair demands the verb takes no object: you impose on someone.
+yes	set_fact	V01_202	en	verb_transitivity	transitive	intransitive	471	let go	"Modern use is ""let go"" or ""let go of""."
+yes	set_fact	V01_458	en	verb_transitivity	ambitransitive	transitive	471	shave	Cutting a thin layer from something needs an object; only the hair-removal sense is used without one.
+yes	set_fact	V01_556	en	verb_transitivity	ambitransitive	transitive	435	line	"Forming a line along something needs an object (trees line the street); the intransitive use is ""line up""."
+yes	set_fact	V02_027	en	verb_transitivity	transitive	ambitransitive	470	score	'Score' is also commonly used without an object in this sense (she scored in the last minute).
+yes	set_fact	V06_029	en	verb_transitivity	intransitive	ambitransitive	406	forfeit	The verb is commonly used with an object in this sense (they forfeited the match).
+yes	set_fact	V06_033	en	verb_transitivity	ambitransitive	transitive	475	combine	In the sense of having several qualities at once an object is required (the job combines travel and research).
+yes	set_fact	V06_058	en	verb_transitivity	ditransitive	transitive	481	entitle	"It takes one object plus a ""to"" phrase (entitle someone to a refund), never two objects."
+yes	set_fact	V06_118	en	verb_transitivity	ditransitive	transitive	435	supply	"As defined it takes one object plus a ""with"" phrase (supply someone with something), not two objects."
+yes	set_fact	V07_004	en	verb_transitivity	transitive	ambitransitive	470	practice	'Practice' is also commonly used without an object in this sense (she practices every day).
+yes	set_fact	V09_039	en	verb_transitivity	ditransitive	transitive	480	direct	'Direct' takes one object plus a prepositional phrase or infinitive (direct someone to the station), never two objects.
+yes	set_fact	V09_093	en	verb_transitivity	ambitransitive	transitive	415	distribute	Supplying a product or publication to shops or users requires an object.
+yes	set_fact	V12_042	en	verb_transitivity	ambitransitive	intransitive	470	rocket	The definition covers only the intransitive use (prices rocketed).
+yes	set_fact	V13_015	en	verb_transitivity	ambitransitive	intransitive	445	float	Remaining suspended or drifting in the air is intransitive.
+yes	set_fact	V14_074	en	verb_transitivity	ambitransitive	transitive	485	pursue	Pursuing a person or a legal claim always takes an object.
+yes	set_fact	N04_013	es	grammatical_gender	masculine	feminine	450	asthma	El asma, but asma crónica.
+yes	set_fact	V01_247	es	past_participle	regularizado	regulado	471	regulate	Regularizado belongs to regularizar; the participle of regular is regulado.
+yes	set_translation	V03_029	es		echarse a perder	echar a perder	470	spoil	The definition is causative (make food go bad), but 'echarse a perder' means to go bad oneself, which is the separate entry V17_005.
+yes	respell_translation	V13_079	es		alete ar	aletear	415	flutter	A stray space splits the word.
+yes	set_translation	A17_003	es		disjunto	separado	420	disjoint	'disjunto' is the set-theory term and belongs to the separate mathematical sense A26_038; this row is the general 'not connected'.
+yes	set_translation	A25_021	es		anterior	antiguo	429	former	es-419 has the same value
+yes	set_translation	N06_095	es		panqueque	tortita	410	pancake	'Panqueque' is Latin American; in Spain a pancake is a 'tortita'.
+yes	set_translation	N06_141	es		guarnición	adorno	410	garnish	Guarnición is normally the side dish.
+yes	set_translation	N06_304	es		mariscos	pescado y marisco	409	seafood	In Spain 'marisco' covers only shellfish, not fish, but this sense includes both.
+yes	set_translation	N07_120	es		arena	pabellón deportivo	405	arena	"In Spain ""arena"" is sand or a bullring/amphitheatre floor; an enclosed sports venue is a ""pabellón deportivo""."
+yes	set_translation	N19_374	es		tipo	sello	436	brand	es-419 has the same error
+yes	set_translation	N24_213	es		descanso del medio tiempo	descanso	405	halftime	"""Descanso del medio tiempo"" is not said in Spain; the break is simply ""el descanso""."
+yes	set_translation	N24_859	es		consulta	visita	436	visit	"""Consulta"" is a patient's appointment with the doctor; a professional's call on someone is a ""visita"" (visita médica, visita a domicilio)."
+yes	set_translation	N24_862	es		ventaja	logro	436	win	"""Ventaja"" means ""advantage"", which the win may provide, not the favorable outcome itself."
+yes	set_translation	N24_869	es		vencimiento	fracaso	436	defeat	es-419 superación is also wrong: it means overcoming
+yes	set_translation	N26_044	es		liderazgo	líderes	421	leaders	es-419 has the same value
+yes	set_translation	N30_062	es		carril	calle	405	lane	"In Spain a lane in athletics or swimming is a ""calle""; ""carril"" is a road lane."
+yes	set_translation	N41_470	es		revisión	vistazo	436	look	"""Revisión"" is a thorough check, while a brief look is a ""vistazo"" (echar un vistazo)."
+yes	set_translation	N50_055	es		falta de integridad	carácter incompleto	420	incompleteness	"""Falta de integridad"" is normally read as lack of moral integrity, not as a record being incomplete."
+yes	respell_translation	N50_144	es		video	vídeo	400	video	plural vídeos
+yes	set_translation	N50_457	es		exploración	escáner	436	scan	"""Exploración"" is the medical examination itself, not the image it produces; the everyday word is ""escáner""."
+yes	set_translation	N50_505	es		alegación	acusación	421	allegation	"""Alegación"" is an argument or pleading put forward, not an unproved claim of wrongdoing, which is ""acusación""."
+yes	set_translation	N59_059	es		estatuto	ley	421	statute	A statute in general is a 'ley'; 'estatuto' is used for bylaws or for a few special laws (Estatuto de los Trabajadores, estatutos de autonomía).
+yes	set_translation	N59_066	es		regulación	norma	421	regulation	'Regulación' is mainly the act of regulating or a body of rules; a single official rule is a 'norma'.
+yes	set_translation	N60_014	es		tiempo extra	prórroga	405	overtime	es-419 tiempo extra is right
+yes	set_translation	N63_008	es		defensor	defensa	405	defender	Common gender; the defensor/defensora variants and pair status must change too.
+yes	set_translation	N70_003	es		balón de fútbol	balón de fútbol americano	405	football	"""Balón de fútbol"" is understood as a round soccer ball, while the definition points especially to the oval American football."
+yes	set_translation	N70_039	es		peso	pesa	445	weight	"The object lifted in exercise is ""la pesa"" (levantar pesas); ""el peso"" is primarily heaviness or a load."
+yes	set_translation	N80_004	es		chasquido	palmada	440	clap	"""Chasquido"" is a snap, click or crack (fingers, whip, tongue); the sound of striking the hands together is a ""palmada""."
+yes	set_translation	V01_553	es		dejar	dejar un rastro	435	track	"Bare dejar only means ""to leave""; without huellas or rastro the idea of leaving a trail is lost."
+yes	set_translation	V01_572	es		modelar	hacer de modelo	435	model	Modelar for displaying clothes is Latin American usage; in Spain modelar normally means to shape or mold.
+yes	set_translation	V02_030	es		nombrar	poner nombre a	485	name	'nombrar' normally means to mention by name or to appoint; giving something a name is 'poner nombre a'.
+yes	set_translation	V02_094	es		presentar	enmarcar	435	frame	'presentar' is only 'present'; shaping the interpretive context for something is 'enmarcar'.
+yes	set_translation	V03_002	es		romper	romperse	470	break	es-419 has the same error
+yes	set_translation	V04_184	es		trazar	rastrear	435	trace	Trazar is to draw or plot, not to follow the history or origin of something.
+yes	set_translation	V04_216	es		evaluar las actuaciones de los concursantes	juzgar	455	judge	Stored text is an explanation.
+yes	set_translation	V08_042	es		secarse	secar	415	dry	verb_reflexivity should be non_reflexive.
+yes	set_translation	V09_062	es		implicar	dar a entender	480	imply	'implicar' means to entail or involve; suggesting something indirectly without saying it is 'dar a entender' or 'insinuar'.
+yes	set_translation	V09_187	es		maldecir	decir palabrotas	480	swear	past_participle becomes dicho
+yes	set_translation	V12_020	es		apurarse	darse prisa	470	hurry	past_participle becomes dado
+yes	set_translation	V12_023	es		levantarse	ascender	470	rise	Levantarse is to get up; moving upward is ascender or subir.
+yes	set_translation	V12_115	es		dirigirse a	apuntar a	435	target	es-419 has the same value
+yes	set_translation	V13_010	es		andar en bicicleta	montar en bicicleta	445	bike	Spain says montar en bicicleta; andar en bicicleta is mainly Latin American.
+yes	set_translation	V13_040	es		divagar	deambular	445	wander	"""Roam"" is a rare, dated sense of divagar."
+yes	set_translation	V14_052	es		tomar juramento	prestar juramento	485	swear	Tomar juramento covers only the administering half of the definition.
+yes	set_translation	V14_099	es		suspender	expulsar temporalmente	421	suspend	suspender a un alumno = to fail a student in Spain
+yes	set_translation	V18_086	es		hacer fila	hacer cola	435	line	The usual expression in Spain for waiting in a queue is hacer cola; hacer fila is mainly Latin American.
+yes	set_translation	A05_345	es		compatible	acorde	430	consonant	'compatible' only means able to coexist; being in agreement or harmony with something is 'acorde' (or 'consonante').
+yes	set_translation	A05_376	es		perjudicial	destructivo	430	destructive	'perjudicial' is just 'harmful'; a relationship or argument that is ruinous is naturally 'destructivo'.
+yes	set_translation	A05_383	es		generoso	espléndido	430	magnificent	'generoso' loses the 'magnificent, impressive' part of the sense, while 'espléndido' covers both generous and impressive.
+yes	set_translation	A27_112	es		ilegal	antirreglamentario	420	illegal	'ilegal' primarily means against the law, which this sense excludes; breaking the rules of a game or organization is 'antirreglamentario'.
+yes	set_translation	N06_097	es		sobra	sobras	409	leftover	Leftover food is 'sobras', in the plural; singular 'sobra' normally means a surplus.
+yes	set_translation	N16_020	es		pasta dental	pasta de dientes	450	toothpaste	"""Pasta dental"" is Latin American usage; people in Spain say ""pasta de dientes"" (or ""dentífrico"")."
+yes	set_translation	N26_033	es		ofensiva	ataque	405	offense	In Spain the attacking side in sport is 'el ataque' (opposed to 'la defensa'); 'la ofensiva' in this sense is American usage.
+yes	set_translation	N30_060	es		cancha	pista	405	court	"In Spain the general word for a tennis, volleyball or indoor court is ""pista""; ""cancha"" is mainly used for basketball."
+yes	set_translation	N41_474	es		revisión rápida	vistazo	436	glance	"""Revisión rápida"" is a paraphrase meaning a quick check; the natural word for a glance is ""vistazo""."
+yes	set_translation	N54_450	es		estado de conservación	buen estado	436	repair	The stored phrase is neutral as to good or bad.
+yes	set_translation	N54_485	es		fechoría	conducta indebida	421	wrongdoing	Fechoría is one misdeed, not such behaviour in general.
+yes	set_translation	N58_038	es		membresía	carné de socio	486	membership	"In Spain ""membresía"" is chiefly an Americanism; the card proving membership is a ""carné de socio""."
+yes	set_translation	N80_005	es		chasquido	estallido	400	pop	"""Chasquido"" is a dry snap or click, not the small explosive or bursting sound defined here."
+yes	set_translation	N80_007	es		tic-tac	tictac	440	tick	es-419 has the same spelling
+yes	set_translation	V01_556	es		alinearse	alinear	435	line	The main sense is transitive (arrange something in a line), while alinearse only means to line oneself up.
+yes	set_translation	V02_035	es		organizarse	organizar	475	organize	verb_reflexivity should be non_reflexive.
+yes	set_translation	V02_116	es		consolidar	unificar	475	consolidate	Consolidar has this sense mainly in finance.
+yes	set_translation	V08_271	es		mejorar	enriquecer	475	enrich	mejorar matches the gloss, but enriquecer is the direct equivalent
+yes	set_translation	V09_046	es		interrogar	examinar	480	quiz	'interrogar' mainly suggests a police or formal interrogation, not testing someone's knowledge with questions.
+yes	set_translation	V09_326	es		decir con enojo	gruñir	480	snarl	'enojo' is mainly Latin American (Spain says 'enfado'), and the natural verb for snarling words is 'gruñir'.
+yes	set_translation	V10_042	es		parecer	sonar	435	sound	es-419 has the same value
+yes	set_translation	V20_134	es		tender una trampa a	incriminar falsamente	435	frame	overlaps colloquially with being set up, but does not state the false guilt
+yes	set_translation	N17_564	es-419		tema polémica	tema polémico	436	issue	"""Tema"" is masculine, so the adjective must be ""polémico""."
+yes	set_translation	N24_869	es-419		superación	fracaso	436	defeat	"The es value ""vencimiento"" (expiry, due date) is also misleading."
+yes	set_translation	V03_029	es-419		echarse a perder	echar a perder	470	spoil	The definition is causative (make food go bad), but 'echarse a perder' means to go bad oneself, which is the separate entry V17_005.
+yes	set_translation	A25_021	es-419		anterior	antiguo	429	former	The es row has the same value.
+yes	set_translation	N06_034	es-419		salsa de tomate	cátsup	409	ketchup	In Mexico and much of Latin America 'salsa de tomate' is tomato sauce (as stored for N06_125); ketchup is 'cátsup' or 'kétchup'.
+yes	set_translation	N06_141	es-419		guarnición	adorno	410	garnish	Guarnición is normally the side dish.
+yes	set_translation	N19_374	es-419		tipo	sello	436	brand	"""Tipo"" means ""kind""; a distinctive identifying quality or style is a ""sello"" (sello personal)."
+yes	set_translation	N24_859	es-419		consulta	visita	436	visit	es has the same error
+yes	set_translation	N24_862	es-419		ventaja	logro	436	win	es has the same error
+yes	delete_translation	N26_044	es-419		liderazgo		421	leaders	reviewers disagreed; one suggestion: dirigencia
+yes	set_translation	N41_470	es-419		revisión	vistazo	436	look	"""Revisión"" is a thorough check, while a brief look is a ""vistazo"" (echar un vistazo)."
+yes	set_translation	N50_055	es-419		falta de integridad	carácter incompleto	420	incompleteness	es has the same error
+yes	set_translation	N50_457	es-419		estudio	estudio de imagen	436	scan	"Bare ""estudio"" is any medical test and does not indicate imaging; ""estudio de imagen"" does."
+yes	set_translation	N54_450	es-419		estado de conservación	buen estado	436	repair	es has the same value
+yes	set_translation	N70_003	es-419		balón de fútbol	balón de fútbol americano	405	football	"""Balón de fútbol"" is understood as a round soccer ball, while the definition points especially to the oval American football."
+yes	set_translation	N70_039	es-419		peso	pesa	445	weight	"The object lifted in exercise is ""la pesa"" (levantar pesas); ""el peso"" is primarily heaviness or a load."
+yes	set_translation	N80_004	es-419		chasquido	palmada	440	clap	es has the same error
+yes	set_translation	V01_553	es-419		dejar	dejar un rastro	435	track	"Bare dejar only means ""to leave""; without huellas or rastro the idea of leaving a trail is lost."
+yes	set_translation	V01_556	es-419		alinearse	alinear	435	line	es has the same error
+yes	set_translation	V02_030	es-419		nombrar	poner nombre a	485	name	'nombrar' normally means to mention by name or to appoint; giving something a name is 'poner nombre a'.
+yes	set_translation	V02_094	es-419		presentar	enmarcar	435	frame	'presentar' is only 'present'; shaping the interpretive context for something is 'enmarcar'.
+yes	set_translation	V03_002	es-419		romper	romperse	470	break	Reflexivity and forms must change with it.
+yes	set_translation	V04_184	es-419		trazar	rastrear	435	trace	Trazar is to draw or plot, not to follow the history or origin of something.
+yes	set_translation	V08_042	es-419		secarse	secar	415	dry	verb_reflexivity should be non_reflexive.
+yes	set_translation	V09_046	es-419		interrogar	examinar	480	quiz	es has the same value
+yes	set_translation	V09_062	es-419		implicar	dar a entender	480	imply	es has the same error
+yes	set_translation	V09_187	es-419		maldecir	decir groserías	480	swear	'maldecir' is chiefly to curse someone or utter curses; using profane language is 'decir groserías' in Latin America.
+yes	set_translation	V10_042	es-419		parecer	sonar	435	sound	Parecer loses the element of hearing or describing (suena bien).
+yes	set_translation	V12_115	es-419		dirigirse a	apuntar a	435	target	Dirigirse a means to address or head towards; aiming an attack at a target is apuntar a.
+yes	set_translation	V13_040	es-419		divagar	deambular	445	wander	es has the same error
+yes	set_translation	V14_052	es-419		tomar juramento	prestar juramento	485	swear	past_participle becomes prestado; es has the same error
+yes	set_translation	V20_134	es-419		tender una trampa a	incriminar falsamente	435	frame	Tender una trampa a means to set a trap for someone and does not convey making an innocent person appear guilty.
+yes	set_translation	A05_345	es-419		compatible	acorde	430	consonant	'compatible' only means able to coexist; being in agreement or harmony with something is 'acorde' (or 'consonante').
+yes	set_translation	A05_376	es-419		perjudicial	destructivo	430	destructive	'perjudicial' is just 'harmful'; a relationship or argument that is ruinous is naturally 'destructivo'.
+yes	set_translation	A05_383	es-419		generoso	espléndido	430	magnificent	Covers both generous and impressive.
+yes	set_translation	A05_501	es-419		excelente	de oro	430	golden	Invariable phrase; must not be inflected.
+yes	set_translation	N06_106	es-419		mantequilla de maní	crema de cacahuate	409	peanut butter	Mexican term, by the project's regional rule.
+yes	delete_translation	N06_145	es-419		salsa		410	gravy	reviewers disagreed; one suggestion: salsa gravy
+yes	set_translation	N41_474	es-419		revisión rápida	vistazo	436	glance	"""Revisión rápida"" is a paraphrase meaning a quick check; the natural word for a glance is ""vistazo""."
+yes	set_translation	N54_485	es-419		fechoría	conducta indebida	421	wrongdoing	Fechoría is one misdeed, not such behaviour in general.
+yes	set_translation	N59_066	es-419		regulación	norma	421	regulation	regulaciones is common in Mexico, but norma is clearer and separates N54_056
+yes	set_translation	N63_009	es-419		arquero	portero	405	goalkeeper	Mexican word; gender variants must become portero/portera
+yes	set_translation	N69_119	es-419		superventas	éxito de ventas	400	bestseller	"""Superventas"" is chiefly used in Spain; Latin America says ""éxito de ventas"" or ""best seller""."
+yes	set_translation	N80_005	es-419		chasquido	estallido	400	pop	es has the same value
+yes	set_translation	N80_007	es-419		tic-tac	tictac	440	tick	The es row has the same spelling.
+yes	set_translation	V02_035	es-419		organizarse	organizar	475	organize	The definition is transitive (form a group, bring people together), while 'organizarse' means to get oneself organized or band together.
+yes	set_translation	V02_044	es-419		lograr	cumplir	470	deliver	'lograr' is simply 'achieve'; producing a promised or expected result is 'cumplir'.
+yes	set_translation	V02_116	es-419		consolidar	unificar	475	consolidate	Consolidar has this sense mainly in finance.
+yes	set_translation	V04_216	es-419		evaluar el desempeño de los concursantes	juzgar	455	judge	also omits deciding the winner; es has the same pattern
+yes	set_translation	V08_269	es-419		ultimar	concretar	475	finalize	"""Ultimar detalles"" is fine, but the bare verb also means to kill in Latin America."
+yes	set_translation	V08_271	es-419		mejorar	enriquecer	475	enrich	mejorar matches the gloss, but enriquecer is the direct equivalent
+yes	set_translation	N41_468	fr		gorgée	verre	436	drink	'gorgée' means a sip or mouthful; a drink as a serving or social occasion is 'un verre' ('prendre un verre').
+yes	set_translation	V01_553	fr		laisser	laisser des traces	435	track	"""Laisser"" alone means to leave or let; the trail of marks, which is the whole sense, is missing."
+yes	set_translation	V01_586	fr		creuser en coupe	entourer de ses mains	435	cup	"""Creuser en coupe"" means to hollow something out into a bowl shape, not to put cupped hands around it."
+yes	set_translation	V03_029	fr		se gâter	gâter	470	spoil	Facts must become non-reflexive, avoir.
+yes	set_translation	V09_142	fr		nommer	proposer la candidature de	481	nominate	'Nommer quelqu'un à un poste' means to appoint, not to put forward as a candidate.
+yes	set_translation	V13_004	fr		rase-motter	raser	410	skim	'Rase-motter' is not a French verb (only the noun 'rase-mottes' exists), so all its conjugations are invented; 'raser' is the verb and fits the stored participle 'rasé'.
+yes	set_translation	A05_286	fr		à succès commercial	à succès	430	best-selling	The French expression is 'à succès' (auteur, roman à succès); 'à succès commercial' is not idiomatic.
+yes	set_translation	A05_334	fr		courant	qui parle couramment	430	fluent	The definition describes a person, but 'courant' describes the language (un anglais courant); 'une personne courante' does not mean a fluent speaker.
+yes	set_translation	A12_011	fr		singulier	unique	420	singular	Outside grammar, 'singulier' is normally understood as 'peculiar, remarkable', not 'existing as just one'.
+yes	set_translation	A25_026	fr		post-guerre	d’après-guerre	429	post-war	Invariable.
+yes	set_translation	N06_098	fr		épicerie	courses	409	groceries	Plural-only in this sense.
+yes	set_translation	N06_120	fr		viande hachée de bœuf	bœuf haché	409	ground beef	'Viande hachée de bœuf' is an awkward word order; the normal term is 'bœuf haché'.
+yes	set_translation	N06_260	fr		mélange d’épices curry	poudre de curry	410	curry	'Mélange d’épices curry' is a description, not an idiomatic term; French says 'curry' or 'poudre de curry'.
+yes	set_translation	N06_282	fr		souper	dîner	410	supper	In France the main evening meal is 'le dîner'; 'souper' in this sense is Belgian, Swiss, Canadian or dated.
+yes	set_translation	N06_304	fr		fruits de mer	poissons et fruits de mer	409	seafood	'Fruits de mer' covers shellfish and other invertebrates but not fish, which the definition includes.
+yes	set_translation	N07_120	fr		arène	salle omnisports	405	arena	'arène' evokes gladiators or bullfighting; a modern enclosed sports venue is normally 'salle omnisports'.
+yes	set_translation	N24_859	fr		consultation	visite	436	visit	A professional call made on someone by a doctor or nurse is a 'visite' (visite à domicile); a 'consultation' is an appointment where the patient sees the doctor.
+yes	set_translation	N24_862	fr		avantage	succès	436	win	'Avantage' means an advantage, not the favorable outcome or successful result itself.
+yes	set_translation	N26_044	fr		direction	dirigeants	421	leaders	'Direction' is the management of a company or organization; the leaders of a country or group are 'les dirigeants'.
+yes	set_translation	N28_042	fr		foule	masse	450	mass	'foule' means a crowd; a large amount or body of something in general is 'masse', which also covers 'une masse de gens'.
+yes	set_translation	N28_157	fr		archive	archives	436	archive	Plural-only; needs number_type.
+yes	delete_translation	N36_230	fr		éditeur		400	editor	reviewers disagreed; one suggestion: rédacteur
+yes	set_translation	N50_095	fr		acharnement	harcèlement	400	harassment	'acharnement' means relentlessness or doggedness; harassment of a person or group is 'harcèlement'.
+yes	set_translation	N50_155	fr		demande	exigence	400	demand	False friend: 'demande' is an ordinary request; a forceful demand made as of right is 'exigence'.
+yes	set_translation	N50_456	fr		conception	plan	436	design	'conception' is the process of designing; the plan or drawing itself is 'plan'.
+yes	set_translation	N50_457	fr		examen d’imagerie	image médicale	436	scan	'examen d’imagerie' is the procedure, while this sense is the image it produces.
+yes	set_translation	N54_073	fr		dépréciation	détérioration	400	impairment	'Dépréciation' is only a loss of monetary value or esteem and does not cover reduced quality, strength or effectiveness.
+yes	set_translation	N55_201	fr		courrier	poste	436	mail	The definition is the postal service itself, which is 'la poste'; 'courrier' is the letters and parcels, the separate sense N50_463.
+yes	set_translation	N58_038	fr		abonnement	adhésion	486	membership	'Abonnement' is a subscription or season ticket; belonging to a group or organization, with its status and benefits, is 'adhésion'.
+yes	set_translation	N59_105	fr		vol à main armée	vol avec violence	421	robbery	'Vol à main armée' is specifically armed robbery; the definition covers any use or threat of force.
+yes	set_translation	N60_011	fr		match nul	égalité	405	tie	The sense is an equal score, possibly during play, which is 'égalité'; 'match nul' is only a match that finishes level.
+yes	set_translation	N70_003	fr		ballon de football	ballon de football américain	405	football	In French 'ballon de football' is a round soccer ball, while the definition points especially to the oval American football.
+yes	set_translation	V01_441	fr		cliquer	faire clic	415	click	'Cliquer' is used for clicking a mouse or button on a computer (V01_442), not for making a short, sharp sound.
+yes	set_translation	V01_443	fr		dissuader	décourager	475	discourage	"""Dissuader"" takes a person as object (dissuader qqn de faire); for limiting a behavior or practice French says ""décourager une pratique""."
+yes	set_translation	V01_449	fr		soigner	apprêter	471	groom	"""Soigner quelqu'un"" is understood as giving medical care, not making a person neat and well-presented."
+yes	set_translation	V01_493	fr		coiffer	boucher	471	cap	"""Coiffer"" is first understood as doing someone's hair; putting a cap on a bottle or tube is ""boucher"" (or ""mettre un capuchon"")."
+yes	set_translation	V01_545	fr		contenir	entreposer	435	house	"""Contenir"" says that a container contains something, not that someone places or stores something in a location."
+yes	set_translation	V01_546	fr		électrocuter	donner une décharge électrique à	435	shock	"""Électrocuter"" properly means to kill or seriously injure by electricity, stronger than giving an electric shock."
+yes	set_translation	V02_020	fr		faire de la couture	faire sur mesure	400	tailor	'Faire de la couture' means to do sewing in general, not to make or alter a garment to fit a particular person.
+yes	set_translation	V02_035	fr		s'organiser	organiser	475	organize	Facts must become non-reflexive, avoir.
+yes	set_translation	V02_039	fr		colorier	colorer	415	color	'Colorier' is colouring in a drawing with crayons or paint; adding colour with pigment or dye in general is 'colorer'.
+yes	set_translation	V04_182	fr		valoriser	accorder de l'importance à	435	value	'Valoriser' chiefly means to increase or bring out the value of something, not to consider it important.
+yes	set_translation	V06_148	fr		remplacer	substituer	475	substitute	"The arguments are reversed: ""remplacer X"" is to replace X, while using X instead of Y is ""substituer X à Y""."
+yes	set_translation	V07_004	fr		pratiquer	s'entraîner	470	practice	Facts must become reflexive, être.
+yes	set_translation	V09_095	fr		se convertir	convertir	475	convert	Reflexivity and auxiliary facts must change too.
+yes	set_translation	V09_125	fr		cacher	étouffer	481	suppress	'Cacher' is simply to hide; preventing information from coming out is 'étouffer' (étouffer une affaire, une information).
+yes	delete_translation	V10_046	fr		retracer		435	trace	reviewers disagreed; one suggestion: retrouver la trace de
+yes	set_translation	V12_023	fr		se lever	s'élever	470	rise	Participle becomes élevé.
+yes	set_translation	V12_117	fr		changer	être transféré	435	transfer	Bare 'changer' just means 'to change' and does not convey moving to another school, team or department without a complement ('changer d'école').
+yes	set_translation	V14_052	fr		assermenter	prêter serment	485	swear	Facts must follow (prêté).
+yes	set_translation	V14_077	fr		créer la surprise en battant	battre contre toute attente	435	upset	"""Créer la surprise en battant"" is an unfinished fragment ending in a gerund, not a usable verb phrase."
+yes	set_translation	A05_173	fr		confortable	douillet	430	cozy	'Confortable' only means comfortable and loses the warm, inviting sense; douillet is the usual word for cozy.
+yes	set_translation	A05_233	fr		médicamenteux	médicinal	430	medicinal	'Médicamenteux' means drug-based or drug-induced (traitement médicamenteux); 'having the character of medicine' is médicinal.
+yes	set_translation	A05_282	fr		connu pour	réputé	430	well-known	'Connu pour' ends in a dangling preposition and cannot stand alone as an adjective; réputé can.
+yes	set_translation	N04_016	fr		infarctus du myocarde	crise cardiaque	450	heart attack	'Infarctus du myocarde' is the clinical term; the everyday equivalent of 'heart attack' is 'crise cardiaque'.
+yes	set_translation	N04_033	fr		mal au ventre	mal de ventre	450	stomachache	As a noun the ailment is 'mal de ventre' (like 'mal de dents'); 'mal au ventre' belongs to the phrase 'avoir mal au ventre'.
+yes	set_translation	N06_091	fr		crème fraîche	crème aigre	410	sour cream	Close: crème fraîche is also cultured, but sour cream has its own name.
+yes	set_translation	N06_111	fr		purée de pomme de terre	purée de pommes de terre	410	mashed potatoes	The usual form has plural 'pommes de terre', since the purée is made from several potatoes.
+yes	set_translation	N06_145	fr		sauce	sauce au jus de viande	410	gravy	Bare 'sauce' means any sauce and does not convey one made from meat juices.
+yes	set_translation	N16_789	fr		cannabis	herbe	451	weed	The entry is explicitly the informal word for marijuana, but 'cannabis' is the neutral/technical term; the informal French is 'herbe' or 'beuh'.
+yes	set_translation	N16_790	fr		cannabis	herbe	451	pot	The entry is explicitly the informal word for marijuana, but 'cannabis' is the neutral/technical term; the informal French is 'herbe' or 'beuh'.
+yes	set_translation	N17_570	fr		début	départ	436	start	For an initial chance or foundation French says 'départ' ('un bon départ dans la vie'); 'début' is just the beginning in time.
+yes	set_translation	N41_469	fr		coup d’œil	regard	436	look	'coup d’œil' is a quick glance; the general act of directing one's eyes at something is 'regard'.
+yes	set_translation	N41_470	fr		examen	coup d’œil	436	look	'examen' suggests a thorough examination; a brief look at something is 'coup d’œil' ('jeter un coup d’œil').
+yes	set_translation	N52_116	fr		numérisation	scan	436	scan	Numérisation can name the result, but scan is the usual word.
+yes	set_translation	N54_450	fr		état	bon état	436	repair	'état' alone is neutral (condition, good or bad); this sense is specifically good condition, 'en bon état'.
+yes	set_translation	N59_066	fr		réglementation	règlement	421	regulation	'Réglementation' is a body of rules or the act of regulating; one official rule is 'un règlement'.
+yes	set_translation	N60_001	fr		rencontre programmée	rencontre	405	fixture	'Rencontre programmée' is a descriptive gloss; sports French simply says 'rencontre' for a scheduled match.
+yes	set_translation	N63_014	fr		invitation spéciale	invitation	405	wild card	French sport says 'invitation' or 'wild-card'; 'invitation spéciale' is not the set term.
+yes	set_translation	N76_038	fr		passif	dette	421	liability	'Passif' is the whole liabilities side of a balance sheet, not one individual debt or amount owed.
+yes	set_translation	V01_244	fr		empiler	entasser	471	heap	'Empiler' is to stack things one on another in a pile; putting things in a heap is 'entasser'.
+yes	set_translation	V01_555	fr		faire fonctionner	propulser	435	power	"""Faire fonctionner"" is making something work (the V01_554 sense); moving or driving something by an energy source is ""propulser"" or ""actionner""."
+yes	set_translation	V02_044	fr		obtenir	produire	470	deliver	'Obtenir' is to get or achieve a result, not to supply the result that was promised or expected.
+yes	set_translation	V06_058	fr		donner droit	donner droit à	481	entitle	"The expression is ""donner droit à""; without the preposition it is incomplete, unlike other entries such as ""succéder à""."
+yes	set_translation	V06_119	fr		approvisionner	fournir	435	supply	"""Approvisionner"" takes the recipient as object (approvisionner un magasin), while here the object is the thing delivered."
+yes	set_translation	V09_100	fr		signaler	rapporter	481	report	'Signaler' means to flag or point out; giving an account of what was observed is 'rapporter' or 'rendre compte de'.
+yes	set_translation	V09_149	fr		convenir	convenir de	480	arrange	Only 'convenir de' means to agree on something; bare 'convenir' normally means to suit.
+yes	set_translation	V09_165	fr		présenter	mettre en vedette	481	feature	'Présenter' loses the defining idea of giving someone or something a prominent place.
+yes	set_translation	V09_291	fr		se prononcer	sonner	435	sound	'Se prononcer' means to be pronounced (or to state one's opinion) and does not cover making a tone when played.
+yes	set_translation	V19_029	fr		suspendre temporairement	suspendre	475	suspend	'suspendre' already means to stop temporarily, so the adverb is redundant and not part of the dictionary form.
+yes	set_fact	V01_155	fr	verb_reflexivity	non_reflexive	inherently_reflexive	405	spar	Follows the value other se-verbs have here.
+yes	set_fact	V01_131	lt	3s_past	susiūvo	susiuvo	410	baste	siūti has a short u in the past: siuvo, so susiuvo.
+yes	set_fact	V01_320	lt	3s_past	atmušė	atrėmė	471	ward	atmušė is the past of a different verb, atmušti; atremti has past atrėmė, so all generated past forms are wrong.
+yes	set_fact	V07_013	lt	3s_past	žengo	žengė	470	advance	Standard principal parts are žengti, žengia, žengė; 'žengo' is not the standard past.
+yes	set_fact	V08_080	lt	3s_past	vito	vyto	471	wilt	The principal parts are vysti, vysta, vyto, with long y in the past; the generated past forms (vitau, vitai, vito, vitome, vitote) are wrong for the same reason.
+yes	set_fact	V18_024	lt	3s_past	būdavo	buvo	471	characterize	Būdavo is the past frequentative ('used to be'); the simple past of būti is buvo.
+yes	set_fact	V01_131	lt	3s_present	susiūva	susiuva	410	baste	siūti has a short u in the present: siuva, so susiuva.
+yes	set_fact	V01_132	lt	3s_present	nuplikina	nupliko	410	scald	plikyti conjugates plikyti, pliko, plikė; 'nuplikina' belongs to a different verb, nuplikinti, and makes all generated present forms wrong.
+yes	set_fact	V01_155	lt	3s_present	treniravosi	treniruojasi	405	spar	The past form is stored as the present; treniruotis has present treniruojasi.
+yes	set_fact	V01_191	lt	3s_present	spaudžia	spaudo	471	mash	spaudyti conjugates spaudyti, spaudo, spaudė; 'spaudžia' is the present of spausti, so the generated present forms are wrong too.
+yes	set_fact	V01_478	lt	3s_present	nuseja	nusėja	471	dot	The present of (nu)sėti keeps ė: sėja, nusėja; the wrong stem also spoils all generated present forms (nuseju, nuseji, nusejame, nusejate).
+yes	set_fact	V03_018	lt	3s_present	baudžia	nubaudžia	471	execute	"The prefix is missing: the present of ""nubausti"" is ""nubaudžia""; ""baudžia"" belongs to ""bausti""."
+yes	set_fact	V04_065	lt	3s_present	dalyja	dalija	475	divide	The standard present of dalyti is dalija (dalyti, dalija, dalijo); all generated present forms (dalyju, dalyji, dalyjame...) are wrong as a result.
+yes	set_fact	V07_013	lt	3s_present	ženga	žengia	470	advance	Standard principal parts are žengti, žengia, žengė; 'ženga' is not the standard present.
+yes	set_fact	V09_069	lt	3s_present	giriasi	giria	480	praise	"""giriasi"" is the reflexive ""boasts""; the present of ""girti"" is ""giria"", and the wrong fact also produces the non-existent forms ""giriasiu"", ""giriasime"", ""giriasite"" (correct: giriu, giriame, giriate)."
+yes	set_translation	A01_011	lt		begalinis mažas	be galo mažas	420	infinitesimal	'Begalinis mažas' is ungrammatical (two adjectives, 'endless small'); an adverbial modifier is needed: 'be galo mažas'.
+yes	set_translation	A25_104	lt		neatidėliotinas	momentinis	429	instant	'Neatidėliotinas' means urgent, not to be postponed; it does not mean happening immediately.
+yes	set_translation	N16_009	lt		vidurius laistantis vaistas	vidurius laisvinantis vaistas	450	laxative	"""Laistantis"" is from ""laistyti"" (to water, pour); a laxative loosens the bowels, ""laisvinantis""."
+yes	set_translation	N24_869	lt		įveikimas	nesėkmė	436	defeat	"""Įveikimas"" means successfully overcoming something, the opposite of the defined failure to overcome."
+yes	set_translation	N50_048	lt		trumpąja žinutė	trumpoji žinutė	440	text message	The nominative feminine definite adjective is 'trumpoji'; 'trumpąja' is the instrumental and does not agree with 'žinutė'.
+yes	set_translation	N50_457	lt		tyrimas	skenavimo vaizdas	436	scan	'Tyrimas' is the examination or test itself, not the image it produces.
+yes	set_translation	N61_003	lt		taktas	kamuolio atėmimas	405	tackle	Gender stays masculine.
+yes	delete_translation	N61_005	lt		neasugrąžinamas padavimas		405	ace	reviewers disagreed; one suggestion: neatremiamas padavimas
+yes	set_translation	N67_046	lt		veikslo rūšis	veikslas	440	grammatical aspect	"The term for grammatical aspect is ""veikslas""; ""veikslo rūšis"" means ""type of aspect"", i.e. one value of the category."
+yes	set_translation	V01_202	lt		atleisti	paleisti	471	let go	Facts: paleidžia, paleido.
+yes	set_translation	V01_319	lt		sviedti	sviesti	471	toss	The infinitive is sviesti (d becomes s before t), as the infinitive fact shows; the misspelling also yields wrong future and conditional forms (sviedsiu, sviedčiau for sviesiu, sviesčiau).
+yes	set_translation	V03_029	lt		sugesti	sugadinti	470	spoil	Facts: sugadina, sugadino.
+yes	set_translation	V06_121	lt		įsikurti	suteikti patalpas	435	house	Įsikurti is intransitive 'to settle in, set oneself up', the act of the organization moving in, not of the building or person providing the venue.
+yes	set_translation	V08_042	lt		išdžiūti	išdžiovinti	415	dry	Facts and forms must change too: išdžiovina, išdžiovino.
+yes	set_translation	V09_025	lt		urzgti	kriuksėti	480	grunt	Facts must change too: kriuksi, kriuksėjo.
+yes	set_translation	V09_062	lt		numanyti	leisti suprasti	480	imply	"""numanyti"" means ""to surmise, gather, sense"", which is the hearer's side; the speaker who implies something ""leidžia suprasti""."
+yes	set_translation	V09_142	lt		kandidatuoti	iškelti kandidatu	481	nominate	"""kandidatuoti"" means ""to stand as a candidate"", not to put someone forward as one."
+yes	set_translation	A05_159	lt		sąmoningas	suvokiantis	469	aware	'Sąmoningas' means conscious in the sense of deliberate or responsible; having knowledge of a fact is 'suvokiantis' or 'žinantis'.
+yes	set_translation	A05_167	lt		beprotis	pamišęs	430	mad	Forms must be replaced with the participle's declension.
+yes	delete_translation	A05_282	lt		žinomas dėl		430	well-known	reviewers disagreed; one suggestion: plačiai žinomas
+yes	set_translation	A07_009	lt		plačiai siekiantis	toli siekiantis	420	far-reaching	'Plačiai siekiantis' is a literal calque; the established Lithuanian collocation is 'toli siekiantis' (toli siekiantys planai, padariniai).
+yes	set_translation	A12_011	lt		vienaskaitinis	pavienis	420	singular	'Vienaskaitinis' is a grammatical term (singular number), which is the other sense A26_056, not 'existing as one individual'.
+yes	set_translation	A12_013	lt		daugkartinis	daugybinis	430	multiple	'Daugkartinis' means reusable or repeated many times, not 'more than one / involving several parts' (cf. daugybinės traumos).
+yes	delete_translation	A25_096	lt		laiku		429	timely	reviewers disagreed; one suggestion: laiku atliekamas
+yes	set_translation	A26_006	lt		faktorinis	faktorialo	420	factorial	'Faktorinis' relates to a factor (faktorinė analizė); the mathematical factorial is 'faktorialas', used attributively as 'faktorialo'.
+yes	set_translation	A27_008	lt		baudžiamasis	nusikalstamas	420	criminal	'Baudžiamasis' means penal (baudžiamoji teisė, byla); something that involves or constitutes a crime is 'nusikalstamas' (nusikalstama veika).
+yes	set_translation	N06_095	lt		blynai	blynas	410	pancake	blynai is the plural; the entry is a single pancake and blynas has an ordinary singular.
+yes	set_translation	N06_128	lt		greitas maistas	nesveikas maistas	409	junk food	"greitas maistas means ""fast food"", a different notion from food of low nutritional value."
+yes	set_translation	N16_011	lt		nuskausminimo priemonė	anestetikas	450	anesthetic	"""Nuskausminimo priemonė"" is generally understood as a pain-relief remedy; a substance causing loss of sensation for surgery is ""anestetikas""."
+yes	set_translation	N17_566	lt		rūšis	markė	436	brand	'Rūšis' means kind or type in general; a manufacturer's make of a product is 'markė' or 'prekės ženklas'.
+yes	set_translation	N18_098	lt		žvilgsnis	veido išraiška	436	look	'Žvilgsnis' is a glance or gaze; an expression on someone's face is 'veido išraiška'.
+yes	set_translation	N19_374	lt		atmaina	savitas stilius	436	brand	"""Atmaina"" means a variety or a change, not the distinctive style that identifies a person or thing."
+yes	set_translation	N22_230	lt		priedas	prieaugis	436	increase	"""Priedas"" normally means a supplement, appendix or bonus; the amount by which something grows is ""prieaugis""."
+yes	set_translation	N24_209	lt		naujokų žaidėjų pasirinkimo ceremonija	naujokų birža	405	draft	"The established Lithuanian term for a sports draft is ""naujokų birža""; the stored phrase is a clumsy description."
+yes	set_translation	N24_215	lt		žaidimo epizodas	apsikeitimas smūgiais	405	rally	"""Žaidimo epizodas"" means any passage of play and does not convey an exchange of shots."
+yes	set_translation	N24_862	lt		nauda	laimėjimas	436	win	"""Nauda"" means benefit or usefulness, not a successful outcome."
+yes	set_translation	N24_868	lt		pralaimėjimas	nugalėjimas	436	defeat	"The definition describes beating an opponent, whereas ""pralaimėjimas"" is the act of losing."
+yes	set_translation	N41_477	lt		išlaidos	pinigų leidimas	436	spending	'Išlaidos' is the money spent (the separate entry N76_112), not the act of spending it.
+yes	set_translation	N50_113	lt		terminija	leksika	440	vocabulary	'Terminija' covers only the technical terms of a field, not the words of a language, author or situation.
+yes	set_translation	N60_008	lt		grupės etapas	grupių etapas	405	group stage	"The stage involves several groups, and the established term uses the genitive plural ""grupių""."
+yes	set_translation	N60_260	lt		kovos rungtynės	kova	436	fight	A boxing match or similar bout is called 'kova' (bokso kova); 'kovos rungtynės' is not an idiomatic term.
+yes	delete_translation	N63_013	lt		pajėgumo reitingas		405	seed	reviewers disagreed; one suggestion: reitinguotas dalyvis
+yes	set_translation	N65_066	lt		skyrius	dalis	460	section	'Skyrius' is a chapter or an organizational department; the general sense of a part of something divided is 'dalis'.
+yes	set_translation	V01_449	lt		puoselėti	sutvarkyti	471	groom	Fuller alternative: sutvarkyti išvaizdą.
+yes	set_translation	V01_586	lt		suglausti delnus	suimti delnais	435	cup	Suglausti delnus means to press one's palms together, as in prayer, not to put the hands around something to hold it.
+yes	set_translation	V02_027	lt		įmušti	pelnyti	470	score	"""įmušti"" works only for goals knocked in; points and runs are ""pelnyti"", which also covers goals."
+yes	set_translation	V02_035	lt		organizuotis	suburti	475	organize	"The reflexive ""organizuotis"" means ""to organize themselves""; the definition is transitive, forming a group or bringing people together."
+yes	set_translation	V06_031	lt		įtraukti	apimti	415	include	Įtraukti is the act of adding someone or something to a group; the definition is the state of having it as a part, which is apimti.
+yes	set_translation	V06_062	lt		įgalioti	suteikti leidimą	481	authorize	Įgalioti means to empower a person to act on one's behalf and cannot be used of permitting an activity or product.
+yes	set_translation	V06_145	lt		padėti ne ten ir pamiršti kur	nudėti	415	misplace	Facts: nudeda, nudėjo.
+yes	set_translation	V07_004	lt		praktikuoti	praktikuotis	470	practice	"""praktikuoti"" means to practise a profession or a custom; doing something repeatedly to improve is ""praktikuotis"" (or ""treniruotis"")."
+yes	set_translation	V08_212	lt		užsidaryti	uždaryti	435	shut	Reflexive 'užsidaryti' means that the business itself closes; closing a business is transitive 'uždaryti'.
+yes	set_translation	V09_075	lt		pakartoti	pakartoti kitais žodžiais	480	restate	"""pakartoti"" is only ""to repeat"" and loses the point of the entry, saying it again in different words."
+yes	set_translation	V09_106	lt		iššaukti	mesti iššūkį	481	challenge	"""iššaukti"" is ""to call out, summon""; daring someone to do something is ""mesti iššūkį""."
+yes	set_translation	V09_112	lt		atvykti	prisistatyti	481	report	"""atvykti"" is only ""to arrive""; presenting oneself on arrival as a duty is ""prisistatyti""."
+yes	set_translation	V10_026	lt		žiūrėti	ieškoti informacijos	481	consult	Bare žiūrėti means 'to look, watch' and does not convey consulting a source for information.
+yes	set_translation	V10_042	lt		atrodyti	skambėti	435	sound	atrodyti means 'to look, seem'; an impression made when heard is expressed by skambėti (skamba gerai).
+yes	set_translation	V14_052	lt		prisaikdinti	prisiekti	485	swear	Prisaikdinti only means to administer an oath to someone else; the main sense here, to take an oath oneself, is prisiekti.
+yes	set_translation	V20_134	lt		sukompromituoti	suversti kaltę	435	frame	Sukompromituoti means to discredit or compromise someone's reputation, not to make an innocent person appear guilty of a crime.
+yes	set_translation	A05_285	lt		gerai išvystytas	gerai išplėtotas	430	well-developed	'Išvystytas' for 'developed' is a calque that Lithuanian usage guides advise against; 'išplėtotas' is preferred.
+yes	set_translation	A05_392	lt		neįtikėtinai didelis	neįtikėtinas	430	ridiculous	'Neįtikėtinai didelis' means only 'incredibly large', but the sense also covers extremely small or otherwise striking degree.
+yes	set_translation	A25_083	lt		laikinasis pereinamasis	pereinamasis	429	transitional	'Laikinasis pereinamasis' stacks two pronominal adjectives as a gloss; 'pereinamasis' alone already expresses this (pereinamasis laikotarpis).
+yes	set_translation	A27_066	lt		ne pelno siekiantis	pelno nesiekiantis	420	non-profit	The negation belongs on the participle; the normal form is 'pelno nesiekiantis' (pelno nesiekianti organizacija).
+yes	set_translation	N04_015	lt		nudegimas	nudegimas saulėje	450	sunburn	Bare nudegimas is any burn (the same word as the burn entry) and does not convey sunburn.
+yes	set_translation	N06_112	lt		žalioji pupelė	šparaginės pupelės	409	green beans	Plural is the normal citation for the food.
+yes	set_translation	N06_141	lt		puošmena	patiekalo papuošimas	410	garnish	puošmena alone means an ornament or adornment and does not suggest a food garnish.
+yes	set_translation	N06_142	lt		kremas	plikytas kremas	410	custard	Bare kremas is any cream filling (the same word as the cream entry) and does not identify an egg-and-milk custard.
+yes	set_translation	N06_147	lt		kepinių riebalai	kepimo riebalai	410	shortening	"kepinių riebalai reads as ""the fat of baked goods""; fat used for baking is kepimo riebalai."
+yes	set_translation	N07_199	lt		griuvėsis	griuvėsiai	436	ruin	Store as plural-only.
+yes	set_translation	N24_232	lt		sutelktumas	sutelkimas	460	concentration	"""Sutelktumas"" chiefly suggests mental focus, which is another sense; gathering things in one place is ""sutelkimas"" or ""koncentracija""."
+yes	set_translation	N41_463	lt		peržvalga	nuodugni apžiūra	436	scan	'Peržvalga' suggests a look-over or overview, whereas this sense is a close, systematic examination.
+yes	set_translation	N50_052	lt		natų tekstas	natos	440	sheet music	Printed sheet music is ordinarily just 'natos'; 'natų tekstas' is a specialist term for the notated text.
+yes	set_translation	N52_116	lt		skaitmeninė kopija	skenuota kopija	436	scan	'Skaitmeninė kopija' is any digital copy and does not say that it was made by scanning.
+yes	set_translation	N56_014	lt		poerdvė	poerdvis	420	subspace	Gender becomes masculine.
+yes	set_translation	N59_054	lt		apieška	krata	460	search	The standard legal and everyday term for a police search for hidden items or evidence is krata; apieška is rare.
+yes	set_translation	N59_066	lt		reglamentas	taisyklė	421	regulation	reglamentas is a whole set of rules (rules of procedure, or an EU Regulation), not a single official rule or requirement.
+yes	set_translation	N60_261	lt		išlaikymas	teigiamas įvertinimas	436	pass	On its own 'išlaikymas' is mostly understood as upkeep, and it names the act of passing rather than a satisfactory result.
+yes	set_translation	V01_238	lt		pasirinkti	pažymėti	471	select	Pasirinkti is seen in software, but selecting text is normally pažymėti; facts then pažymi, pažymėjo, non_reflexive.
+yes	set_translation	V01_556	lt		rikiuotis	rikiuoti	435	line	The reflexive rikiuotis only covers people lining up themselves; the primary sense, arranging something in a line, is transitive rikiuoti.
+yes	set_translation	V02_033	lt		organizuoti	susisteminti	475	organize	"""organizuoti"" is used for organizing events and work; putting things into an orderly system is ""susisteminti"" (or ""sutvarkyti"")."
+yes	set_translation	V04_207	lt		stereotipuoti	vertinti stereotipiškai	481	stereotype	stereotipuoti is chiefly a printing term; judging people by stereotypes is usually expressed as vertinti stereotipiškai or stereotipizuoti.
+yes	set_translation	V07_036	lt		kisti	krypti	470	trend	kisti only means 'to change' and loses the idea of moving in a particular direction.
+yes	set_translation	V09_095	lt		atsiversti	atversti	475	convert	"""atsiversti"" is only ""to convert oneself""; the main sense in the definition, persuading someone else, is the transitive ""atversti""."
+yes	set_translation	V12_042	lt		šauti	šauti aukštyn	470	rocket	Bare šauti is understood as 'to shoot, fire'; the sense of rising very fast normally needs aukštyn or į viršų.
+yes	set_translation	V20_019	lt		varžytis su	varžytis	480	oppose	The dictionary form is varžytis; the dangling preposition is not part of the verb, and the stored infinitive already omits it.
+yes	set_translation	V20_136	lt		atrinkti kaip taikinį	pasirinkti taikiniu	435	target	Atrinkti means to sort out from several and 'kaip taikinį' is a calque; Lithuanian uses pasirinkti with the instrumental.
+yes	set_fact	V01_158	lt	verb_reflexivity	non_reflexive	inherently_reflexive	406	resign	pasiduoti contains the reflexive -si- after the prefix (pa-si-duoti), and 'surrender' exists only in the reflexive verb.
+yes	set_fact	V07_019	lt	verb_reflexivity	non_reflexive	inherently_reflexive	475	succeed	pasisekti is the prefixed form of reflexive sektis (pa-si-sekti), like susirinkti and pasikartoti, which are marked inherently_reflexive.
+yes	set_translation	N24_859	zh		就诊	出诊	436	visit	就诊 is the patient going to see a doctor; a doctor's or nurse's call on someone is 出诊.
+yes	set_translation	N24_868	zh		失败	击败	436	defeat	swapped with N24_869
+yes	set_translation	N24_869	zh		战胜	失败	436	defeat	swapped with N24_868
+yes	set_translation	N69_095	zh		期刊	期	436	issue	期刊 is the periodical itself, not one issue of it; an issue is counted with 期 (这一期, 第三期).
+yes	set_translation	N70_003	zh		足球	橄榄球	405	football	足球 is a soccer ball; the oval ball used in American football or rugby is 橄榄球.
+yes	set_translation	V08_218	zh		突然	突然爆发	435	burst	突然 is an adverb/adjective ('suddenly'), not a verb; it drops the idea of breaking out with force.
+yes	set_translation	A05_226	zh		不可约	不可简化的	420	irreducible	不可约 is the mathematical term (the other sense, A26_027); the general sense is 不可简化的.
+yes	set_translation	A05_230	zh		地方性的	土气的	430	provincial	地方性的 neutrally means 'local, regional' and lacks the defined sense of being unsophisticated.
+yes	set_translation	A05_233	zh		药味的	药用的	430	medicinal	药味的 means 'medicine-tasting or -smelling', not having the character or purpose of medicine.
+yes	set_translation	A05_258	zh		严厉惩罚性	严苛的	400	punitive	严厉惩罚性 is an ad hoc string rather than a dictionary word; excessively harsh is 严苛的.
+yes	set_translation	A05_542	zh		微不足道的	可怜的	430	miserable	微不足道的 means 'insignificant, negligible', not pitifully poor or inadequate; 可怜的 has this dictionary sense.
+yes	set_translation	A12_011	zh		单数的	单个的	420	singular	单数的 is the grammatical or odd-number term; existing as one individual thing is 单个的.
+yes	set_translation	A25_028	zh		成熟的	公认的	429	well-established	成熟的 means 'mature'; widely accepted and recognized as true or reliable is 公认的.
+yes	delete_translation	A27_011	zh		所谓的		420	alleged	reviewers disagreed; one suggestion: 据称的
+yes	set_translation	N04_067	zh		缺乏	缺乏症	450	deficiency	缺乏 is the verb 'to lack'; the medical condition is 缺乏症, as in 维生素缺乏症.
+yes	set_translation	N06_120	zh		牛绞肉	牛肉馅	409	ground beef	牛绞肉 is mainly Taiwan usage; mainland speakers say 牛肉馅 or 牛肉末.
+yes	set_translation	N06_141	zh		配菜	盘饰	410	garnish	配菜 means a side dish or accompanying ingredients, not a small decorative garnish.
+yes	set_translation	N06_148	zh		泥糊	糊状物	410	mash	泥糊 is not an established noun; a soft crushed mass is 糊状物 (or 泥 in compounds such as 土豆泥).
+yes	set_translation	N06_264	zh		成分	配料	410	ingredient	成分 is a component or constituent in a composition; an ingredient used in making a dish is 配料 (or 食材).
+yes	set_translation	N18_108	zh		方括号	括号	440	bracket	方括号 means only square brackets [ ], but the definition covers both [ ] and ( ), for which the general word is 括号.
+yes	set_translation	N24_862	zh		好处	成功	436	win	好处 means benefit or advantage, not a favorable outcome or successful result.
+yes	set_translation	N26_021	zh		防守	防守方	405	defense	防守 is the act of defending; the team or players are 防守方, parallel to 进攻方 stored for offense.
+yes	set_translation	N26_141	zh		团体	信众	436	fold	团体 is any organized group and loses the sense of a religious community or congregation.
+yes	set_translation	N28_021	zh		种类	多样性	460	variety	种类 means 'kind, type', which is the word's other sense; a range of different things is 多样性 (or 各种各样 in phrases).
+yes	set_translation	N28_106	zh		顺序	序列	460	sequence	顺序 is the order in which things come, not the ordered set of things itself, which is 序列.
+yes	delete_translation	N41_468	zh		一口		436	drink	reviewers disagreed; one suggestion: 喝一杯
+yes	set_translation	N50_057	zh		篇章	片段	400	episode	篇章 means a piece of writing or a chapter, not a distinct incident or section within a narrative.
+yes	set_translation	N50_095	zh		围攻	骚扰	400	harassment	围攻 means to besiege or attack from all sides; persistent harassment is 骚扰.
+yes	set_translation	N50_230	zh		表达	说法	440	expression	Bare 表达 is the act of expressing; a word or phrase conveying a meaning is 说法 (or 表达方式).
+yes	set_translation	N50_263	zh		邀请函	邀请	440	invite	邀请函 is a formal invitation letter, the opposite of an informal invite.
+yes	set_translation	N50_457	zh		影像检查	扫描图像	436	scan	影像检查 is the imaging examination, not the image it produces.
+yes	set_translation	N54_073	zh		减值	减损	400	impairment	减值 is the accounting term for loss of asset value only; a reduction in quality, strength or effectiveness is 减损.
+yes	set_translation	N54_452	zh		困境	贫困	436	need	困境 is any predicament; lacking money, food and shelter is 贫困.
+yes	set_translation	N54_485	zh		违法或不诚实行为	不法行为	421	wrongdoing	违法或不诚实行为 is a paraphrase of the definition, not a dictionary word; 不法行为 is the usual term.
+yes	set_translation	N55_041	zh		联赛	联盟	405	league	联赛 is the league competition; the organized association of teams defined here is 联盟.
+yes	set_translation	N55_201	zh		邮件	邮政	436	mail	The definition is the postal system or service, whereas 邮件 is the letters and parcels themselves (or e-mail).
+yes	set_translation	N56_014	zh		次空间	亚空间	420	subspace	The established mainland term for a fictional or physical subspace is 亚空间; 次空间 is rare there.
+yes	set_translation	N60_001	zh		赛程比赛	预定的比赛	405	fixture	赛程比赛 ('schedule match') is not a Chinese expression; 赛程 is the schedule itself, not one scheduled match.
+yes	set_translation	N60_012	zh		决胜方式	决胜局	405	tiebreak	决胜方式 is a literal gloss ('way of deciding'), not a sports term; a tiebreak is normally 决胜局 (抢七 in tennis).
+yes	set_translation	N76_108	zh		裁决赔偿	赔偿金	436	award	裁决赔偿 reads as a verb phrase ('rule on compensation'), not as the sum of money awarded, which is 赔偿金.
+yes	set_translation	N80_004	zh		啪声	拍击声	440	clap	啪声 is not an established noun; the sound of hands or objects striking together is 拍击声.
+yes	set_translation	V01_110	zh		使负担	使负重	400	burden	负担 is a noun or a transitive verb ('bear a cost'), so 使负担 is not a well-formed expression for loading someone with a weight.
+yes	set_translation	V01_477	zh		点缀	加点	471	dot	点缀 means 'to embellish or be scattered over as decoration', not to mark something with a dot.
+yes	set_translation	V01_545	zh		装有	存放	435	house	装有 means 'to contain / be fitted with' (a state), whereas the definition is to place or store something somewhere.
+yes	delete_translation	V01_553	zh		带进		435	track	reviewers disagreed; one suggestion: 留下痕迹
+yes	set_translation	V01_558	zh		衬里	加衬里	435	line	衬里 is a noun (a lining); the verb needs 加衬里 or similar.
+yes	set_translation	V01_574	zh		抽送	泵送	435	pump	抽送 is rare for moving fluids in general use and is widely read as a sexual term; 泵送 is the neutral technical verb.
+yes	set_translation	V01_699	zh		伪造	篡改	481	falsify	伪造 is to forge or fabricate; altering an existing document or record so that it is false is 篡改.
+yes	set_translation	V01_722	zh		把布松松地披在……上	披	415	drape	The stored text is an explanatory phrase ('loosely drape cloth over ...') rather than a dictionary verb.
+yes	set_translation	V02_020	zh		裁缝	裁制	400	tailor	裁缝 is in everyday use the noun for a tailor (a separate entry); making clothing by cutting and sewing is 裁制.
+yes	set_translation	V03_029	zh		变质	使变质	470	spoil	变质 is intransitive (food goes bad), but this sense is causing food to go bad; the intransitive sense is a separate entry.
+yes	set_translation	V03_066	zh		毒害	下毒	450	poison	毒害 is now mainly figurative (to poison minds); harming someone with a toxic substance is 下毒.
+yes	set_translation	V04_207	zh		刻板印象地看待	以刻板印象看待	481	stereotype	刻板印象 is a noun phrase and cannot take adverbial 地; it needs 以 or 用.
+yes	delete_translation	V06_032	zh		领养		475	adopt	reviewers disagreed; one suggestion: 扶持
+yes	set_translation	V06_120	zh		容纳	提供住处	435	house	容纳 means 'to have room for / hold', not to provide someone with a place to live.
+yes	set_translation	V06_121	zh		举办	提供场地	435	house	举办 means to organize or hold an event; the definition is providing the building or venue for it.
+yes	set_translation	V06_145	zh		放错地方后忘记放在哪里	忘记放在哪里	415	misplace	The stored text is a long explanatory gloss ('after putting it in the wrong place, forget where it was put'), not a usable word or phrase.
+yes	set_translation	V07_007	zh		进化	演变	470	evolve	进化 is biological evolution; developing gradually over time in general is 演变.
+yes	set_translation	V08_042	zh		干	使变干	415	dry	The definition is causative, but 干 alone means 'dry' or 'become dry' and cannot take the paint or glue as its object in this sense.
+yes	set_translation	V09_025	zh		咕哝	哼	480	grunt	咕哝 is to mutter words indistinctly, whereas a short low sound from the throat is 哼.
+yes	set_translation	V09_038	zh		指导	指挥	480	direct	指导 means to guide or coach, not to control or be in charge of an activity or group.
+yes	set_translation	V09_043	zh		征集	邀请	480	invite	征集 means to collect or solicit things (proposals, signatures) and cannot take the person asked as its object; formally asking someone to speak or take part is 邀请.
+yes	set_translation	V09_187	zh		骂人	说脏话	480	swear	骂人 means to abuse or scold someone; using profane language, for example from pain, is 说脏话.
+yes	set_translation	V09_229	zh		讨论	辩论	481	debate	讨论 is simply to discuss; presenting opposing arguments is 辩论.
+yes	set_translation	V09_341	zh		采访	面试	480	interview	采访 covers only journalistic interviews, while the definition puts job selection first, which is 面试.
+yes	delete_translation	V12_020	zh		赶快		470	hurry	reviewers disagreed; one suggestion: 加快脚步
+yes	set_translation	V12_041	zh		滑雪	单板滑雪	470	snowboard	滑雪 is skiing or snow sports in general (and is the translation of 'ski'); riding a snowboard is 单板滑雪.
+yes	set_translation	V12_135	zh		跳入	跳水	405	dive	跳入 only means 'jump into' and needs an object; the word for diving headfirst into water is 跳水.
+yes	set_translation	V12_155	zh		推出	弹出	471	eject	for a person, 逐出 would be used
+yes	set_translation	V13_034	zh		赶忙	匆忙行动	445	rush	赶忙 is an adverb ('hastily') that must precede another verb, not a verb meaning to rush.
+yes	set_translation	V14_052	zh		使宣誓就职	宣誓	485	swear	使宣誓就职 covers only swearing someone else into office; the main sense, taking the oath oneself (including of allegiance), is 宣誓.
+yes	set_translation	V14_072	zh		限制上限	设定上限	481	cap	限制上限 is a faulty collocation (literally 'restrict the upper limit'); one sets a limit: 设定上限.
+yes	delete_translation	V18_091	zh		变化		435	range	reviewers disagreed; one suggestion: 在一定范围内变动
+yes	set_translation	A05_116	zh		受惊的	害怕的	469	frightened	受惊的 means 'startled, spooked' by a sudden event; feeling fear is ordinarily 害怕的.
+yes	set_translation	A05_211	zh		可能的	很可能的	469	probable	可能的 means 'possible'; 'likely to happen' needs 很可能的.
+yes	set_translation	A05_217	zh		粘的	黏的	469	sticky	In current mainland standard spelling the adjective nián 'sticky' is written 黏, while 粘 is the verb zhān 'to stick'.
+yes	set_translation	A05_376	zh		有害的	破坏性的	430	destructive	有害的 means only 'harmful'; tending to ruin or undermine something is 破坏性的.
+yes	set_translation	A26_005	zh		结合的	满足结合律的	420	associative	结合的 reads as 'combined'; the mathematical property is stated as 满足结合律的.
+yes	set_translation	A26_062	zh		负数的	负的	420	negative	负数的 means 'of negative numbers'; the adjective for a value below zero is 负的.
+yes	set_translation	N04_028	zh		损害	功能障碍	400	impairment	损害 occurs in medical compounds (认知损害), but bare it reads as harm
+yes	set_translation	N06_125	zh		番茄酱	番茄酱汁	410	tomato sauce	番茄酱 is normally understood as ketchup or tomato paste, not a cooked tomato sauce.
+yes	set_translation	N06_158	zh		松饼	玛芬蛋糕	409	muffin	松饼 is widely understood as a pancake or waffle; a muffin is usually called 玛芬 or 玛芬蛋糕.
+yes	delete_translation	N08_380	zh		褶层		436	fold	reviewers disagreed; one suggestion: 折叠部分
+yes	set_translation	N22_230	zh		增额	增量	436	increase	增额 is mainly a financial term for an increased sum of money; the general word for the amount of an increase is 增量.
+yes	set_translation	N23_037	zh		咬	咬伤	450	bite	咬 is only the verb 'to bite'; the noun for the injury is 咬伤.
+yes	set_translation	N24_215	zh		多拍回合	回合	405	rally	The ordinary term for a rally is 回合; 多拍回合 means specifically a long, multi-shot rally.
+yes	set_translation	N24_867	zh		切口	切割	436	cut	切口 is only the resulting incision, while the definition is primarily the act of cutting.
+yes	set_translation	N24_917	zh		转诊	转介	450	referral	转诊 covers only transferring a patient between doctors or hospitals; the definition also covers referral to any person or service, which is 转介.
+yes	set_translation	N28_008	zh		版次	版	460	edition	版次 is the ordinal number of an edition in a book's publishing record, not the edition's copies.
+yes	set_translation	N41_141	zh		走棋	一步棋	406	move	走棋 is the verb phrase 'to move a piece'; a single move is 一步棋.
+yes	set_translation	N50_100	zh		非虚构	非虚构作品	440	non-fiction	非虚构 is attributive; as a noun for the writing or media itself 非虚构作品 is needed.
+yes	set_translation	N52_117	zh		帮助信息	帮助	436	help	The command or feature in Chinese software is labelled simply 帮助; 帮助信息 is the help text it displays.
+yes	set_translation	N60_029	zh		兴奋剂违规使用	使用兴奋剂	405	doping	兴奋剂违规使用 has an awkward, non-dictionary word order; the normal expression for doping is 使用兴奋剂.
+yes	set_translation	V01_155	zh		与搭档进行实战训练	对练	405	spar	This is a long paraphrase whose 实战训练 suggests combat drills; the martial-arts term for sparring with a partner is 对练.
+yes	set_translation	V01_320	zh		避开	抵挡	471	ward	避开 means to avoid or dodge, not to guard against or turn aside something harmful.
+yes	set_translation	V01_544	zh		饲养	圈养	435	house	饲养 is to raise and feed animals; keeping them in an enclosure or structure is 圈养.
+yes	delete_translation	V03_002	zh		打破		470	break	reviewers disagreed; one suggestion: 破碎
+yes	set_translation	V06_058	zh		使有权	赋予权利	481	entitle	使有权 is a stilted literal gloss; 赋予权利 is the natural expression.
+yes	set_translation	V06_125	zh		转账	转移	435	transfer	转账 covers only money moved between accounts, not the transfer of ownership included in the definition.
+yes	set_translation	V08_211	zh		转变	转移	435	shift	转变 is a change of state or attitude; a shift in position, emphasis or focus is normally 转移.
+yes	set_translation	V09_046	zh		提问	考问	480	quiz	提问 is just to ask questions and loses the idea of testing someone's knowledge.
+yes	set_translation	V09_074	zh		提名	推荐	480	recommend	提名 is to nominate (already used for that verb); recommending or endorsing someone or something for a position, award or action is 推荐.
+yes	set_translation	V09_292	zh		显得	听起来	435	sound	显得 means to appear or seem in general; a quality conveyed through voice or wording is 听起来.
+yes	set_translation	V10_045	zh		查出	追踪到	435	track	查出 means to find out by checking and does not fit locating a person or animal by footprints or signals.
+yes	set_translation	V12_042	zh		猛增	飙升	470	rocket	猛增 applies only to quantities growing; 飙升 also carries the sense of shooting upward.
+yes	set_translation	V12_046	zh		迅速上车	迅速上下车	470	hop	The definition covers getting out of a vehicle as well as in, but 上车 is only getting in.
+yes	set_translation	V12_112	zh		闯入	冲	435	burst	闯入 means only to intrude or break in, while the definition covers moving suddenly and energetically, including out of a place.
+yes	set_translation	V12_117	zh		转校	转入	435	transfer	转校 covers only changing schools, while the definition also covers teams and departments.
+yes	set_translation	V13_048	zh		流通	流动	435	flow	流通 is circulation of air, goods or money; a steady stream of people moving is 流动.
+yes	set_translation	V13_082	zh		绕着……转	环绕	470	circle	A pattern with an ellipsis is not a dictionary form; 环绕 is the ordinary verb.
+yes	set_translation	V17_045	zh		分枝	分叉	470	branch	分枝 is written for plants; a road divides by 分叉 or 分岔, and 分叉 fits both the road and the tree in the definition.
+yes	set_translation	V20_129	zh		尊敬	致敬	435	honor	尊敬 is the feeling of respect; showing it through an action or ceremony is 致敬.
+yes	set_translation	V20_139	zh		再次选举	再次选出	435	re-elect	再次选举 reads as holding another election rather than electing the same person again.
+yes	delete_translation	N60_012	lt		lygiųjų nutraukimas		405	tiebreak	Literal calque; no safe single native term, sports press uses the loan tie-break'as / taibreikas.

@@ -53,7 +53,7 @@
 {"guid": "N47_056", "forms": [{"grammatical_form": "noun/en_singular", "text": "circus ring", "is_base_form": true}]}
 {"guid": "N47_057", "variants": [{"kind": "equivalent", "key": "toilet", "forms": [{"grammatical_form": "noun/en_singular", "text": "toilet", "is_base_form": true}]}]}
 {"guid": "N47_058", "forms": [{"grammatical_form": "noun/en_singular", "text": "double room", "is_base_form": true}]}
-{"guid": "N47_059", "forms": [{"grammatical_form": "noun/en_singular", "text": "downstairs", "is_base_form": true}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}]}
+{"guid": "N47_059", "grammar_facts": [{"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "countability", "fact_value": "uncountable"}, {"fact_type": "number_type", "fact_value": "singulare_tantum"}]}
 {"guid": "N47_060", "forms": [{"grammatical_form": "noun/en_singular", "text": "ticket office", "is_base_form": true}], "variants": [{"kind": "equivalent", "key": "box-office", "forms": [{"grammatical_form": "noun/en_singular", "text": "box-office", "is_base_form": true}]}]}
 {"guid": "N47_061", "forms": [{"grammatical_form": "noun/en_singular", "text": "stall", "is_base_form": true, "ipa": "/stɔl/", "phonetic": "STAWL"}]}
 {"guid": "N47_062", "forms": [{"grammatical_form": "noun/en_singular", "text": "hayloft", "is_base_form": true, "ipa": "/ˈheɪˌlɔft/", "phonetic": "HAY-loft"}]}

@@ -27,7 +27,7 @@
 {"guid": "A22_027", "forms": [{"grammatical_form": "adjective/en_positive", "text": "non-toxic", "is_base_form": true, "ipa": "/ˌnɑnˈtɑksɪk/", "phonetic": "non-TOK-sik"}]}
 {"guid": "A22_028", "forms": [{"grammatical_form": "adjective/en_positive", "text": "water-based", "is_base_form": true, "ipa": "/ˈwɔtɚˌbeɪst/", "phonetic": "WAW-ter-BAYST"}]}
 {"guid": "A22_029", "forms": [{"grammatical_form": "adjective/en_positive", "text": "weak", "is_base_form": true, "ipa": "/wiːk/", "phonetic": "WEEK"}]}
-{"guid": "A22_031", "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
+{"guid": "A22_031", "grammar_facts": [{"fact_type": "gradability", "fact_value": "non_gradable"}, {"fact_type": "comparative_status", "fact_value": "not_applicable"}, {"fact_type": "superlative_status", "fact_value": "not_applicable"}]}
 {"guid": "A22_035", "forms": [{"grammatical_form": "adjective/en_positive", "text": "candied", "is_base_form": true, "ipa": "/ˈkændid/", "phonetic": "KAN-deed"}]}
 {"guid": "A22_036", "forms": [{"grammatical_form": "adjective/en_positive", "text": "dilute", "is_base_form": true, "ipa": "/daɪˈlut/", "phonetic": "dye-LOOT"}]}
 {"guid": "A22_037", "forms": [{"grammatical_form": "adjective/en_positive", "text": "pickled", "is_base_form": true, "ipa": "/ˈpɪkəld/", "phonetic": "PIK-uld"}]}
@@ -41,7 +41,6 @@
 {"guid": "A22_045", "forms": [{"grammatical_form": "adjective/en_positive", "text": "toxic", "is_base_form": true, "ipa": "/ˈtɑːksɪk/", "phonetic": "TOK-sik"}]}
 {"guid": "A22_046", "forms": [{"grammatical_form": "adjective/en_positive", "text": "fiery", "is_base_form": true, "ipa": "/ˈfaɪəri/", "phonetic": "FY-er-ee"}]}
 {"guid": "A22_047", "forms": [{"grammatical_form": "adjective/en_positive", "text": "watery", "is_base_form": true, "ipa": "/ˈwɔtəri/", "phonetic": "WAW-tuh-ree"}]}
-{"guid": "A22_048", "forms": [{"grammatical_form": "adjective/en_positive", "text": "electro", "is_base_form": true, "ipa": "/ɪˈlɛkˌtroʊ/", "phonetic": "ih-LEK-troh"}]}
 {"guid": "A22_049", "forms": [{"grammatical_form": "adjective/en_positive", "text": "greasy", "is_base_form": true, "ipa": "/ˈɡriːsi/", "phonetic": "GREE-see"}]}
 {"guid": "A22_050", "forms": [{"grammatical_form": "adjective/en_positive", "text": "rusty", "is_base_form": true, "ipa": "/ˈrʌsti/", "phonetic": "RUS-tee"}]}
 {"guid": "A22_051", "forms": [{"grammatical_form": "adjective/en_positive", "text": "sparkling", "is_base_form": true, "ipa": "/ˈspɑrkəlɪŋ/", "phonetic": "SPAR-kling"}]}

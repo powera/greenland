@@ -11,7 +11,6 @@
 {"guid": "V11_014", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "desaparecido"}]}
 {"guid": "V11_015", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "surgido"}]}
 {"guid": "V11_016", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "perdurado"}]}
-{"guid": "V11_017", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "perdurado"}]}
 {"guid": "V11_018", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "resultado"}]}
 {"guid": "V11_021", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "operado"}]}
 {"guid": "V11_027", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "estado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -21,4 +20,4 @@
 {"guid": "V11_032", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "residido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V11_033", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "habitado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V11_034", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "perecido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V11_037", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}, {"fact_type": "past_participle", "fact_value": "aparecido"}]}
+{"guid": "V11_037", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "aparecido"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}

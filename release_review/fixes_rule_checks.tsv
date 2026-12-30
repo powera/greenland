@@ -1,0 +1,678 @@
+apply	action	guid	language	field	old_value	new_value	level	english	note
+yes	respell_translation	N03_122	de		der Huf	Huf	160	hoof	article removed
+yes	respell_translation	N03_169	de		die Locke	Locke	103	curl	article removed
+yes	respell_translation	N03_191	de		der Zopf	Zopf	103	braid	article removed
+yes	respell_translation	N03_195	de		die Wimper	Wimper	103	eyelash	article removed
+yes	respell_translation	N03_201	de		die Falte	Falte	383	wrinkle	article removed
+yes	set_fact	N03_201	de	grammatical_gender		feminine	383	wrinkle	from the article
+yes	respell_translation	N03_218	de		die Grimasse	Grimasse	303	grimace	article removed
+yes	set_fact	N03_218	de	grammatical_gender		feminine	303	grimace	from the article
+yes	respell_translation	N04_041	de		der Bluterguss	Bluterguss	134	bruise	article removed
+yes	respell_translation	N04_095	de		das Geschwür	Geschwür	450	ulcer	article removed
+yes	set_fact	N04_095	de	grammatical_gender		neuter	450	ulcer	from the article
+yes	respell_translation	N08_162	de		die Querlatte	Querlatte	405	crossbar	article removed
+yes	set_fact	N08_162	de	grammatical_gender		feminine	405	crossbar	from the article
+yes	respell_translation	N08_380	de		die Falte	Falte	436	fold	article removed
+yes	set_fact	N08_380	de	grammatical_gender		feminine	436	fold	from the article
+yes	respell_translation	N14_101	de		die Probe	Probe	223	sample	article removed
+yes	respell_translation	N16_807	de		die Lotion	Lotion	195	lotion	article removed
+yes	respell_translation	N24_157	de		der Überfall	Überfall	1030	raid	article removed
+yes	set_fact	N24_157	de	grammatical_gender		masculine	1030	raid	from the article
+yes	respell_translation	N24_169	de		der Start	Start	1040	takeoff	article removed
+yes	set_fact	N24_169	de	grammatical_gender		masculine	1040	takeoff	from the article
+yes	respell_translation	N24_307	de		das Verschwinden	Verschwinden	285	extinction	article removed
+yes	respell_translation	N24_392	de		das Schlucken	Schlucken	133	swallow	article removed
+yes	respell_translation	N24_857	de		das Anzünden	Anzünden	436	lighting	article removed
+yes	set_fact	N24_857	de	grammatical_gender		neuter	436	lighting	from the article
+yes	respell_translation	N24_872	de		die Prügelei	Prügelei	436	fight	article removed
+yes	set_fact	N24_872	de	grammatical_gender		feminine	436	fight	from the article
+yes	respell_translation	N24_916	de		die Brüskierung	Brüskierung	312	snub	article removed
+yes	set_fact	N24_916	de	grammatical_gender		feminine	312	snub	from the article
+yes	respell_translation	N26_094	de		das Establishment	Establishment	309	establishment	article removed
+yes	set_fact	N26_094	de	grammatical_gender		neuter	309	establishment	from the article
+yes	respell_translation	N34_019	de		eine Salzlöffelmenge	Salzlöffelmenge	1094	saltspoonful	article removed
+yes	set_fact	N34_019	de	grammatical_gender		feminine	1094	saltspoonful	from the article
+yes	respell_translation	N34_020	de		eine Teetasse voll	Teetasse voll	1094	teacupful	article removed
+yes	set_fact	N34_020	de	grammatical_gender		feminine	1094	teacupful	from the article
+yes	respell_translation	N36_174	de		die offene Stelle	offene Stelle	296	vacancy	article removed
+yes	respell_translation	N41_112	de		das Knüpfen von Beziehungen	Knüpfen von Beziehungen	380	bonding	article removed
+yes	set_fact	N41_112	de	grammatical_gender		neuter	380	bonding	from the article
+yes	respell_translation	N41_231	de		das Wählen	Wählen	421	voting	article removed
+yes	set_fact	N41_231	de	grammatical_gender		neuter	421	voting	from the article
+yes	respell_translation	N41_456	de		das Rauchen	Rauchen	304	smoking	article removed
+yes	set_fact	N41_456	de	grammatical_gender		neuter	304	smoking	from the article
+yes	respell_translation	N41_462	de		das Lernen	Lernen	436	study	article removed
+yes	set_fact	N41_462	de	grammatical_gender		neuter	436	study	from the article
+yes	respell_translation	N41_469	de		das Schauen	Schauen	436	look	article removed
+yes	set_fact	N41_469	de	grammatical_gender		neuter	436	look	from the article
+yes	respell_translation	N41_484	de		das Laufen	Laufen	445	run	article removed
+yes	set_fact	N41_484	de	grammatical_gender		neuter	445	run	from the article
+yes	respell_translation	N41_492	de		das Opfer	Opfer	270	sacrifice	article removed
+yes	respell_translation	N47_059	de		das Erdgeschoss	Erdgeschoss	120	downstairs	article removed
+yes	respell_translation	N47_110	de		der Flur	Flur	223	hall	article removed
+yes	respell_translation	N50_384	de		das Kompliment	Kompliment	295	compliment	article removed
+yes	respell_translation	N50_387	de		die Begrüßung	Begrüßung	295	greeting	article removed
+yes	respell_translation	N50_465	de		die Mitteilung	Mitteilung	436	notice	article removed
+yes	set_fact	N50_465	de	grammatical_gender		feminine	436	notice	from the article
+yes	respell_translation	N50_491	de		der Flyer	Flyer	440	leaflet	article removed
+yes	set_fact	N50_491	de	grammatical_gender		masculine	440	leaflet	from the article
+yes	respell_translation	N58_011	de		der Haftbefehl	Haftbefehl	421	warrant	article removed
+yes	set_fact	N58_011	de	grammatical_gender		masculine	421	warrant	from the article
+yes	respell_translation	N58_039	de		der Passierschein	Passierschein	436	pass	article removed
+yes	set_fact	N58_039	de	grammatical_gender		masculine	436	pass	from the article
+yes	respell_translation	N60_010	de		das Unentschieden	Unentschieden	405	draw	article removed
+yes	set_fact	N60_010	de	grammatical_gender		neuter	405	draw	from the article
+yes	respell_translation	N60_011	de		das Unentschieden	Unentschieden	405	tie	article removed
+yes	set_fact	N60_011	de	grammatical_gender		neuter	405	tie	from the article
+yes	respell_translation	N60_016	de		das Foul	Foul	405	foul	article removed
+yes	set_fact	N60_016	de	grammatical_gender		neuter	405	foul	from the article
+yes	respell_translation	N61_003	de		der Tackle	Tackle	405	tackle	article removed
+yes	set_fact	N61_003	de	grammatical_gender		masculine	405	tackle	from the article
+yes	respell_translation	N65_145	de		die linke Seite	linke Seite	249	left	article removed
+yes	respell_translation	N70_019	de		der Mundschutz	Mundschutz	405	mouthguard	article removed
+yes	set_fact	N70_019	de	grammatical_gender		masculine	405	mouthguard	from the article
+yes	respell_translation	N74_020	de		der Holzklotz	Holzklotz	170	log	article removed
+yes	respell_translation	N77_004	de		das subatomare Teilchen	subatomares Teilchen	381	subatomic particle	article removed
+yes	set_fact	N77_004	de	grammatical_gender		neuter	381	subatomic particle	from the article
+yes	respell_translation	N80_094	de		das Lachen	Lachen	136	laughter	article removed
+yes	respell_translation	N25_110	es		una eternidad	eternidad	220	eternity	article removed
+yes	respell_translation	N26_115	es		el ser humano	ser humano	309	mankind	article removed
+yes	set_fact	N26_115	es	grammatical_gender		masculine	309	mankind	from the article
+yes	respell_translation	N28_040	es		un puñado	puñado	1302	scattering	article removed
+yes	set_fact	N28_040	es	grammatical_gender		masculine	1302	scattering	from the article
+yes	respell_translation	N63_103	es		la otra parte	otra parte	176	other party	article removed
+yes	respell_translation	N25_110	es-419		una eternidad	eternidad	220	eternity	article removed
+yes	respell_translation	N26_115	es-419		el ser humano	ser humano	309	mankind	article removed
+yes	set_fact	N26_115	es-419	grammatical_gender		masculine	309	mankind	from the article
+yes	respell_translation	N28_040	es-419		un puñado	puñado	1302	scattering	article removed
+yes	set_fact	N28_040	es-419	grammatical_gender		masculine	1302	scattering	from the article
+yes	respell_translation	N63_103	es-419		la otra parte	otra parte	176	other party	article removed
+yes	respell_translation	N25_110	fr		une éternité	éternité	220	eternity	article removed
+yes	respell_translation	N26_115	fr		l'être humain	être humain	309	mankind	article removed
+yes	respell_translation	N28_040	fr		une poignée	poignée	1302	scattering	article removed
+yes	set_fact	N28_040	fr	grammatical_gender		feminine	1302	scattering	from the article
+yes	respell_translation	N03_122	it		lo zoccolo	zoccolo	160	hoof	article removed
+yes	respell_translation	N03_169	it		il ricciolo	ricciolo	103	curl	article removed
+yes	respell_translation	N03_191	it		la treccia	treccia	103	braid	article removed
+yes	respell_translation	N03_201	it		la ruga	ruga	383	wrinkle	article removed
+yes	set_fact	N03_201	it	grammatical_gender		feminine	383	wrinkle	from the article
+yes	respell_translation	N03_218	it		la smorfia	smorfia	303	grimace	article removed
+yes	set_fact	N03_218	it	grammatical_gender		feminine	303	grimace	from the article
+yes	respell_translation	N04_041	it		il livido	livido	134	bruise	article removed
+yes	respell_translation	N08_162	it		la traversa	traversa	405	crossbar	article removed
+yes	set_fact	N08_162	it	grammatical_gender		feminine	405	crossbar	from the article
+yes	respell_translation	N08_380	it		la piega	piega	436	fold	article removed
+yes	set_fact	N08_380	it	grammatical_gender		feminine	436	fold	from the article
+yes	respell_translation	N14_101	it		il campione	campione	223	sample	article removed
+yes	respell_translation	N16_807	it		la lozione	lozione	195	lotion	article removed
+yes	respell_translation	N17_310	it		il soprannaturale	soprannaturale	1060	supernatural	article removed
+yes	set_fact	N17_310	it	grammatical_gender		masculine	1060	supernatural	from the article
+yes	respell_translation	N22_091	it		una tazza	tazza	1094	cupful	article removed
+yes	set_fact	N22_091	it	grammatical_gender		feminine	1094	cupful	from the article
+yes	respell_translation	N24_169	it		il decollo	decollo	1040	takeoff	article removed
+yes	set_fact	N24_169	it	grammatical_gender		masculine	1040	takeoff	from the article
+yes	respell_translation	N24_307	it		la scomparsa	scomparsa	285	extinction	article removed
+yes	respell_translation	N24_392	it		la deglutizione	deglutizione	133	swallow	article removed
+yes	respell_translation	N24_857	it		l'accensione	accensione	436	lighting	article removed
+yes	respell_translation	N24_872	it		la rissa	rissa	436	fight	article removed
+yes	set_fact	N24_872	it	grammatical_gender		feminine	436	fight	from the article
+yes	respell_translation	N24_916	it		lo sgarbo	sgarbo	312	snub	article removed
+yes	set_fact	N24_916	it	grammatical_gender		masculine	312	snub	from the article
+yes	respell_translation	N34_019	it		un cucchiaino da sale colmo	cucchiaino da sale colmo	1094	saltspoonful	article removed
+yes	set_fact	N34_019	it	grammatical_gender		masculine	1094	saltspoonful	from the article
+yes	respell_translation	N34_020	it		una tazza da tè piena	tazza da tè piena	1094	teacupful	article removed
+yes	set_fact	N34_020	it	grammatical_gender		feminine	1094	teacupful	from the article
+yes	respell_translation	N36_174	it		la posizione vacante	posizione vacante	296	vacancy	article removed
+yes	respell_translation	N41_456	it		il fumo	fumo	304	smoking	article removed
+yes	set_fact	N41_456	it	grammatical_gender		masculine	304	smoking	from the article
+yes	respell_translation	N41_462	it		lo studio	studio	436	study	article removed
+yes	set_fact	N41_462	it	grammatical_gender		masculine	436	study	from the article
+yes	respell_translation	N41_469	it		lo sguardo	sguardo	436	look	article removed
+yes	set_fact	N41_469	it	grammatical_gender		masculine	436	look	from the article
+yes	respell_translation	N41_484	it		la corsa	corsa	445	run	article removed
+yes	set_fact	N41_484	it	grammatical_gender		feminine	445	run	from the article
+yes	respell_translation	N41_492	it		il sacrificio	sacrificio	270	sacrifice	article removed
+yes	respell_translation	N47_059	it		il piano terra	piano terra	120	downstairs	article removed
+yes	respell_translation	N47_110	it		il corridoio	corridoio	223	hall	article removed
+yes	respell_translation	N50_384	it		il complimento	complimento	295	compliment	article removed
+yes	respell_translation	N50_387	it		il saluto	saluto	295	greeting	article removed
+yes	respell_translation	N50_465	it		la comunicazione	comunicazione	436	notice	article removed
+yes	set_fact	N50_465	it	grammatical_gender		feminine	436	notice	from the article
+yes	respell_translation	N50_491	it		il volantino	volantino	440	leaflet	article removed
+yes	set_fact	N50_491	it	grammatical_gender		masculine	440	leaflet	from the article
+yes	respell_translation	N58_011	it		il mandato	mandato	421	warrant	article removed
+yes	set_fact	N58_011	it	grammatical_gender		masculine	421	warrant	from the article
+yes	respell_translation	N58_039	it		il pass	pass	436	pass	article removed
+yes	set_fact	N58_039	it	grammatical_gender		masculine	436	pass	from the article
+yes	respell_translation	N60_010	it		il pareggio	pareggio	405	draw	article removed
+yes	set_fact	N60_010	it	grammatical_gender		masculine	405	draw	from the article
+yes	respell_translation	N60_011	it		il pareggio	pareggio	405	tie	article removed
+yes	set_fact	N60_011	it	grammatical_gender		masculine	405	tie	from the article
+yes	respell_translation	N60_016	it		il fallo	fallo	405	foul	article removed
+yes	set_fact	N60_016	it	grammatical_gender		masculine	405	foul	from the article
+yes	respell_translation	N61_003	it		il placcaggio	placcaggio	405	tackle	article removed
+yes	set_fact	N61_003	it	grammatical_gender		masculine	405	tackle	from the article
+yes	respell_translation	N70_019	it		il paradenti	paradenti	405	mouthguard	article removed
+yes	set_fact	N70_019	it	grammatical_gender		masculine	405	mouthguard	from the article
+yes	respell_translation	N74_020	it		il ceppo	ceppo	170	log	article removed
+yes	respell_translation	N03_122	nl		de hoef	hoef	160	hoof	article removed
+yes	respell_translation	N03_169	nl		de krul	krul	103	curl	article removed
+yes	respell_translation	N03_191	nl		de vlecht	vlecht	103	braid	article removed
+yes	respell_translation	N03_195	nl		de wimper	wimper	103	eyelash	article removed
+yes	respell_translation	N03_201	nl		de rimpel	rimpel	383	wrinkle	article removed
+yes	respell_translation	N03_218	nl		de grimas	grimas	303	grimace	article removed
+yes	respell_translation	N04_041	nl		de blauwe plek	blauwe plek	134	bruise	article removed
+yes	respell_translation	N08_162	nl		de lat	lat	405	crossbar	article removed
+yes	respell_translation	N08_380	nl		de vouw	vouw	436	fold	article removed
+yes	respell_translation	N14_101	nl		het monster	monster	223	sample	article removed
+yes	respell_translation	N16_807	nl		de lotion	lotion	195	lotion	article removed
+yes	respell_translation	N24_307	nl		het verdwijnen	verdwijnen	285	extinction	article removed
+yes	respell_translation	N24_392	nl		het slikken	slikken	133	swallow	article removed
+yes	respell_translation	N24_857	nl		het aansteken	aansteken	436	lighting	article removed
+yes	respell_translation	N24_872	nl		de vechtpartij	vechtpartij	436	fight	article removed
+yes	respell_translation	N24_916	nl		de negering	negering	312	snub	article removed
+yes	respell_translation	N26_094	nl		het establishment	establishment	309	establishment	article removed
+yes	respell_translation	N28_068	nl		het geheel	geheel	221	whole	article removed
+yes	respell_translation	N36_174	nl		de vacature	vacature	296	vacancy	article removed
+yes	respell_translation	N41_231	nl		het stemmen	stemmen	421	voting	article removed
+yes	respell_translation	N41_456	nl		het roken	roken	304	smoking	article removed
+yes	respell_translation	N41_462	nl		de studie	studie	436	study	article removed
+yes	respell_translation	N41_469	nl		het kijken	kijken	436	look	article removed
+yes	respell_translation	N41_484	nl		het hardlopen	hardlopen	445	run	article removed
+yes	respell_translation	N41_492	nl		het offer	offer	270	sacrifice	article removed
+yes	respell_translation	N47_059	nl		de benedenverdieping	benedenverdieping	120	downstairs	article removed
+yes	respell_translation	N47_110	nl		de gang	gang	223	hall	article removed
+yes	respell_translation	N50_384	nl		het compliment	compliment	295	compliment	article removed
+yes	respell_translation	N50_387	nl		de begroeting	begroeting	295	greeting	article removed
+yes	respell_translation	N50_465	nl		de kennisgeving	kennisgeving	436	notice	article removed
+yes	respell_translation	N50_491	nl		de folder	folder	440	leaflet	article removed
+yes	respell_translation	N58_011	nl		het bevel	bevel	421	warrant	article removed
+yes	respell_translation	N58_039	nl		de pas	pas	436	pass	article removed
+yes	respell_translation	N60_010	nl		het gelijkspel	gelijkspel	405	draw	article removed
+yes	respell_translation	N60_011	nl		het gelijkspel	gelijkspel	405	tie	article removed
+yes	respell_translation	N60_016	nl		de overtreding	overtreding	405	foul	article removed
+yes	respell_translation	N61_003	nl		de tackle	tackle	405	tackle	article removed
+yes	respell_translation	N65_145	nl		de linkerkant	linkerkant	249	left	article removed
+yes	respell_translation	N70_019	nl		de gebitsbeschermer	gebitsbeschermer	405	mouthguard	article removed
+yes	respell_translation	N74_020	nl		de boomstam	boomstam	170	log	article removed
+yes	respell_translation	N03_122	pt		o casco	casco	160	hoof	article removed
+yes	respell_translation	N03_169	pt		o caracol	caracol	103	curl	article removed
+yes	respell_translation	N03_191	pt		a trança	trança	103	braid	article removed
+yes	respell_translation	N03_195	pt		a pestana	pestana	103	eyelash	article removed
+yes	respell_translation	N03_201	pt		a ruga	ruga	383	wrinkle	article removed
+yes	set_fact	N03_201	pt	grammatical_gender		feminine	383	wrinkle	from the article
+yes	respell_translation	N03_218	pt		a careta	careta	303	grimace	article removed
+yes	set_fact	N03_218	pt	grammatical_gender		feminine	303	grimace	from the article
+yes	respell_translation	N04_041	pt		a nódoa negra	nódoa negra	134	bruise	article removed
+yes	respell_translation	N08_162	pt		a trave	trave	405	crossbar	article removed
+yes	set_fact	N08_162	pt	grammatical_gender		feminine	405	crossbar	from the article
+yes	respell_translation	N08_380	pt		a dobra	dobra	436	fold	article removed
+yes	set_fact	N08_380	pt	grammatical_gender		feminine	436	fold	from the article
+yes	respell_translation	N14_101	pt		a amostra	amostra	223	sample	article removed
+yes	respell_translation	N16_807	pt		a loção	loção	195	lotion	article removed
+yes	respell_translation	N17_310	pt		o sobrenatural	sobrenatural	1060	supernatural	article removed
+yes	set_fact	N17_310	pt	grammatical_gender		masculine	1060	supernatural	from the article
+yes	respell_translation	N22_091	pt		uma chávena	chávena	1094	cupful	article removed
+yes	set_fact	N22_091	pt	grammatical_gender		feminine	1094	cupful	from the article
+yes	respell_translation	N24_169	pt		a descolagem	descolagem	1040	takeoff	article removed
+yes	set_fact	N24_169	pt	grammatical_gender		feminine	1040	takeoff	from the article
+yes	respell_translation	N24_307	pt		o desaparecimento	desaparecimento	285	extinction	article removed
+yes	respell_translation	N24_392	pt		a deglutição	deglutição	133	swallow	article removed
+yes	respell_translation	N24_857	pt		o acendimento	acendimento	436	lighting	article removed
+yes	set_fact	N24_857	pt	grammatical_gender		masculine	436	lighting	from the article
+yes	respell_translation	N24_872	pt		a luta	luta	436	fight	article removed
+yes	set_fact	N24_872	pt	grammatical_gender		feminine	436	fight	from the article
+yes	respell_translation	N24_916	pt		o desprezo	desprezo	312	snub	article removed
+yes	set_fact	N24_916	pt	grammatical_gender		masculine	312	snub	from the article
+yes	respell_translation	N28_068	pt		o todo	todo	221	whole	article removed
+yes	respell_translation	N34_019	pt		uma colher de sal	colher de sal	1094	saltspoonful	article removed
+yes	set_fact	N34_019	pt	grammatical_gender		feminine	1094	saltspoonful	from the article
+yes	respell_translation	N34_020	pt		uma chávena de chá cheia	chávena de chá cheia	1094	teacupful	article removed
+yes	set_fact	N34_020	pt	grammatical_gender		feminine	1094	teacupful	from the article
+yes	respell_translation	N36_174	pt		a vaga	vaga	296	vacancy	article removed
+yes	respell_translation	N41_456	pt		o tabagismo	tabagismo	304	smoking	article removed
+yes	set_fact	N41_456	pt	grammatical_gender		masculine	304	smoking	from the article
+yes	respell_translation	N41_462	pt		o estudo	estudo	436	study	article removed
+yes	set_fact	N41_462	pt	grammatical_gender		masculine	436	study	from the article
+yes	respell_translation	N41_469	pt		o olhar	olhar	436	look	article removed
+yes	set_fact	N41_469	pt	grammatical_gender		masculine	436	look	from the article
+yes	respell_translation	N41_484	pt		a corrida	corrida	445	run	article removed
+yes	set_fact	N41_484	pt	grammatical_gender		feminine	445	run	from the article
+yes	respell_translation	N41_492	pt		o sacrifício	sacrifício	270	sacrifice	article removed
+yes	respell_translation	N47_059	pt		o rés do chão	rés do chão	120	downstairs	article removed
+yes	respell_translation	N47_110	pt		o corredor	corredor	223	hall	article removed
+yes	respell_translation	N50_384	pt		o elogio	elogio	295	compliment	article removed
+yes	respell_translation	N50_387	pt		a saudação	saudação	295	greeting	article removed
+yes	respell_translation	N50_465	pt		a notificação	notificação	436	notice	article removed
+yes	set_fact	N50_465	pt	grammatical_gender		feminine	436	notice	from the article
+yes	respell_translation	N50_491	pt		o folheto	folheto	440	leaflet	article removed
+yes	set_fact	N50_491	pt	grammatical_gender		masculine	440	leaflet	from the article
+yes	respell_translation	N58_011	pt		o mandado	mandado	421	warrant	article removed
+yes	set_fact	N58_011	pt	grammatical_gender		masculine	421	warrant	from the article
+yes	respell_translation	N58_039	pt		o passe	passe	436	pass	article removed
+yes	set_fact	N58_039	pt	grammatical_gender		masculine	436	pass	from the article
+yes	respell_translation	N60_010	pt		o empate	empate	405	draw	article removed
+yes	set_fact	N60_010	pt	grammatical_gender		masculine	405	draw	from the article
+yes	respell_translation	N60_011	pt		o empate	empate	405	tie	article removed
+yes	set_fact	N60_011	pt	grammatical_gender		masculine	405	tie	from the article
+yes	respell_translation	N60_016	pt		a falta	falta	405	foul	article removed
+yes	set_fact	N60_016	pt	grammatical_gender		feminine	405	foul	from the article
+yes	respell_translation	N61_003	pt		o placagem	placagem	405	tackle	article removed
+yes	set_fact	N61_003	pt	grammatical_gender		feminine	405	tackle	from the article
+yes	respell_translation	N70_019	pt		o protetor bucal	protetor bucal	405	mouthguard	article removed
+yes	set_fact	N70_019	pt	grammatical_gender		masculine	405	mouthguard	from the article
+yes	respell_translation	N74_020	pt		o tronco	tronco	170	log	article removed
+yes	respell_translation	N03_122	sv		en hov	hov	160	hoof	article removed
+yes	respell_translation	N03_195	sv		en ögonfrans	ögonfrans	103	eyelash	article removed
+yes	respell_translation	N03_201	sv		en rynka	rynka	383	wrinkle	article removed
+yes	respell_translation	N03_218	sv		en grimas	grimas	303	grimace	article removed
+yes	respell_translation	N04_041	sv		ett blåmärke	blåmärke	134	bruise	article removed
+yes	respell_translation	N08_380	sv		ett veck	veck	436	fold	article removed
+yes	respell_translation	N24_916	sv		en förolämpning	förolämpning	312	snub	article removed
+yes	respell_translation	N36_174	sv		en ledig tjänst	ledig tjänst	296	vacancy	article removed
+yes	respell_translation	N47_110	sv		en korridor	korridor	223	hall	article removed
+yes	respell_translation	N50_384	sv		en komplimang	komplimang	295	compliment	article removed
+yes	respell_translation	N50_387	sv		en hälsning	hälsning	295	greeting	article removed
+yes	respell_translation	N50_465	sv		ett meddelande	meddelande	436	notice	article removed
+yes	respell_translation	N50_491	sv		en broschyr	broschyr	440	leaflet	article removed
+yes	respell_translation	N58_011	sv		en fullmakt	fullmakt	421	warrant	article removed
+yes	respell_translation	N58_039	sv		ett passerkort	passerkort	436	pass	article removed
+yes	respell_translation	N60_016	sv		en foul	foul	405	foul	article removed
+yes	respell_translation	N61_003	sv		en tackling	tackling	405	tackle	article removed
+yes	respell_translation	N70_019	sv		ett tandskydd	tandskydd	405	mouthguard	article removed
+yes	respell_translation	N74_020	sv		en stock	stock	170	log	article removed
+yes	set_fact	N63_103	es	plural	las otras partes	otras partes	176	other party	rule check
+yes	respell_translation	V01_398	de		jemanden betäuben	betäuben	471	drug	placeholder removed
+yes	respell_translation	V01_736	de		jemanden etwas aussetzen	aussetzen	475	subject	placeholder removed
+yes	respell_translation	V04_094	de		sich in jemanden hineinversetzen	sich hineinversetzen	152	relate	placeholder removed
+yes	respell_translation	V06_143	de		Geld für etwas ausgeben	viel Geld ausgeben	303	splurge	placeholder removed
+yes	respell_translation	V09_113	de		jemandem unterstellt sein	unterstellt sein	481	report to	placeholder removed
+yes	respell_translation	V09_295	de		sich für etwas aussprechen	befürworten	435	advocate	placeholder removed
+yes	respell_translation	V09_296	de		sich für jemanden einsetzen	sich einsetzen	435	advocate	placeholder removed
+yes	respell_translation	V09_309	de		über etwas berichten	berichten	216	cover	placeholder removed
+yes	respell_translation	V13_082	de		um etwas kreisen	umkreisen	470	circle	placeholder removed
+yes	respell_translation	V14_074	de		rechtlich gegen jemanden vorgehen	rechtlich vorgehen	485	pursue	placeholder removed
+yes	respell_translation	V20_019	de		gegen jemanden antreten	antreten	480	oppose	placeholder removed
+yes	respell_translation	V20_038	de		auf jemanden anstoßen	anstoßen	312	toast	placeholder removed
+yes	respell_translation	V20_134	de		jemanden fälschlich beschuldigen	fälschlich beschuldigen	435	frame	placeholder removed
+yes	respell_translation	V20_138	de		jemandem einen Streich spielen	einen Streich spielen	435	trick	placeholder removed
+yes	respell_translation	A31_113	fr		pris pour quelqu’un d’autre	pris pour un autre	1311	mistaken	placeholder removed
+yes	respell_translation	N24_926	fr		trajet en voiture avec quelqu’un	trajet en voiture	255	lift	placeholder removed
+yes	respell_translation	V01_736	it		sottoporre qualcuno a qualcosa	sottoporre	475	subject	placeholder removed
+yes	respell_translation	V05_088	it		avere una cotta per qualcuno	avere una cotta	100	fancy	placeholder removed
+yes	respell_translation	V06_143	it		spendere molto per qualcosa	spendere molto	303	splurge	placeholder removed
+yes	respell_translation	V09_296	it		perorare a favore di qualcuno	patrocinare	435	advocate	placeholder removed
+yes	respell_translation	V13_082	it		girare intorno a qualcosa	girare intorno	470	circle	placeholder removed
+yes	respell_translation	V14_074	it		intraprendere un’azione legale contro qualcuno	intraprendere un’azione legale	485	pursue	placeholder removed
+yes	respell_translation	V20_138	it		fare uno scherzo a qualcuno	fare uno scherzo	435	trick	placeholder removed
+yes	respell_translation	V01_736	nl		iemand aan iets blootstellen	blootstellen	475	subject	placeholder removed
+yes	respell_translation	V05_088	nl		iemand leuk vinden	leuk vinden	100	fancy	placeholder removed
+yes	respell_translation	V06_143	nl		geld uitgeven aan iets	veel geld uitgeven	303	splurge	placeholder removed
+yes	respell_translation	V09_179	nl		iemand gezondheid wensen	gezondheid wensen	312	bless	placeholder removed
+yes	respell_translation	V09_296	nl		opkomen voor iemand	opkomen voor	435	advocate	placeholder removed
+yes	respell_translation	V13_082	nl		om iets heen cirkelen	cirkelen	470	circle	placeholder removed
+yes	respell_translation	V14_074	nl		gerechtelijke stappen ondernemen tegen iemand	gerechtelijke stappen ondernemen	485	pursue	placeholder removed
+yes	respell_translation	V20_138	nl		iemand een poets bakken	een poets bakken	435	trick	placeholder removed
+yes	respell_translation	V01_736	pt		submeter alguém a algo	submeter	475	subject	placeholder removed
+yes	respell_translation	V06_143	pt		esbanjar dinheiro em algo	esbanjar dinheiro	303	splurge	placeholder removed
+yes	respell_translation	V09_296	pt		defender os interesses de alguém	defender os interesses	435	advocate	placeholder removed
+yes	respell_translation	V13_082	pt		girar à volta de algo	girar à volta	470	circle	placeholder removed
+yes	respell_translation	V14_074	pt		instaurar uma ação judicial contra alguém	instaurar uma ação judicial	485	pursue	placeholder removed
+yes	respell_translation	V20_138	pt		pregar uma partida a alguém	pregar uma partida	435	trick	placeholder removed
+yes	respell_translation	V01_736	sv		utsätta någon för något	utsätta	475	subject	placeholder removed
+yes	respell_translation	V05_121	sv		bli arg på någon	bli arg	136	get angry	placeholder removed
+yes	respell_translation	V06_143	sv		spendera mycket pengar på något	spendera mycket pengar	303	splurge	placeholder removed
+yes	respell_translation	V13_082	sv		kretsa kring något	kretsa	470	circle	placeholder removed
+yes	respell_translation	V14_074	sv		vidta rättsliga åtgärder mot någon	vidta rättsliga åtgärder	485	pursue	placeholder removed
+yes	respell_translation	V20_138	sv		lura någon	lura	435	trick	placeholder removed
+yes	respell_translation	V04_209	zh		使某人进入催眠状态	催眠	1062	hypnotize	placeholder removed
+yes	respell_translation	V09_322	zh		给某人打电话	打电话	230	ring	placeholder removed
+yes	respell_translation	A24_086	de		shintōistisch	shintoistisch	281	Shinto	stray characters
+yes	respell_translation	N01_370	de		Geliebte/r	Geliebter	312	lover	stray characters
+yes	respell_translation	N01_526	de		Jugendliche(r)	Jugendlicher	310	teenager	stray characters
+yes	respell_translation	A27_035	es		inju(n)tivo	injuntivo	1070	injunctive	stray characters
+yes	respell_translation	D07_070	es		en él; en ella	en él	1304	therein	first of several answers
+yes	respell_translation	N40_073	es		cochecito; carrito	cochecito	1302	buggy	first of several answers
+yes	respell_translation	P99_023	es		en el que; en la que	en el que	1304	wherein	first of several answers
+yes	respell_translation	V08_100	es		detenerse; detener	detenerse	1320	halt	first of several answers
+yes	respell_translation	V08_138	es		difundir; dispersar	difundir	1050	diffuse	first of several answers
+yes	respell_translation	V08_139	es		disipar; calmar	disipar	1320	diffuse	first of several answers
+yes	respell_translation	V09_138	es		acusar recibo; reconocer	acusar recibo	151	acknowledge	first of several answers
+yes	respell_translation	V09_194	es		aclamar; ser originario	aclamar	1030	hail	first of several answers
+yes	respell_translation	V09_259	es		citar; reconocer	citar	1070	cite	first of several answers
+yes	respell_translation	A27_035	es-419		inju(n)tivo	injuntivo	1070	injunctive	stray characters
+yes	respell_translation	D07_070	es-419		en él; en ella	en él	1304	therein	first of several answers
+yes	respell_translation	N40_073	es-419		carriola; carrito	carriola	1302	buggy	first of several answers
+yes	respell_translation	P99_023	es-419		en el que; en la que	en el que	1304	wherein	first of several answers
+yes	respell_translation	V08_100	es-419		detenerse; detener	detenerse	1320	halt	first of several answers
+yes	respell_translation	V08_138	es-419		difundir; dispersar	difundir	1050	diffuse	first of several answers
+yes	respell_translation	V08_139	es-419		disipar; calmar	disipar	1320	diffuse	first of several answers
+yes	respell_translation	V09_194	es-419		aclamar; ser originario	aclamar	1030	hail	first of several answers
+yes	respell_translation	V09_259	es-419		citar; reconocer	citar	1070	cite	first of several answers
+yes	respell_translation	D07_070	fr		là-dedans; dans celui-ci; dans celle-ci	là-dedans	1304	therein	first of several answers
+yes	respell_translation	N40_073	fr		poussette; voiturette	poussette	1302	buggy	first of several answers
+yes	respell_translation	P99_023	fr		dans lequel; dans laquelle	dans lequel	1304	wherein	first of several answers
+yes	respell_translation	V01_695	fr		recadrer (une image) ; couper court (les cheveux)	recadrer	471	crop	stray characters
+yes	respell_translation	V08_100	fr		s’arrêter; arrêter	s’arrêter	1320	halt	first of several answers
+yes	respell_translation	V09_138	fr		accuser réception; reconnaître	accuser réception	151	acknowledge	first of several answers
+yes	respell_translation	V09_194	fr		saluer comme; être originaire	saluer comme	1030	hail	first of several answers
+yes	respell_translation	V09_259	fr		citer; récompenser	citer	1070	cite	first of several answers
+yes	respell_translation	V16_047	fr		pépi­er	pépier	1013	chirp	stray characters
+yes	respell_translation	A05_226	it		irridu­cibile	irriducibile	420	irreducible	stray characters
+yes	respell_translation	V02_048	it		sbarr​are	sbarrare	470	dam	stray characters
+yes	respell_translation	A01_062	lt		liek­nas ir aukštas	lieknas ir aukštas	383	lanky	stray characters
+yes	respell_translation	A17_112	lt		klaidingas; su trikdžiais	klaidingas	1048	buggy	first of several answers
+yes	respell_translation	A17_171	lt		nevedęs / netekėjusi	nevedęs	1306	unmarried	stray characters
+yes	respell_translation	A21_089	lt		išsklaidytas; išplitęs	išsklaidytas	1050	diffuse	first of several answers
+yes	set_translation	A24_096	lt		linksmų (Kalėdų)	linksmas	100	merry	wrong or damaged text
+yes	respell_translation	D07_070	lt		jame; joje	jame	1304	therein	first of several answers
+yes	respell_translation	N01_196	lt		nevykėlis; nesėkmingas bandymas	nevykėlis	1351	failure	first of several answers
+yes	respell_translation	N35_099	lt		tėvas/motina	tėvas	5	parent	stray characters
+yes	respell_translation	N40_073	lt		vaikiškas vežimėlis; mažas vežimėlis	vaikiškas vežimėlis	1302	buggy	first of several answers
+yes	respell_translation	N44_029	lt		artilērijas sviedinys	artilerijos sviedinys	1038	shell	stray characters
+yes	respell_translation	N48_059	lt		monseñoras	monsinjoras	1035	monsignor	stray characters
+yes	respell_translation	N54_342	lt		akirat(is)	akiratis	1351	horizon	stray characters
+yes	respell_translation	N56_067	lt		tvirtovė; atramos centras	tvirtovė	1330	stronghold	first of several answers
+yes	respell_translation	N59_013	lt		laches (teisės praradimas dėl nepateisinamo delsimo pareikšti ieškinį)	laches	1130	laches	stray characters
+yes	respell_translation	P99_023	lt		kuriame; kurioje	kuriame	1304	wherein	first of several answers
+yes	respell_translation	V08_100	lt		sustoti; sustabdyti	sustoti	1320	halt	first of several answers
+yes	respell_translation	V08_138	lt		sklisti; išsklaidyti	sklisti	1050	diffuse	first of several answers
+yes	respell_translation	V08_139	lt		sušvelninti; numalšinti	sušvelninti	1320	diffuse	first of several answers
+yes	respell_translation	V08_179	lt		mažėti; mažinti	mažėti	1399	diminish	first of several answers
+yes	respell_translation	V09_138	lt		pripažinti; patvirtinti gavimą	pripažinti	151	acknowledge	first of several answers
+yes	respell_translation	V09_188	lt		prisiek­ti	prisiekti	481	swear	stray characters
+yes	respell_translation	V09_194	lt		laikyti; būti kilusiam	laikyti	1030	hail	first of several answers
+yes	set_translation	V09_259	lt		oficialiai iškviesti; pagerbti	iškviesti	1070	cite	wrong or damaged text
+yes	respell_translation	V11_031	lt		lauk­ti	laukti	1321	await	stray characters
+yes	respell_translation	V16_006	lt		atsidušti	atsidusti	1321	sigh	stray characters
+yes	respell_translation	A05_735	nl		nep (onecht)	nep	318	fake	stray characters
+yes	respell_translation	N35_042	nl		echtgenoot/echtgenote	echtgenoot	302	spouse	stray characters
+yes	respell_translation	N36_075	nl		steward(ess)	steward	305	flight attendant	stray characters
+yes	respell_translation	V16_037	nl		gap(en)	gapen	260	yawn	stray characters
+yes	respell_translation	A30_067	pt		inson(e)	insone	300	sleepless	stray characters
+yes	respell_translation	N22_243	pt		crédito (ECTS)	crédito	329	credit	stray characters
+yes	respell_translation	N35_099	pt		pai/mãe	pai	5	parent	stray characters
+yes	respell_translation	N35_102	pt		avô/avó	avô	18	grandparent	stray characters
+yes	respell_translation	N02_113	sv		lands­köldpadda	landsköldpadda	125	tortoise	stray characters
+yes	respell_translation	N35_042	sv		make/maka	make	302	spouse	stray characters
+yes	respell_translation	V01_398	sv		drog​​a	droga	471	drug	stray characters
+yes	set_translation	A01_032	zh		formidable	艰巨的	1320	formidable	wrong or damaged text
+yes	set_translation	A05_470	zh		formidable	令人敬畏的	1310	formidable	wrong or damaged text
+yes	respell_translation	A27_061	zh		关于（无对方当事人的案件）	关于	1130	in re	stray characters
+yes	respell_translation	D06_013	zh		上船；登机	上船	1302	aboard	first of several answers
+yes	respell_translation	N01_196	zh		失败者；失败的尝试	失败者	1351	failure	first of several answers
+yes	set_translation	N19_051	zh		tact	得体	1311	tact	wrong or damaged text
+yes	respell_translation	N36_271	zh		警务处处长；委员会主管	警务处处长	316	commissioner	first of several answers
+yes	respell_translation	N40_073	zh		婴儿车；小车	婴儿车	1302	buggy	first of several answers
+yes	set_translation	N41_182	zh		短途 поезд行	短途乘车	1399	short ride	wrong or damaged text
+yes	set_translation	N56_032	zh		坑 excavation	发掘坑	1030	excavation	wrong or damaged text
+yes	respell_translation	P99_020	zh		其他人；其他事物	其他人	226	others	first of several answers
+yes	respell_translation	V01_740	zh		隔热；隔音	隔热	1044	insulate	first of several answers
+yes	set_translation	V04_125	zh		deliber	仔细考虑	1311	deliberate	wrong or damaged text
+yes	respell_translation	V08_100	zh		停止；使停止	停止	1320	halt	first of several answers
+yes	respell_translation	V08_254	zh		增强；加剧	增强	321	intensify	first of several answers
+yes	respell_translation	V09_131	zh		敲响（钟）	敲响	1321	toll	stray characters
+yes	respell_translation	V09_138	zh		确认收到；表示知悉	确认收到	151	acknowledge	first of several answers
+yes	respell_translation	V09_194	zh		称赞；来自	称赞	1030	hail	first of several answers
+yes	respell_translation	V09_259	zh		传唤；表彰	传唤	1070	cite	first of several answers
+yes	respell_translation	V04_093	lt		nepaisytis	nepaisyti	1310	disregard	rule check
+yes	respell_translation	N08_111	fr		noeud	nœud	195	knot	rule check
+yes	respell_translation	N15_143	zh		𨧀	𬭊	1100	dubnium	simplified form
+yes	respell_translation	N15_144	zh		𨭎	𬭳	1100	seaborgium	simplified form
+yes	respell_translation	N15_146	zh		𨭆	𬭶	1100	hassium	simplified form
+yes	respell_translation	N15_147	zh		䥑	鿏	1100	meitnerium	simplified form
+yes	respell_translation	N15_152	zh		鈇	𫓧	1100	flerovium	simplified form
+yes	respell_translation	N02_551	zh		鮣鱼	䲟鱼	1253	remora	simplified form
+yes	set_fact	V08_100	fr	auxiliary_verb	avoir	être	1320	halt	rule check
+yes	set_fact	V16_037	nl	past_participle	gegäapt	gegaapt	260	yawn	rule check
+yes	set_fact	N02_073	zh	measure_words_alternates	頭	none	130	bald eagle	rule check
+yes	set_fact	N36_282	zh	measure_words	個	个	222	line of work	rule check
+yes	set_fact	N41_065	zh	measure_words_alternates	段, 個	段, 个	260	dance	rule check
+yes	set_fact	N45_102	zh	measure_words	個	个	245	Africa	rule check
+yes	not_comparable	A24_086	de				281	Shinto	cannot be compared
+yes	not_comparable	A08_051	es				232	Vietnamese	cannot be compared
+yes	not_comparable	A08_090	es				232	Ethiopian	cannot be compared
+yes	not_comparable	A08_264	nl				232	African	cannot be compared
+yes	set_fact	D07_011	de	comparative	baldiger	eher	23	soon	rule check
+yes	set_fact	D07_011	de	superlative	am bald(e)sten	am ehesten	23	soon	rule check
+yes	set_fact	N30_093	es	plural	aparcamiento(s)	aparcamientos	255	car park	rule check
+yes	set_fact	V01_126	fr	past_participle	pétrì	pétri	319	knead	rule check
+yes	set_fact	V01_456	it	1s_future	sutur­erò	suturerò	134	sew	rule check
+yes	set_fact	V02_007	it	1s_present	invent(o)	invento	205	invent	rule check
+yes	set_fact	V04_109	it	1s_past	ingoi(ai)	ingoiai	152	swallow	rule check
+yes	set_fact	V18_113	it	1s_past	sემბrai	sembrai	214	look	rule check
+yes	set_fact	V01_330	lt	3s_present	lop(i)a	lopo	1321	patch	rule check
+yes	set_fact	V03_026	lt	3s_present	suskald(o)	suskaldo	470	fragment	rule check
+yes	set_fact	V04_063	lt	3s_past	primինė	priminė	150	remind	rule check
+yes	set_fact	V04_074	lt	3s_past	sutelké	sutelkė	1300	focus	rule check
+yes	set_fact	V04_093	lt	infinitive	nepais(y)ti	nepaisyti	1310	disregard	rule check
+yes	set_fact	V04_149	lt	infinitive	b[5ti tikram	būti tikram	152	bet	rule check
+yes	set_fact	V08_044	lt	3s_present	ỹra	yra	1050	decay	rule check
+yes	set_fact	V09_120	lt	3s_past	trimita(vo)	trimitavo	1000	trumpet	rule check
+yes	set_fact	V09_188	lt	infinitive	prisiek­ti	prisiekti	481	swear	rule check
+yes	set_fact	V14_001	lt	3s_past	roki­ravo	rokiravo	1202	castle	rule check
+yes	set_fact	V16_019	lt	3s_past	raudó	raudojo	1350	wail	rule check
+yes	set_fact	V18_034	lt	infinitive	sudりėti	suderėti	1040	gel	rule check
+yes	set_fact	V18_034	lt	3s_present	dera	sudera	1040	gel	rule check
+yes	set_fact	A18_241	nl	comparative	kal(er)	kaler	103	bald	rule check
+yes	set_fact	A30_005	nl	comparative	acu(u)ter	acuter	134	acute	rule check
+yes	set_fact	A30_007	nl	comparative	dov(er)	dover	134	deaf	rule check
+yes	set_fact	D07_020	nl	comparative	rechtstreeks(er)	rechtstreekser	250	directly	rule check
+yes	set_fact	V13_060	pt	past_participle	cox(e)ado	coxeado	133	limp	rule check
+yes	set_fact	A17_125	sv	superlative	tom­mast	tommast	194	blank	rule check
+yes	set_fact	A30_007	sv	comparative	döv(are)	dövare	134	deaf	rule check
+yes	set_fact	N02_190	sv	plural	gepard­er	geparder	126	cheetah	rule check
+yes	set_fact	N46_053	sv	plural	Bengaluru­er	Bengaluruer	236	Bangalore	rule check
+yes	set_fact	N11_020	fr	plural	ciels	cieux	135	sky	rule check
+yes	set_fact	N40_015	fr	plural	fourgonnette	fourgonnettes	210	van	rule check
+yes	set_fact	N41_029	en	plural	volleys	volleyballs	264	volleyball	rule check
+yes	set_fact	N14_041	es	grammatical_gender	feminine	masculine	184	dye	rule check
+yes	set_fact	N14_041	es	plural	tintas	tintes	184	dye	rule check
+yes	set_fact	A05_146	en	gradability		periphrastic	320	glad	rule check
+yes	set_fact	A16_026	en	gradability		periphrastic	359	loyal	rule check
+yes	set_fact	A05_364	en	gradability	periphrastic		176	costly	rule check
+yes	set_fact	A05_687	en	gradability	periphrastic		176	free	rule check
+yes	set_fact	A18_241	en	gradability	periphrastic		103	bald	rule check
+yes	set_fact	A05_515	en	gradability	periphrastic	non_gradable	162	worth	rule check
+yes	not_comparable	A05_515	en				162	worth	
+yes	sync_forms	A05_515	en				162	worth	
+yes	set_fact	A14_025	en	gradability	periphrastic	non_gradable	106	monthly	rule check
+yes	not_comparable	A14_025	en				106	monthly	
+yes	sync_forms	A14_025	en				106	monthly	
+yes	set_fact	A14_036	en	gradability	periphrastic	non_gradable	225	daily	rule check
+yes	not_comparable	A14_036	en				225	daily	
+yes	sync_forms	A14_036	en				225	daily	
+yes	sync_forms	A05_727	en				280	just	
+yes	sync_forms	A05_731	en				280	wrong	
+yes	sync_forms	A30_035	en				133	fried	
+yes	sync_forms	N01_424	en				223	phenomenon	
+yes	sync_forms	N02_079	en				125	prey	
+yes	sync_forms	N02_084	en				125	trout	
+yes	sync_forms	N02_104	en				125	jellyfish	
+yes	sync_forms	N02_193	en				126	reindeer	
+yes	sync_forms	N02_231	en				127	goldfish	
+yes	sync_forms	N02_233	en				127	starfish	
+yes	sync_forms	N24_750	en				290	phenomenon	
+yes	sync_forms	N26_060	en				223	people	
+yes	sync_forms	N26_064	en				296	staff	
+yes	sync_forms	N26_142	en				222	people	
+yes	sync_forms	N34_011	en				224	fahrenheit	
+yes	sync_forms	N34_037	en				224	foot	
+yes	sync_forms	N40_036	en				210	aircraft	
+yes	sync_forms	N41_035	en				264	rugby	
+yes	sync_forms	N52_006	en				140	data	
+yes	sync_forms	N75_014	en				221	penny	
+yes	sync_forms	N06_074	es				279	bacon	
+yes	sync_forms	N14_048	es				184	nylon	
+yes	sync_forms	N20_014	es				265	self	
+yes	sync_forms	N22_040	es				276	record	
+yes	sync_forms	N41_035	es				264	rugby	
+yes	sync_forms	N42_014	es				173	whiskey	
+yes	sync_forms	N08_111	fr				195	knot	
+yes	sync_forms	N40_017	fr				210	ferry	
+yes	sync_forms	N41_035	fr				264	rugby	
+yes	set_fact	N06_013	en	number_type	regular	singulare_tantum	1	salt	uncountable noun
+yes	set_fact	N06_013	en	plural_status	regular	not_applicable	1	salt	rule check
+yes	sync_forms	N06_013	en				1	salt	
+yes	set_fact	N06_030	en	number_type	regular	singulare_tantum	7	honey	uncountable noun
+yes	set_fact	N06_030	en	plural_status	regular	not_applicable	7	honey	rule check
+yes	sync_forms	N06_030	en				7	honey	
+yes	set_fact	N06_076	en	number_type	regular	singulare_tantum	7	beef	uncountable noun
+yes	set_fact	N06_076	en	plural	beefs		7	beef	rule check
+yes	set_fact	N06_076	en	plural_status	override	not_applicable	7	beef	rule check
+yes	sync_forms	N06_076	en				7	beef	
+yes	set_fact	N06_116	en	number_type	regular	singulare_tantum	279	baking powder	uncountable noun
+yes	set_fact	N06_116	en	plural	baking powders		279	baking powder	rule check
+yes	set_fact	N06_116	en	plural_status	override	not_applicable	279	baking powder	rule check
+yes	sync_forms	N06_116	en				279	baking powder	
+yes	set_fact	N14_011	en	number_type	regular	singulare_tantum	179	glass	uncountable noun
+yes	set_fact	N14_011	en	plural_status	regular	not_applicable	179	glass	rule check
+yes	sync_forms	N14_011	en				179	glass	
+yes	set_fact	N14_014	en	number_type	regular	singulare_tantum	180	cotton	uncountable noun
+yes	set_fact	N14_014	en	plural_status	regular	not_applicable	180	cotton	rule check
+yes	sync_forms	N14_014	en				180	cotton	
+yes	set_fact	N14_023	en	number_type	regular	singulare_tantum	180	clay	uncountable noun
+yes	set_fact	N14_023	en	plural_status	regular	not_applicable	180	clay	rule check
+yes	sync_forms	N14_023	en				180	clay	
+yes	set_fact	N14_034	en	number_type	regular	singulare_tantum	184	cement	uncountable noun
+yes	set_fact	N14_034	en	plural_status	regular	not_applicable	184	cement	rule check
+yes	sync_forms	N14_034	en				184	cement	
+yes	set_fact	N14_036	en	number_type	regular	singulare_tantum	180	bronze	uncountable noun
+yes	set_fact	N14_036	en	plural_status	regular	not_applicable	180	bronze	rule check
+yes	sync_forms	N14_036	en				180	bronze	
+yes	set_fact	N14_056	en	number_type	regular	singulare_tantum	179	fat	uncountable noun
+yes	set_fact	N14_056	en	plural_status	regular	not_applicable	179	fat	rule check
+yes	sync_forms	N14_056	en				179	fat	
+yes	set_fact	N14_066	en	number_type	regular	singulare_tantum	184	renewable energy	uncountable noun
+yes	set_fact	N14_066	en	plural	renewable energies		184	renewable energy	rule check
+yes	set_fact	N14_066	en	plural_status	override	not_applicable	184	renewable energy	rule check
+yes	sync_forms	N14_066	en				184	renewable energy	
+yes	set_fact	N14_094	en	number_type	regular	singulare_tantum	180	newspaper	uncountable noun
+yes	set_fact	N14_094	en	plural_status	regular	not_applicable	180	newspaper	rule check
+yes	sync_forms	N14_094	en				180	newspaper	
+yes	set_fact	N17_299	en	number_type	regular	singulare_tantum	280	free speech	uncountable noun
+yes	set_fact	N17_299	en	plural	free speeches		280	free speech	rule check
+yes	set_fact	N17_299	en	plural_status	override	not_applicable	280	free speech	rule check
+yes	sync_forms	N17_299	en				280	free speech	
+yes	set_fact	N19_037	en	number_type	regular	singulare_tantum	100	animation	uncountable noun
+yes	set_fact	N19_037	en	plural_status	regular	not_applicable	100	animation	rule check
+yes	sync_forms	N19_037	en				100	animation	
+yes	set_fact	N19_071	en	number_type	regular	singulare_tantum	222	carelessness	uncountable noun
+yes	set_fact	N19_071	en	plural_status	regular	not_applicable	222	carelessness	rule check
+yes	sync_forms	N19_071	en				222	carelessness	
+yes	set_fact	N19_093	en	number_type	regular	singulare_tantum	222	excellence	uncountable noun
+yes	set_fact	N19_093	en	plural_status	regular	not_applicable	222	excellence	rule check
+yes	sync_forms	N19_093	en				222	excellence	
+yes	set_fact	N19_299	en	number_type	regular	singulare_tantum	222	goodness	uncountable noun
+yes	set_fact	N19_299	en	plural_status	regular	not_applicable	222	goodness	rule check
+yes	sync_forms	N19_299	en				222	goodness	
+yes	set_fact	N20_008	en	number_type	regular	singulare_tantum	265	knowledge	uncountable noun
+yes	set_fact	N20_008	en	plural_status	regular	not_applicable	265	knowledge	rule check
+yes	sync_forms	N20_008	en				265	knowledge	
+yes	set_fact	N20_010	en	number_type	regular	singulare_tantum	265	being	uncountable noun
+yes	set_fact	N20_010	en	plural_status	regular	not_applicable	265	being	rule check
+yes	sync_forms	N20_010	en				265	being	
+yes	set_fact	N20_028	en	number_type	regular	singulare_tantum	265	judgment	uncountable noun
+yes	set_fact	N20_028	en	plural_status	regular	not_applicable	265	judgment	rule check
+yes	sync_forms	N20_028	en				265	judgment	
+yes	set_fact	N23_009	en	number_type	regular	singulare_tantum	100	calmness	uncountable noun
+yes	set_fact	N23_009	en	plural_status	regular	not_applicable	100	calmness	rule check
+yes	sync_forms	N23_009	en				100	calmness	
+yes	set_fact	N23_010	en	number_type	regular	singulare_tantum	100	nervousness	uncountable noun
+yes	set_fact	N23_010	en	plural_status	regular	not_applicable	100	nervousness	rule check
+yes	sync_forms	N23_010	en				100	nervousness	
+yes	set_fact	N23_022	en	number_type	regular	singulare_tantum	100	cheerfulness	uncountable noun
+yes	set_fact	N23_022	en	plural_status	regular	not_applicable	100	cheerfulness	rule check
+yes	sync_forms	N23_022	en				100	cheerfulness	
+yes	set_fact	N23_119	en	number_type	regular	singulare_tantum	100	eagerness	uncountable noun
+yes	set_fact	N23_119	en	plural_status	regular	not_applicable	100	eagerness	rule check
+yes	sync_forms	N23_119	en				100	eagerness	
+yes	set_fact	N24_079	en	number_type	regular	singulare_tantum	290	climate change	uncountable noun
+yes	set_fact	N24_079	en	plural	climate changes		290	climate change	rule check
+yes	set_fact	N24_079	en	plural_status	override	not_applicable	290	climate change	rule check
+yes	sync_forms	N24_079	en				290	climate change	
+yes	set_fact	N24_080	en	number_type	regular	singulare_tantum	289	global warming	uncountable noun
+yes	set_fact	N24_080	en	plural	global warmings		289	global warming	rule check
+yes	set_fact	N24_080	en	plural_status	override	not_applicable	289	global warming	rule check
+yes	sync_forms	N24_080	en				289	global warming	
+yes	set_fact	N25_043	en	number_type	regular	singulare_tantum	220	middle age	uncountable noun
+yes	set_fact	N25_043	en	plural	middle ages		220	middle age	rule check
+yes	set_fact	N25_043	en	plural_status	override	not_applicable	220	middle age	rule check
+yes	sync_forms	N25_043	en				220	middle age	
+yes	set_fact	N25_118	en	number_type	regular	singulare_tantum	220	childhood	uncountable noun
+yes	set_fact	N25_118	en	plural_status	regular	not_applicable	220	childhood	rule check
+yes	sync_forms	N25_118	en				220	childhood	
+yes	set_fact	N28_070	en	number_type	regular	singulare_tantum	223	cinema	uncountable noun
+yes	set_fact	N28_070	en	plural_status	regular	not_applicable	223	cinema	rule check
+yes	sync_forms	N28_070	en				223	cinema	
+yes	set_fact	N36_152	en	number_type	regular	singulare_tantum	296	engineering	uncountable noun
+yes	set_fact	N36_152	en	plural_status	regular	not_applicable	296	engineering	rule check
+yes	sync_forms	N36_152	en				296	engineering	
+yes	set_fact	N38_007	en	number_type	regular	singulare_tantum	170	pollen	uncountable noun
+yes	set_fact	N38_007	en	plural_status	regular	not_applicable	170	pollen	rule check
+yes	sync_forms	N38_007	en				170	pollen	
+yes	set_fact	N41_052	en	number_type	regular	singulare_tantum	260	waiting	uncountable noun
+yes	sync_forms	N41_052	en				260	waiting	
+yes	set_fact	N41_117	en	number_type	regular	singulare_tantum	266	seasoning	uncountable noun
+yes	set_fact	N41_117	en	plural_status	regular	not_applicable	266	seasoning	rule check
+yes	sync_forms	N41_117	en				266	seasoning	
+yes	set_fact	N41_253	en	number_type	regular	singulare_tantum	278	agriculture	uncountable noun
+yes	set_fact	N41_253	en	plural_status	regular	not_applicable	278	agriculture	rule check
+yes	sync_forms	N41_253	en				278	agriculture	
+yes	set_fact	N41_372	en	number_type	regular	singulare_tantum	264	tourism	uncountable noun
+yes	set_fact	N41_372	en	plural_status	regular	not_applicable	264	tourism	rule check
+yes	sync_forms	N41_372	en				264	tourism	
+yes	set_fact	N41_483	en	number_type	regular	singulare_tantum	264	bowling	uncountable noun
+yes	set_fact	N41_483	en	plural_status	regular	not_applicable	264	bowling	rule check
+yes	sync_forms	N41_483	en				264	bowling	
+yes	set_fact	N54_360	en	number_type	regular	singulare_tantum	222	equality	uncountable noun
+yes	set_fact	N54_360	en	plural_status	regular	not_applicable	222	equality	rule check
+yes	sync_forms	N54_360	en				222	equality	
+yes	set_fact	N55_028	en	number_type	regular	singulare_tantum	299	health insurance	uncountable noun
+yes	set_fact	N55_028	en	plural	health insurances		299	health insurance	rule check
+yes	set_fact	N55_028	en	plural_status	override	not_applicable	299	health insurance	rule check
+yes	sync_forms	N55_028	en				299	health insurance	
+yes	set_fact	N55_046	en	number_type	regular	singulare_tantum	299	terrorism	uncountable noun
+yes	set_fact	N55_046	en	plural_status	regular	not_applicable	299	terrorism	rule check
+yes	sync_forms	N55_046	en				299	terrorism	
+yes	set_fact	N55_113	en	number_type	regular	singulare_tantum	281	Islam	uncountable noun
+yes	set_fact	N55_113	en	plural	Islams		281	Islam	rule check
+yes	set_fact	N55_113	en	plural_status	override	not_applicable	281	Islam	rule check
+yes	set_fact	N55_114	en	number_type	regular	singulare_tantum	281	Judaism	uncountable noun
+yes	set_fact	N55_114	en	plural	Judaisms		281	Judaism	rule check
+yes	set_fact	N55_114	en	plural_status	override	not_applicable	281	Judaism	rule check
+yes	set_fact	N55_117	en	number_type	regular	singulare_tantum	281	Sikhism	uncountable noun
+yes	set_fact	N55_117	en	plural	Sikhisms		281	Sikhism	rule check
+yes	set_fact	N55_117	en	plural_status	override	not_applicable	281	Sikhism	rule check
+yes	set_fact	N55_118	en	number_type	regular	singulare_tantum	281	Catholicism	uncountable noun
+yes	set_fact	N55_118	en	plural	Catholicisms		281	Catholicism	rule check
+yes	set_fact	N55_118	en	plural_status	override	not_applicable	281	Catholicism	rule check
+yes	set_fact	N55_120	en	number_type	regular	singulare_tantum	281	Taoism	uncountable noun
+yes	set_fact	N55_120	en	plural	Taoisms		281	Taoism	rule check
+yes	set_fact	N55_120	en	plural_status	override	not_applicable	281	Taoism	rule check
+yes	set_fact	N56_038	en	number_type	regular	singulare_tantum	254	countryside	uncountable noun
+yes	set_fact	N56_038	en	plural_status	regular	not_applicable	254	countryside	rule check
+yes	sync_forms	N56_038	en				254	countryside	
+yes	set_fact	N75_001	en	number_type	regular	singulare_tantum	20	cash	uncountable noun
+yes	set_fact	N75_001	en	plural	cash		20	cash	rule check
+yes	set_fact	N75_001	en	plural_status	override	not_applicable	20	cash	rule check
+yes	sync_forms	N75_001	en				20	cash	
+yes	set_fact	N75_002	en	number_type	regular	singulare_tantum	20	money	uncountable noun
+yes	set_fact	N75_002	en	plural	monies		20	money	rule check
+yes	set_fact	N75_002	en	plural_status	override	not_applicable	20	money	rule check
+yes	sync_forms	N75_002	en				20	money	
+yes	set_fact	N75_004	en	number_type	regular	singulare_tantum	20	change	uncountable noun
+yes	set_fact	N75_004	en	plural_status	regular	not_applicable	20	change	rule check
+yes	sync_forms	N75_004	en				20	change	
+yes	set_fact	N76_103	en	number_type	regular	singulare_tantum	176	maintenance	uncountable noun
+yes	set_fact	N76_103	en	plural_status	regular	not_applicable	176	maintenance	rule check
+yes	sync_forms	N76_103	en				176	maintenance	
+yes	set_fact	N80_008	en	number_type	regular	singulare_tantum	280	gravity	uncountable noun
+yes	set_fact	N80_008	en	plural_status	regular	not_applicable	280	gravity	rule check
+yes	sync_forms	N80_008	en				280	gravity	
+yes	set_fact	N80_035	en	number_type	regular	singulare_tantum	223	radiation	uncountable noun
+yes	set_fact	N80_035	en	plural_status	regular	not_applicable	223	radiation	rule check
+yes	sync_forms	N80_035	en				223	radiation	
+yes	set_fact	N80_092	en	number_type	regular	singulare_tantum	135	daylight	uncountable noun
+yes	set_fact	N80_092	en	plural_status	regular	not_applicable	135	daylight	rule check
+yes	sync_forms	N80_092	en				135	daylight	

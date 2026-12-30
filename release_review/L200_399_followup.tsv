@@ -1,0 +1,665 @@
+apply	action	guid	language	field	old_value	new_value	level	english	note
+yes	set_fact	N50_008	en	plural_status	regular	not_applicable	295	information	uncountable
+yes	set_fact	N50_008	en	number_type	regular	singulare_tantum	295	information	uncountable
+yes	delete_form	N50_008	en	noun/en_plural	informations		295	information	uncountable
+yes	delete_form	N50_008	en	noun/en_possessive_plural	informations'		295	information	uncountable
+yes	set_fact	N06_066	en	plural_status	regular	not_applicable	279	pepper	uncountable
+yes	set_fact	N06_066	en	number_type	regular	singulare_tantum	279	pepper	uncountable
+yes	delete_form	N06_066	en	noun/en_plural	peppers		279	pepper	uncountable
+yes	delete_form	N06_066	en	noun/en_possessive_plural	peppers'		279	pepper	uncountable
+yes	set_fact	N06_078	en	plural_status	regular	not_applicable	279	lamb	uncountable
+yes	set_fact	N06_078	en	number_type	regular	singulare_tantum	279	lamb	uncountable
+yes	delete_form	N06_078	en	noun/en_plural	lambs		279	lamb	uncountable
+yes	delete_form	N06_078	en	noun/en_possessive_plural	lambs'		279	lamb	uncountable
+yes	set_fact	N13_022	en	plural_status	regular	not_applicable	255	access	uncountable
+yes	set_fact	N13_022	en	number_type	regular	singulare_tantum	255	access	uncountable
+yes	delete_form	N13_022	en	noun/en_plural	accesses		255	access	uncountable
+yes	delete_form	N13_022	en	noun/en_possessive_plural	accesses'		255	access	uncountable
+yes	set_fact	N17_072	en	plural_status	regular	not_applicable	280	magic	uncountable
+yes	set_fact	N17_072	en	number_type	regular	singulare_tantum	280	magic	uncountable
+yes	delete_form	N17_072	en	noun/en_plural	magics		280	magic	uncountable
+yes	delete_form	N17_072	en	noun/en_possessive_plural	magics'		280	magic	uncountable
+yes	set_fact	N17_158	en	plural_status	regular	not_applicable	280	stuff	uncountable
+yes	set_fact	N17_158	en	number_type	regular	singulare_tantum	280	stuff	uncountable
+yes	delete_form	N17_158	en	noun/en_plural	stuffs		280	stuff	uncountable
+yes	delete_form	N17_158	en	noun/en_possessive_plural	stuffs'		280	stuff	uncountable
+yes	set_fact	N17_171	en	plural_status	regular	not_applicable	270	nature	uncountable
+yes	set_fact	N17_171	en	number_type	regular	singulare_tantum	270	nature	uncountable
+yes	delete_form	N17_171	en	noun/en_plural	natures		270	nature	uncountable
+yes	delete_form	N17_171	en	noun/en_possessive_plural	natures'		270	nature	uncountable
+yes	set_fact	N17_213	en	plural_status	regular	not_applicable	274	justice	uncountable
+yes	set_fact	N17_213	en	number_type	regular	singulare_tantum	274	justice	uncountable
+yes	delete_form	N17_213	en	noun/en_plural	justices		274	justice	uncountable
+yes	delete_form	N17_213	en	noun/en_possessive_plural	justices'		274	justice	uncountable
+yes	set_fact	N17_222	en	plural_status	regular	not_applicable	274	teaching	uncountable
+yes	set_fact	N17_222	en	number_type	regular	singulare_tantum	274	teaching	uncountable
+yes	delete_form	N17_222	en	noun/en_plural	teachings		274	teaching	uncountable
+yes	delete_form	N17_222	en	noun/en_possessive_plural	teachings'		274	teaching	uncountable
+yes	set_fact	N17_238	en	plural_status	regular	not_applicable	221	evidence	uncountable
+yes	set_fact	N17_238	en	number_type	regular	singulare_tantum	221	evidence	uncountable
+yes	delete_form	N17_238	en	noun/en_plural	evidences		221	evidence	uncountable
+yes	delete_form	N17_238	en	noun/en_possessive_plural	evidences'		221	evidence	uncountable
+yes	set_fact	N17_249	en	plural_status	regular	not_applicable	275	damage	uncountable
+yes	set_fact	N17_249	en	number_type	regular	singulare_tantum	275	damage	uncountable
+yes	delete_form	N17_249	en	noun/en_plural	damages		275	damage	uncountable
+yes	delete_form	N17_249	en	noun/en_possessive_plural	damages'		275	damage	uncountable
+yes	set_fact	N17_258	en	plural_status	regular	not_applicable	280	humor	uncountable
+yes	set_fact	N17_258	en	number_type	regular	singulare_tantum	280	humor	uncountable
+yes	delete_form	N17_258	en	noun/en_plural	humors		280	humor	uncountable
+yes	delete_form	N17_258	en	noun/en_possessive_plural	humors'		280	humor	uncountable
+yes	set_fact	N17_262	en	plural_status	regular	not_applicable	274	learning	uncountable
+yes	set_fact	N17_262	en	number_type	regular	singulare_tantum	274	learning	uncountable
+yes	delete_form	N17_262	en	noun/en_plural	learnings		274	learning	uncountable
+yes	delete_form	N17_262	en	noun/en_possessive_plural	learnings'		274	learning	uncountable
+yes	set_fact	N17_293	en	plural_status	regular	not_applicable	270	rock	uncountable
+yes	set_fact	N17_293	en	number_type	regular	singulare_tantum	270	rock	uncountable
+yes	delete_form	N17_293	en	noun/en_plural	rocks		270	rock	uncountable
+yes	delete_form	N17_293	en	noun/en_possessive_plural	rocks'		270	rock	uncountable
+yes	set_fact	N17_300	en	plural	public opinions		280	public opinion	uncountable
+yes	set_fact	N17_300	en	plural_status	override	not_applicable	280	public opinion	uncountable
+yes	set_fact	N17_300	en	number_type	regular	singulare_tantum	280	public opinion	uncountable
+yes	set_fact	N17_386	en	plural_status	regular	not_applicable	270	gravy	uncountable
+yes	set_fact	N17_386	en	number_type	regular	singulare_tantum	270	gravy	uncountable
+yes	delete_form	N17_386	en	noun/en_plural	gravies		270	gravy	uncountable
+yes	delete_form	N17_386	en	noun/en_possessive_plural	gravies'		270	gravy	uncountable
+yes	set_fact	N17_515	en	plural_status	regular	not_applicable	270	rubbish	uncountable
+yes	set_fact	N17_515	en	number_type	regular	singulare_tantum	270	rubbish	uncountable
+yes	delete_form	N17_515	en	noun/en_plural	rubbishes		270	rubbish	uncountable
+yes	delete_form	N17_515	en	noun/en_possessive_plural	rubbishes'		270	rubbish	uncountable
+yes	set_fact	N19_069	en	plural_status	regular	not_applicable	222	resolve	uncountable
+yes	set_fact	N19_069	en	number_type	regular	singulare_tantum	222	resolve	uncountable
+yes	delete_form	N19_069	en	noun/en_plural	resolves		222	resolve	uncountable
+yes	delete_form	N19_069	en	noun/en_possessive_plural	resolves'		222	resolve	uncountable
+yes	set_fact	N19_214	en	plural_status	regular	not_applicable	222	worth	uncountable
+yes	set_fact	N19_214	en	number_type	regular	singulare_tantum	222	worth	uncountable
+yes	delete_form	N19_214	en	noun/en_plural	worths		222	worth	uncountable
+yes	delete_form	N19_214	en	noun/en_possessive_plural	worths'		222	worth	uncountable
+yes	set_fact	N19_237	en	plural_status	regular	not_applicable	222	citizenship	uncountable
+yes	set_fact	N19_237	en	number_type	regular	singulare_tantum	222	citizenship	uncountable
+yes	delete_form	N19_237	en	noun/en_plural	citizenships		222	citizenship	uncountable
+yes	delete_form	N19_237	en	noun/en_possessive_plural	citizenships'		222	citizenship	uncountable
+yes	set_fact	N19_254	en	plural_status	regular	not_applicable	222	honesty	uncountable
+yes	set_fact	N19_254	en	number_type	regular	singulare_tantum	222	honesty	uncountable
+yes	delete_form	N19_254	en	noun/en_plural	honesties		222	honesty	uncountable
+yes	delete_form	N19_254	en	noun/en_possessive_plural	honesties'		222	honesty	uncountable
+yes	set_fact	N19_300	en	plural_status	regular	not_applicable	222	goodness	uncountable
+yes	set_fact	N19_300	en	number_type	regular	singulare_tantum	222	goodness	uncountable
+yes	delete_form	N19_300	en	noun/en_plural	goodnesses		222	goodness	uncountable
+yes	delete_form	N19_300	en	noun/en_possessive_plural	goodnesses'		222	goodness	uncountable
+yes	set_fact	N19_359	en	plural_status	regular	not_applicable	222	humanity	uncountable
+yes	set_fact	N19_359	en	number_type	regular	singulare_tantum	222	humanity	uncountable
+yes	delete_form	N19_359	en	noun/en_plural	humanities		222	humanity	uncountable
+yes	delete_form	N19_359	en	noun/en_possessive_plural	humanities'		222	humanity	uncountable
+yes	set_fact	N19_395	en	plural_status	regular	not_applicable	280	honor	uncountable
+yes	set_fact	N19_395	en	number_type	regular	singulare_tantum	280	honor	uncountable
+yes	delete_form	N19_395	en	noun/en_plural	honors		280	honor	uncountable
+yes	delete_form	N19_395	en	noun/en_possessive_plural	honors'		280	honor	uncountable
+yes	set_fact	N22_041	en	plural_status	regular	not_applicable	276	rest	uncountable
+yes	set_fact	N22_041	en	number_type	regular	singulare_tantum	276	rest	uncountable
+yes	delete_form	N22_041	en	noun/en_plural	rests		276	rest	uncountable
+yes	delete_form	N22_041	en	noun/en_possessive_plural	rests'		276	rest	uncountable
+yes	set_fact	N24_047	en	plural_status	regular	not_applicable	285	destruction	uncountable
+yes	set_fact	N24_047	en	number_type	regular	singulare_tantum	285	destruction	uncountable
+yes	delete_form	N24_047	en	noun/en_plural	destructions		285	destruction	uncountable
+yes	delete_form	N24_047	en	noun/en_possessive_plural	destructions'		285	destruction	uncountable
+yes	set_fact	N24_049	en	plural_status	regular	not_applicable	290	digestion	uncountable
+yes	set_fact	N24_049	en	number_type	regular	singulare_tantum	290	digestion	uncountable
+yes	delete_form	N24_049	en	noun/en_plural	digestions		290	digestion	uncountable
+yes	delete_form	N24_049	en	noun/en_possessive_plural	digestions'		290	digestion	uncountable
+yes	set_fact	N24_101	en	plural	momentums		289	momentum	uncountable
+yes	set_fact	N24_101	en	plural_status	override	not_applicable	289	momentum	uncountable
+yes	set_fact	N24_101	en	number_type	regular	singulare_tantum	289	momentum	uncountable
+yes	delete_form	N24_101	en	noun/en_plural	momentums		289	momentum	uncountable
+yes	delete_form	N24_101	en	noun/en_possessive_plural	momentums'		289	momentum	uncountable
+yes	set_fact	N24_104	en	plural_status	regular	not_applicable	289	warming	uncountable
+yes	set_fact	N24_104	en	number_type	regular	singulare_tantum	289	warming	uncountable
+yes	delete_form	N24_104	en	noun/en_plural	warmings		289	warming	uncountable
+yes	delete_form	N24_104	en	noun/en_possessive_plural	warmings'		289	warming	uncountable
+yes	set_fact	N24_272	en	plural_status	regular	not_applicable	222	generation	uncountable
+yes	set_fact	N24_272	en	number_type	regular	singulare_tantum	222	generation	uncountable
+yes	delete_form	N24_272	en	noun/en_plural	generations		222	generation	uncountable
+yes	delete_form	N24_272	en	noun/en_possessive_plural	generations'		222	generation	uncountable
+yes	set_fact	N24_669	en	plural_status	regular	not_applicable	290	diving	uncountable
+yes	set_fact	N24_669	en	number_type	regular	singulare_tantum	290	diving	uncountable
+yes	delete_form	N24_669	en	noun/en_plural	divings		290	diving	uncountable
+yes	delete_form	N24_669	en	noun/en_possessive_plural	divings'		290	diving	uncountable
+yes	set_fact	N24_725	en	plural_status	regular	not_applicable	289	guidance	uncountable
+yes	set_fact	N24_725	en	number_type	regular	singulare_tantum	289	guidance	uncountable
+yes	delete_form	N24_725	en	noun/en_plural	guidances		289	guidance	uncountable
+yes	delete_form	N24_725	en	noun/en_possessive_plural	guidances'		289	guidance	uncountable
+yes	set_fact	N24_837	en	plural_status	regular	not_applicable	290	transportation	uncountable
+yes	set_fact	N24_837	en	number_type	regular	singulare_tantum	290	transportation	uncountable
+yes	delete_form	N24_837	en	noun/en_plural	transportations		290	transportation	uncountable
+yes	delete_form	N24_837	en	noun/en_possessive_plural	transportations'		290	transportation	uncountable
+yes	set_fact	N24_925	en	plural_status	regular	not_applicable	222	progress	uncountable
+yes	set_fact	N24_925	en	number_type	regular	singulare_tantum	222	progress	uncountable
+yes	delete_form	N24_925	en	noun/en_plural	progresses		222	progress	uncountable
+yes	delete_form	N24_925	en	noun/en_possessive_plural	progresses'		222	progress	uncountable
+yes	set_fact	N25_074	en	plural_status	regular	not_applicable	220	college	uncountable
+yes	set_fact	N25_074	en	number_type	regular	singulare_tantum	220	college	uncountable
+yes	delete_form	N25_074	en	noun/en_plural	colleges		220	college	uncountable
+yes	delete_form	N25_074	en	noun/en_possessive_plural	colleges'		220	college	uncountable
+yes	set_fact	N25_105	en	plural_status	regular	not_applicable	220	daylight	uncountable
+yes	set_fact	N25_105	en	number_type	regular	singulare_tantum	220	daylight	uncountable
+yes	delete_form	N25_105	en	noun/en_plural	daylights		220	daylight	uncountable
+yes	delete_form	N25_105	en	noun/en_possessive_plural	daylights'		220	daylight	uncountable
+yes	set_fact	N28_051	en	plural_status	regular	not_applicable	223	aid	uncountable
+yes	set_fact	N28_051	en	number_type	regular	singulare_tantum	223	aid	uncountable
+yes	delete_form	N28_051	en	noun/en_plural	aids		223	aid	uncountable
+yes	delete_form	N28_051	en	noun/en_possessive_plural	aids'		223	aid	uncountable
+yes	set_fact	N28_107	en	plural_status	regular	not_applicable	222	wealth	uncountable
+yes	set_fact	N28_107	en	number_type	regular	singulare_tantum	222	wealth	uncountable
+yes	delete_form	N28_107	en	noun/en_plural	wealths		222	wealth	uncountable
+yes	delete_form	N28_107	en	noun/en_possessive_plural	wealths'		222	wealth	uncountable
+yes	set_fact	N28_169	en	plural_status	regular	not_applicable	299	housing	uncountable
+yes	set_fact	N28_169	en	number_type	regular	singulare_tantum	299	housing	uncountable
+yes	delete_form	N28_169	en	noun/en_plural	housings		299	housing	uncountable
+yes	delete_form	N28_169	en	noun/en_possessive_plural	housings'		299	housing	uncountable
+yes	set_fact	N34_010	en	plural_status	override	not_applicable	224	celsius	uncountable
+yes	set_fact	N34_010	en	number_type	regular	singulare_tantum	224	celsius	uncountable
+yes	delete_form	N34_010	en	noun/en_plural	celsiuses		224	celsius	uncountable
+yes	delete_form	N34_010	en	noun/en_possessive_plural	celsiuses'		224	celsius	uncountable
+yes	set_fact	N34_011	en	plural_status	override	not_applicable	224	fahrenheit	uncountable
+yes	set_fact	N34_011	en	number_type	regular	singulare_tantum	224	fahrenheit	uncountable
+yes	delete_form	N34_011	en	noun/en_plural	fahrenheits		224	fahrenheit	uncountable
+yes	delete_form	N34_011	en	noun/en_possessive_plural	Fahrenheits'		224	fahrenheit	uncountable
+yes	set_fact	N40_082	en	plural_status	regular	not_applicable	210	transportation	uncountable
+yes	set_fact	N40_082	en	number_type	regular	singulare_tantum	210	transportation	uncountable
+yes	delete_form	N40_082	en	noun/en_plural	transportations		210	transportation	uncountable
+yes	delete_form	N40_082	en	noun/en_possessive_plural	transportations'		210	transportation	uncountable
+yes	set_fact	N40_083	en	plural_status	regular	not_applicable	210	transportation	uncountable
+yes	set_fact	N40_083	en	number_type	regular	singulare_tantum	210	transportation	uncountable
+yes	delete_form	N40_083	en	noun/en_plural	transportations		210	transportation	uncountable
+yes	delete_form	N40_083	en	noun/en_possessive_plural	transportations'		210	transportation	uncountable
+yes	set_fact	N41_005	en	plural_status	regular	not_applicable	264	singing	uncountable
+yes	set_fact	N41_005	en	number_type	regular	singulare_tantum	264	singing	uncountable
+yes	delete_form	N41_005	en	noun/en_plural	singings		264	singing	uncountable
+yes	delete_form	N41_005	en	noun/en_possessive_plural	singings'		264	singing	uncountable
+yes	set_fact	N41_006	en	plural_status	regular	not_applicable	260	dancing	uncountable
+yes	set_fact	N41_006	en	number_type	regular	singulare_tantum	260	dancing	uncountable
+yes	delete_form	N41_006	en	noun/en_plural	dancings		260	dancing	uncountable
+yes	delete_form	N41_006	en	noun/en_possessive_plural	dancings'		260	dancing	uncountable
+yes	set_fact	N41_008	en	plural_status	regular	not_applicable	264	baking	uncountable
+yes	set_fact	N41_008	en	number_type	regular	singulare_tantum	264	baking	uncountable
+yes	delete_form	N41_008	en	noun/en_plural	bakings		264	baking	uncountable
+yes	delete_form	N41_008	en	noun/en_possessive_plural	bakings'		264	baking	uncountable
+yes	set_fact	N41_014	en	plural_status	regular	not_applicable	264	photography	uncountable
+yes	set_fact	N41_014	en	number_type	regular	singulare_tantum	264	photography	uncountable
+yes	delete_form	N41_014	en	noun/en_plural	photographies		264	photography	uncountable
+yes	delete_form	N41_014	en	noun/en_possessive_plural	photographies'		264	photography	uncountable
+yes	set_fact	N41_029	en	plural	volleyballs		264	volleyball	uncountable
+yes	set_fact	N41_029	en	plural_status	override	not_applicable	264	volleyball	uncountable
+yes	set_fact	N41_029	en	number_type	regular	singulare_tantum	264	volleyball	uncountable
+yes	delete_form	N41_029	en	noun/en_plural	volleyballs		264	volleyball	uncountable
+yes	delete_form	N41_029	en	noun/en_possessive_plural	volleyballs'		264	volleyball	uncountable
+yes	set_fact	N41_030	en	plural	golfs		264	golf	uncountable
+yes	set_fact	N41_030	en	plural_status	override	not_applicable	264	golf	uncountable
+yes	set_fact	N41_030	en	number_type	regular	singulare_tantum	264	golf	uncountable
+yes	delete_form	N41_030	en	noun/en_plural	golfs		264	golf	uncountable
+yes	delete_form	N41_030	en	noun/en_possessive_plural	golfs'		264	golf	uncountable
+yes	set_fact	N41_034	en	plural_status	regular	not_applicable	260	hockey	uncountable
+yes	set_fact	N41_034	en	number_type	regular	singulare_tantum	260	hockey	uncountable
+yes	delete_form	N41_034	en	noun/en_plural	hockeys		260	hockey	uncountable
+yes	delete_form	N41_034	en	noun/en_possessive_plural	hockeys'		260	hockey	uncountable
+yes	set_fact	N41_035	en	plural	rugby		264	rugby	uncountable
+yes	set_fact	N41_035	en	plural_status	override	not_applicable	264	rugby	uncountable
+yes	set_fact	N41_035	en	number_type	regular	singulare_tantum	264	rugby	uncountable
+yes	delete_form	N41_035	en	noun/en_plural	rugby		264	rugby	uncountable
+yes	delete_form	N41_035	en	noun/en_possessive_plural	rugby's		264	rugby	uncountable
+yes	set_fact	N41_036	en	plural_status	regular	not_applicable	264	cricket	uncountable
+yes	set_fact	N41_036	en	number_type	regular	singulare_tantum	264	cricket	uncountable
+yes	delete_form	N41_036	en	noun/en_plural	crickets		264	cricket	uncountable
+yes	delete_form	N41_036	en	noun/en_possessive_plural	crickets'		264	cricket	uncountable
+yes	set_fact	N41_040	en	plural_status	regular	not_applicable	266	surfing	uncountable
+yes	set_fact	N41_040	en	number_type	regular	singulare_tantum	266	surfing	uncountable
+yes	delete_form	N41_040	en	noun/en_plural	surfings		266	surfing	uncountable
+yes	delete_form	N41_040	en	noun/en_possessive_plural	surfings'		266	surfing	uncountable
+yes	set_fact	N41_044	en	plural_status	regular	not_applicable	264	yoga	uncountable
+yes	set_fact	N41_044	en	number_type	regular	singulare_tantum	264	yoga	uncountable
+yes	delete_form	N41_044	en	noun/en_plural	yogas		264	yoga	uncountable
+yes	delete_form	N41_044	en	noun/en_possessive_plural	yogas'		264	yoga	uncountable
+yes	set_fact	N41_046	en	plural_status	regular	not_applicable	260	running	uncountable
+yes	set_fact	N41_046	en	number_type	regular	singulare_tantum	260	running	uncountable
+yes	delete_form	N41_046	en	noun/en_plural	runnings		260	running	uncountable
+yes	delete_form	N41_046	en	noun/en_possessive_plural	runnings'		260	running	uncountable
+yes	set_fact	N41_051	en	plural_status	regular	not_applicable	260	driving	uncountable
+yes	set_fact	N41_051	en	number_type	regular	singulare_tantum	260	driving	uncountable
+yes	delete_form	N41_051	en	noun/en_plural	drivings		260	driving	uncountable
+yes	delete_form	N41_051	en	noun/en_possessive_plural	drivings'		260	driving	uncountable
+yes	set_fact	N41_079	en	plural_status	regular	not_applicable	266	parking	uncountable
+yes	set_fact	N41_079	en	number_type	regular	singulare_tantum	266	parking	uncountable
+yes	delete_form	N41_079	en	noun/en_plural	parkings		266	parking	uncountable
+yes	delete_form	N41_079	en	noun/en_possessive_plural	parkings'		266	parking	uncountable
+yes	set_fact	N41_081	en	plural_status	regular	not_applicable	264	storage	uncountable
+yes	set_fact	N41_081	en	number_type	regular	singulare_tantum	264	storage	uncountable
+yes	delete_form	N41_081	en	noun/en_plural	storages		264	storage	uncountable
+yes	delete_form	N41_081	en	noun/en_possessive_plural	storages'		264	storage	uncountable
+yes	set_fact	N41_082	en	plural_status	regular	not_applicable	264	consumption	uncountable
+yes	set_fact	N41_082	en	number_type	regular	singulare_tantum	264	consumption	uncountable
+yes	delete_form	N41_082	en	noun/en_plural	consumptions		264	consumption	uncountable
+yes	delete_form	N41_082	en	noun/en_possessive_plural	consumptions'		264	consumption	uncountable
+yes	set_fact	N41_091	en	plural_status	regular	not_applicable	264	worship	uncountable
+yes	set_fact	N41_091	en	number_type	regular	singulare_tantum	264	worship	uncountable
+yes	delete_form	N41_091	en	noun/en_plural	worships		264	worship	uncountable
+yes	delete_form	N41_091	en	noun/en_possessive_plural	worships'		264	worship	uncountable
+yes	set_fact	N41_192	en	plural_status	regular	not_applicable	223	packing	uncountable
+yes	set_fact	N41_192	en	number_type	regular	singulare_tantum	223	packing	uncountable
+yes	delete_form	N41_192	en	noun/en_plural	packings		223	packing	uncountable
+yes	delete_form	N41_192	en	noun/en_possessive_plural	packings'		223	packing	uncountable
+yes	set_fact	N41_259	en	plural_status	regular	not_applicable	216	assistance	uncountable
+yes	set_fact	N41_259	en	number_type	regular	singulare_tantum	216	assistance	uncountable
+yes	delete_form	N41_259	en	noun/en_plural	assistances		216	assistance	uncountable
+yes	delete_form	N41_259	en	noun/en_possessive_plural	assistances'		216	assistance	uncountable
+yes	set_fact	N41_337	en	plural_status	regular	not_applicable	296	management	uncountable
+yes	set_fact	N41_337	en	number_type	regular	singulare_tantum	296	management	uncountable
+yes	delete_form	N41_337	en	noun/en_plural	managements		296	management	uncountable
+yes	delete_form	N41_337	en	noun/en_possessive_plural	managements'		296	management	uncountable
+yes	set_fact	N41_343	en	plural_status	regular	not_applicable	204	violence	uncountable
+yes	set_fact	N41_343	en	number_type	regular	singulare_tantum	204	violence	uncountable
+yes	delete_form	N41_343	en	noun/en_plural	violences		204	violence	uncountable
+yes	delete_form	N41_343	en	noun/en_possessive_plural	violences'		204	violence	uncountable
+yes	set_fact	N41_365	en	plural_status	regular	not_applicable	264	leisure	uncountable
+yes	set_fact	N41_365	en	number_type	regular	singulare_tantum	264	leisure	uncountable
+yes	delete_form	N41_365	en	noun/en_plural	leisures		264	leisure	uncountable
+yes	delete_form	N41_365	en	noun/en_possessive_plural	leisures'		264	leisure	uncountable
+yes	set_fact	N41_371	en	plural_status	regular	not_applicable	296	tourism	uncountable
+yes	set_fact	N41_371	en	number_type	regular	singulare_tantum	296	tourism	uncountable
+yes	delete_form	N41_371	en	noun/en_plural	tourisms		296	tourism	uncountable
+yes	delete_form	N41_371	en	noun/en_possessive_plural	tourisms'		296	tourism	uncountable
+yes	set_fact	N41_378	en	plural_status	regular	not_applicable	264	diving	uncountable
+yes	set_fact	N41_378	en	number_type	regular	singulare_tantum	264	diving	uncountable
+yes	delete_form	N41_378	en	noun/en_plural	divings		264	diving	uncountable
+yes	delete_form	N41_378	en	noun/en_possessive_plural	divings'		264	diving	uncountable
+yes	set_fact	N41_379	en	plural_status	regular	not_applicable	264	diving	uncountable
+yes	set_fact	N41_379	en	number_type	regular	singulare_tantum	264	diving	uncountable
+yes	delete_form	N41_379	en	noun/en_plural	divings		264	diving	uncountable
+yes	delete_form	N41_379	en	noun/en_possessive_plural	divings'		264	diving	uncountable
+yes	set_fact	N41_449	en	plural_status	regular	not_applicable	205	maintenance	uncountable
+yes	set_fact	N41_449	en	number_type	regular	singulare_tantum	205	maintenance	uncountable
+yes	delete_form	N41_449	en	noun/en_plural	maintenances		205	maintenance	uncountable
+yes	delete_form	N41_449	en	noun/en_possessive_plural	maintenances'		205	maintenance	uncountable
+yes	set_fact	N41_451	en	plural_status	regular	not_applicable	205	maintenance	uncountable
+yes	set_fact	N41_451	en	number_type	regular	singulare_tantum	205	maintenance	uncountable
+yes	delete_form	N41_451	en	noun/en_plural	maintenances		205	maintenance	uncountable
+yes	delete_form	N41_451	en	noun/en_possessive_plural	maintenances'		205	maintenance	uncountable
+yes	set_fact	N41_488	en	plural_status	regular	not_applicable	296	planning	uncountable
+yes	set_fact	N41_488	en	number_type	regular	singulare_tantum	296	planning	uncountable
+yes	delete_form	N41_488	en	noun/en_plural	plannings		296	planning	uncountable
+yes	delete_form	N41_488	en	noun/en_possessive_plural	plannings'		296	planning	uncountable
+yes	set_fact	N41_512	en	plural_status	regular	not_applicable	296	teamwork	uncountable
+yes	set_fact	N41_512	en	number_type	regular	singulare_tantum	296	teamwork	uncountable
+yes	delete_form	N41_512	en	noun/en_plural	teamworks		296	teamwork	uncountable
+yes	delete_form	N41_512	en	noun/en_possessive_plural	teamworks'		296	teamwork	uncountable
+yes	set_fact	N50_061	en	plural_status	regular	not_applicable	295	poetry	uncountable
+yes	set_fact	N50_061	en	number_type	regular	singulare_tantum	295	poetry	uncountable
+yes	delete_form	N50_061	en	noun/en_plural	poetries		295	poetry	uncountable
+yes	delete_form	N50_061	en	noun/en_possessive_plural	poetries'		295	poetry	uncountable
+yes	set_fact	N50_200	en	plural_status	regular	not_applicable	223	nonsense	uncountable
+yes	set_fact	N50_200	en	number_type	regular	singulare_tantum	223	nonsense	uncountable
+yes	delete_form	N50_200	en	noun/en_plural	nonsenses		223	nonsense	uncountable
+yes	delete_form	N50_200	en	noun/en_possessive_plural	nonsenses'		223	nonsense	uncountable
+yes	set_fact	N54_148	en	plural_status	regular	not_applicable	296	unemployment	uncountable
+yes	set_fact	N54_148	en	number_type	regular	singulare_tantum	296	unemployment	uncountable
+yes	delete_form	N54_148	en	noun/en_plural	unemployments		296	unemployment	uncountable
+yes	delete_form	N54_148	en	noun/en_possessive_plural	unemployments'		296	unemployment	uncountable
+yes	set_fact	N54_332	en	plural_status	regular	not_applicable	222	awareness	uncountable
+yes	set_fact	N54_332	en	number_type	regular	singulare_tantum	222	awareness	uncountable
+yes	delete_form	N54_332	en	noun/en_plural	awarenesses		222	awareness	uncountable
+yes	delete_form	N54_332	en	noun/en_possessive_plural	awarenesses'		222	awareness	uncountable
+yes	set_fact	N54_433	en	plural_status	regular	not_applicable	222	preservation	uncountable
+yes	set_fact	N54_433	en	number_type	regular	singulare_tantum	222	preservation	uncountable
+yes	delete_form	N54_433	en	noun/en_plural	preservations		222	preservation	uncountable
+yes	delete_form	N54_433	en	noun/en_possessive_plural	preservations'		222	preservation	uncountable
+yes	set_fact	N54_482	en	plural_status	regular	not_applicable	255	congestion	uncountable
+yes	set_fact	N54_482	en	number_type	regular	singulare_tantum	255	congestion	uncountable
+yes	delete_form	N54_482	en	noun/en_plural	congestions		255	congestion	uncountable
+yes	delete_form	N54_482	en	noun/en_possessive_plural	congestions'		255	congestion	uncountable
+yes	set_fact	N55_044	en	plural_status	regular	not_applicable	299	bullying	uncountable
+yes	set_fact	N55_044	en	number_type	regular	singulare_tantum	299	bullying	uncountable
+yes	delete_form	N55_044	en	noun/en_plural	bullyings		299	bullying	uncountable
+yes	delete_form	N55_044	en	noun/en_possessive_plural	bullyings'		299	bullying	uncountable
+yes	set_fact	N55_122	en	plural_status	override	not_applicable	281	Shinto	uncountable
+yes	set_fact	N55_122	en	number_type	regular	singulare_tantum	281	Shinto	uncountable
+yes	set_fact	N55_154	en	plural_status	regular	not_applicable	299	immigration	uncountable
+yes	set_fact	N55_154	en	number_type	regular	singulare_tantum	299	immigration	uncountable
+yes	delete_form	N55_154	en	noun/en_plural	immigrations		299	immigration	uncountable
+yes	delete_form	N55_154	en	noun/en_possessive_plural	immigrations'		299	immigration	uncountable
+yes	set_fact	N56_095	en	plural_status	regular	not_applicable	249	country	uncountable
+yes	set_fact	N56_095	en	number_type	regular	singulare_tantum	249	country	uncountable
+yes	delete_form	N56_095	en	noun/en_plural	countries		249	country	uncountable
+yes	delete_form	N56_095	en	noun/en_possessive_plural	countries'		249	country	uncountable
+yes	set_fact	N70_034	en	plural_status	regular	not_applicable	264	handball	uncountable
+yes	set_fact	N70_034	en	number_type	regular	singulare_tantum	264	handball	uncountable
+yes	delete_form	N70_034	en	noun/en_plural	handballs		264	handball	uncountable
+yes	delete_form	N70_034	en	noun/en_possessive_plural	handballs'		264	handball	uncountable
+yes	set_fact	N76_012	en	plural_status	regular	not_applicable	275	interest	uncountable
+yes	set_fact	N76_012	en	number_type	regular	singulare_tantum	275	interest	uncountable
+yes	delete_form	N76_012	en	noun/en_plural	interests		275	interest	uncountable
+yes	delete_form	N76_012	en	noun/en_possessive_plural	interests'		275	interest	uncountable
+yes	set_fact	N76_013	en	plural_status	regular	not_applicable	274	pay	uncountable
+yes	set_fact	N76_013	en	number_type	regular	singulare_tantum	274	pay	uncountable
+yes	delete_form	N76_013	en	noun/en_plural	pays		274	pay	uncountable
+yes	delete_form	N76_013	en	noun/en_possessive_plural	pays'		274	pay	uncountable
+yes	set_fact	N76_031	en	plural_status	regular	not_applicable	221	capital	uncountable
+yes	set_fact	N76_031	en	number_type	regular	singulare_tantum	221	capital	uncountable
+yes	delete_form	N76_031	en	noun/en_plural	capitals		221	capital	uncountable
+yes	delete_form	N76_031	en	noun/en_possessive_plural	capitals'		221	capital	uncountable
+yes	set_fact	N80_017	en	plural_status	regular	not_applicable	219	thunder	uncountable
+yes	set_fact	N80_017	en	number_type	regular	singulare_tantum	219	thunder	uncountable
+yes	delete_form	N80_017	en	noun/en_plural	thunders		219	thunder	uncountable
+yes	delete_form	N80_017	en	noun/en_possessive_plural	thunders'		219	thunder	uncountable
+yes	set_fact	N80_131	en	plural_status	regular	not_applicable	220	dark	uncountable
+yes	set_fact	N80_131	en	number_type	regular	singulare_tantum	220	dark	uncountable
+yes	delete_form	N80_131	en	noun/en_plural	darks		220	dark	uncountable
+yes	delete_form	N80_131	en	noun/en_possessive_plural	darks'		220	dark	uncountable
+yes	set_fact	N02_134	en	plural	poultry		278	poultry	uncountable
+yes	set_fact	N02_134	en	plural_status	override	not_applicable	278	poultry	uncountable
+yes	set_fact	N02_134	en	number_type	regular	singulare_tantum	278	poultry	uncountable
+yes	delete_form	N02_134	en	noun/en_plural	poultry		278	poultry	uncountable
+yes	delete_form	N02_134	en	noun/en_possessive_plural	poultry's		278	poultry	uncountable
+yes	set_fact	N03_222	en	plural_status	regular	not_applicable	223	taste	uncountable
+yes	set_fact	N03_222	en	number_type	regular	singulare_tantum	223	taste	uncountable
+yes	delete_form	N03_222	en	noun/en_plural	tastes		223	taste	uncountable
+yes	delete_form	N03_222	en	noun/en_possessive_plural	tastes'		223	taste	uncountable
+yes	set_fact	N06_060	en	plural_status	regular	not_applicable	279	garlic	uncountable
+yes	set_fact	N06_060	en	number_type	regular	singulare_tantum	279	garlic	uncountable
+yes	delete_form	N06_060	en	noun/en_plural	garlics		279	garlic	uncountable
+yes	delete_form	N06_060	en	noun/en_possessive_plural	garlics'		279	garlic	uncountable
+yes	set_fact	N06_063	en	plural_status	regular	not_applicable	279	spinach	uncountable
+yes	set_fact	N06_063	en	number_type	regular	singulare_tantum	279	spinach	uncountable
+yes	delete_form	N06_063	en	noun/en_plural	spinaches		279	spinach	uncountable
+yes	delete_form	N06_063	en	noun/en_possessive_plural	spinaches'		279	spinach	uncountable
+yes	set_fact	N06_068	en	plural_status	regular	not_applicable	279	celery	uncountable
+yes	set_fact	N06_068	en	number_type	regular	singulare_tantum	279	celery	uncountable
+yes	delete_form	N06_068	en	noun/en_plural	celeries		279	celery	uncountable
+yes	delete_form	N06_068	en	noun/en_possessive_plural	celeries'		279	celery	uncountable
+yes	set_fact	N06_074	en	plural_status	regular	not_applicable	279	bacon	uncountable
+yes	set_fact	N06_074	en	number_type	regular	singulare_tantum	279	bacon	uncountable
+yes	delete_form	N06_074	en	noun/en_plural	bacons		279	bacon	uncountable
+yes	delete_form	N06_074	en	noun/en_possessive_plural	bacons'		279	bacon	uncountable
+yes	set_fact	N06_221	en	plural_status	regular	not_applicable	278	hay	uncountable
+yes	set_fact	N06_221	en	number_type	regular	singulare_tantum	278	hay	uncountable
+yes	delete_form	N06_221	en	noun/en_plural	hays		278	hay	uncountable
+yes	delete_form	N06_221	en	noun/en_possessive_plural	hays'		278	hay	uncountable
+yes	set_fact	N17_087	en	plural_status	regular	not_applicable	275	sight	uncountable
+yes	set_fact	N17_087	en	number_type	regular	singulare_tantum	275	sight	uncountable
+yes	delete_form	N17_087	en	noun/en_plural	sights		275	sight	uncountable
+yes	delete_form	N17_087	en	noun/en_possessive_plural	sights'		275	sight	uncountable
+yes	set_fact	N17_095	en	plural_status	regular	not_applicable	275	care	uncountable
+yes	set_fact	N17_095	en	number_type	regular	singulare_tantum	275	care	uncountable
+yes	delete_form	N17_095	en	noun/en_plural	cares		275	care	uncountable
+yes	delete_form	N17_095	en	noun/en_possessive_plural	cares'		275	care	uncountable
+yes	set_fact	N17_119	en	plural_status	regular	not_applicable	270	authority	uncountable
+yes	set_fact	N17_119	en	number_type	regular	singulare_tantum	270	authority	uncountable
+yes	delete_form	N17_119	en	noun/en_plural	authorities		270	authority	uncountable
+yes	delete_form	N17_119	en	noun/en_possessive_plural	authorities'		270	authority	uncountable
+yes	set_fact	N17_198	en	plural_status	regular	not_applicable	280	trust	uncountable
+yes	set_fact	N17_198	en	number_type	regular	singulare_tantum	280	trust	uncountable
+yes	delete_form	N17_198	en	noun/en_plural	trusts		280	trust	uncountable
+yes	delete_form	N17_198	en	noun/en_possessive_plural	trusts'		280	trust	uncountable
+yes	set_fact	N17_248	en	plural_status	regular	not_applicable	274	credit	uncountable
+yes	set_fact	N17_248	en	number_type	regular	singulare_tantum	274	credit	uncountable
+yes	delete_form	N17_248	en	noun/en_plural	credits		274	credit	uncountable
+yes	delete_form	N17_248	en	noun/en_possessive_plural	credits'		274	credit	uncountable
+yes	set_fact	N17_261	en	plural_status	regular	not_applicable	274	insurance	uncountable
+yes	set_fact	N17_261	en	number_type	regular	singulare_tantum	274	insurance	uncountable
+yes	delete_form	N17_261	en	noun/en_plural	insurances		274	insurance	uncountable
+yes	delete_form	N17_261	en	noun/en_possessive_plural	insurances'		274	insurance	uncountable
+yes	set_fact	N17_271	en	plural_status	regular	not_applicable	270	respect	uncountable
+yes	set_fact	N17_271	en	number_type	regular	singulare_tantum	270	respect	uncountable
+yes	delete_form	N17_271	en	noun/en_plural	respects		270	respect	uncountable
+yes	delete_form	N17_271	en	noun/en_possessive_plural	respects'		270	respect	uncountable
+yes	set_fact	N17_288	en	plural_status	regular	not_applicable	221	support	uncountable
+yes	set_fact	N17_288	en	number_type	regular	singulare_tantum	221	support	uncountable
+yes	delete_form	N17_288	en	noun/en_plural	supports		221	support	uncountable
+yes	delete_form	N17_288	en	noun/en_possessive_plural	supports'		221	support	uncountable
+yes	set_fact	N19_209	en	plural_status	regular	not_applicable	222	significance	uncountable
+yes	set_fact	N19_209	en	number_type	regular	singulare_tantum	222	significance	uncountable
+yes	delete_form	N19_209	en	noun/en_plural	significances		222	significance	uncountable
+yes	delete_form	N19_209	en	noun/en_possessive_plural	significances'		222	significance	uncountable
+yes	set_fact	N24_100	en	plural_status	regular	not_applicable	290	melting	uncountable
+yes	set_fact	N24_100	en	number_type	regular	singulare_tantum	290	melting	uncountable
+yes	delete_form	N24_100	en	noun/en_plural	meltings		290	melting	uncountable
+yes	delete_form	N24_100	en	noun/en_possessive_plural	meltings'		290	melting	uncountable
+yes	set_fact	N25_034	en	plural_status	regular	not_applicable	220	noon	uncountable
+yes	set_fact	N25_034	en	number_type	regular	singulare_tantum	220	noon	uncountable
+yes	delete_form	N25_034	en	noun/en_plural	noons		220	noon	uncountable
+yes	delete_form	N25_034	en	noun/en_possessive_plural	noons'		220	noon	uncountable
+yes	set_fact	N25_044	en	plural_status	override	not_applicable	220	old age	uncountable
+yes	set_fact	N25_044	en	number_type	regular	singulare_tantum	220	old age	uncountable
+yes	set_fact	N25_059	en	plural_status	regular	not_applicable	220	midday	uncountable
+yes	set_fact	N25_059	en	number_type	regular	singulare_tantum	220	midday	uncountable
+yes	delete_form	N25_059	en	noun/en_plural	middays		220	midday	uncountable
+yes	delete_form	N25_059	en	noun/en_possessive_plural	middays'		220	midday	uncountable
+yes	set_fact	N25_150	en	plural_status	regular	not_applicable	220	nightfall	uncountable
+yes	set_fact	N25_150	en	number_type	regular	singulare_tantum	220	nightfall	uncountable
+yes	delete_form	N25_150	en	noun/en_plural	nightfalls		220	nightfall	uncountable
+yes	delete_form	N25_150	en	noun/en_possessive_plural	nightfalls'		220	nightfall	uncountable
+yes	set_fact	N41_055	en	plural	customer services		266	customer service	uncountable
+yes	set_fact	N41_055	en	plural_status	override	not_applicable	266	customer service	uncountable
+yes	set_fact	N41_055	en	number_type	regular	singulare_tantum	266	customer service	uncountable
+yes	set_fact	N41_355	en	plural_status	regular	not_applicable	264	charity	uncountable
+yes	set_fact	N41_355	en	number_type	regular	singulare_tantum	264	charity	uncountable
+yes	delete_form	N41_355	en	noun/en_plural	charities		264	charity	uncountable
+yes	delete_form	N41_355	en	noun/en_possessive_plural	charities'		264	charity	uncountable
+yes	set_fact	N41_487	en	plural_status	regular	not_applicable	296	business	uncountable
+yes	set_fact	N41_487	en	number_type	regular	singulare_tantum	296	business	uncountable
+yes	delete_form	N41_487	en	noun/en_plural	businesses		296	business	uncountable
+yes	delete_form	N41_487	en	noun/en_possessive_plural	businesses'		296	business	uncountable
+yes	set_fact	N44_018	en	plural_status	regular	not_applicable	204	ammunition	uncountable
+yes	set_fact	N44_018	en	number_type	regular	singulare_tantum	204	ammunition	uncountable
+yes	delete_form	N44_018	en	noun/en_plural	ammunitions		204	ammunition	uncountable
+yes	delete_form	N44_018	en	noun/en_possessive_plural	ammunitions'		204	ammunition	uncountable
+yes	set_fact	N50_256	en	plural_status	regular	not_applicable	223	handwriting	uncountable
+yes	set_fact	N50_256	en	number_type	regular	singulare_tantum	223	handwriting	uncountable
+yes	delete_form	N50_256	en	noun/en_plural	handwritings		223	handwriting	uncountable
+yes	delete_form	N50_256	en	noun/en_possessive_plural	handwritings'		223	handwriting	uncountable
+yes	set_fact	N54_353	en	plural_status	regular	not_applicable	222	shelter	uncountable
+yes	set_fact	N54_353	en	number_type	regular	singulare_tantum	222	shelter	uncountable
+yes	delete_form	N54_353	en	noun/en_plural	shelters		222	shelter	uncountable
+yes	delete_form	N54_353	en	noun/en_possessive_plural	shelters'		222	shelter	uncountable
+yes	set_fact	N54_354	en	plural_status	regular	not_applicable	222	survival	uncountable
+yes	set_fact	N54_354	en	number_type	regular	singulare_tantum	222	survival	uncountable
+yes	delete_form	N54_354	en	noun/en_plural	survivals		222	survival	uncountable
+yes	delete_form	N54_354	en	noun/en_possessive_plural	survivals'		222	survival	uncountable
+yes	set_fact	N54_355	en	plural_status	regular	not_applicable	222	survival	uncountable
+yes	set_fact	N54_355	en	number_type	regular	singulare_tantum	222	survival	uncountable
+yes	delete_form	N54_355	en	noun/en_plural	survivals		222	survival	uncountable
+yes	delete_form	N54_355	en	noun/en_possessive_plural	survivals'		222	survival	uncountable
+yes	set_fact	N54_373	en	plural_status	regular	not_applicable	221	scope	uncountable
+yes	set_fact	N54_373	en	number_type	regular	singulare_tantum	221	scope	uncountable
+yes	delete_form	N54_373	en	noun/en_plural	scopes		221	scope	uncountable
+yes	delete_form	N54_373	en	noun/en_possessive_plural	scopes'		221	scope	uncountable
+yes	set_fact	N65_055	en	plural_status	regular	not_applicable	249	east	uncountable
+yes	set_fact	N65_055	en	number_type	regular	singulare_tantum	249	east	uncountable
+yes	delete_form	N65_055	en	noun/en_plural	easts		249	east	uncountable
+yes	delete_form	N65_055	en	noun/en_possessive_plural	easts'		249	east	uncountable
+yes	set_fact	N65_057	en	plural_status	regular	not_applicable	249	north	uncountable
+yes	set_fact	N65_057	en	number_type	regular	singulare_tantum	249	north	uncountable
+yes	delete_form	N65_057	en	noun/en_plural	norths		249	north	uncountable
+yes	delete_form	N65_057	en	noun/en_possessive_plural	norths'		249	north	uncountable
+yes	set_fact	N65_058	en	plural_status	regular	not_applicable	249	northeast	uncountable
+yes	set_fact	N65_058	en	number_type	regular	singulare_tantum	249	northeast	uncountable
+yes	delete_form	N65_058	en	noun/en_plural	northeasts		249	northeast	uncountable
+yes	delete_form	N65_058	en	noun/en_possessive_plural	northeasts'		249	northeast	uncountable
+yes	set_fact	N65_059	en	plural_status	regular	not_applicable	249	northwest	uncountable
+yes	set_fact	N65_059	en	number_type	regular	singulare_tantum	249	northwest	uncountable
+yes	delete_form	N65_059	en	noun/en_plural	northwests		249	northwest	uncountable
+yes	delete_form	N65_059	en	noun/en_possessive_plural	northwests'		249	northwest	uncountable
+yes	set_fact	N65_061	en	plural_status	regular	not_applicable	249	south	uncountable
+yes	set_fact	N65_061	en	number_type	regular	singulare_tantum	249	south	uncountable
+yes	delete_form	N65_061	en	noun/en_plural	souths		249	south	uncountable
+yes	delete_form	N65_061	en	noun/en_possessive_plural	souths'		249	south	uncountable
+yes	set_fact	N65_062	en	plural_status	regular	not_applicable	249	southeast	uncountable
+yes	set_fact	N65_062	en	number_type	regular	singulare_tantum	249	southeast	uncountable
+yes	delete_form	N65_062	en	noun/en_plural	southeasts		249	southeast	uncountable
+yes	delete_form	N65_062	en	noun/en_possessive_plural	southeasts'		249	southeast	uncountable
+yes	set_fact	N65_063	en	plural_status	regular	not_applicable	249	southwest	uncountable
+yes	set_fact	N65_063	en	number_type	regular	singulare_tantum	249	southwest	uncountable
+yes	delete_form	N65_063	en	noun/en_plural	southwests		249	southwest	uncountable
+yes	delete_form	N65_063	en	noun/en_possessive_plural	southwests'		249	southwest	uncountable
+yes	set_fact	N65_064	en	plural_status	regular	not_applicable	249	west	uncountable
+yes	set_fact	N65_064	en	number_type	regular	singulare_tantum	249	west	uncountable
+yes	delete_form	N65_064	en	noun/en_plural	wests		249	west	uncountable
+yes	delete_form	N65_064	en	noun/en_possessive_plural	wests'		249	west	uncountable
+yes	set_fact	N41_029	es	plural_status	regular	not_applicable	264	volleyball	uncountable
+yes	set_fact	N41_029	es	number_type	regular	singulare_tantum	264	volleyball	uncountable
+yes	delete_form	N41_029	es	noun/es_plural	voleiboles		264	volleyball	uncountable
+yes	set_fact	N19_209	es	plural_status	regular	not_applicable	222	significance	uncountable
+yes	set_fact	N19_209	es	number_type	regular	singulare_tantum	222	significance	uncountable
+yes	delete_form	N19_209	es	noun/es_plural	importancias		222	significance	uncountable
+yes	set_fact	N41_008	es	plural_status	regular	not_applicable	264	baking	uncountable
+yes	set_fact	N41_008	es	number_type	regular	singulare_tantum	264	baking	uncountable
+yes	delete_form	N41_008	es	noun/es_plural	reposterías		264	baking	uncountable
+yes	set_fact	N41_030	es	plural_status	override	not_applicable	264	golf	uncountable
+yes	set_fact	N41_030	es	number_type	regular	singulare_tantum	264	golf	uncountable
+yes	delete_form	N41_030	es	noun/es_plural	golfes		264	golf	uncountable
+yes	set_fact	N41_034	es	plural_status	override	not_applicable	260	hockey	uncountable
+yes	set_fact	N41_034	es	number_type	regular	singulare_tantum	260	hockey	uncountable
+yes	delete_form	N41_034	es	noun/es_plural	hockeys		260	hockey	uncountable
+yes	set_fact	N41_035	es	plural_status	override	not_applicable	264	rugby	uncountable
+yes	set_fact	N41_035	es	number_type	regular	singulare_tantum	264	rugby	uncountable
+yes	delete_form	N41_035	es	noun/es_plural	rugby		264	rugby	uncountable
+yes	set_fact	N41_036	es	plural_status	override	not_applicable	264	cricket	uncountable
+yes	set_fact	N41_036	es	number_type	regular	singulare_tantum	264	cricket	uncountable
+yes	delete_form	N41_036	es	noun/es_plural	críquets		264	cricket	uncountable
+yes	set_fact	N70_034	es	plural_status	regular	not_applicable	264	handball	uncountable
+yes	set_fact	N70_034	es	number_type	regular	singulare_tantum	264	handball	uncountable
+yes	delete_form	N70_034	es	noun/es_plural	balonmanos		264	handball	uncountable
+yes	set_fact	N55_113	es	plural_status	override	not_applicable	281	Islam	uncountable
+yes	set_fact	N55_113	es	number_type	regular	singulare_tantum	281	Islam	uncountable
+yes	delete_form	N55_113	es	noun/es_plural	islames		281	Islam	uncountable
+yes	set_fact	N25_043	es	plural_status	override	not_applicable	220	middle age	uncountable
+yes	set_fact	N25_043	es	number_type	regular	singulare_tantum	220	middle age	uncountable
+yes	delete_form	N25_043	es	noun/es_plural	medianas edades		220	middle age	uncountable
+yes	set_fact	N41_055	es	plural_status	override	not_applicable	266	customer service	no plural stored
+yes	delete_form	N41_055	es	noun/es_plural	atenciones al cliente		266	customer service	no plural stored
+yes	set_fact	N19_209	fr	plural_status	regular	not_applicable	222	significance	uncountable
+yes	set_fact	N19_209	fr	number_type	regular	singulare_tantum	222	significance	uncountable
+yes	delete_form	N19_209	fr	noun/fr_plural	importances		222	significance	uncountable
+yes	set_fact	N41_029	fr	plural_status	regular	not_applicable	264	volleyball	uncountable
+yes	set_fact	N41_029	fr	number_type	regular	singulare_tantum	264	volleyball	uncountable
+yes	delete_form	N41_029	fr	noun/fr_plural	volleyballs		264	volleyball	uncountable
+yes	set_fact	N41_034	fr	plural_status	regular	not_applicable	260	hockey	uncountable
+yes	set_fact	N41_034	fr	number_type	regular	singulare_tantum	260	hockey	uncountable
+yes	delete_form	N41_034	fr	noun/fr_plural	hockeys		260	hockey	uncountable
+yes	set_fact	N41_035	fr	plural	rugby		264	rugby	uncountable
+yes	set_fact	N41_035	fr	plural_status	override	not_applicable	264	rugby	uncountable
+yes	set_fact	N41_035	fr	number_type	regular	singulare_tantum	264	rugby	uncountable
+yes	delete_form	N41_035	fr	noun/fr_plural	rugby		264	rugby	uncountable
+yes	set_fact	N41_036	fr	plural_status	regular	not_applicable	264	cricket	uncountable
+yes	set_fact	N41_036	fr	number_type	regular	singulare_tantum	264	cricket	uncountable
+yes	delete_form	N41_036	fr	noun/fr_plural	crickets		264	cricket	uncountable
+yes	set_fact	N54_148	fr	plural_status	regular	not_applicable	296	unemployment	uncountable
+yes	set_fact	N54_148	fr	number_type	regular	singulare_tantum	296	unemployment	uncountable
+yes	delete_form	N54_148	fr	noun/fr_plural	chômages		296	unemployment	uncountable
+yes	set_fact	N17_263	lt	number_type	regular	singulare_tantum	275	living	uncountable
+yes	delete_form	N17_263	lt	noun/lt_accusative_plural	pragyvenimus		275	living	uncountable
+yes	delete_form	N17_263	lt	noun/lt_dative_plural	pragyvenimams		275	living	uncountable
+yes	delete_form	N17_263	lt	noun/lt_genitive_plural	pragyvenimų		275	living	uncountable
+yes	delete_form	N17_263	lt	noun/lt_instrumental_plural	pragyvenimais		275	living	uncountable
+yes	delete_form	N17_263	lt	noun/lt_locative_plural	pragyvenimuose		275	living	uncountable
+yes	delete_form	N17_263	lt	noun/lt_nominative_plural	pragyvenimai		275	living	uncountable
+yes	delete_form	N17_263	lt	noun/lt_vocative_plural	pragyvenimai		275	living	uncountable
+yes	set_fact	N19_069	lt	number_type	regular	singulare_tantum	222	resolve	uncountable
+yes	delete_form	N19_069	lt	noun/lt_accusative_plural	ryžtus		222	resolve	uncountable
+yes	delete_form	N19_069	lt	noun/lt_dative_plural	ryžtams		222	resolve	uncountable
+yes	delete_form	N19_069	lt	noun/lt_genitive_plural	ryžtų		222	resolve	uncountable
+yes	delete_form	N19_069	lt	noun/lt_instrumental_plural	ryžtais		222	resolve	uncountable
+yes	delete_form	N19_069	lt	noun/lt_locative_plural	ryžtuose		222	resolve	uncountable
+yes	delete_form	N19_069	lt	noun/lt_nominative_plural	ryžtai		222	resolve	uncountable
+yes	delete_form	N19_069	lt	noun/lt_vocative_plural	ryžtai		222	resolve	uncountable
+yes	set_fact	N41_008	lt	number_type	regular	singulare_tantum	264	baking	uncountable
+yes	delete_form	N41_008	lt	noun/lt_accusative_plural	kepimus		264	baking	uncountable
+yes	delete_form	N41_008	lt	noun/lt_dative_plural	kepimams		264	baking	uncountable
+yes	delete_form	N41_008	lt	noun/lt_genitive_plural	kepimų		264	baking	uncountable
+yes	delete_form	N41_008	lt	noun/lt_instrumental_plural	kepimais		264	baking	uncountable
+yes	delete_form	N41_008	lt	noun/lt_locative_plural	kepimuose		264	baking	uncountable
+yes	delete_form	N41_008	lt	noun/lt_nominative_plural	kepimai		264	baking	uncountable
+yes	delete_form	N41_008	lt	noun/lt_vocative_plural	kepimai		264	baking	uncountable
+yes	set_fact	N41_015	lt	number_type	regular	singulare_tantum	264	sports	uncountable
+yes	delete_form	N41_015	lt	noun/lt_accusative_plural	sportus		264	sports	uncountable
+yes	delete_form	N41_015	lt	noun/lt_dative_plural	sportams		264	sports	uncountable
+yes	delete_form	N41_015	lt	noun/lt_genitive_plural	sportų		264	sports	uncountable
+yes	delete_form	N41_015	lt	noun/lt_instrumental_plural	sportais		264	sports	uncountable
+yes	delete_form	N41_015	lt	noun/lt_locative_plural	sportuose		264	sports	uncountable
+yes	delete_form	N41_015	lt	noun/lt_nominative_plural	sportai		264	sports	uncountable
+yes	delete_form	N41_015	lt	noun/lt_vocative_plural	sportai		264	sports	uncountable
+yes	set_fact	N41_029	lt	number_type	regular	singulare_tantum	264	volleyball	uncountable
+yes	delete_form	N41_029	lt	noun/lt_accusative_plural	tinklinius		264	volleyball	uncountable
+yes	delete_form	N41_029	lt	noun/lt_dative_plural	tinkliniams		264	volleyball	uncountable
+yes	delete_form	N41_029	lt	noun/lt_genitive_plural	tinklinių		264	volleyball	uncountable
+yes	delete_form	N41_029	lt	noun/lt_instrumental_plural	tinkliniais		264	volleyball	uncountable
+yes	delete_form	N41_029	lt	noun/lt_locative_plural	tinkliniuose		264	volleyball	uncountable
+yes	delete_form	N41_029	lt	noun/lt_nominative_plural	tinkliniai		264	volleyball	uncountable
+yes	delete_form	N41_029	lt	noun/lt_vocative_plural	tinkliniai		264	volleyball	uncountable
+yes	set_fact	N41_035	lt	number_type	regular	singulare_tantum	264	rugby	uncountable
+yes	delete_form	N41_035	lt	noun/lt_accusative_plural	regbius		264	rugby	uncountable
+yes	delete_form	N41_035	lt	noun/lt_dative_plural	regbiams		264	rugby	uncountable
+yes	delete_form	N41_035	lt	noun/lt_genitive_plural	regbių		264	rugby	uncountable
+yes	delete_form	N41_035	lt	noun/lt_instrumental_plural	regbiais		264	rugby	uncountable
+yes	delete_form	N41_035	lt	noun/lt_locative_plural	regbiuose		264	rugby	uncountable
+yes	delete_form	N41_035	lt	noun/lt_nominative_plural	regbiai		264	rugby	uncountable
+yes	delete_form	N41_035	lt	noun/lt_vocative_plural	regbiai		264	rugby	uncountable
+yes	set_fact	N41_052	lt	number_type	regular	singulare_tantum	260	waiting	uncountable
+yes	delete_form	N41_052	lt	noun/lt_accusative_plural	laukimus		260	waiting	uncountable
+yes	delete_form	N41_052	lt	noun/lt_dative_plural	laukimams		260	waiting	uncountable
+yes	delete_form	N41_052	lt	noun/lt_genitive_plural	laukimų		260	waiting	uncountable
+yes	delete_form	N41_052	lt	noun/lt_instrumental_plural	laukimais		260	waiting	uncountable
+yes	delete_form	N41_052	lt	noun/lt_locative_plural	laukimuose		260	waiting	uncountable
+yes	delete_form	N41_052	lt	noun/lt_nominative_plural	laukimai		260	waiting	uncountable
+yes	delete_form	N41_052	lt	noun/lt_vocative_plural	laukimai		260	waiting	uncountable
+yes	set_fact	N41_068	lt	number_type	regular	singulare_tantum	266	ballet	uncountable
+yes	delete_form	N41_068	lt	noun/lt_accusative_plural	baletus		266	ballet	uncountable
+yes	delete_form	N41_068	lt	noun/lt_dative_plural	baletams		266	ballet	uncountable
+yes	delete_form	N41_068	lt	noun/lt_genitive_plural	baletų		266	ballet	uncountable
+yes	delete_form	N41_068	lt	noun/lt_instrumental_plural	baletais		266	ballet	uncountable
+yes	delete_form	N41_068	lt	noun/lt_locative_plural	baletuose		266	ballet	uncountable
+yes	delete_form	N41_068	lt	noun/lt_nominative_plural	baletai		266	ballet	uncountable
+yes	delete_form	N41_068	lt	noun/lt_vocative_plural	baletai		266	ballet	uncountable
+yes	set_fact	N41_093	lt	number_type	regular	singulare_tantum	264	provision	uncountable
+yes	delete_form	N41_093	lt	noun/lt_accusative_plural	aprūpinimus		264	provision	uncountable
+yes	delete_form	N41_093	lt	noun/lt_dative_plural	aprūpinimams		264	provision	uncountable
+yes	delete_form	N41_093	lt	noun/lt_genitive_plural	aprūpinimų		264	provision	uncountable
+yes	delete_form	N41_093	lt	noun/lt_instrumental_plural	aprūpinimais		264	provision	uncountable
+yes	delete_form	N41_093	lt	noun/lt_locative_plural	aprūpinimuose		264	provision	uncountable
+yes	delete_form	N41_093	lt	noun/lt_nominative_plural	aprūpinimai		264	provision	uncountable
+yes	delete_form	N41_093	lt	noun/lt_vocative_plural	aprūpinimai		264	provision	uncountable
+yes	set_fact	N41_192	lt	number_type	regular	singulare_tantum	223	packing	uncountable
+yes	set_fact	N41_279	lt	number_type	regular	singulare_tantum	264	revision	uncountable
+yes	delete_form	N41_279	lt	noun/lt_accusative_plural	kartojimus		264	revision	uncountable
+yes	delete_form	N41_279	lt	noun/lt_dative_plural	kartojimams		264	revision	uncountable
+yes	delete_form	N41_279	lt	noun/lt_genitive_plural	kartojimų		264	revision	uncountable
+yes	delete_form	N41_279	lt	noun/lt_instrumental_plural	kartojimais		264	revision	uncountable
+yes	delete_form	N41_279	lt	noun/lt_locative_plural	kartojimuose		264	revision	uncountable
+yes	delete_form	N41_279	lt	noun/lt_nominative_plural	kartojimai		264	revision	uncountable
+yes	delete_form	N41_279	lt	noun/lt_vocative_plural	kartojimai		264	revision	uncountable
+yes	set_fact	N54_299	lt	number_type	regular	singulare_tantum	222	rush	uncountable
+yes	delete_form	N54_299	lt	noun/lt_accusative_plural	skubas		222	rush	uncountable
+yes	delete_form	N54_299	lt	noun/lt_dative_plural	skuboms		222	rush	uncountable
+yes	delete_form	N54_299	lt	noun/lt_genitive_plural	skubų		222	rush	uncountable
+yes	delete_form	N54_299	lt	noun/lt_instrumental_plural	skubomis		222	rush	uncountable
+yes	delete_form	N54_299	lt	noun/lt_locative_plural	skubose		222	rush	uncountable
+yes	delete_form	N54_299	lt	noun/lt_nominative_plural	skubos		222	rush	uncountable
+yes	delete_form	N54_299	lt	noun/lt_vocative_plural	skubos		222	rush	uncountable
+yes	set_fact	N54_355	lt	number_type	regular	singulare_tantum	222	survival	uncountable
+yes	delete_form	N54_355	lt	noun/lt_accusative_plural	išlikimus		222	survival	uncountable
+yes	delete_form	N54_355	lt	noun/lt_dative_plural	išlikimams		222	survival	uncountable
+yes	delete_form	N54_355	lt	noun/lt_genitive_plural	išlikimų		222	survival	uncountable
+yes	delete_form	N54_355	lt	noun/lt_instrumental_plural	išlikimais		222	survival	uncountable
+yes	delete_form	N54_355	lt	noun/lt_locative_plural	išlikimuose		222	survival	uncountable
+yes	delete_form	N54_355	lt	noun/lt_nominative_plural	išlikimai		222	survival	uncountable
+yes	delete_form	N54_355	lt	noun/lt_vocative_plural	išlikimai		222	survival	uncountable
+yes	set_fact	N70_034	lt	number_type	regular	singulare_tantum	264	handball	uncountable
+yes	delete_form	N70_034	lt	noun/lt_accusative_plural	rankinius		264	handball	uncountable
+yes	delete_form	N70_034	lt	noun/lt_dative_plural	rankiniams		264	handball	uncountable
+yes	delete_form	N70_034	lt	noun/lt_genitive_plural	rankinių		264	handball	uncountable
+yes	delete_form	N70_034	lt	noun/lt_instrumental_plural	rankiniais		264	handball	uncountable
+yes	delete_form	N70_034	lt	noun/lt_locative_plural	rankiniuose		264	handball	uncountable
+yes	delete_form	N70_034	lt	noun/lt_nominative_plural	rankiniai		264	handball	uncountable
+yes	delete_form	N70_034	lt	noun/lt_vocative_plural	rankiniai		264	handball	uncountable
+yes	set_fact	N73_040	lt	number_type	regular	singulare_tantum	233	Irish	uncountable
+yes	sync_forms	N01_279	lt				223	thief	form rules corrected
+yes	sync_forms	N17_099	lt				274	case	form rules corrected
+yes	sync_forms	N17_319	lt				270	instance	form rules corrected
+yes	sync_forms	A05_156	fr				320	single	form rules corrected

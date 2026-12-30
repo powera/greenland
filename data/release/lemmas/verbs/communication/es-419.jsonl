@@ -5,6 +5,7 @@
 {"guid": "V09_006", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "dicho"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_009", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "susurrado"}]}
 {"guid": "V09_012", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "anunciado"}]}
+{"guid": "V09_014", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "describir", "is_base_form": true}]}
 {"guid": "V09_021", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "traducido"}]}
 {"guid": "V09_022", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "cantado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_026", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "enviado"}]}
@@ -18,7 +19,6 @@
 {"guid": "V09_117", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "predicho"}]}
 {"guid": "V09_121", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "rechazado"}]}
 {"guid": "V09_122", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "aconsejado"}]}
-{"guid": "V09_138", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "reconocido"}]}
 {"guid": "V09_140", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "remitido"}]}
 {"guid": "V09_141", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "pedido"}]}
 {"guid": "V09_144", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "representado"}]}
@@ -27,7 +27,6 @@
 {"guid": "V09_154", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "informado"}]}
 {"guid": "V09_155", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "mostrado"}]}
 {"guid": "V09_161", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "actuado"}]}
-{"guid": "V09_162", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "conseguido"}]}
 {"guid": "V09_164", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "opuesto"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
 {"guid": "V09_168", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "contactado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_169", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "propuesto"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -35,7 +34,7 @@
 {"guid": "V09_171", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "cuestionado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_172", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "disculpado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
 {"guid": "V09_173", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "insultado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V09_174", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "reenviado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V09_174", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "reenviar", "is_base_form": true}], "grammar_facts": [{"fact_type": "past_participle", "fact_value": "reenviado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_176", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "estrenado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_177", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "bendecido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_178", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "bendecido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -47,7 +46,6 @@
 {"guid": "V09_184", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "propuesto"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_185", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "matizado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_186", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "arruinado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V09_187", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "maldecido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_188", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "jurado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_189", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "asegurado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_190", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "comprometido"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
@@ -68,7 +66,7 @@
 {"guid": "V09_209", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "confesado"}, {"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}]}
 {"guid": "V09_210", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "confesado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_211", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "confesado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
-{"guid": "V09_215", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "descrito"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V09_215", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "describir", "is_base_form": true}], "grammar_facts": [{"fact_type": "past_participle", "fact_value": "descrito"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_217", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "pronunciado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_218", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "iniciado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_219", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "murmurado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -119,7 +117,7 @@
 {"guid": "V09_269", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "elaborado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_270", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "exhibido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_271", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "encuestado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V09_272", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "asentido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V09_272", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "asentir", "is_base_form": true}], "grammar_facts": [{"fact_type": "past_participle", "fact_value": "asentido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_273", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "enumerado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_274", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "coreado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V09_275", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "consultado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -134,7 +132,6 @@
 {"guid": "V09_307", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "afirmado"}]}
 {"guid": "V09_308", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "leído"}]}
 {"guid": "V09_309", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "cubierto"}]}
-{"guid": "V09_310", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "dirigido"}]}
 {"guid": "V09_314", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "contado"}]}
 {"guid": "V09_321", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "deletreado"}]}
 {"guid": "V09_322", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "llamado"}]}

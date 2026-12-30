@@ -49,7 +49,6 @@
 {"guid": "N35_101", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "measure_words", "fact_value": "个"}, {"fact_type": "measure_words_alternates", "fact_value": "名"}, {"fact_type": "measure_words_portions", "fact_value": "none"}]}
 {"guid": "N35_102", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "measure_words", "fact_value": "位"}, {"fact_type": "measure_words_alternates", "fact_value": "个"}, {"fact_type": "measure_words_portions", "fact_value": "none"}]}
 {"guid": "N35_103", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "measure_words", "fact_value": "个"}]}
-{"guid": "N35_104", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "measure_words", "fact_value": "个"}]}
 {"guid": "N35_105", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "measure_words", "fact_value": "位"}]}
 {"guid": "N35_106", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "measure_words", "fact_value": "个"}]}
 {"guid": "N35_107", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}]}

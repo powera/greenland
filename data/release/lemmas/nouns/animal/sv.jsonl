@@ -112,7 +112,7 @@
 {"guid": "N02_187", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "uttrar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N02_188", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "igelkottar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N02_189", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "tvättbjörnar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
-{"guid": "N02_190", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "gepard­er"}, {"fact_type": "plural_status", "fact_value": "override"}]}
+{"guid": "N02_190", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "override"}, {"fact_type": "plural", "fact_value": "geparder"}]}
 {"guid": "N02_191", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "koalor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N02_192", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hamstrar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N02_193", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "renar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
