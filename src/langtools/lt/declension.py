@@ -56,7 +56,7 @@ _HARD_GENITIVE_PLURAL: Set[str] = {
 
 # Masculine nouns that decline like the feminine -is class, but with a dative
 # in -iui: žvėries, žvėrys, žvėriui.
-_MASCULINE_I_STEMS: Set[str] = {"debesis", "žvėris"}
+_MASCULINE_I_STEMS: Set[str] = {"debesis", "vagis", "žvėris"}
 
 # -jas nouns that are not agents take -yje in the locative: vėjyje.
 _JAS_LOCATIVE_YJE: Set[str] = {"kraujas", "vėjas"}
@@ -319,8 +319,13 @@ def _join(stem: str, palatalized_stem: str, suffix: str) -> str:
     that is itself the ending's vowel does not: "dviratis", "dvirati",
     "nakties", "naktie" and "naktimi" keep their t.  The suffix itself is the
     condition, so no per-class table is needed.
+
+    A stem in -j is already soft, so that softening "i" is not written:
+    atvejis gives atvejo, atvejai, not *atvejio, *atvejiai.
     """
     if len(suffix) > 1 and suffix[0] == "i" and suffix[1] in _BACK_VOWELS:
+        if stem.endswith("j"):
+            return stem + suffix[1:]
         return palatalized_stem + suffix
     return stem + suffix
 

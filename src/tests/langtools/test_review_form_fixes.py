@@ -68,6 +68,17 @@ def test_lithuanian_non_adjectives_are_declined() -> None:
             },
         ),
         ("brolis", "masculine", {"genitive_singular": "brolio", "nominative_plural": "broliai"}),
+        ("vagis", "masculine", {"genitive_singular": "vagies", "nominative_plural": "vagys"}),
+        (
+            "atvejis",
+            "masculine",
+            {
+                "genitive_singular": "atvejo",
+                "dative_singular": "atvejui",
+                "nominative_plural": "atvejai",
+                "genitive_plural": "atvejų",
+            },
+        ),
     ],
 )
 def test_lithuanian_i_stems(noun: str, gender: str, expected: Dict[str, str]) -> None:
@@ -92,6 +103,12 @@ def test_lithuanian_third_person_future() -> None:
 )
 def test_french_acute_stems(verb: str, expected: Dict[str, str]) -> None:
     _check(conjugate_fr(verb), expected)
+
+
+def test_french_seul_and_decongeler() -> None:
+    _check(fr_adjective("seul"), {"singular_f": "seule", "plural_f": "seules"})
+    _check(fr_adjective("nul"), {"singular_f": "nulle"})
+    _check(conjugate_fr("décongeler"), {"3s_present": "décongèle"})
 
 
 def test_spanish_monosyllabic_forms_have_no_accent() -> None:

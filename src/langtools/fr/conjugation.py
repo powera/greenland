@@ -77,6 +77,7 @@ _ER_E_GRAVE_EXCEPTIONS = {
     # -eler
     "geler",
     "congeler",
+    "décongeler",
     "dégeler",
     "surgeler",
     "regeler",

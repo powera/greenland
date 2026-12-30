@@ -138,6 +138,9 @@ def _feminine(singular_m: str) -> Optional[str]:
         return singular_m[:-1] + "ve"
     if singular_m.endswith("e"):
         return singular_m
+    if singular_m.endswith("eul"):
+        # seul / seule, unlike nul / nulle.
+        return singular_m + "e"
     if singular_m.endswith(("el", "eil", "ul", "en", "on")):
         return singular_m + singular_m[-1] + "e"
     if singular_m.endswith("et"):
