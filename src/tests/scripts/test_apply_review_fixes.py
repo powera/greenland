@@ -9,6 +9,7 @@ from sqlalchemy.orm import Session
 
 from scripts.apply_review_fixes import ALREADY, APPLIED, CHANGED, REJECTED, apply_rows
 from storage.crud.grammar_fact import add_grammar_fact, get_grammar_fact_value
+from storage.crud.lemma_fact import add_lemma_fact, get_lemma_fact_value
 from storage.crud.uncertain_llm_result import get_uncertain_llm_result
 from storage.models.schema import Base, DerivativeForm, Lemma, LemmaTranslation
 from storage.models.uncertain_llm_result import TOPIC_TRANSLATION
@@ -129,3 +130,12 @@ def test_not_comparable_replaces_degrees_with_a_status(session: Session) -> None
     assert get_grammar_fact_value(session, lemma.id, "lt", "comparative") is None
     status = get_grammar_fact_value(session, lemma.id, "lt", "comparative_status")
     assert status == "not_applicable"
+
+
+def test_empty_value_deletes_a_concept_fact(session: Session) -> None:
+    lemma = session.query(Lemma).one()
+    add_lemma_fact(session, lemma.id, "individuation", "collection")
+    row = _row("set_concept_fact", "collection", "", "individuation")
+    assert apply_rows(session, [row]) == {APPLIED: 1}
+    assert get_lemma_fact_value(session, lemma.id, "individuation") is None
+    assert apply_rows(session, [row]) == {ALREADY: 1}

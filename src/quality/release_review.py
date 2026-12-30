@@ -626,6 +626,11 @@ def _letters(text: str) -> str:
     return strip_accents(text).replace(" ", "").lower()
 
 
+def is_respelling(old: str, new: str) -> bool:
+    """Whether *new* is the same word, so that its facts stay as they were."""
+    return _letters(old) == _letters(new)
+
+
 class FixBuilder:
     """Turns confirmed findings into rows for ``apply_review_fixes.py``."""
 
@@ -693,8 +698,11 @@ class FixBuilder:
                     note=follows,
                 )
 
-    def add(self, merged: Row, translation_fixed: bool) -> None:
-        """Add the row(s) for one confirmed finding, if it is a data fix."""
+    def add(self, merged: Row, translation_replaced: bool) -> None:
+        """Add the row(s) for one confirmed finding, if it is a data fix.
+
+        ``translation_replaced`` says that another word takes this one's place.
+        """
         lemma = get_lemma_by_guid(self.session, merged["guid"])
         if lemma is None:
             return
@@ -709,12 +717,10 @@ class FixBuilder:
                 self._add(merged, "set_definition", ready=ready, old=old, new=new)
         elif field == "translation":
             if current and new and new != DELETE:
-                # A typo leaves the word, and so its facts, as they were.
-                same_word = _letters(old) == _letters(new)
-                action = "respell_translation" if same_word else "set_translation"
+                action = "respell_translation" if is_respelling(old, new) else "set_translation"
                 self._add(merged, action, ready=ready, old=old, new=new)
-        elif translation_fixed:
-            return  # Changing the translation clears the old word's facts and forms.
+        elif translation_replaced:
+            return  # Replacing the translation clears the old word's facts and forms.
         elif field in COMPARISON_FIELDS and new in (DELETE, NOT_APPLICABLE):
             if merged["language"] == ENGLISH:
                 # English builds its degrees from gradability, so nothing is
@@ -849,16 +855,20 @@ def merge(session: Session, work_dir: Path, output: Path) -> Tuple[List[Row], Li
         session, [item for item in items if item["id"] not in controls], verdicts
     )
     confirmed = [row for row in merged if row["verdict"] == "agree"]
-    retranslated = {
+    # A respelling keeps the word's facts, and an agreed deletion writes no row,
+    # so neither makes the other findings about the word redundant.
+    replaced = {
         (row["guid"], row["language"])
         for row in confirmed
         if row["field"] == "translation"
         and row["in_database_now"] == "yes"
-        and row["fix_reviewer_1"] == row["fix_reviewer_2"] != ""
+        and row["fix_reviewer_1"] == row["fix_reviewer_2"]
+        and row["fix_reviewer_2"] not in ("", DELETE)
+        and not is_respelling(row["current_value"], row["fix_reviewer_2"])
     }
     builder = FixBuilder(session)
     for row in confirmed:
-        builder.add(row, (row["guid"], row["language"]) in retranslated)
+        builder.add(row, (row["guid"], row["language"]) in replaced)
     fixes = builder.finish()
 
     findings_path = output.with_name(output.name + "_findings.tsv")
