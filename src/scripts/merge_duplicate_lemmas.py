@@ -18,6 +18,9 @@ tombstoned, its sentences and audio move to the kept one, and its translations
 become synonyms where they differ.  It refuses a pair with fewer than three
 translations in common.  The kept lemma keeps its own definition and level, so
 choose the direction accordingly.
+
+``--execute`` refuses to start unless the server uses the database this script
+reads and backs up; otherwise the backup could not undo the merges.
 """
 
 import argparse
@@ -25,6 +28,7 @@ import csv
 import sys
 from pathlib import Path
 from typing import Dict, List, Optional, Sequence
+from urllib.parse import urlsplit
 
 if str(Path(__file__).parent.parent) not in sys.path:
     sys.path.insert(0, str(Path(__file__).parent.parent))
@@ -33,12 +37,13 @@ import requests
 from sqlalchemy.orm import Session
 
 from storage.backend import DataSourceConfig, create_session
-from storage.backup import create_backup
+from storage.backup import create_backup, database_path
 from storage.crud.lemma import get_lemma_by_guid
 from storage.models.schema import Lemma
 from storage.translation_helpers import get_all_translations
 
 DEFAULT_URL = "http://localhost:5555"
+LOCAL_HOSTS = {"localhost", "127.0.0.1", "::1"}
 MIN_MATCHING_TRANSLATIONS = 3
 REQUIRED_COLUMNS = {"apply", "keep_guid", "remove_guid"}
 
@@ -107,6 +112,24 @@ def describe(session: Session, row: Dict[str, str]) -> None:
         print(f"  new synonyms: {'; '.join(synonyms)}")
 
 
+def find_server_problem(base_url: str, database: Path) -> Optional[str]:
+    """Why a backup of *database* would not cover the server's merges, or None."""
+    if urlsplit(base_url).hostname not in LOCAL_HOSTS:
+        return f"{base_url} is not on this machine, so its database cannot be backed up here"
+    try:
+        response = requests.get(f"{base_url}/settings/backend/info", timeout=10)
+        response.raise_for_status()
+        served = response.json().get("sqlite_path")
+    except (requests.RequestException, ValueError) as error:
+        return f"cannot tell which database {base_url} uses: {error}"
+    if not served:
+        return f"{base_url} does not use a SQLite database"
+    # A relative path depends on the server's working directory, which is unknown.
+    if not Path(served).is_absolute() or Path(served).resolve() != database:
+        return f"{base_url} uses {served}, but the backup would be of {database}"
+    return None
+
+
 def merge(base_url: str, row: Dict[str, str]) -> bool:
     response = requests.post(
         f"{base_url}/api/v1/lemma/{row['keep_guid']}/merge-synonym/{row['remove_guid']}",
@@ -142,8 +165,14 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     if not approved:
         print("No row is marked yes.")
         return 0
-    print("Backup:", create_backup(DataSourceConfig(), "merge-duplicates"))
-    merged = sum([merge(args.url, row) for row in approved])
+    config = DataSourceConfig()
+    base_url = args.url.rstrip("/")
+    problem = find_server_problem(base_url, database_path(config))
+    if problem:
+        print(f"Nothing was changed: {problem}")
+        return 1
+    print("Backup:", create_backup(config, "merge-duplicates"))
+    merged = sum([merge(base_url, row) for row in approved])
     print(f"{merged} of {len(approved)} merged.")
     return 0 if merged == len(approved) else 1
 

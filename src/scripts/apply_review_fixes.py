@@ -29,7 +29,8 @@ english / note for the reader.  Actions:
   was no fact, an empty ``new_value`` deletes it.
 * ``not_comparable`` -- drops the comparative and superlative and marks both
   ``not_applicable``.
-* ``set_concept_fact`` -- a language-independent lemma fact (individuation, ...).
+* ``set_concept_fact`` -- a language-independent lemma fact (individuation, ...);
+  empty values mean the same as for ``set_fact``.
 * ``delete_variant`` -- ``field`` is the variant kind, ``old_value`` its key.
 * ``delete_form`` -- ``field`` is the grammatical form, ``old_value`` its text.
 * ``sync_forms`` -- make the stored forms match what the rules build now.
@@ -61,7 +62,7 @@ from storage.crud.grammar_fact import (
     get_grammar_fact_value,
 )
 from storage.crud.lemma import get_lemma_by_guid, update_lemma
-from storage.crud.lemma_fact import add_lemma_fact, get_lemma_fact_value
+from storage.crud.lemma_fact import add_lemma_fact, delete_lemma_fact, get_lemma_fact_value
 from storage.crud.operation_log import log_entity_operation, log_translation_change
 from storage.crud.variant_form import delete_variant
 from storage.models.grammar_fact import GrammarFact
@@ -259,7 +260,9 @@ def _apply_row(session: Session, lemma: Lemma, row: Dict[str, str]) -> str:
             return REJECTED
         update_lemma(session, lemma.id, difficulty_level=level, source=SOURCE)
     elif action == "set_concept_fact":
-        if add_lemma_fact(session, lemma.id, field, new, notes="review fix") is None:
+        if not new:
+            delete_lemma_fact(session, lemma.id, field)
+        elif add_lemma_fact(session, lemma.id, field, new, notes="review fix") is None:
             return REJECTED
         _log_fact(session, lemma, "", field, current, new)
     else:

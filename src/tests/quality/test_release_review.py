@@ -4,7 +4,7 @@ import csv
 import json
 from collections.abc import Iterator
 from pathlib import Path
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Set
 
 import pytest
 from sqlalchemy import create_engine
@@ -152,3 +152,34 @@ def test_only_agreed_findings_on_real_data_become_fixes(
     with fixes_path.open(encoding="utf-8") as handle:
         assert REQUIRED_COLUMNS <= set(csv.DictReader(handle, delimiter="\t").fieldnames or ())
     assert [row["guid"] for row in read_rows(fixes_path)] == [agreed]
+
+
+@pytest.mark.parametrize(
+    ("translation_fix", "expected"),
+    [
+        ("Maison", {"respell_translation", "set_fact"}),
+        ("bâtiment", {"set_translation"}),
+        (release_review.DELETE, {"set_fact"}),
+    ],
+)
+def test_fact_fix_is_dropped_only_when_the_word_is_replaced(
+    session: Session, tmp_path: Path, translation_fix: str, expected: Set[str]
+) -> None:
+    second = tmp_path / "second"
+    row = {"level": 5, "en": "word1"}
+    findings = [
+        _finding("N07_001", "translation", "maison", translation_fix),
+        _finding("N07_001", "grammatical_gender", "masculine", "feminine"),
+    ]
+    items = [{"id": f"fr-{n}", "finding": f, "row": row} for n, f in enumerate(findings)]
+    verdicts = [
+        {"id": f"fr-{n}", "verdict": "agree", "suggested_value": f["suggested_value"]}
+        for n, f in enumerate(findings)
+    ]
+    release_review.write_jsonl(second / "fr.jsonl", items)
+    release_review.write_jsonl(second / "fr.verdicts.jsonl", verdicts)
+    release_review.write_json(release_review.key_dir(tmp_path) / "controls.json", [])
+
+    _, fixes = release_review.merge(session, tmp_path, tmp_path / "out" / "L1")
+    assert {fix["action"] for fix in fixes} == expected
+    assert all(fix["apply"] == "yes" for fix in fixes)
