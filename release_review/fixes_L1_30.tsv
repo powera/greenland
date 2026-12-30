@@ -1,0 +1,454 @@
+apply	action	guid	language	field	old_value	new_value	level	english	note
+yes	set_definition	A03_012	en		pentagon (noun): a plane figure with five straight sides and five angles.	Having five straight sides and five angles; shaped like a pentagon.	12	pentagonal	"This defines the noun ""pentagon"", not the adjective ""pentagonal""."
+yes	set_definition	N03_029	en		A tissue in a plant or animal composed of fibers that can contract to produce movement or maintain posture; (in animals) any of the contractile organs or tissues (such as skeletal, cardiac, or smooth muscle) attached to bones or surrounding internal organs.	Body tissue made of fibers that contract to produce movement or hold a position; also, a single organ made of this tissue.	3	muscle	Plants do not have muscles.
+yes	set_definition	R99_049	en		Not a term in the specified field; in everyday English, a preposition meaning up to a point in time.	"Up to a particular point in time (e.g., ""wait until Monday"")."	11	until	"Contains leaked generation text: ""Not a term in the specified field""."
+yes	set_definition	A18_002	en		(of a person or thing) of less than normal height or stature; situated at a small distance above the ground; (of amount or intensity) small in degree or below the usual level.	Of small height, or situated only a small distance above the ground; not high.	11	low	"""Low"" does not describe a short person, and the definition also mixes in the separate sense of small amount."
+yes	set_definition	A18_060	en		having a thin cutting edge or point; intense or severe; keen or acute; sudden or abrupt.	Having a thin cutting edge or a fine point.	18	sharp	"The entry is the ""pointed"" sense, but the definition adds severe, acute and abrupt; mental acuteness is a separate entry (A16_028)."
+yes	set_definition	N47_043	en		A way into or out of a building, room, or other enclosed place.	A door, gate, or passage used to go into a building, room, or other enclosed place.	24	entrance	A way out is an exit, not an entrance.
+	set_definition	R99_050	en		Used as a preposition to say that someone or something is similar to another person or thing, or that something appears likely to happen.	"Used to say that someone or something is similar to another person or thing (e.g., ""she looks like her mother"")."	11	like	"reviewers worded it differently: The clause about something being likely to happen is a different use, not the ""similar to"" sense."
+yes	set_definition	A03_003	en		rectangular; having the shape of a rectangle — a four-sided plane figure with four right angles and opposite sides equal in length	Having the shape of a rectangle: a four-sided plane figure with four right angles and opposite sides equal in length.	12	rectangular	The definition begins with the word being defined.
+yes	set_definition	A03_008	en		shaped like a cylinder; having the form of a solid or hollow object with straight parallel sides and circular ends (e.g., cylindrical)	Shaped like a cylinder; having straight parallel sides and circular ends.	12	cylindrical	"The example ""(e.g., cylindrical)"" merely repeats the word being defined."
+yes	set_definition	A03_011	en		Having six angles and six sides; shaped like a hexagon (also used attributively, e.g., hexagon tile).	Having six angles and six sides; shaped like a hexagon.	12	hexagonal	"The note about ""hexagon tile"" describes the noun ""hexagon"", not this adjective."
+yes	set_definition	A16_003	en		showing or expressing deep thought, concern, or sincerity; not playful or joking; of great importance or likely to have severe consequences	Showing deep thought or sincerity; not playful or joking.	16	serious	Two senses are combined: a serious person and a serious (grave, important) matter; the subtype is personal_quality.
+yes	set_definition	A18_051	en		unable to find one's way; no longer possessed or existing; confused or uncertain.	Unable to find one's way; not knowing where one is.	18	lost	Three senses are combined: off course, missing, and confused.
+	set_definition	A18_055	en		having a level surface; even and smooth; lacking depth or thickness; deflated.	Having a level, even surface; not curved, sloping, or bumpy.	17	flat	"reviewers worded it differently: The entry is the ""level"" sense, but ""deflated"" is another sense."
+yes	set_definition	C99_039	en		"During the time that; at the same time as; whereas (e.g., ""while I was sleeping"")."	"During the time that; at the same time as (e.g., ""while I was sleeping"")."	10	while	"""Whereas"" is a separate, contrastive sense."
+yes	set_definition	D07_028	en		"on all sides; in the vicinity; approximately (e.g., ""look around"", ""walk around"", ""around ten people"")."	"On all sides or in various directions; here and there in an area (e.g., ""look around"", ""walk around"")."	23	around	"""Approximately"" (""around ten people"") is a separate sense in a location entry."
+yes	set_definition	D07_029	en		"moving in a constant direction on; in a line; onward (e.g., ""walk along"", ""come along"", ""all along"")."	"Onward; forward in a line or direction (e.g., ""walk along"")."	23	along	"""Moving in a constant direction on"" is an ungrammatical fragment taken from a definition of the preposition."
+yes	set_definition	D07_031	en		"on or to the interior; indoors; within (e.g., ""come inside"", ""look inside"", ""inside the box"")."	"In or into the interior; indoors (e.g., ""come inside"", ""look inside"")."	23	inside	"The example ""inside the box"" is the preposition, and ""on or to the interior"" is not idiomatic."
+yes	set_definition	D09_001	en		"to a greater extent or degree; in addition; further; additional amount (e.g., ""more quickly"", ""want more"", ""no more"")."	"To a greater extent or degree (e.g., ""more quickly"")."	23	more	"""Additional amount"" with ""want more"" is a pronoun use, not the adverb."
+yes	set_definition	D09_002	en		"to the greatest extent or degree; the majority of (e.g., ""most important"", ""most people"")."	"To the greatest extent or degree (e.g., ""most important"")."	23	most	"""The majority of"" with ""most people"" is the determiner, not the adverb."
+	set_definition	N02_030	en		a living organism that feeds on organic matter	A living thing that is not a plant, usually able to move and feeding on other living things.	28	animal	reviewers worded it differently: Fungi and many bacteria also feed on organic matter, so the definition does not single out animals.
+yes	set_definition	N03_019	en		the abdominal cavity of a human or animal; the organ between the esophagus and the intestines that digests food	The organ between the esophagus and the intestines that digests food.	8	stomach	"It combines the organ with the belly sense, and ""abdominal cavity"" is not a normal meaning of ""stomach""."
+yes	set_definition	N05_014	en		a living organism that grows in the earth.	a living organism, such as a tree, flower, or grass, that usually grows in the ground and makes its food from sunlight	28	plant	The definition also fits mushrooms, and not all plants grow in the earth.
+yes	set_definition	N08_006	en		A small metal instrument used to operate a lock by fitting into its mechanism and turning to open or close it; (also) any device or code that provides access or control.	A small metal instrument used to operate a lock by fitting into its mechanism and turning to open or close it.	2	key	"The ""(also)"" clause adds a second, figurative sense to an entry labeled ""lock opener""."
+yes	set_definition	N30_080	en		a place with temporary accommodations.	a place where people stay temporarily in tents, huts, or cabins	24	camp	The definition is so broad that it describes a hotel.
+yes	set_definition	N32_001	en		the day of the week between Sunday and Tuesday; the first day of the standard workweek (Monday).	the day of the week between Sunday and Tuesday; the first day of the standard workweek	21	Monday	"The trailing ""(Monday)"" repeats the headword and is circular."
+yes	set_definition	N38_005	en		The edible reproductive body of a seed plant, typically sweet or sour, eaten as food (singular, base form).	The edible reproductive body of a seed plant, typically sweet or sour, eaten as food.	28	fruit	Harmless leftover metadata, but should go.
+yes	set_definition	R99_047	en		A preposition used to indicate a particular place or point, as in “at home,” “at the door,” or “at noon.”	"Used to indicate a particular place or point (e.g., ""at home"", ""at the door"")."	6	at	"The definition is about place, but the example ""at noon"" is about time."
+yes	set_definition	V01_028	en		to make an opening with a sharp tool.	To divide, open, or remove something with a sharp tool.	12	cut	Too narrow: cutting bread or paper divides it and does not merely make an opening.
+yes	set_fact	A05_044	en	superlative	worst	most wrong	17	wrong	"""Worst"" is the superlative of ""bad"", not of ""wrong""."
+yes	set_fact	A05_044	en	comparative	worse	more wrong	17	wrong	"""Worse"" is the comparative of ""bad"", not of ""wrong""."
+yes	set_fact	D07_005	en	gradability	periphrastic	non_gradable	23	sometimes	"""More sometimes"" and ""most sometimes"" do not exist."
+yes	not_comparable	D07_005	en				23	sometimes	follows from non_gradable
+yes	set_fact	A01_005	en	gradability	periphrastic	synthetic	17	huge	The rule should then give huger, hugest.
+yes	set_fact	A01_006	en	gradability	periphrastic	non_gradable	17	medium	"""More medium"" and ""most medium"" are not used for size."
+yes	not_comparable	A01_006	en				17	medium	follows from non_gradable
+yes	set_fact	A03_003	en	gradability	synthetic	periphrastic	12	rectangular	"The comparative is ""more rectangular"", so the adjective is not synthetic."
+yes	set_fact	A05_044	en	gradability	synthetic	periphrastic	17	wrong	Goes with en-014 and en-093.
+yes	set_fact	A05_180	en	gradability	periphrastic	non_gradable	14	due	"""More due"" and ""most due"" are not used in this sense."
+yes	not_comparable	A05_180	en				14	due	follows from non_gradable
+yes	set_fact	D01_009	en	gradability	periphrastic	non_gradable	20	together	"""More together"" and ""most together"" are not used in this sense."
+yes	not_comparable	D01_009	en				20	together	follows from non_gradable
+yes	set_fact	D01_038	en	gradability	periphrastic	non_gradable	19	really	"""More really"" and ""most really"" are not English."
+yes	not_comparable	D01_038	en				19	really	follows from non_gradable
+yes	set_fact	D04_001	en	gradability	synthetic	non_gradable	22	later	"""Later"" is itself the comparative of ""late"", which has its own entry; it cannot be its own comparative."
+yes	not_comparable	D04_001	en				22	later	follows from non_gradable
+yes	set_fact	D99_001	en	gradability	synthetic	non_gradable	17	least	"""Least"" is itself a superlative and has no comparative ""less"" of its own."
+yes	not_comparable	D99_001	en				17	least	follows from non_gradable
+yes	set_fact	D99_002	en	gradability	synthetic	non_gradable	23	less	"""Less"" is itself a comparative; it cannot be its own comparative."
+yes	not_comparable	D99_002	en				23	less	follows from non_gradable
+yes	set_fact	A01_004	en	gradability	periphrastic	synthetic	17	tiny	The word takes -er/-est (tinier), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A05_015	en	gradability	periphrastic	synthetic	14	good	"Good/better/best is not formed with more/most; ""bad"" is already marked synthetic."
+yes	set_fact	A05_029	en	gradability	periphrastic	synthetic	11	nice	The word takes -er/-est (nicer), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A05_041	en	gradability	periphrastic	synthetic	17	clear	The word takes -er/-est (clearer), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A05_042	en	gradability	periphrastic	synthetic	17	simple	The word takes -er/-est (simpler), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A05_045	en	gradability	periphrastic	synthetic	17	free	The word takes -er/-est (freer), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A05_046	en	gradability	periphrastic	synthetic	20	full	The word takes -er/-est (fuller), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A05_048	en	gradability	periphrastic	synthetic	14	great	The word takes -er/-est (greater), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A05_154	en	gradability	periphrastic	synthetic	11	fine	The word takes -er/-est (finer), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A05_169	en	gradability	periphrastic	synthetic	11	light	The word takes -er/-est (lighter), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A16_014	en	gradability	periphrastic	synthetic	16	rude	The word takes -er/-est (ruder), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A16_017	en	gradability	periphrastic	synthetic	16	busy	The word takes -er/-est (busier), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A18_002	en	gradability	periphrastic	synthetic	11	low	The word takes -er/-est (lower), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A18_017	en	gradability	periphrastic	synthetic	17	safe	The word takes -er/-est (safer), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A18_018	en	gradability	periphrastic	synthetic	14	bright	The word takes -er/-est (brighter), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A18_031	en	gradability	periphrastic	synthetic	3	hungry	The word takes -er/-est (hungrier), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A18_035	en	gradability	periphrastic	synthetic	18	rich	The word takes -er/-est (richer), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A18_049	en	gradability	periphrastic	synthetic	14	strange	The word takes -er/-est (stranger), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A18_057	en	gradability	periphrastic	synthetic	14	pale	The word takes -er/-est (paler), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A18_062	en	gradability	periphrastic	synthetic	14	thin	The word takes -er/-est (thinner), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A18_063	en	gradability	periphrastic	synthetic	14	soft	The word takes -er/-est (softer), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A19_003	en	gradability	periphrastic	synthetic	3	angry	The word takes -er/-est (angrier), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	A19_013	en	gradability	periphrastic	synthetic	13	proud	The word takes -er/-est (prouder), as its stored comparative shows, so it is not periphrastic.
+yes	set_fact	D09_006	en	gradability	periphrastic	synthetic	23	much	Much/more/most is a suppletive one-word comparison, not one formed with a preceding more/most.
+yes	not_comparable	A03_003	es				12	rectangular	cannot be compared
+yes	not_comparable	A15_013	es				22	next	cannot be compared
+yes	not_comparable	A15_015	es				22	following	cannot be compared
+yes	not_comparable	A15_017	es				22	middle	cannot be compared
+yes	not_comparable	D01_038	es				19	really	cannot be compared
+yes	not_comparable	D07_005	es				23	sometimes	cannot be compared
+yes	set_fact	D09_001	es	superlative	máximamente	más	23	more	Máximamente is an unrelated, very rare adverb, not the superlative of más.
+yes	not_comparable	A03_004	es				12	triangular	cannot be compared
+yes	set_fact	A03_005	es	superlative	más ovalado	el más ovalado	12	oval	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	not_comparable	A03_006	es				12	cubic	cannot be compared
+yes	not_comparable	A03_010	es				12	pyramidal	cannot be compared
+yes	not_comparable	A03_011	es				12	hexagonal	cannot be compared
+yes	not_comparable	A03_013	es				12	octagonal	cannot be compared
+yes	set_fact	A04_008	es	superlative	más áspero	el más áspero	17	rough	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A05_016	es	superlative	peor	el peor	14	bad	This is the bare comparative; other entries mark the superlative with the article.
+yes	set_fact	A05_025	es	superlative	más fuerte	el más fuerte	17	strong	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A05_026	es	superlative	más fácil	el más fácil	17	easy	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A05_027	es	superlative	más difícil	el más difícil	17	difficult	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A05_029	es	superlative	más agradable	el más agradable	11	nice	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A05_035	es	superlative	más nuevo	el más nuevo	14	new	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A05_037	es	superlative	más necesario	el más necesario	17	necessary	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	not_comparable	A05_038	es				17	possible	cannot be compared
+yes	set_fact	A05_045	es	superlative	más libre	el más libre	17	free	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A05_054	es	superlative	más capaz	el más capaz	17	able	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A05_056	es	superlative	más asustado	el más asustado	3	afraid	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A05_060	es	superlative	más seguro	el más seguro	14	certain	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A05_111	es	superlative	más especial	el más especial	11	special	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A05_112	es	superlative	más común	el más común	14	common	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A05_161	es	superlative	más general	el más general	14	general	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	not_comparable	A05_193	es				17	equal	cannot be compared
+yes	not_comparable	A05_220	es				17	material	cannot be compared
+yes	set_fact	A16_007	es	superlative	más perezoso	el más perezoso	16	lazy	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A16_013	es	superlative	más educado	el más educado	16	polite	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A16_015	es	superlative	más cuidadoso	el más cuidadoso	16	careful	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A16_017	es	superlative	más ocupado	el más ocupado	16	busy	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A16_018	es	superlative	más amigable	el más amigable	16	friendly	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A16_019	es	superlative	muy paciente	el más paciente	16	patient	'Muy paciente' means 'very', not 'most'; other entries store the relative superlative.
+yes	set_fact	A18_009	es	superlative	más caliente	el más caliente	11	hot	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A18_012	es	superlative	más seco	el más seco	11	dry	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A18_015	es	superlative	más alto	el más alto	17	tall	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A18_031	es	superlative	muy hambriento	el más hambriento	3	hungry	'Muy hambriento' means 'very', not 'most'; other entries store the relative superlative.
+yes	set_fact	A18_034	es	superlative	más familiar	el más familiar	18	familiar	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	not_comparable	A18_047	es				14	dead	cannot be compared
+yes	set_fact	A18_062	es	superlative	más delgado	el más delgado	14	thin	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A18_067	es	superlative	más lento	el más lento	14	slow	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A18_070	es	superlative	más sucio	el más sucio	14	dirty	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A18_072	es	superlative	más joven	el más joven	8	young	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A18_078	es	superlative	más enfermo	el más enfermo	17	sick	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A19_004	es	superlative	más emocionado	el más emocionado	3	excited	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A19_009	es	superlative	más tranquilo	el más tranquilo	13	calm	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A19_010	es	superlative	más nervioso	el más nervioso	13	nervous	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A19_011	es	superlative	más confundido	el más confundido	13	confused	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A19_012	es	superlative	más avergonzado	el más avergonzado	13	embarrassed	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A19_013	es	superlative	más orgulloso	el más orgulloso	13	proud	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A19_018	es	superlative	más esperanzado	el más esperanzado	13	hopeful	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	set_fact	A19_022	es	superlative	más alegre	el más alegre	13	cheerful	Identical to the comparative; the superlative needs the definite article, as other entries have it.
+yes	not_comparable	D04_007	es				9	usually	cannot be compared
+yes	set_fact	A05_112	fr	comparative	plus commun	plus courant	14	common	The comparative belongs to 'commun', not to 'courant'.
+yes	set_fact	A05_112	fr	superlative	plus commun	le plus courant	14	common	The superlative belongs to 'commun' and also lacks the article 'le'.
+yes	set_fact	A18_068	fr	superlative	le plus calme	le plus silencieux	17	quiet	The superlative belongs to 'calme', not to 'silencieux'.
+yes	set_fact	A18_068	fr	comparative	plus calme	plus silencieux	17	quiet	The comparative belongs to 'calme', not to 'silencieux'.
+yes	not_comparable	A15_013	fr				22	next	cannot be compared
+yes	not_comparable	A15_015	fr				22	following	cannot be compared
+yes	not_comparable	A15_017	fr				22	middle	cannot be compared
+yes	not_comparable	A15_018	fr				22	front	cannot be compared
+yes	not_comparable	D01_009	fr				20	together	cannot be compared
+yes	not_comparable	D07_005	fr				23	sometimes	cannot be compared
+yes	not_comparable	A03_003	fr				12	rectangular	cannot be compared
+yes	not_comparable	A03_011	fr				12	hexagonal	cannot be compared
+yes	not_comparable	A03_013	fr				12	octagonal	cannot be compared
+yes	not_comparable	A03_018	fr				12	spiral	cannot be compared
+yes	not_comparable	A05_038	fr				17	possible	cannot be compared
+yes	not_comparable	A05_180	fr				14	due	cannot be compared
+yes	not_comparable	A18_047	fr				14	dead	cannot be compared
+yes	not_comparable	D01_038	fr				19	really	cannot be compared
+yes	not_comparable	D07_030	fr				23	below	cannot be compared
+yes	set_fact	N36_042	es	grammatical_gender	masculine	common	30	soldier	"The noun is common gender (""el/la soldado""), as its identical male and female variants show; ""policía"" and ""piloto"" are marked common."
+yes	set_fact	N36_042	es-419	grammatical_gender	masculine	common	30	soldier	"The noun is common gender (""el/la soldado""), as its identical male and female variants show; ""policía"" and ""piloto"" are marked common."
+yes	set_fact	N02_022	lt	grammatical_gender	masculine	feminine	28	duck	"""Antis"" (duck) is a feminine third-declension noun: laukinė antis, genitive anties."
+yes	set_fact	N06_020	lt	grammatical_gender	feminine	masculine	1	rice	Ryžiai is a masculine plural noun (balti ryžiai).
+yes	set_fact	N06_038	lt	grammatical_gender	feminine	masculine	7	flour	Miltai is a masculine plural noun (kvietiniai miltai).
+yes	set_fact	N06_086	lt	grammatical_gender	feminine	masculine	7	breakfast	Pusryčiai is a masculine plural noun (skanūs pusryčiai).
+yes	set_fact	N06_087	lt	grammatical_gender	feminine	masculine	7	lunch	Pietūs is a masculine plural noun (skanūs pietūs).
+yes	set_fact	N07_041	lt	grammatical_gender	feminine	masculine	9	home	"""Namai"" is a masculine plural noun (jaukūs namai)."
+yes	set_fact	N07_058	lt	grammatical_gender	feminine	masculine	24	palace	"""Rūmai"" is a masculine plural noun (gražūs rūmai)."
+yes	set_fact	N14_093	lt	grammatical_gender	feminine	masculine	19	glue	Klijai is a masculine plural noun (stiprūs klijai).
+yes	set_fact	N35_038	lt	grammatical_gender	feminine	masculine	18	uncle	Dėdė declines like an -ė feminine but is a masculine noun (geras dėdė, mano dėdė atvyko pats).
+yes	set_fact	N47_008	lt	grammatical_gender	feminine	masculine	24	gate	"""Vartai"" is a masculine plural-only noun (atidaryti vartai, genitive vartų)."
+yes	set_fact	N35_099	lt	grammatical_gender	feminine	masculine	5	parent	Moot if the headword becomes vienas iš tėvų.
+yes	sync_forms	A05_047	lt				20	empty	Before -i/-ie the stem reverts to t: nominative/vocative plural tušti and dative plural tuštiems (not tušči, tuščiems).
+yes	sync_forms	A05_112	lt				14	common	Remove all stored bendras forms; the generated dažnas forms are right.
+yes	sync_forms	A18_055	lt				17	flat	Before -i/-ie the stem reverts to t: nominative/vocative plural plokšti and dative plural plokštiems (not plokšči, plokščiems).
+yes	sync_forms	N02_022	lt				28	duck	"Declined as a masculine -is noun because of the wrong gender fact; ""antis"" is feminine third declension."
+yes	sync_forms	N07_010	lt				1	museum	Nouns in -jus take the -iai type plural: muziejai, muziejams, muziejais; the hard -us pattern (turgūs) does not apply.
+yes	sync_forms	N35_099	lt				5	parent	Fix the slash headword (lt-028) and the forms follow.
+yes	sync_forms	N36_014	lt				19	teacher	Nouns in -jas take locative -juje and vocative -jau, not -je; the rule treats them as plain -as nouns.
+yes	sync_forms	N36_015	lt				9	doctor	Nouns in -jas take locative -juje and vocative -jau, not -je; the rule treats them as plain -as nouns.
+yes	sync_forms	N36_016	lt				9	nurse	Nouns in -jas take locative -juje and vocative -jau, not -je; the rule treats them as plain -as nouns.
+yes	sync_forms	N36_021	lt				30	cook	Same row: grammatical_gender feminine is also wrong; virėjas is masculine.
+yes	sync_forms	N36_024	lt				9	driver	Nouns in -jas take locative -juje and vocative -jau, not -je; the rule treats them as plain -as nouns.
+yes	sync_forms	N36_032	lt				30	writer	Nouns in -jas take locative -juje and vocative -jau, not -je; the rule treats them as plain -as nouns.
+yes	sync_forms	N36_043	lt				30	waiter	Nouns in -jas take locative -juje and vocative -jau, not -je; the rule treats them as plain -as nouns.
+yes	sync_forms	N36_048	lt				30	judge	Nouns in -jas take locative -juje and vocative -jau, not -je; the rule treats them as plain -as nouns.
+yes	sync_forms	N36_057	lt				30	painter	Nouns in -jas take locative -juje and vocative -jau, not -je; the rule treats them as plain -as nouns.
+yes	sync_forms	N36_092	lt				30	dancer	Nouns in -jas take locative -juje and vocative -jau, not -je; the rule treats them as plain -as nouns.
+yes	sync_forms	N38_002	lt				28	root	Šaknis is one of the i-stem nouns with a hard genitive plural, šaknų (medžių šaknys, šaknų); it needs an override.
+yes	sync_forms	N40_016	lt				26	tram	Nouns in -jus take -(i)ai plurals (tramvajai, like pavojai), not the hard -ūs type; the singular forms are right.
+yes	sync_forms	N47_048	lt				24	bedroom	"""miegamasis"" is a definite adjective used as a noun and follows the pronominal declension (miegamojo, miegamajame), not the ordinary -is noun pattern."
+yes	sync_forms	N47_049	lt				24	dining room	"""valgomasis"" is a definite adjective used as a noun and follows the pronominal declension (valgomojo, valgomajame), not the ordinary -is noun pattern."
+yes	sync_forms	V11_027	lt				3	be	The third-person future of būti shortens the vowel: jis/jie bus.
+yes	sync_forms	V11_029	lt				3	be	The third-person future of būti shortens the vowel: jis/jie bus.
+yes	sync_forms	A05_204	lt				18	married	All feminine forms should be those of ištekėjusi (ištekėjusios, ištekėjusiai, ištekėjusią, ištekėjusia, ištekėjusioje).
+yes	sync_forms	V04_010	lt				9	need	Keep third-person forms only.
+yes	set_fact	N05_051	zh	measure_words_alternates	个	株	28	wheat	个 is not used with 小麦; plants are counted with 株 and grains with 粒.
+yes	set_fact	N06_086	zh	measure_words	餐	顿	7	breakfast	then alternates 份 or none
+yes	set_fact	N07_028	zh	measure_words_alternates	场	none	20	market	场 counts events such as matches and shows; 一场市场 is not Chinese.
+yes	set_fact	N25_002	zh	measure_words_alternates	个	none	6	day	一个天 is ungrammatical; 天 takes a number directly (一天).
+yes	set_fact	N25_009	zh	measure_words	个	周	22	week	周 is counted directly (一周, 两周), like 秒; 一个周 is nonstandard (个 goes with 星期 or 礼拜).
+yes	set_fact	N25_011	zh	measure_words_alternates	个	none	22	minute	分钟 is counted directly (一分钟); 一个分钟 is ungrammatical.
+yes	set_fact	N25_021	zh	measure_words	岁	个	22	age	岁 is the unit for stating an age (五岁), not a measure word for the noun 年龄; 一岁年龄 is wrong, 一个年龄 is right.
+yes	set_fact	N32_001	zh	measure_words	天	个	21	Monday	then alternates none
+yes	set_fact	N32_002	zh	measure_words	天	个	21	Tuesday	then alternates none
+yes	set_fact	N32_003	zh	measure_words	天	个	21	Wednesday	then alternates none
+yes	set_fact	N32_004	zh	measure_words	天	个	21	Thursday	then alternates none
+yes	set_fact	N32_005	zh	measure_words	天	个	21	Friday	then alternates none
+yes	set_fact	N32_006	zh	measure_words	天	个	21	Saturday	then alternates none
+yes	set_fact	N32_007	zh	measure_words_alternates	天, 日	none	21	Sunday	天 and 日 do not count 星期日; only 个 works.
+yes	set_fact	N32_008	zh	measure_words	个月	个	21	January	then alternates none
+yes	set_fact	N32_010	zh	measure_words	个月	个	21	March	then alternates none
+yes	set_fact	N32_011	zh	measure_words	月	个	21	April	月 cannot be a measure word before the month name 四月; the other months correctly store 个.
+yes	set_fact	N32_013	zh	measure_words	月	个	21	June	月 cannot be a measure word before the month name 六月; the other months correctly store 个.
+yes	set_fact	N32_017	zh	measure_words	月	个	21	October	月 cannot be a measure word before the month name 十月; the other months correctly store 个.
+yes	set_fact	N32_018	zh	measure_words	个月	个	21	November	then alternates none
+yes	set_fact	N37_011	zh	measure_words_alternates	边	none	4	hexagon	边 means side and is not a measure word for 六边形.
+yes	set_fact	N39_013	zh	measure_words_alternates	屉	none	25	drawer	屉 as a measure word counts steamer trays of food (一屉包子), not drawers.
+yes	set_fact	N56_070	zh	measure_words_alternates	条	none	26	neighborhood	条 counts streets, not 街区, which takes 个 or 片.
+yes	set_fact	N65_136	zh	measure_words_alternates	侧	none	10	right	右边 is a locative noun and is not counted; 一侧右边 is impossible.
+yes	set_fact	N65_136	zh	measure_words	边	none	10	right	右边 is a locative noun and is not counted; 一边右边 is impossible.
+yes	set_fact	N75_002	zh	measure_words_alternates	个	none	20	money	一个钱 is not modern standard Chinese for a sum of money.
+yes	set_fact	N02_002	zh	measure_words_alternates	个	none	2	cat	Standard Mandarin counts this animal with 只; 一个猫 is nonstandard and should not be taught.
+yes	set_fact	N02_004	zh	measure_words_alternates	头	none	2	horse	Standard Mandarin counts horses with 匹; 头 is for cattle, pigs, donkeys and the like.
+yes	set_fact	N02_007	zh	measure_words_alternates	个	none	2	chicken	Standard Mandarin counts this animal with 只; 一个鸡 is nonstandard and should not be taught.
+yes	set_fact	N02_008	zh	measure_words_alternates	个	none	2	mouse	Standard Mandarin counts this animal with 只; 一个老鼠 is nonstandard and should not be taught.
+yes	set_fact	N02_011	zh	measure_words_alternates	个	none	28	rabbit	Standard Mandarin counts this animal with 只; 一个兔子 is nonstandard and should not be taught.
+yes	set_fact	N02_022	zh	measure_words_alternates	个	none	28	duck	Standard Mandarin counts this animal with 只; 一个鸭子 is nonstandard and should not be taught.
+yes	set_fact	N02_047	zh	measure_words_alternates	个	none	28	rat	Standard Mandarin counts this animal with 只; 一个老鼠 is nonstandard and should not be taught.
+yes	set_fact	N02_050	zh	measure_words_alternates	个	none	28	bat	Standard Mandarin counts this animal with 只; 一个蝙蝠 is nonstandard and should not be taught.
+yes	set_fact	N03_018	zh	measure_words	处	个	8	back	处 counts places or wounds; 一处背部 is unnatural.
+yes	set_fact	N03_028	zh	measure_words_portions	根	none	3	bone	根 counts whole bones and is already listed as an alternate; it is not a portion.
+yes	set_fact	N06_009	zh	measure_words_portions	个, 只	盒, 斤	7	egg	个 and 只 count single eggs; they are not portions or containers.
+yes	set_fact	N06_011	zh	measure_words_alternates	个	none	7	butter	一个黄油 is not natural; butter is counted with 块.
+yes	set_fact	N06_087	zh	measure_words_alternates	餐	none	7	lunch	一餐午餐 repeats 餐 and is unnatural.
+yes	set_fact	N06_088	zh	measure_words_alternates	餐	none	7	dinner	一餐晚餐 repeats 餐 and is unnatural.
+yes	set_fact	N08_090	zh	measure_words_alternates	片, 个	个	29	card	片 is not used with 卡片, which takes 张.
+yes	set_fact	N11_031	zh	measure_words	度	个	11	temperature	度 is the unit in 二十度, not a measure word placed before 温度.
+yes	set_fact	N25_009	zh	measure_words_alternates	周	none	22	week	with 周 as primary
+yes	set_fact	N25_021	zh	measure_words_alternates	个	none	22	age	only together with 个 as primary
+yes	set_fact	N37_018	zh	measure_words_alternates	颗	none	4	star	颗 counts stars in the sky (星星), not the shape 星形.
+yes	set_fact	N40_006	zh	measure_words_alternates	个	none	2	airplane	一个飞机 is careless speech, not a standard alternate to 架.
+yes	set_fact	N41_001	zh	measure_words_alternates	个	none	29	reading	阅读 is an activity; 一个阅读 is unnatural.
+yes	set_fact	N41_004	zh	measure_words_portions	幅, 张	none	29	painting	幅 and 张 count pictures, which is the other sense (N10_003), not the activity of painting.
+yes	set_fact	N41_025	zh	measure_words_alternates	场, 个	场	29	soccer	一个足球 is a ball, not the game defined here.
+yes	set_fact	N42_002	zh	measure_words_portions	碗, 壶, 份	壶, 份	7	coffee	Coffee is not served or counted by the bowl; 一碗咖啡 is unnatural.
+yes	set_fact	N47_006	zh	measure_words_alternates	座	none	24	roof	座 counts whole buildings; 一座屋顶 is unnatural.
+yes	set_fact	N47_014	zh	measure_words_alternates	座	none	24	balcony	座 counts whole buildings and large structures; 一座阳台 is unnatural.
+yes	set_fact	N75_001	zh	measure_words_alternates	份	none	20	cash	一份现金 is not natural; cash is counted with 笔.
+yes	set_fact	N75_004	zh	measure_words_alternates	个	none	20	change	一个零钱 is not natural; 零钱 is a mass noun.
+yes	set_fact	N02_028	en	countability	both	countable	28	sheep	The animal sense is countable: a sheep, two sheep.
+yes	set_fact	N23_001	en	number_type	regular	singulare_tantum	9	happiness	"This sense has no normal plural, but the rules produce ""happinesses""; ""shopping"" and ""homework"" are singulare_tantum."
+yes	set_fact	N23_001	en	plural_status	regular	not_applicable	9	happiness	follows from number_type
+yes	set_fact	N23_002	en	number_type	regular	singulare_tantum	13	sadness	"This sense has no normal plural, but the rules produce ""sadnesses""; ""shopping"" and ""homework"" are singulare_tantum."
+yes	set_fact	N23_002	en	plural_status	regular	not_applicable	13	sadness	follows from number_type
+yes	set_fact	N41_004	en	number_type	regular	singulare_tantum	29	painting	"This sense has no normal plural, but the rules produce ""paintings""; ""shopping"" and ""homework"" are singulare_tantum."
+yes	set_fact	N41_004	en	plural_status	regular	not_applicable	29	painting	follows from number_type
+yes	set_fact	N41_010	en	number_type	regular	singulare_tantum	29	fishing	"This sense has no normal plural, but the rules produce ""fishings""; ""shopping"" and ""homework"" are singulare_tantum."
+yes	set_fact	N41_016	en	number_type	regular	singulare_tantum	29	music	"This sense has no normal plural, but the rules produce ""musics""; ""shopping"" and ""homework"" are singulare_tantum."
+yes	set_fact	N41_016	en	plural_status	regular	not_applicable	29	music	follows from number_type
+yes	set_fact	N41_024	en	countability	both	uncountable	29	tennis	"The sport is uncountable; ""a tennis"" is not said in this sense."
+yes	set_fact	N41_024	en	number_type	regular	singulare_tantum	29	tennis	"This sense has no normal plural, but the rules produce ""tennises""; ""shopping"" and ""homework"" are singulare_tantum."
+yes	set_fact	N41_024	en	plural	tennises		29	tennis	follows from number_type
+yes	set_fact	N41_024	en	plural_status	override	not_applicable	29	tennis	follows from number_type
+yes	set_fact	N41_025	en	number_type	regular	singulare_tantum	29	soccer	"This sense has no normal plural, but the rules produce ""soccers""; ""shopping"" and ""homework"" are singulare_tantum."
+yes	set_fact	N41_025	en	plural_status	regular	not_applicable	29	soccer	follows from number_type
+yes	set_fact	N41_025	en	countability	both	uncountable	29	soccer	"The sport is uncountable; ""a soccer"" is not said in this sense."
+yes	set_fact	N41_027	en	number_type	regular	singulare_tantum	29	basketball	"This sense has no normal plural, but the rules produce ""basketballs""; ""shopping"" and ""homework"" are singulare_tantum."
+yes	set_fact	N41_027	en	plural_status	regular	not_applicable	29	basketball	follows from number_type
+yes	set_fact	N41_027	en	countability	both	uncountable	29	basketball	"The sport is uncountable; ""a basketball"" is not said in this sense."
+yes	set_fact	N41_028	en	number_type	regular	singulare_tantum	29	baseball	"This sense has no normal plural, but the rules produce ""baseballs""; ""shopping"" and ""homework"" are singulare_tantum."
+yes	set_fact	N41_028	en	plural_status	regular	not_applicable	29	baseball	follows from number_type
+yes	set_fact	N75_004	en	countability	both	uncountable	20	change	number_type should be singulare_tantum too.
+yes	set_fact	N02_007	en	countability	both	countable	2	chicken	The animal sense is countable; only the meat is uncountable.
+yes	set_fact	N02_034	en	countability	both	countable	2	fish	The living-creature sense is countable; only the food is uncountable.
+yes	set_fact	N75_001	en	countability	both	uncountable	20	cash	number_type should be singulare_tantum too, and the plural override removed.
+yes	set_fact	N32_005	es	number_type	singulare_tantum	regular	21	Friday	"""Viernes"" has a normal plural (""los viernes""), as the stored form shows and as the other weekdays are marked."
+yes	set_fact	N32_016	es	plural	septiembre	septiembres	21	September	"The plural is ""septiembres"", as in the stored form; the override also makes the generated plural wrong."
+yes	set_fact	N41_024	es	plural	tenises	tenis	29	tennis	Nouns ending in unstressed -is are invariable (los tenis); 'tenises' is wrong and contradicts the stored plural form 'tenis'.
+yes	set_fact	N07_079	es	number_type	regular	plurale_tantum	20	department store	'Grandes almacenes' is used only in the plural in this sense (unos grandes almacenes), so it has no regular singular.
+yes	set_fact	N07_079	es	plural	grandes almacenes		20	department store	follows from number_type
+yes	set_fact	N07_079	es	plural_status	override	not_applicable	20	department store	follows from number_type
+yes	set_fact	N08_011	es	number_type	regular	plurale_tantum	27	eyeglasses	"""Gafas"" is stored and used in the plural for one pair, so it is plural-only like ""matemáticas"", not a regular noun."
+yes	set_fact	N08_011	es	plural_status	regular	not_applicable	27	eyeglasses	follows from number_type
+yes	set_fact	N23_003	es	countability	countable	uncountable	9	anger	'Ira' is a mass noun for the emotion (sentir ira, mucha ira), not a countable one.
+yes	set_fact	N36_138	es	countability	both	countable	30	singer	"""Cantante"" is a person noun and only countable."
+yes	set_fact	N41_020	es	number_type	regular	plurale_tantum	20	shopping	In the sense of shopping the noun is plural only (las compras, ir de compras), yet it is marked regular and yields a false singular 'compras'.
+yes	set_fact	N41_020	es	plural_status	regular	not_applicable	20	shopping	follows from number_type
+yes	set_fact	N75_001	es	countability	both	uncountable	20	cash	"""Efectivo"" meaning cash is a mass noun; plural ""efectivos"" means troops or personnel."
+yes	set_fact	N23_003	es-419	countability	countable	uncountable	9	anger	'Ira' is a mass noun for the emotion (sentir ira, mucha ira), not a countable one.
+yes	set_fact	N36_138	es-419	countability	both	countable	30	singer	"""Cantante"" is a person noun and only countable."
+yes	set_fact	N75_001	es-419	countability	both	uncountable	20	cash	"""Efectivo"" meaning cash is a mass noun; plural ""efectivos"" means troops or personnel."
+yes	set_fact	N03_009	fr	plural	cou	cous	8	neck	The plural of 'cou' is 'cous' (regular -s); the override 'cou' is wrong, contradicts the stored form 'cous', and makes the generated plural wrong.
+yes	set_fact	N06_024	fr	number_type	regular	plurale_tantum	7	pasta	Pâtes in the sense of pasta is used only in the plural; pâtes is not a singular form (singular pâte means dough).
+yes	set_fact	N06_024	fr	plural_status	regular	not_applicable	7	pasta	follows from number_type
+yes	set_fact	N08_011	fr	number_type	regular	plurale_tantum	27	eyeglasses	Lunettes meaning eyeglasses is plural-only; it is not a singular form (une lunette is a telescope).
+yes	set_fact	N08_011	fr	plural_status	regular	not_applicable	27	eyeglasses	follows from number_type
+yes	set_fact	N17_217	fr	number_type	regular	plurale_tantum	19	homework	"""un devoir"" exists for one assignment, but the generated singular ""devoirs"" is wrong"
+yes	set_fact	N17_217	fr	plural_status	regular	not_applicable	19	homework	follows from number_type
+yes	set_fact	N06_007	fr	countability	countable	both	1	meat	Viande is chiefly a mass noun (de la viande), countable only for kinds of meat.
+yes	set_fact	N05_051	lt	number_type	regular	plurale_tantum	28	wheat	Singular kvietys exists (one plant), but the stored headword is the plural.
+yes	set_fact	N08_011	lt	number_type	regular	plurale_tantum	27	eyeglasses	Akiniai is a plural-only noun with no singular in this sense.
+yes	set_fact	N75_004	lt	number_type	regular	plurale_tantum	20	change	Smulkūs pinigai is plural-only, like pinigai, which is stored as plurale_tantum.
+yes	set_fact	N23_007	lt	countability	countable	uncountable	13	surprise	"""Nuostaba"" is an abstract mass noun in this sense and is not counted."
+yes	set_fact	N23_008	lt	countability	countable	uncountable	13	worry	"""Nerimas"" is an abstract mass noun in this sense and is not counted."
+yes	set_fact	N41_021	lt	number_type	singulare_tantum	regular	29	exercise	"""Mankšta"" has an ordinary plural (e.g. ""rytinės mankštos""), and the plural forms are stored on this very entry."
+yes	set_fact	N03_028	zh	countability	uncountable	countable	3	bone	骨头 is counted individually (一块骨头, 两根骨头), as the stored measure words show.
+yes	set_fact	N17_188	zh	countability	uncountable	countable	27	color	颜色 is freely counted (三种颜色, 两个颜色).
+yes	set_fact	N23_025	zh	countability	countable	uncountable	9	joy	喜悦 is an abstract emotion like 幸福 and 悲伤, both marked uncountable; it is not counted.
+yes	set_fact	N41_024	zh	countability	countable	uncountable	29	tennis	The sport 网球 is not countable; baseball is marked uncountable, and 一场网球 counts matches.
+yes	set_fact	N42_007	zh	countability	countable	uncountable	7	soda	汽水 is a liquid counted only by container (杯, 瓶, 罐), like water and milk, which are marked uncountable.
+yes	set_fact	N25_001	en	animacy	animate	inanimate	6	life	"""Life"" is an abstract state or period, not an animate being."
+yes	set_concept_fact	N17_217		individuation	individual	non_individuated	19	homework	"This is an uncountable noun, so it does not name an individual item; ""baseball"" is non_individuated."
+yes	set_concept_fact	N35_075		concreteness	abstract	physical	5	husband	"""husband"" denotes a person; every other person noun here is marked physical."
+yes	set_concept_fact	N36_017		concreteness	abstract	physical	30	engineer	"""engineer"" denotes a person; every other person noun here is marked physical."
+yes	set_concept_fact	N41_024		individuation	individual	non_individuated	29	tennis	"This is an uncountable noun, so it does not name an individual item; ""baseball"" is non_individuated."
+yes	set_concept_fact	N41_025		individuation	individual	non_individuated	29	soccer	"This is an uncountable noun, so it does not name an individual item; ""baseball"" is non_individuated."
+yes	set_concept_fact	N41_027		individuation	individual	non_individuated	29	basketball	"This is an uncountable noun, so it does not name an individual item; ""baseball"" is non_individuated."
+yes	sync_forms	A05_112	fr				14	common	The stored forms belong to 'commun', a different adjective from the translation 'courant'.
+yes	sync_forms	A18_068	fr				17	quiet	The stored forms belong to 'calme', a different adjective from the translation 'silencieux'.
+yes	sync_forms	A19_015	fr				13	lonely	The feminine of 'seul' is 'seule', plural 'seules'; the stored singular_f and plural_f are misspelled with a double l.
+yes	sync_forms	N41_020	fr				20	shopping	Remove the stored plural
+yes	set_translation	N36_043	es		mesero	camarero	30	waiter	variants become camarero / camarera
+yes	set_translation	N43_012	es		estufa	cocina	25	stove	In Spain 'estufa' is a room heater; the cooking appliance with burners is 'cocina'.
+yes	set_translation	A05_180	es		debido	previsto	14	due	matches es-419; its facts would then be not_applicable
+yes	set_translation	A16_023	es		seguro	seguro de sí mismo	16	confident	comparative and superlative facts must change too
+yes	set_translation	D07_035	es		lejos	fuera	23	off	comparative and superlative facts must then be not_applicable
+yes	set_translation	D10_001	es		suficiente	suficientemente	23	enough	Suficiente is an adjective or pronoun; the adverb in 'good enough' is suficientemente (or lo suficientemente).
+yes	set_translation	N02_007	es		pollo	gallina	2	chicken	gender becomes feminine
+yes	set_translation	N06_022	es		pastel	tarta	7	cake	gender becomes feminine
+yes	set_translation	N06_076	es		carne de res	carne de vacuno	7	beef	ternera is the everyday alternative
+yes	set_translation	N08_067	es		borrador	goma de borrar	19	eraser	gender becomes feminine
+yes	set_translation	N08_153	es		crayón	cera	19	crayon	gender becomes feminine
+yes	set_translation	N17_217	es		tarea	deberes	19	homework	facts become masculine, plurale_tantum
+yes	set_translation	N23_025	es		gozo	alegría	9	joy	gender becomes feminine
+yes	set_translation	N43_003	es		refrigerador	frigorífico	25	refrigerator	In Spain the household appliance is 'frigorífico' or 'nevera'; 'refrigerador' is the Latin American word.
+yes	set_translation	N64_006	es		tierra	Tierra	10	earth	as a proper name it has no plural
+yes	set_translation	R99_032	es		a	en	10	into	In Spain movement into an enclosed space takes 'en' (entrar en la casa, meter en la caja); 'a' means 'to' and does not convey 'into'.
+yes	set_translation	N35_099	es		padre/madre	padre o madre	5	parent	matches es-419; plural padres
+yes	set_translation	R99_012	es		a través de	por	11	through	For passing through an opening, as in the definition's 'walk through the door', Spanish says 'por la puerta', not 'a través de la puerta'.
+yes	set_translation	P99_009	es-419		cuánto	cuántos	11	how many	Masculine singular 'cuánto' means 'how much'; 'how many' is plural 'cuántos' (¿cuántos libros?).
+yes	set_translation	N06_041	es-419		guisante	arveja	7	pea	chícharo in Mexico; gender becomes feminine
+yes	set_translation	N06_096	es-419		bocadillo	refrigerio	7	snack	"In Latin America ""bocadillo"" usually suggests a canapé, a filled roll or (Colombia) guava paste, not a snack between meals in general."
+yes	set_translation	N70_001	es-419		balón	pelota	29	ball	gender becomes feminine
+yes	set_translation	P99_008	es-419		cuyo	de quién	11	whose	'cuyo' is only a relative in current Spanish and cannot ask 'Whose book is this?' (¿De quién es este libro?), the first use in the definition.
+yes	set_translation	T99_004	es-419		algún	algunos	10	some	The sense is an unspecified number ('some people', 'some of them'), which needs plural 'algunos'; 'algún' is the shortened singular ('some ... or other') and cannot stand alone.
+yes	set_translation	V01_034	es-419		yacer	estar acostado	25	lie	facts and infinitive form must change too
+yes	set_translation	V12_002	es-419		conducir	manejar	5	drive	'manejar' is the ordinary word for driving a vehicle in most of Latin America; 'conducir' is understood but formal or Peninsular there.
+yes	set_translation	A19_015	es-419		solitario	solo	13	lonely	Solitario mainly describes someone who lives or likes to be alone, or a deserted place; feeling lonely is sentirse solo.
+yes	set_translation	R99_032	es-419		a	en	10	into	'entrar a' is normal in Latin America, but meter/poner take en
+yes	set_translation	A18_017	fr		sûr	en sécurité	17	safe	'Sûr' describes a place or thing that is not dangerous, and of a person means certain; protected from danger is 'en sécurité'.
+yes	set_translation	A19_011	fr		confus	perplexe	13	confused	comparative and superlative must follow
+yes	set_translation	A19_021	fr		ennuyé	qui s’ennuie	13	bored	'Je suis ennuyé' is normally understood as bothered or annoyed; being bored is expressed with 's'ennuyer'.
+yes	set_translation	N08_153	fr		crayon	crayon de cire	19	crayon	"""crayon gras"" or ""craie grasse"" are alternatives in France"
+yes	set_translation	N47_023	fr		drain	canalisation	24	drain	"Stored gender feminine is also wrong for ""drain"" (masculine) but right for ""canalisation"""
+yes	set_translation	N64_006	fr		terre	Terre	10	earth	As the name of the planet it is capitalized (la Terre); lowercase 'terre' means soil, land or ground.
+yes	set_translation	C99_042	lt		kai po to	po to, kai	6	after	"The words are scrambled: ""kai po to"" means ""when afterwards""; the conjunction ""after"" is ""po to, kai"" (or simply ""kai"")."
+yes	set_translation	A15_015	lt		sekantis	kitas	22	following	Using sekantis for 'next, following' is a well-known condemned calque; standard Lithuanian uses kitas (or tolesnis), and sekantis properly means 'one who is following/tracking'.
+yes	set_translation	A18_051	lt		pamestas	pasiklydęs	18	lost	Pamestas is only said of a mislaid object; the leading sense, a person unable to find the way, is pasiklydęs.
+yes	set_translation	D07_029	lt		palei	išilgai	23	along	Palei is only a preposition taking the accusative and cannot stand alone as an adverb.
+yes	set_translation	D07_035	lt		nuo	šalin	23	off	Nuo is only a preposition ('from', plus genitive) and cannot stand alone as the adverb 'off, away'.
+	set_translation	N07_080	lt		patogumo parduotuvė	būtiniausių prekių parduotuvė	30	convenience store	one reviewer only: Literal calque; no fixed everyday equivalent, a descriptive phrase is best.
+	set_translation	N35_099	lt		tėvas/motina	vienas iš tėvų	5	parent	one reviewer only: Bare tėvas would be read as father; if a single-word headword is required, tėvas with the existing variants.
+yes	set_translation	N35_102	lt		senelis/senelė	senelis	18	grandparent	Two words joined by a slash are not a dictionary form and cannot be declined; the feminine is already held as a gender variant, as with partneris and pusbrolis.
+yes	set_translation	T99_004	lt		keli	kai kurie	10	some	"""Keli"" means ""a few, several"" (a small count); ""some people / some of them"" with ""certain but not specified"" is ""kai kurie""."
+yes	set_translation	T99_015	lt		nei vienas	nė vienas	23	neither	"""Not one"" is standardly written ""nė vienas""; ""nei"" belongs only in the paired ""nei vienas, nei kitas""."
+yes	set_translation	N06_024	lt		pasta	makaronai	7	pasta	"The everyday word for this food is makaronai (already stored as a synonym); pasta primarily means ""paste"" and is restaurant usage for the food."
+yes	set_translation	N64_006	lt		žemė	Žemė	10	earth	"As the name of the planet it is capitalized, ""Žemė""; lowercase ""žemė"" means soil, ground or land."
+yes	set_translation	V01_045	lt		prarasti	pamesti	11	lose	For misplacing an object, the first meaning in the definition, Lithuanian says pamesti; prarasti is to be deprived of something (job, hope).
+yes	set_translation	N25_058	zh		日历	历法	22	calendar	measure word then 种 or 部
+yes	set_translation	N37_010	zh		金字塔	棱锥	4	pyramid	measure word then 个
+yes	set_translation	A05_048	zh		伟大的	极好的	14	great	伟大 means 'great' in the sense of historic, noble or mighty (a great leader), not merely above average in size or quality.
+yes	set_translation	A05_054	zh		能够的	有能力的	17	able	能够 is an auxiliary verb and is not used attributively with 的; the adjective is 有能力的 (or simply 能够 as a verb).
+yes	set_translation	A05_193	zh		平等的	相等的	17	equal	平等 covers only equality of status or rights; the same quantity, size or value, which the definition puts first, is 相等.
+yes	set_translation	A15_013	zh		下一个的	下一个	22	next	下一个 (numeral plus measure word) directly modifies a noun; adding 的 is ungrammatical in this sense (下一个人, not 下一个的人).
+yes	set_translation	A18_043	zh		冷冻的	结冰的	18	frozen	冷冻 means deliberately frozen or refrigerated (frozen food); 'turned into ice' is 结冰的 or 冰冻的.
+yes	set_translation	A18_051	zh		迷失的	迷路的	18	lost	迷失 is mostly figurative (losing one's direction in life); literally unable to find one's way is 迷路.
+yes	set_translation	A19_018	zh		有希望的	满怀希望的	13	hopeful	有希望的 chiefly means 'promising, likely to succeed'; a person feeling hopeful is 满怀希望的 or 充满希望的.
+yes	set_translation	D09_001	zh		更多	更	23	more	As an adverb of degree ('more quickly') Chinese uses 更 (更快); 更多 means only a larger quantity, and the parallel entry 'most' is correctly 最.
+yes	set_translation	D10_001	zh		足够地	足够	23	enough	The adverb is 足够 without 地 (足够好, 足够大); 足够地 is not idiomatic before an adjective.
+yes	set_translation	D99_001	zh		最少	最不	17	least	最少 means the smallest quantity or 'at the minimum'; 'to the smallest degree' (least important) is 最不.
+	set_translation	D99_002	zh		更少	不那么	23	less	one reviewer only: 更少 means a smaller quantity; 'to a smaller degree' (less important) is 不那么 or 没那么, and 更少重要 is ungrammatical.
+yes	set_translation	N05_002	zh		花卉	花	28	flower	花卉 is a formal collective term for ornamental plants and does not take 朵 or 枝; the everyday word is 花.
+yes	set_translation	N07_011	zh		消防局	消防站	24	fire station	The mainland term for the building housing firefighters and engines is 消防站; 消防局 is an administrative authority, or Taiwan/Hong Kong usage.
+yes	set_translation	N07_025	zh		自助餐厅	食堂	26	cafeteria	自助餐厅 is understood as a buffet restaurant; the canteen of a school, hospital or workplace is 食堂.
+yes	set_translation	N47_021	zh		角落	角	24	corner	角落 is the space inside a corner (a nook), which is the separate sense N47_103; the point where two walls or edges meet is 角 (or 拐角 / 墙角).
+yes	set_translation	N47_047	zh		浴室	卫生间	24	bathroom	浴室 is a room for bathing and need not have a toilet; the mainland word for a room with toilet, sink and shower is 卫生间.
+yes	set_translation	V08_003	zh		成长	增长	28	grow	成长 is a person or organization maturing; increasing in size, amount or degree is 增长.
+yes	set_translation	C99_039	zh		当…时	当……时	10	while	"The Chinese ellipsis is six dots (……), as already used in 在……之后 for ""after""."
+yes	set_translation	D05_003	zh		永远地	永远	22	forever	永远 is itself the adverb; the 地 form is a marked literary variant, not the dictionary form.
+yes	set_translation	D07_029	zh		沿着	向前	23	along	"Fits ""walk along"", not ""come along"""
+yes	set_translation	D10_002	zh		完全地	完全	23	all	The dictionary and everyday adverb is 完全 without 地 (完全不同).
+yes	set_translation	N06_099	zh		餐	饭	7	meal	餐 is mostly a bound form or measure word; the everyday noun for a meal is 饭 (一顿饭).
+yes	set_translation	N25_012	zh		时刻	瞬间	22	moment	时刻 is a point in time or occasion (关键时刻); a very short period or instant is 瞬间.
+yes	set_translation	N36_022	zh		农夫	农民	9	farmer	农夫 is dated or storybook usage in the mainland; the everyday word is 农民.
+yes	set_translation	N50_005	zh		答案	回答	19	answer	"The sense is labelled ""reply"": a spoken or written reply to a question, request or statement is 回答, while 答案 is only the solution or correct answer."
+yes	set_translation	R99_021	zh		朝向	朝	10	toward	As a preposition before a motion verb Chinese uses 朝 or 向 (朝门走); 朝向 is mainly a noun or verb meaning 'orientation' or 'to face'.
+yes	set_translation	V01_062	zh		打扫	清洁	24	clean	打扫 is sweeping or tidying a room or area; it cannot be used for cleaning objects in general, as the definition requires.
+yes	delete_variant	D03_003	en	archaic	morrow		6	tomorrow	Remove the variant.
+yes	delete_variant	N07_002	en	spelling	School		1	school	Remove the variant.
+yes	delete_variant	N07_009	en	spelling	Library		1	library	Remove the variant.
+yes	delete_variant	N07_010	en	spelling	Museum		1	museum	Remove the variant.
+yes	delete_variant	N07_042	en	spelling	Hall		24	hall	Remove the variant.
+yes	delete_variant	N07_055	en	spelling	Temple		9	temple	Remove the variant.
+yes	delete_variant	N07_058	en	spelling	Palace		24	palace	Remove the variant.
+yes	set_fact	V01_006	en	verb_transitivity	intransitive	ambitransitive	29	play	"""Play a game"", ""play chess"" take a direct object in this sense."
+yes	set_fact	V12_007	en	verb_transitivity	intransitive	ambitransitive	23	leave	"The definition is also wrong: this verb row holds the noun definition (time off work). Should be ""To go away from a place or person."""
+yes	set_fact	V12_021	en	verb_transitivity	intransitive	ambitransitive	23	enter	"""Enter the room"" takes a direct object, the usual pattern in this sense."
+yes	set_fact	V01_008	en	verb_transitivity	ambitransitive	transitive	8	get	"In the sense ""obtain or receive"" get always takes an object."
+yes	set_fact	V10_006	en	verb_transitivity	ambitransitive	intransitive	8	look	"Directing the eyes takes ""at"", not a direct object (""look at it"")."
+yes	set_fact	V11_029	fr	auxiliary_verb	être	avoir	3	be	'Être' forms compound tenses with avoir: 'j'ai été' (the other 'be' entry V11_027 has avoir).
+yes	set_fact	V12_016	fr	auxiliary_verb	avoir	être	26	ride	Intransitive 'monter' (dans un véhicule, à cheval) takes être: 'je suis monté à cheval'; avoir belongs to the transitive use (monter les valises, un cheval).
+yes	set_fact	V01_032	fr	past_participle	assis	été	10	sit	The verb of the phrase is être, whose participle is été ('j'ai été assis'); with the stored auxiliary avoir, 'assis' gives 'j'ai assis', which means 'I seated (someone)'.
+yes	set_fact	V01_034	fr	auxiliary_verb	être	avoir	25	lie	The verb of the phrase is être, which takes avoir: 'j'ai été couché'.
+yes	set_fact	V01_034	fr	past_participle	couché	été	25	lie	The verb of the phrase is être, whose participle is été; 'couché' is the adjectival complement.
+yes	set_fact	V01_033	fr	verb_reflexivity	optionally_reflexive	inherently_reflexive	5	stand	"""tenir debout"" exists but means to manage to stay upright"
+yes	set_fact	V01_055	lt	3s_present	pridėja	prideda	7	add	The present of pridėti is prideda (pridedu, pridedi), as with padėti; all present forms are wrong as a result.
+yes	set_fact	V01_072	lt	3s_present	suremonuoja	suremontuoja	25	fix	The stem keeps its t (remontas); all present forms are wrong as a result.
+yes	set_fact	V01_072	lt	3s_past	suremonavo	suremontavo	25	fix	The stem keeps its t (remontas); all past forms are wrong as a result.
+yes	set_fact	V01_081	lt	3s_past	remonavo	remontavo	24	repair	The stem keeps its t (remontas); all past forms are wrong as a result.
+yes	set_fact	V01_081	lt	3s_present	remonuoja	remontuoja	24	repair	The stem keeps its t (remontas); all present forms are wrong as a result.
+yes	set_fact	N06_086	zh	measure_words_alternates	顿	none	7	breakfast	follows from measure_words
+yes	set_fact	N32_001	zh	measure_words_alternates	个	none	21	Monday	follows from measure_words
+yes	set_fact	N32_002	zh	measure_words_alternates	个	none	21	Tuesday	follows from measure_words
+yes	set_fact	N32_003	zh	measure_words_alternates	个	none	21	Wednesday	follows from measure_words
+yes	set_fact	N32_004	zh	measure_words_alternates	个	none	21	Thursday	follows from measure_words
+yes	set_fact	N32_005	zh	measure_words_alternates	个	none	21	Friday	follows from measure_words
+yes	set_fact	N32_006	zh	measure_words_alternates	个	none	21	Saturday	follows from measure_words
+yes	set_fact	N32_008	zh	measure_words_alternates	个	none	21	January	follows from measure_words
+yes	set_fact	N32_010	zh	measure_words_alternates	个	none	21	March	follows from measure_words
+yes	set_fact	N32_018	zh	measure_words_alternates	个	none	21	November	follows from measure_words
+yes	set_fact	N03_018	zh	measure_words_alternates	个	none	8	back	follows from measure_words
+yes	set_definition	D01_035	en		"exactly; precisely; only; simply; very recently; a short time ago (e.g., ""just right"", ""just a moment"", ""I just arrived"")."	"Exactly; precisely (e.g., ""just right"")."	19	just	just moves to L105; its other two senses to be added separately
+yes	set_definition	V11_004	en		to be alive; to reside in a place.	To have your home in a place.	10	live	chosen by the user
+yes	set_definition	A05_154	en		of high quality; satisfactory	Of high quality.	11	fine	chosen by the user
+yes	set_definition	R99_028	en		"In opposition to; in contact with; leaning on (e.g., ""against the wall"", ""against the rules"")."	In opposition to someone or something.	11	against	chosen by the user
+yes	delete_form	V11_028	fr	verb/fr_1p_future	y aurons		10	be	il y a is impersonal
+yes	delete_form	V11_028	fr	verb/fr_1p_impf	y avions		10	be	il y a is impersonal
+yes	delete_form	V11_028	fr	verb/fr_1p_present	y avons		10	be	il y a is impersonal
+yes	delete_form	V11_028	fr	verb/fr_1s_future	y aurai		10	be	il y a is impersonal
+yes	delete_form	V11_028	fr	verb/fr_1s_impf	y avais		10	be	il y a is impersonal
+yes	delete_form	V11_028	fr	verb/fr_1s_present	y ai		10	be	il y a is impersonal
+yes	delete_form	V11_028	fr	verb/fr_2p_future	y aurez		10	be	il y a is impersonal
+yes	delete_form	V11_028	fr	verb/fr_2p_impf	y aviez		10	be	il y a is impersonal
+yes	delete_form	V11_028	fr	verb/fr_2p_present	y avez		10	be	il y a is impersonal
+yes	delete_form	V11_028	fr	verb/fr_2s_future	y auras		10	be	il y a is impersonal
+yes	delete_form	V11_028	fr	verb/fr_2s_impf	y avais		10	be	il y a is impersonal
+yes	delete_form	V11_028	fr	verb/fr_2s_present	y as		10	be	il y a is impersonal
+yes	delete_form	V11_028	fr	verb/fr_3p_future	y auront		10	be	il y a is impersonal
+yes	delete_form	V11_028	fr	verb/fr_3p_impf	y avaient		10	be	il y a is impersonal
+yes	delete_form	V11_028	fr	verb/fr_3p_present	y ont		10	be	il y a is impersonal
+yes	delete_form	N06_092	lt	noun/lt_accusative_plural	maistus		9	food	maistas has no plural in this sense
+yes	delete_form	N06_092	lt	noun/lt_dative_plural	maistams		9	food	maistas has no plural in this sense
+yes	delete_form	N06_092	lt	noun/lt_genitive_plural	maistų		9	food	maistas has no plural in this sense
+yes	delete_form	N06_092	lt	noun/lt_instrumental_plural	maistais		9	food	maistas has no plural in this sense
+yes	delete_form	N06_092	lt	noun/lt_locative_plural	maistuose		9	food	maistas has no plural in this sense
+yes	delete_form	N06_092	lt	noun/lt_nominative_plural	maistai		9	food	maistas has no plural in this sense
+yes	delete_form	N06_092	lt	noun/lt_vocative_plural	maistai		9	food	maistas has no plural in this sense
+yes	delete_form	N36_021	lt	synonym	šefas		24	cook	means boss
+yes	set_translation	V11_004	zh		生活	住	10	live	follows from the definition: 'I live in China'
+yes	set_level	D01_035			19	105	19	just	beside exactly and simply; only and recently are already at L23
+yes	set_translation	D01_035	zh		刚刚	正好	19	just	刚刚 means a moment ago
+yes	set_translation	D01_035	lt		tik	kaip tik	19	just	tik means only

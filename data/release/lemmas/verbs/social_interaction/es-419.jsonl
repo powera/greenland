@@ -9,9 +9,8 @@
 {"guid": "V20_024", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "supervisado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_025", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "respetado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_026", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "culpado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V20_027", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "consolado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V20_027", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "consolar", "is_base_form": true}], "grammar_facts": [{"fact_type": "past_participle", "fact_value": "consolado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_028", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "beneficiado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V20_029", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "mandado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_030", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "molestado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_031", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "molestado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_032", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "complacido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -26,7 +25,7 @@
 {"guid": "V20_041", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "librado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_042", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "relevado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_043", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "emprendido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V20_044", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "consolado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V20_044", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "consolar", "is_base_form": true}], "grammar_facts": [{"fact_type": "past_participle", "fact_value": "consolado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_045", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "cooperado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_046", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "cooperado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V20_047", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "acosado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -104,6 +103,6 @@
 {"guid": "V20_153", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "cumplido"}]}
 {"guid": "V20_158", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "bautizado"}]}
 {"guid": "V20_165", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "besado"}]}
-{"guid": "V20_177", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}, {"fact_type": "past_participle", "fact_value": "postulado"}]}
+{"guid": "V20_177", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "postulado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
 {"guid": "V20_180", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "hecho campaña"}]}
 {"guid": "V20_181", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "apoyado"}]}

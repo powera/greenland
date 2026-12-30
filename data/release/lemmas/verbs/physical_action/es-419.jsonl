@@ -24,7 +24,6 @@
 {"guid": "V01_031", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "llevado"}]}
 {"guid": "V01_032", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "estado sentado"}]}
 {"guid": "V01_033", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "estado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V01_034", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "yacido"}]}
 {"guid": "V01_035", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}, {"fact_type": "past_participle", "fact_value": "doblado"}]}
 {"guid": "V01_036", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}, {"fact_type": "past_participle", "fact_value": "sacudido"}]}
 {"guid": "V01_037", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "escondido"}]}
@@ -59,7 +58,7 @@
 {"guid": "V01_083", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "frotado"}]}
 {"guid": "V01_087", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}, {"fact_type": "past_participle", "fact_value": "derramado"}]}
 {"guid": "V01_088", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "apilado"}]}
-{"guid": "V01_089", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "revuelto"}]}
+{"guid": "V01_089", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "revolver", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "revuelto"}]}
 {"guid": "V01_090", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "pegado"}]}
 {"guid": "V01_091", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}, {"fact_type": "past_participle", "fact_value": "golpeado"}]}
 {"guid": "V01_092", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "pegado"}]}
@@ -67,25 +66,26 @@
 {"guid": "V01_094", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "torcido"}]}
 {"guid": "V01_095", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "saludado"}]}
 {"guid": "V01_096", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "limpiado"}]}
-{"guid": "V01_097", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "envuelto"}]}
+{"guid": "V01_097", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "envolver", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "envuelto"}]}
 {"guid": "V01_099", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "actuado"}]}
 {"guid": "V01_100", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}, {"fact_type": "past_participle", "fact_value": "puesto"}]}
 {"guid": "V01_101", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "vencido"}]}
+{"guid": "V01_136", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "recalentar", "is_base_form": true}]}
+{"guid": "V01_143", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "aislar", "is_base_form": true}]}
 {"guid": "V01_183", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "cazado"}]}
 {"guid": "V01_184", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "enfrentado"}]}
 {"guid": "V01_186", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "hecho"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_189", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "absorbido"}]}
 {"guid": "V01_190", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "bañado"}]}
 {"guid": "V01_200", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "respondido"}]}
-{"guid": "V01_202", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "soltado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V01_202", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "soltar", "is_base_form": true}], "grammar_facts": [{"fact_type": "past_participle", "fact_value": "soltado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_215", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "consumido"}]}
 {"guid": "V01_217", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "defendido"}]}
 {"guid": "V01_218", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "prendido"}]}
 {"guid": "V01_232", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "tirado"}]}
 {"guid": "V01_234", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "realizado"}]}
-{"guid": "V01_236", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "adjuntado"}]}
 {"guid": "V01_239", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "expuesto"}]}
-{"guid": "V01_241", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "reunido"}]}
+{"guid": "V01_241", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "reunir", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "reunido"}]}
 {"guid": "V01_246", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "iluminado"}]}
 {"guid": "V01_248", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "cargado"}]}
 {"guid": "V01_250", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "activado"}]}
@@ -98,13 +98,13 @@
 {"guid": "V01_260", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "cosechado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_261", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "arreado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_262", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "esquilado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V01_263", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sembrado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V01_263", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "sembrar", "is_base_form": true}], "grammar_facts": [{"fact_type": "past_participle", "fact_value": "sembrado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_264", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "cosechado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_265", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "trillado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_266", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "regado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_267", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "destetado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_268", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "castrado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V01_269", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "segado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V01_269", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "segar", "is_base_form": true}], "grammar_facts": [{"fact_type": "past_participle", "fact_value": "segado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_270", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "podado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_271", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "marcado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_272", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "descargado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -155,17 +155,18 @@
 {"guid": "V01_321", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "puesto"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_322", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "ocultado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_323", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "ejercido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V01_324", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "esforzado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
+{"guid": "V01_324", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "esforzarse", "is_base_form": true}], "grammar_facts": [{"fact_type": "past_participle", "fact_value": "esforzado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
 {"guid": "V01_325", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "cubierto"}, {"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}]}
 {"guid": "V01_326", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "holgazaneado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_328", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "agrupado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_329", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "descuidado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V01_330", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "remendado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V01_330", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "remendar", "is_base_form": true}], "grammar_facts": [{"fact_type": "past_participle", "fact_value": "remendado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_331", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "atrevido"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
 {"guid": "V01_332", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "manchado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_333", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "teñido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_334", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "barrido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_335", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "domesticado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V01_336", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "esforzarse", "is_base_form": true}]}
 {"guid": "V01_337", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "utilizado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_338", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "velado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_339", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "ventilado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -182,7 +183,7 @@
 {"guid": "V01_350", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "perforado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_351", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "enrollado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_352", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "controlado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V01_353", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "reforzado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V01_353", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "reforzar", "is_base_form": true}], "grammar_facts": [{"fact_type": "past_participle", "fact_value": "reforzado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_354", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "picado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_355", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "abierto"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_356", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "estirado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -191,7 +192,7 @@
 {"guid": "V01_359", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "decorado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_360", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "agarrado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_363", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "insertado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V01_364", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "interferido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V01_364", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "interferir", "is_base_form": true}], "grammar_facts": [{"fact_type": "past_participle", "fact_value": "interferido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_365", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "atado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_366", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "añadido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_367", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "manipulado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -286,7 +287,7 @@
 {"guid": "V01_468", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "excluido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_469", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "desplazado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_471", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "estimulado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V01_472", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "esforzado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
+{"guid": "V01_472", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "esforzarse", "is_base_form": true}], "grammar_facts": [{"fact_type": "past_participle", "fact_value": "esforzado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
 {"guid": "V01_473", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "complementado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_475", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "comportado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
 {"guid": "V01_476", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "curado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -294,7 +295,7 @@
 {"guid": "V01_478", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "salpicado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_479", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "facilitado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_480", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "dado sabor"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V01_481", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "formateado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V01_481", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "dado"}]}
 {"guid": "V01_482", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "formateado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_483", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "moldeado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_484", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "amontonado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -317,7 +318,7 @@
 {"guid": "V01_501", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "pecado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_502", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "trabajado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_503", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "estabilizado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V01_504", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "esforzado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
+{"guid": "V01_504", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "esforzarse", "is_base_form": true}], "grammar_facts": [{"fact_type": "past_participle", "fact_value": "esforzado"}, {"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}]}
 {"guid": "V01_505", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "forcejeado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_506", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "agarrado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V01_507", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "inclinado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -357,7 +358,7 @@
 {"guid": "V01_664", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "atacado"}]}
 {"guid": "V01_665", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "bombardeado"}]}
 {"guid": "V01_666", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "sorbido"}]}
-{"guid": "V01_667", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "desvestido"}]}
+{"guid": "V01_667", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "desvestirse", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "desvestido"}]}
 {"guid": "V01_668", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "reciclado"}]}
 {"guid": "V01_669", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "hecho"}]}
 {"guid": "V01_670", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "luchado"}]}

@@ -10,14 +10,12 @@
 {"guid": "V18_015", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "aplicado"}]}
 {"guid": "V18_016", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "derivado"}]}
 {"guid": "V18_018", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "constituido"}]}
-{"guid": "V18_019", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "contribuido"}]}
 {"guid": "V18_020", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "soportado"}]}
 {"guid": "V18_023", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "enlazado"}]}
 {"guid": "V18_025", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "dado"}]}
 {"guid": "V18_026", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "rodeado"}]}
 {"guid": "V18_027", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "permitido"}]}
 {"guid": "V18_029", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "referido"}]}
-{"guid": "V18_031", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "consistido"}]}
 {"guid": "V18_032", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "consistido"}]}
 {"guid": "V18_033", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "conservado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V18_034", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "encajado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -45,7 +43,7 @@
 {"guid": "V18_058", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "dependido"}]}
 {"guid": "V18_059", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "dependido"}]}
 {"guid": "V18_060", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "dependido"}]}
-{"guid": "V18_061", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "diferido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V18_061", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "diferir", "is_base_form": true}], "grammar_facts": [{"fact_type": "past_participle", "fact_value": "diferido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V18_062", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "afectado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V18_063", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "dado testimonio"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V18_064", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "denotado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}

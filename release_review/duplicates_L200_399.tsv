@@ -1,0 +1,52 @@
+apply	keep_guid	remove_guid	note
+	N17_575	N19_380	kind: Better removed: any correct definition duplicates N17_575.
+	D09_016	D17_001	largely: Merge with D09_016.
+	N08_072	N12_064	tape: Merge with N08_072.
+	V04_060	V10_019	identify: Duplicate of V04_060; merge or drop one.
+	N01_394	N01_395	participant: Special case of N01_394; merge or drop.
+	N11_062	N11_073	sand dune: Merge with N11_062 dune; keep 'sand dune' as a variant.
+	N28_073	N17_414	category: Merge with N28_073.
+	N19_093	N19_094	excellence: Merge into N19_093.
+	N24_808	N24_809	ceremony: True overlap with N24_808; the definition itself is fine, so merge or drop one entry.
+	N24_655	N25_107	pause: Merge into N24_655.
+	N50_387	N50_388	greeting: Merge into N50_387.
+	N54_253	N54_252	context: Overlaps N54_253; merge or drop one.
+	D04_019	D04_034	afterwards: Merge into D04_019 'afterward' as a variant. The definition also carries a leaked 'In grammar' label.
+	D05_014	D13_016	continuously: Stored text defines 'continually'. Corrected, it duplicates D05_014; removing this entry is better.
+	N01_168	N01_169	passenger: Once corrected this duplicates N01_168; merging is better.
+	A05_395	A05_396	thorough: Merge with A05_395.
+	A05_555	A05_554	useless: Merge with A05_555.
+	A06_044	A06_045	impressive: Merge with A06_044.
+	A06_094	A06_095	fancy: Merge with A06_094.
+	A09_023	A09_024	commercial: Merge with A09_023.
+	A16_074	A16_075	respectable: Duplicate; merge or remove this entry. The wording itself is not false.
+	A16_304	A16_303	assertive: Merge with A16_304.
+	A05_070	A18_083	poor: Merge with A05_070.
+	A20_013	A18_086	atmospheric: Duplicate; merge or remove this entry. The wording itself is not false.
+	A04_004	A18_141	furry: Merge with A04_004.
+	A20_021	A20_022	rural: Merge with A20_021.
+	A16_157	A31_079	capable: Same pair as en-238: remove only one entry; prefer removing this one (A31_079).
+	N01_366	N01_367	customer: Corrected, it duplicates N01_366; removing this entry is better.
+	N19_010	N19_011	efficiency: Merge with N19_010.
+	N10_030	N21_133	the arts: Also a duplicate of N10_030 (see en-053).
+	N20_033	N23_042	empathy: Merge with N20_033.
+	N24_115	N24_231	traffic: Duplicate; merge or remove this entry. The wording itself is not false.
+	N26_114	N26_115	mankind: Duplicate; merge or remove this entry. The wording itself is not false.
+	V08_097	V08_098	unite: Duplicate; merge or remove this entry. The wording itself is not false.
+	V08_162	V08_166	fade: Duplicate; merge or remove this entry. The wording itself is not false.
+	A05_271	A05_272	scientific: Duplicate; merge or remove this entry. The wording itself is not false.
+	A05_379	A05_380	fortunate: Merge with A05_379.
+	A05_510	A05_512	unique: Merge with A05_510.
+	A05_235	A07_003	ambitious: Merge with A05_235.
+	A16_191	A16_192	cautious: Merge with A16_191.
+	A19_126	A16_220	fond: Merge with A19_126.
+	A16_246	A16_247	strict: Duplicate; merge or remove this entry. The wording itself is not false.
+	A19_124	A19_125	eager: Duplicate; merge or remove this entry. The wording itself is not false.
+	A20_027	A20_028	coastal: Narrowing to coastal shipping separates it from A20_027; otherwise merge.
+	N01_491	N01_492	male: Duplicate; merge or remove this entry. The wording itself is not false.
+	N41_078	N24_312	session: Merge with N41_078.
+	N54_167	N54_168	fitness: Merge with N54_167.
+	N54_295	N54_296	prosperity: Duplicate; merge or remove this entry. The wording itself is not false.
+	N54_377	N54_378	threat: Merge with N54_377.
+	V02_022	V01_119	bake: Same sense as V02_022; merge, keeping this clearer definition.
+	V01_430	V01_431	weigh: Merge with V01_430.

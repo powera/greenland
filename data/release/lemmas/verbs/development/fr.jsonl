@@ -1,7 +1,6 @@
 {"guid": "V07_001", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "entraîné"}]}
 {"guid": "V07_002", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "développé"}]}
 {"guid": "V07_003", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "amélioré"}]}
-{"guid": "V07_004", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "pratiqué"}]}
 {"guid": "V07_005", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "progressé"}]}
 {"guid": "V07_006", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "mûri"}]}
 {"guid": "V07_007", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "auxiliary_verb", "fact_value": "avoir"}, {"fact_type": "past_participle", "fact_value": "évolué"}]}

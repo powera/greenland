@@ -1,0 +1,35 @@
+apply	keep_guid	remove_guid	note
+	V08_160	V03_045	rid: the corrected sense duplicates V08_160; merging is better
+	A18_083	A05_070	poor: Duplicate: merge with A18_083; no rewording needed.
+	A05_380	A05_379	fortunate: duplicate: merge into A05_380
+	A05_396	A05_395	thorough: duplicate: merge into A05_396
+	A05_554	A05_555	useless: Duplicate: merge with A05_554; no rewording needed.
+	A25_025	A25_026	post-war: Duplicate: merge with A25_025; no rewording needed.
+	A25_067	A25_068	outstanding: duplicate: merge into A25_067
+	N04_005	N04_106	influenza: Duplicate: merge with N04_005 flu; no rewording needed. Same illness; N04_005 itself is not visible here.
+	N18_085	N18_086	logo: duplicate: merge into N18_085
+	N41_473	N41_474	glance: duplicate: merge into N41_473
+	N54_036	N50_055	incompleteness: duplicate: merge into N54_036
+	N54_070	N50_095	harassment: Duplicate: merge with N54_070; no rewording needed.
+	N50_459	N50_460	reply: duplicate: merge into N50_459
+	N41_475	N50_462	help: the corrected sense duplicates N41_475; deleting the entry is better
+	N54_428	N58_038	"membership: ""Membership"" does not mean a document or card (that is a membership card), and the second half merges in the state of belonging, which is N54_428."
+	N70_009	N70_008	dice: duplicate: merge into N70_009 (die; fix its plural to dice)
+	V01_317	V01_319	toss: close to V01_317; merging is also reasonable
+	V01_119	V02_022	bake: duplicate: merge into V01_119
+	V13_039	V13_040	wander: Duplicate: merge with V13_039; no rewording needed.
+	V18_089	V18_090	matter: duplicate: merge into V18_089
+	V20_129	V20_131	honor: Duplicate: merge with V20_129; no rewording needed.
+	A05_281	A05_282	well-known: Duplicate: merge with A05_281; no rewording needed.
+	A05_384	A05_383	magnificent: Duplicate: merge with A05_384; no rewording needed.
+	A27_009	A27_010	constitutional: duplicate: merge into A27_009
+	N24_858	N24_860	visit: Duplicate: merge with N24_858; no rewording needed.
+	V01_180	V01_181	dry: Duplicate: merge with V01_180; no rewording needed.
+	V01_540	V01_542	display: Duplicate: merge with V01_540; no rewording needed.
+	V06_120	V01_544	house: Duplicate: merge with V06_120; no rewording needed.
+	V01_557	V01_556	"line: Merges arranging in a line, marking with a line (V01_557) and forming a row along something; only the last is a distinct sense of ""line""."
+	V08_213	V01_563	influence: Duplicate: merge with V08_213; no rewording needed.
+	V12_114	V01_579	ship: duplicate: merge into V12_114; loading aboard is a rare sense
+	V19_010	V02_080	accomplish: Duplicate: merge with V19_010; no rewording needed.
+	V06_123	V06_124	rent: duplicate: merge into V06_123
+	V12_115	V20_136	target: Duplicate: merge with V12_115; no rewording needed.

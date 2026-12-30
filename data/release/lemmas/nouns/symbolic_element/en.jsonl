@@ -35,7 +35,7 @@
 {"guid": "N18_049", "forms": [{"grammatical_form": "noun/en_singular", "text": "pie chart", "is_base_form": true}]}
 {"guid": "N18_050", "forms": [{"grammatical_form": "noun/en_singular", "text": "tenor part", "is_base_form": true}]}
 {"guid": "N18_052", "forms": [{"grammatical_form": "noun/en_singular", "text": "binomial name", "is_base_form": true}], "variants": [{"kind": "equivalent", "key": "binomial", "forms": [{"grammatical_form": "noun/en_singular", "text": "binomial", "is_base_form": true}]}]}
-{"guid": "N18_054", "variants": [{"kind": "equivalent", "key": "engraving", "forms": [{"grammatical_form": "noun/en_singular", "text": "engraving", "is_base_form": true}]}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
+{"guid": "N18_054", "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N18_055", "forms": [{"grammatical_form": "noun/en_singular", "text": "motif", "is_base_form": true}]}
 {"guid": "N18_056", "variants": [{"kind": "equivalent", "key": "accent", "forms": [{"grammatical_form": "noun/en_singular", "text": "accent", "is_base_form": true}]}]}
 {"guid": "N18_058", "forms": [{"grammatical_form": "noun/en_singular", "text": "punctuation mark", "is_base_form": true}]}

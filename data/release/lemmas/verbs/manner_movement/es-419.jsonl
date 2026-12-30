@@ -24,7 +24,6 @@
 {"guid": "V13_037", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "planeado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V13_038", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "estremecido"}, {"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}]}
 {"guid": "V13_039", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "vagado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V13_040", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "divagado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V13_041", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "gateado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V13_042", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "avanzado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V13_043", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "desfilado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}

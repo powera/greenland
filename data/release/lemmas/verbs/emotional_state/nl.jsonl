@@ -6,7 +6,7 @@
 {"guid": "V05_006", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "gehuild"}]}
 {"guid": "V05_007", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "geglimlacht"}]}
 {"guid": "V05_008", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "gemist"}]}
-{"guid": "V05_009", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "gezorgd"}]}
+{"guid": "V05_009", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "zorgen gemaakt"}]}
 {"guid": "V05_011", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "gehoopt"}]}
 {"guid": "V05_012", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "gevreesd"}]}
 {"guid": "V05_013", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "genoten"}]}
@@ -19,7 +19,6 @@
 {"guid": "V05_046", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "verontrust"}]}
 {"guid": "V05_047", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "bekoord"}]}
 {"guid": "V05_048", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "opgevrolijkt"}]}
-{"guid": "V05_050", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "zijn"}, {"fact_type": "past_participle", "fact_value": "beu geworden"}]}
 {"guid": "V05_071", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "gealarmeerd"}]}
 {"guid": "V05_072", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "gewanhoopt"}]}
 {"guid": "V05_073", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "medelijden gehad"}]}
@@ -30,10 +29,9 @@
 {"guid": "V05_080", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "ontvangen"}]}
 {"guid": "V05_081", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "indruk gemaakt"}]}
 {"guid": "V05_082", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "indruk gemaakt"}]}
-{"guid": "V05_085", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "zijn"}, {"fact_type": "past_participle", "fact_value": "ontspannen"}]}
+{"guid": "V05_085", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "ontspannen"}, {"fact_type": "auxiliary_verb", "fact_value": "hebben"}]}
 {"guid": "V05_087", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "zin gehad"}]}
 {"guid": "V05_088", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "leuk gevonden"}]}
-{"guid": "V05_121", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "zijn"}, {"fact_type": "past_participle", "fact_value": "boos geworden"}]}
 {"guid": "V05_122", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "mishaagd"}]}
 {"guid": "V05_125", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "erg gevonden"}]}
 {"guid": "V05_126", "grammar_facts": [{"fact_type": "auxiliary_verb", "fact_value": "hebben"}, {"fact_type": "past_participle", "fact_value": "ongerust gemaakt"}]}

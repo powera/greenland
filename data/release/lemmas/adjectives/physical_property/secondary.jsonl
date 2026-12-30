@@ -65,7 +65,6 @@
 {"guid": "A18_072", "translations": {"ro": "tânăr", "pl": "młody", "th": "หนุ่มสาว", "ms": "muda", "ta": "இளம்", "kn": "ಯುವ", "uk": "молодий", "bn": "যুব", "hi": "युवा", "tr": "genç", "bs": "mlad"}}
 {"guid": "A18_073", "translations": {"ro": "bătrân", "pl": "stary", "th": "เก่า", "ms": "tua", "ta": "வயதான", "kn": "ಹಳೆಯ", "uk": "старий", "bn": "বয়স্ক", "hi": "बुज़ुर्ग", "tr": "yaşlı", "bs": "star"}}
 {"guid": "A18_074", "translations": {"ro": "confortabil", "pl": "wygodny", "th": "สบาย", "ms": "selesa", "ta": "வசதியான", "kn": "ಆರಾಮದಾಯಕ", "uk": "зручний", "bn": "আরামদায়ক", "hi": "आरामदायक", "tr": "rahat", "bs": "udoban"}}
-{"guid": "A18_075", "translations": {"ro": "lung", "pl": "długi", "th": "ยาว", "ms": "panjang", "ta": "நீண்ட", "kn": "ಉದ್ದ", "uk": "довгий", "bn": "লম্বা", "hi": "लंबा", "tr": "uzun"}}
 {"guid": "A18_076", "translations": {"ro": "zgomotos", "pl": "hałaśliwy", "th": "เสียงดัง", "ms": "bising", "ta": "சத்தமான", "kn": "ಗದ್ದಲದ", "uk": "галасливий", "bn": "শোরগোলপূর্ণ", "hi": "शोरगुलभरा", "tr": "gürültülü", "bs": "bučan"}}
 {"guid": "A18_077", "translations": {"ro": "stâncos", "pl": "skalisty", "th": "เป็นหิน", "ms": "berbatu", "ta": "பாறையான", "kn": "ಬಂಡೆಯ", "uk": "кам'янистий", "bn": "পাথুরে", "hi": "पथरीला", "tr": "kayalık", "bs": "stjenovit"}}
 {"guid": "A18_078", "translations": {"ro": "bolnav", "pl": "chory", "th": "ป่วย", "ms": "sakit", "ta": "நோய்வாய்ப்பட்ட", "kn": "ಅನಾರೋಗ್ಯದ", "uk": "хворий", "bn": "অসুস্থ", "hi": "बीमार", "tr": "hasta", "bs": "bolestan"}}

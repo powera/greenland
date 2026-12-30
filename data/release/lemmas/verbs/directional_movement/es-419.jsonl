@@ -1,5 +1,4 @@
 {"guid": "V12_001", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "caminado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
-{"guid": "V12_002", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "conducido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V12_003", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "corrido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V12_004", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "ido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V12_005", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "venido"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
@@ -23,6 +22,7 @@
 {"guid": "V12_029", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "navegado"}]}
 {"guid": "V12_030", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "visitado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
 {"guid": "V12_039", "grammar_facts": [{"fact_type": "past_participle", "fact_value": "llegado"}, {"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}]}
+{"guid": "V12_040", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "esquiar", "is_base_form": true}]}
 {"guid": "V12_045", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "continuado"}]}
 {"guid": "V12_050", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "invadido"}]}
 {"guid": "V12_057", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "establecido"}]}
@@ -73,7 +73,7 @@
 {"guid": "V12_133", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "bajado"}]}
 {"guid": "V12_137", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "llevado"}]}
 {"guid": "V12_138", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "inherently_reflexive"}, {"fact_type": "past_participle", "fact_value": "mudado"}]}
-{"guid": "V12_139", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "devuelto"}]}
+{"guid": "V12_139", "forms": [{"grammatical_form": "verb/es-419_infinitive", "text": "devolver", "is_base_form": true}], "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "devuelto"}]}
 {"guid": "V12_140", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "alcanzado"}]}
 {"guid": "V12_141", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "optionally_reflexive"}, {"fact_type": "past_participle", "fact_value": "mudado"}]}
 {"guid": "V12_142", "grammar_facts": [{"fact_type": "verb_reflexivity", "fact_value": "non_reflexive"}, {"fact_type": "past_participle", "fact_value": "desviado"}]}

@@ -51,12 +51,10 @@
 {"guid": "N09_053", "grammar_facts": [{"fact_type": "number_type", "fact_value": "plurale_tantum"}, {"fact_type": "plural", "fact_value": "solglasögon"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_054", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "uniformer"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_063", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ovandelar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
-{"guid": "N09_066", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "berlocker"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_067", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "plagg"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_081", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "aftonklänningar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_082", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "rockar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_084", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "ärmar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
-{"guid": "N09_085", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "kepsar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_098", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "undertröjor"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_100", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "blusar"}, {"fact_type": "plural_status", "fact_value": "override"}]}
 {"guid": "N09_101", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural", "fact_value": "hängen"}, {"fact_type": "plural_status", "fact_value": "override"}]}

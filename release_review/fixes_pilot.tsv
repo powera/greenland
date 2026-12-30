@@ -1,0 +1,269 @@
+apply	action	guid	language	field	old_value	new_value	level	english	note
+yes	set_fact	A02_050	de	comparative	blonderhaarig	blondhaariger	103	fair-haired	The comparative ending goes at the end of the adjective: 'blondhaariger', matching 'am blondhaarigsten'.
+yes	set_fact	V05_072	de	auxiliary_verb	haben	sein	100	despair	'verzweifeln' forms its perfect with 'sein': 'er ist verzweifelt'.
+yes	set_fact	A02_008	de	superlative	am grau(e)sten	am grausten	3	gray	Dictionary shorthand with parentheses is stored instead of an actual word form ('am grausten' or 'am grauesten').
+yes	set_translation	A02_043	de		staubig	staubfarben	355	dusty	'staubig' means covered with dust, which is one of the other senses, and does not describe a muted color.
+yes	set_translation	A02_058	de		olivfarbenhäutig	olivhäutig	383	olive-skinned	'olivfarbenhäutig' is an artificial compound that is not in use; German says 'olivhäutig' or 'mit olivfarbener Haut'.
+yes	set_translation	N09_040	de		Pumps	High Heels	190	high heels	Pumps are one type of heeled shoe. Gender and plural facts need rechecking after the change.
+yes	set_translation	N09_066	de		der Anhänger	Anhänger	190	charm	The article is included in the translation, unlike the other nouns.
+yes	set_translation	N09_085	de		die Kappe	Kappe	190	cap	The article is included in the translation, unlike the other nouns.
+yes	set_fact	V05_019	de	past_participle	sich gekümmert	gekümmert	8	care	The participle is 'gekümmert'; the pronoun is not part of it, and 'sich sorgen' correctly stores 'gesorgt'.
+	set_translation	V05_133	de		gefallen	zufriedenstellen	312	please	one reviewer only: erfreuen is also possible.
+yes	set_fact	N09_021	de	number_type	plurale_tantum	regular	27	jeans	'Jeans' is not plural-only: it is also an ordinary feminine singular ('die Jeans ist neu'), which the stored feminine gender itself implies.
+yes	set_translation	N09_048	de		Zierzweig	Zweiglein	410	sprig	'Zierzweig' is a rare compound that is not an everyday word for a small decorative sprig.
+yes	set_translation	V05_088	de		für jemanden schwärmen	schwärmen für	100	fancy	The placeholder object 'jemanden' is embedded in the translation, so it is not a dictionary form.
+yes	set_translation	V05_103	de		überströmen	platzen vor	435	burst	'überströmen' is literary in this sense and mainly means to overflow; bursting with an emotion is normally 'platzen vor'.
+yes	set_translation	V05_121	de		wütend auf jemanden werden	wütend werden	136	get angry	The placeholder object 'jemanden' is embedded in the translation, and the stored participle 'wütend geworden' already belongs to plain 'wütend werden'.
+yes	set_translation	V05_125	de		etwas dagegen haben	etwas dagegenhaben	214	mind	Keep etwas; the reviewer's correction to one word is right.
+	set_definition	V05_024	en		A connection between two people formed by affection, trust, or shared experience.	To form a close connection with someone through affection, trust, or shared experience.	370	bond	reviewers worded it differently: The entry is a verb but the definition is of the noun, which is a separate entry.
+	set_definition	V05_103	en		To cause a person to suddenly feel an intense emotion or bodily sensation, often with “bursting with.”	"To be so full of an emotion that it is hard to contain, as in ""bursting with pride."""	435	burst	reviewers worded it differently: 'Burst with' means to be full of a feeling oneself, not to cause another person to feel it.
+yes	set_fact	A02_002	en	gradability	periphrastic	synthetic	3	white	Marked periphrastic, but the comparative is 'whiter' and the superlative 'whitest'.
+yes	set_fact	A02_004	en	gradability	periphrastic	synthetic	3	blue	Marked periphrastic, but the comparative is 'bluer' and the superlative 'bluest'.
+yes	set_fact	A02_005	en	gradability	periphrastic	synthetic	3	green	Marked periphrastic, but the comparative is 'greener' and the superlative 'greenest'.
+yes	set_fact	N09_029	en	countability	both	uncountable	190	clothing	'Clothing' is uncountable in this sense; one cannot say 'a clothing' or 'clothings'.
+yes	set_fact	N09_029	en	number_type	regular	singulare_tantum	190	clothing	plural_status should become not_applicable.
+yes	set_fact	N09_029	en	plural_status	regular	not_applicable	190	clothing	follows from number_type
+yes	set_definition	N09_080	en		Men’s or boys’ close-fitting underwear that covers the waist and groin, typically with a Y-shaped front.	Close-fitting underwear without legs that covers the waist and groin.	1305	brief	Also resolve the lemma form (en-028).
+yes	set_definition	N09_089	en		A hairstyle in which the hair is divided into two sections, with one length tied or braided at each side of the head.	A length of hair tied or braided at the side or back of the head, often one of a pair.	383	pigtail	This describes the paired style 'pigtails'; a pigtail is one of the lengths of hair.
+yes	set_definition	V05_036	en		To feel respect, affection, or admiration for someone or something.	To think of someone or something in a particular way.	1311	regard	The disambiguation 'respect' and existing translations would need changing too.
+yes	set_definition	V05_039	en		To irritate or annoy someone, especially by being unpleasant or persistent.	To make someone slightly angry or impatient, especially by being unpleasant or persistent.	152	annoy	The definition is circular: it uses 'annoy' to define annoy.
+yes	set_definition	V05_089	en		To be strongly affected by an emotion, physical condition, or force, so that it is difficult to resist or function normally.	Of an emotion or physical condition, to affect someone so strongly that they cannot resist or function normally.	1350	overcome	The definition gives the passive 'be overcome'; the active verb means to affect someone strongly.
+yes	set_fact	V05_094	en	past	abode	abided	1060	abide	'Abode' is archaic; the modern past, especially for 'tolerate', is 'abided'.
+yes	set_fact	V05_094	en	past_participle	abode	abided	1060	abide	'Abode' is archaic; the modern past participle is 'abided'.
+yes	set_fact	V05_103	en	verb_transitivity	transitive	intransitive	435	burst	'Burst with pride' takes no object.
+yes	set_definition	V05_123	en		To make someone feel ashamed and foolish in a situation involving complex feelings.	To make someone feel ashamed and foolish, especially in front of others.	303	humiliate	'In a situation involving complex feelings' looks like a leaked category label and is not part of the meaning.
+yes	set_definition	A02_003	en		having the color of blood, fire, or ripe cherries; of a hue at the end of the visible spectrum (a primary color between orange and violet)	Having the color of blood or ripe cherries; of the hue at the long-wavelength end of the visible spectrum, next to orange.	3	red	'Between orange and violet' is true on a color wheel, but clashes with the spectrum wording.
+yes	set_definition	A02_019	en		A color intermediate between blue and green.	Having a color intermediate between blue and green.	1120	blue-green	The entry is an adjective but the definition is a noun phrase.
+	set_definition	A02_042	en		A creamy-white color resembling ivory.	Having a creamy-white color, like that of ivory.	355	ivory	reviewers worded it differently: The entry is an adjective but the definition is a noun phrase that repeats the separate noun sense.
+yes	set_definition	A02_044	en		A color resembling the natural shade of bare skin, traditionally a beige or pinkish tone.	Having a color resembling the natural shade of bare skin, traditionally a beige or pinkish tone.	1305	nude	The entry is an adjective but the definition is a noun phrase.
+yes	set_definition	N09_012	en		Clothing worn next to the skin, under outer garments, such as underwear items like briefs, boxers, bras, panties, and undershirts.	Clothing worn next to the skin, under outer garments, such as briefs, boxers, bras, panties, and undershirts.	1	underwear	The definition is circular: it uses 'underwear items' to define underwear.
+yes	set_definition	N09_060	en		A belt marking an advanced rank in a martial art, or a person who has earned that rank.	A belt marking an advanced rank in a martial art.	1225	black belt	The definition covers two senses, the belt and the person who holds it.
+yes	set_definition	N09_061	en		A flipper-shaped shoe worn on the feet to help someone swim or dive.	A flat rubber or plastic attachment worn on the foot to help someone swim or dive.	1216	swim fin	A swim fin is not a 'flipper-shaped shoe', and it is one item, worn on one foot.
+yes	set_definition	N09_075	en		A pair or type of light, comfortable indoor shoes, usually easy to put on and take off.	Light, comfortable indoor shoes, usually easy to put on and take off.	1305	slippers	If the lemma becomes 'slipper': 'A light, comfortable indoor shoe, usually easy to put on and take off.'
+yes	set_definition	N09_079	en		A sleeveless garment worn over a shirt and usually under a jacket, covering the upper body and fastening at the front; in British English, commonly called a waistcoat and in American English, a vest.	A sleeveless garment worn over a shirt and usually under a jacket, covering the upper body and fastening at the front.	1399	waistcoat	Moot if merged into 'vest' (en-083).
+yes	set_definition	N09_090	en		A covering of artificial hair worn on the head to change or conceal a person's physical appearance.	A covering of real or artificial hair worn on the head.	383	wig	Many wigs are made of human hair, so 'artificial hair' is too narrow.
+yes	set_definition	N09_097	en		A close-fitting garment, usually underwear, designed to retain body heat in cold weather.	Close-fitting underwear designed to retain body heat in cold weather.	1305	thermal underwear	'A garment, usually underwear' is wrong for a noun phrase that always means underwear.
+yes	set_definition	V05_040	en		To cause mental or emotional strain in someone or something.	To put mental or emotional pressure on someone or something.	481	strain	The definition is circular: it uses 'strain' to define strain.
+yes	set_definition	V05_043	en		To recognize and value someone's help, qualities, or contribution in a social relationship.	To recognize and value someone's help, qualities, or contribution.	312	appreciate	'In a social relationship' looks like a leaked category label and wrongly narrows the meaning.
+yes	set_fact	V05_044	en	verb_transitivity	ambitransitive	intransitive	1300	chill	'Chill' meaning relax takes no object.
+yes	set_fact	V05_050	en	verb_transitivity	ambitransitive	intransitive	100	tire	This sense is 'tire of something'; the transitive 'make weary' is a separate entry.
+yes	set_fact	V05_087	en	verb_transitivity	ambitransitive	transitive	100	fancy	'Fancy' meaning want always takes an object.
+yes	set_fact	V05_089	en	verb_transitivity	ambitransitive	transitive	1350	overcome	In this sense the verb takes an object or is passive ('overcome by grief').
+yes	set_fact	V05_096	en	verb_transitivity	ambitransitive	intransitive	1065	lust	'Lust' takes 'after' or 'for', not a direct object.
+yes	set_fact	V05_097	en	verb_transitivity	ambitransitive	intransitive	1060	rejoice	'Rejoice' takes no direct object in modern English, and the other entry (V05_098) is marked intransitive.
+	set_definition	V05_099	en		To impress or delight someone greatly; to perform or look exceptionally well, especially in a confident or stylish way.	To impress or delight someone greatly, especially by being confident or stylish.	1330	slay	reviewers worded it differently: The definition covers two senses, and 'perform or look exceptionally well' is intransitive although the verb is marked transitive.
+yes	set_definition	V05_122	en		In reactions and emotional expression, to make someone unhappy or annoyed.	To make someone unhappy or annoyed.	136	displease	'In reactions and emotional expression' looks like a leaked category label.
+yes	set_translation	A02_053	es		avellano	de color avellana	383	hazel	avellano is the tree
+yes	set_translation	N09_034	es		joyería	joyas	27	jewelry	in Spain joyería is above all the shop; the generated plural joyerías means shops. joyas needs plural facts
+yes	set_translation	N09_044	es		vestido de boda	vestido de novia	190	wedding dress	"The bride's gown is ""vestido de novia"" in Spain too; ""vestido de boda"" is readily understood as a dress worn to a wedding, so the difference from es-419 has no basis."
+yes	set_translation	N09_062	es		camiseta tipo polo	polo	1305	polo shirt	"In Spain the garment is simply ""un polo""; ""camiseta tipo polo"" is descriptive and unidiomatic."
+yes	set_fact	V05_007	es	verb_reflexivity	inherently_reflexive	optionally_reflexive	9	smile	"""Sonreír"" is normally used without a pronoun (""sonríe""), with ""sonreírse"" only optional; the generated forms also lack a pronoun."
+yes	set_translation	V05_008	es		extrañar	echar de menos	230	miss	"In Spain the everyday expression is ""echar de menos""; ""extrañar"" in this sense is chiefly Latin American."
+	set_translation	V05_025	es		gestarse	hervir por dentro	370	simmer	one reviewer only: gestarse is said of events or plans, not of a person
+yes	set_fact	V05_058	es	past_participle	conmocionado	quedado	1311	reel	"The verb of the phrase is ""quedar"", so its past participle is ""quedado""; ""conmocionado"" is the complement (""ha quedado conmocionado"")."
+	set_translation	V05_062	es		resignarse	hacer aceptar	1300	reconcile	"one reviewer only: The definition is causative (to bring someone to accept), but ""resignarse"" means to resign oneself."
+	set_translation	V05_082	es		grabar	impresionar	230	impress	one reviewer only: closest single verb for a strong effect on the mind or feelings; dejar huella en is an alternative
+yes	set_translation	V05_100	es		sorprender	conmocionar	435	shock	"""Sorprender"" is the neutral ""surprise"" (V05_015) and loses the distress or disgust in the definition; ""conmocionar"" or ""impactar"" fits."
+	set_translation	V05_124	es		lamentar	llorar la pérdida de	300	mourn	one reviewer only: covers both a death and a loss
+yes	set_translation	V05_128	es		resentir	resentirse	303	resent	estar resentido is also idiomatic
+yes	set_fact	A02_001	es	superlative	negrísimo	el más negro	3	black	"negrísimo is a real word but means ""extremely black"", not ""blackest"""
+yes	set_fact	A02_004	es	superlative	más azul	el más azul	3	blue	The superlative is identical to the comparative; the relative superlative needs the article, as stored for the other colors.
+yes	set_fact	A02_009	es	superlative	más naranja	el más naranja	27	orange	The superlative is identical to the comparative; the relative superlative needs the article, as stored for the other colors.
+yes	set_fact	A02_011	es	superlative	más rosa	el más rosa	27	pink	The superlative is identical to the comparative; the relative superlative needs the article, as stored for the other colors.
+	set_translation	A02_025	es		rubio arena	de color arena	355	sandy	"one reviewer only: ""Rubio arena"" describes only blond hair and is a calque, while the definition is a sandy color in general, including complexion."
+yes	set_translation	A02_062	es		sonrosado	rubicundo	1181	florid	"""Sonrosado"" is a healthy rosy pink, already used for ""ruddy""; a florid, flushed red face is ""rubicundo""."
+yes	set_fact	N09_021	es	number_type	regular	plurale_tantum	27	jeans	"""Vaqueros"" is stored in the plural with an identical plural, so number_type ""regular"" is wrong (or store the singular ""vaquero"")."
+yes	set_fact	N09_021	es	plural_status	regular	not_applicable	27	jeans	follows from number_type
+yes	set_fact	N09_025	es	number_type	regular	plurale_tantum	27	shorts	"""Pantalones cortos"" is stored in the plural with an identical plural, so number_type ""regular"" is wrong (or store ""pantalón corto"")."
+yes	set_fact	N09_025	es	plural	pantalones cortos		27	shorts	follows from number_type
+yes	set_fact	N09_025	es	plural_status	override	not_applicable	27	shorts	follows from number_type
+yes	set_translation	N09_037	es		top	prenda superior	27	top	top in Spain is a specific skimpy garment
+yes	set_fact	N09_053	es	number_type	regular	plurale_tantum	27	sunglasses	"""Gafas de sol"" is stored in the plural with an identical plural, so number_type ""regular"" is wrong."
+yes	set_fact	N09_053	es	plural_status	regular	not_applicable	27	sunglasses	follows from number_type
+yes	set_fact	V05_013	es	verb_reflexivity	optionally_reflexive	non_reflexive	260	enjoy	"""Disfrutar"" is not pronominal in the standard usage of Spain, and V05_042 stores the same verb as non_reflexive."
+yes	set_fact	V05_059	es	verb_reflexivity	optionally_reflexive	non_reflexive	1310	relish	"""Disfrutar"" is not pronominal in the standard usage of Spain, and V05_042 stores the same verb as non_reflexive."
+yes	set_translation	V05_121	es		enfadarse con alguien	enfadarse	136	get angry	"""Con alguien"" is a usage pattern, not part of the dictionary form, and is not in the English ""get angry""."
+yes	set_translation	A02_053	es-419		avellano	de color avellana	383	hazel	avellano is the tree
+yes	set_translation	N09_053	es-419		gafas de sol	lentes de sol	27	sunglasses	"Most of Latin America says ""lentes de sol"" (or ""anteojos de sol""); ""gafas"" is mainly Spain, with Colombia and some neighbours."
+yes	set_fact	V05_007	es-419	verb_reflexivity	inherently_reflexive	optionally_reflexive	9	smile	"""Sonreír"" is normally used without a pronoun (""sonríe""), with ""sonreírse"" only optional; the generated forms also lack a pronoun."
+	set_translation	V05_025	es-419		gestarse	hervir por dentro	370	simmer	one reviewer only: gestarse is said of events or plans, not of a person
+yes	set_fact	V05_058	es-419	past_participle	conmocionado	quedado	1311	reel	"The verb of the phrase is ""quedar"", so its past participle is ""quedado""; ""conmocionado"" is the complement (""ha quedado conmocionado"")."
+	set_translation	V05_062	es-419		resignarse	hacer aceptar	1300	reconcile	"one reviewer only: The definition is causative (to bring someone to accept), but ""resignarse"" means to resign oneself."
+	set_translation	V05_082	es-419		grabar	impresionar	230	impress	"one reviewer only: Bare ""grabar"" means to record or engrave; it reaches this sense only in ""grabar algo en la memoria"", and does not mean to have a strong effect on someone."
+yes	set_translation	V05_100	es-419		sorprender	conmocionar	435	shock	impactar is a common alternative
+yes	set_translation	V05_102	es-419		molestar	alterar	435	upset	molestar is to annoy or bother
+	set_translation	V05_124	es-419		lamentar	llorar la pérdida de	300	mourn	one reviewer only: covers both a death and a loss
+yes	set_translation	V05_128	es-419		resentir	resentirse	303	resent	transitive resentir exists regionally but mostly means to feel the effects of
+	set_translation	A02_025	es-419		rubio arena	de color arena	355	sandy	"one reviewer only: ""Rubio arena"" describes only blond hair and is a calque, while the definition is a sandy color in general, including complexion."
+yes	set_translation	A02_062	es-419		sonrosado	rubicundo	1181	florid	"""Sonrosado"" is a healthy rosy pink, already used for ""ruddy""; a florid, flushed red face is ""rubicundo""."
+yes	set_translation	N09_021	es-419		pantalón de mezclilla	jeans	27	jeans	needs plurale_tantum facts
+	set_translation	N09_062	es-419		playera tipo polo	camiseta tipo polo	1305	polo shirt	one reviewer only: playera is Mexican; no term is fully pan-regional
+yes	set_translation	V05_056	es-419		esperar con ilusión	esperar con ansias	1311	anticipate	"""Ilusión"" as happy anticipation is chiefly Peninsular; Latin American usage prefers ""esperar con ansias"" or ""con entusiasmo""."
+yes	set_fact	V05_087	es-419	past_participle	tenido ganas	tenido	100	fancy	"The participle ""tenido ganas"" is a truncated phrase, neither the bare participle used for other phrases nor the full ""tenido ganas de""."
+yes	set_translation	V05_121	es-419		enojarse con alguien	enojarse	136	get angry	"""Con alguien"" is a usage pattern, not part of the dictionary form, and is not in the English ""get angry""."
+yes	sync_forms	A02_009	fr				27	orange	The color adjective 'orange' comes from a noun and is invariable (des chaussures orange); it needs an invariable fact or plural override.
+yes	set_translation	N09_076	fr		laçet	lacet	1305	lace	The word is spelled 'lacet'; a cedilla is never used before e.
+yes	set_fact	N09_100	fr	plural	chemisier	chemisiers	190	blouse	The stored override repeats the singular; the plural is regular 'chemisiers'.
+yes	sync_forms	V05_007	fr				9	smile	The third person singular of 'sourire' ends in -t: il sourit.
+yes	sync_forms	V05_010	fr				370	laugh	The third person singular of 'rire' ends in -t: il rit.
+yes	sync_forms	V05_012	fr				17	fear	'Craindre' loses the d and takes the stem craign- in the present plural and imperfect; it was conjugated like 'vendre'.
+yes	set_fact	V05_019	fr	past_participle	s'être soucié	soucié	8	care	The stored value is a past infinitive ('s'être soucié'), not the participle 'soucié'.
+yes	set_fact	V05_022	fr	past_participle	envie	envié	303	envy	The past participle needs the accent: 'envié'; 'envie' is the present tense or the noun.
+yes	set_fact	V05_025	fr	past_participle	couvert	couvé	370	simmer	'Couvert' is the participle of 'couvrir'; the participle of 'couver' is 'couvé'.
+yes	sync_forms	V05_055	fr				1320	amuse	'Distraire' has il distrait and the stem distray- in the present plural and imperfect.
+yes	sync_forms	V05_060	fr				1311	repent	'Se repentir' conjugates like 'sentir' (je me repens), not like 'finir' with -iss-.
+yes	sync_forms	V05_061	fr				1060	repent	'Se repentir' conjugates like 'sentir' (je me repens), not like 'finir' with -iss-.
+yes	sync_forms	V05_070	fr				481	affect	'Émouvoir' is irregular (j'émeus, j'émouvais, j'émouvrai); all generated forms are nonexistent.
+yes	sync_forms	V05_080	fr				136	greet	'Accueillir' conjugates like 'cueillir' (j'accueille, j'accueillais, j'accueillerai), not like 'finir'.
+yes	sync_forms	V05_122	fr				136	displease	'Déplaire' has il déplaît (or déplait) and the stem déplais- in the present plural and imperfect.
+yes	set_translation	A02_060	fr		blafard	jaunâtre	1181	sallow	cireux is also good for skin
+yes	set_translation	V05_005	fr		sentir	ressentir	5	feel	For experiencing an emotion French uses 'ressentir' (or 'se sentir' + adjective); plain 'sentir' mainly means to smell or to sense physically, which fits the other sense.
+yes	set_translation	V05_008	fr		manquer	manquer à	230	miss	roles are still reversed; learners need an example (tu me manques)
+yes	set_fact	V05_058	fr	auxiliary_verb	être	avoir	1311	reel	past_participle should then be été, not bouleversé
+yes	set_translation	V05_062	fr		se résigner	faire accepter	1300	reconcile	The definition is causative (bring someone to accept), while 'se résigner' means to resign oneself.
+yes	set_translation	V05_089	fr		submerger	être submergé	1350	overcome	The definition is passive (to be strongly affected), while 'submerger' is active: the emotion overwhelms the person.
+yes	set_translation	A02_007	fr		brun	marron	3	brown	must be marked invariable; brun is normal for hair and in Belgium, Switzerland and Quebec
+yes	set_fact	N09_016	fr	plural	boucles d’oreilles	boucles d'oreilles	27	earring	The plural uses a curly apostrophe while the lemma uses a straight one, so the two forms do not match typographically.
+yes	set_translation	N09_021	fr		jeans	jean	27	jeans	number_type regular, plural jeans
+yes	set_translation	N09_040	fr		escarpin à talon haut	chaussures à talons hauts	190	high heels	escarpin is a pump, not every high-heeled shoe; needs plural facts
+yes	set_translation	N09_048	fr		brin décoratif	brin	410	sprig	'Brin décoratif' is a coined gloss, not a natural French term; one says 'brin' or 'petite branche'.
+yes	set_fact	N09_049	fr	number_type	regular	plurale_tantum	27	clothes	The lemma is stored as the plural 'vêtements' but marked regular, so 'vêtements' is generated as a singular; N09_029 uses plurale_tantum for the same word.
+yes	set_fact	N09_049	fr	plural_status	regular	not_applicable	27	clothes	follows from number_type
+yes	set_fact	N09_053	fr	number_type	regular	plurale_tantum	27	sunglasses	'Lunettes de soleil' in this sense is plural-only, but it is marked as a regular singular/plural noun.
+yes	set_fact	N09_053	fr	plural_status	regular	not_applicable	27	sunglasses	follows from number_type
+yes	set_translation	V05_121	fr		se fâcher contre quelqu’un	se fâcher	136	get angry	The object placeholder 'contre quelqu’un' is included in the headword; the dictionary form is 'se fâcher' (contre).
+yes	set_fact	N09_040	it	grammatical_gender	masculine	feminine	190	high heels	The head noun 'scarpa' is feminine (la scarpa con il tacco alto).
+yes	set_fact	N09_054	it	grammatical_gender	masculine	feminine	27	uniform	The noun for the outfit is feminine: l'uniforme militare, una uniforme / un'uniforme.
+yes	set_fact	V05_007	it	1s_future	sorrirò	sorriderò	9	smile	The future of 'sorridere' is regular: sorriderò.
+yes	set_fact	V05_019	it	auxiliary_verb	avere	essere	8	care	In the sense 'to matter / care' importare takes essere (non mi è importato); avere belongs to 'to import goods'.
+yes	set_fact	V05_073	it	1s_past	compatì	compatii	100	pity	'Compatì' is the third person singular; the first person passato remoto is 'compatii' (the same wrong form is stored on V05_041).
+yes	set_translation	N09_024	it		abito da lavoro	completo	190	business suit	'Abito da lavoro' is readily understood as work clothes in general (including overalls), not a matching jacket-and-trousers business suit.
+yes	set_translation	N09_066	it		il ciondolo	ciondolo	190	charm	The stored translation includes the definite article, unlike the dictionary form.
+yes	set_translation	N09_085	it		il berretto	berretto	190	cap	The stored translation includes the definite article, unlike the dictionary form.
+yes	set_fact	V05_071	it	1s_future	allarm­erò	allarmerò	100	alarm	The form contains an invisible soft hyphen (U+00AD) after 'allarm', which breaks answer matching and may display as a hyphen.
+yes	set_translation	V05_077	it		preoccupare	turbare	230	disturb	'Preoccupare' covers only causing worry; 'turbare' covers upsetting or making someone uncomfortable as defined.
+	set_translation	V05_103	it		essere pieno	scoppiare di	435	burst	one reviewer only: Without 'di' plus an emotion, 'essere pieno' reads as being full; Italian has the direct match 'scoppiare (di gioia, di salute)'.
+yes	set_translation	V05_133	it		piacere	accontentare	312	please	'Piacere' means to be liked by someone; making someone happy or satisfied is 'accontentare', 'compiacere' or 'far piacere a'.
+yes	set_fact	A02_001	it	superlative	nerissimo	il più nero	3	black	This is the absolute superlative ('very black'), while every other color stores the relative superlative (il più bianco, il più rosso).
+yes	set_translation	N09_002	it		pantalone	pantaloni	1	pants	number_type would then need to follow the convention for plural headwords.
+yes	set_fact	N09_012	it	number_type	regular	singulare_tantum	1	underwear	'Biancheria intima' is a collective mass noun with no ordinary plural.
+yes	set_fact	N09_025	it	number_type	regular	plurale_tantum	27	shorts	The entry is stored in the plural with an identical plural, so it should be marked plural-only like 'jeans' and 'occhiali da sole'.
+yes	set_fact	N09_025	it	plural	pantaloncini		27	shorts	follows from number_type
+yes	set_fact	N09_025	it	plural_status	override	not_applicable	27	shorts	follows from number_type
+	set_translation	V05_088	it		avere una cotta per qualcuno	avere una cotta per	100	fancy	one reviewer only: The translation includes the placeholder 'per qualcuno', which the stored principal parts omit.
+yes	set_translation	V05_102	it		rattristare	turbare	435	upset	'Rattristare' means only to sadden, whereas the definition covers worry and general emotional distress.
+yes	set_translation	V05_121	it		arrabbiarsi con qualcuno	arrabbiarsi	136	get angry	The translation includes the placeholder 'con qualcuno', which the stored principal parts omit.
+yes	set_translation	A02_055	lt		mėlynaakis	mėlynakis	383	blue-eyed	The standard compound is mėlynakis, with a single a, like juodakis and rudakis.
+yes	set_translation	A02_056	lt		šviesiaodė	šviesiaodis	383	fair-skinned	Šviesiaodė is the feminine form; the dictionary form is masculine šviesiaodis, as with tamsiaodis on A02_057.
+yes	set_fact	N09_032	lt	grammatical_gender	feminine	masculine	27	T-shirt	Marškinėliai is a masculine plural noun (genitive marškinėlių, adjective balti marškinėliai).
+yes	set_translation	N09_038	lt		kostiuminis marškiniai	kostiuminiai marškiniai	190	dress shirt	Marškiniai is plural only, so the adjective must be nominative plural kostiuminiai, not singular kostiuminis.
+yes	set_translation	N09_064	lt		čiuožyklė	pačiūža	1219	ice skate	An ice skate is pačiūža; čiuožyklė is not the word for a skate and resembles čiuožykla, a skating rink.
+yes	set_translation	N09_070	lt		gobtuvė	gobtuvas	1305	hood	The hood of a garment is masculine gobtuvas; gobtuvė is not a standard word.
+yes	set_translation	N09_080	lt		kelnaitė	trumpikės	1305	brief	Underpants are named only in the plural; singular kelnaitė is not used, and men's briefs are trumpikės.
+yes	set_fact	V05_017	lt	3s_past	teiko	teikė pirmenybę	370	prefer	The past of teikti is teikė, not teiko; the object pirmenybę is also missing.
+yes	set_fact	V05_017	lt	3s_present	teika	teikia pirmenybę	370	prefer	The present of teikti is teikia, not teika; the object pirmenybę is also missing.
+yes	set_translation	V05_023	lt		nuobodžiauti	kelti nuobodulį	300	bore	The verb facts must be replaced too.
+yes	set_fact	V05_048	lt	3s_past	pralinksmindavo	pralinksmino	100	cheer	Pralinksmindavo is the past frequentative (used to cheer up); the simple past is pralinksmino, so all generated past forms are wrong.
+yes	set_fact	V05_048	lt	3s_present	pralinksmına	pralinksmina	100	cheer	The stored form has a Turkish dotless ı instead of i, and this carries into every generated present form.
+yes	set_fact	V05_052	lt	3s_past	bijójo	bijojo	1300	dread	The ó carries a stress mark that is not part of the spelling, and it carries into every generated past form (V05_012 is correct).
+yes	set_translation	V05_062	lt		susitaikyti	priversti susitaikyti	1300	reconcile	The verb facts must be replaced too.
+yes	set_fact	V05_081	lt	3s_present	daro įspūdį	padaro įspūdį	136	impress	Daro is the present of imperfective daryti; the present of padaryti is padaro.
+yes	set_translation	V05_086	lt		sielvartauti	kelti sielvartą	1399	distress	The verb facts must be replaced too.
+yes	set_fact	V05_094	lt	3s_present	pakęsta	pakenčia	1060	abide	The present of pakęsti is pakenčia, not pakęsta, so all generated present forms are wrong (compare nekęsti, nekenčia).
+yes	set_fact	V05_096	lt	3s_past	geidėjo	geidė	1065	lust	The past of geisti is geidė, as on V05_037; geidėjo is wrong, as are all generated past forms.
+yes	set_translation	A02_026	lt		skarlatinis	skaisčiai raudonas	1004	scarlet	Skarlatinis is not an ordinary Lithuanian color word and suggests skarlatina (scarlet fever); scarlet is skaisčiai raudonas.
+yes	set_translation	N09_037	lt		viršus	palaidinė	27	top	Viršus means the top or upper part of something, which is the other sense; as a garment name it is not standard, and palaidinė or marškinėliai is used.
+yes	set_fact	N09_039	lt	number_type	regular	plurale_tantum	190	tank top	Marškinėliai is plural only, as recorded on N09_032.
+	set_translation	N09_040	lt		aukštakulnis batelis	aukštakulniai bateliai	190	high heels	"one reviewer only: The entry is the plural ""high heels"" but the translation is singular (one high-heeled shoe); the usual word is plural aukštakulniai or aukštakulniai bateliai."
+yes	set_translation	N09_061	lt		plaukimo plaukmena	plaukmuo	1216	swim fin	Usually plural, plaukmenys; plaukimo is redundant.
+yes	set_translation	N09_087	lt		persirengimas	maskuotė	1305	disguise	Persirengimas is the act of changing clothes, not the clothing or makeup used to avoid recognition.
+yes	set_translation	N09_095	lt		akių raištis	akies raištis	1012	eye patch	Akių is genitive plural and suggests a blindfold over both eyes; a patch over one eye is akies raištis.
+yes	set_translation	N09_096	lt		plaukų priauginimas	priauginami plaukai	383	hair extension	Plaukų priauginimas is the procedure of extending hair, not the attached length of hair defined here.
+yes	set_fact	N09_098	lt	number_type	regular	plurale_tantum	190	undershirt	Marškinėliai is plural only, as recorded on N09_032.
+yes	set_translation	V05_024	lt		susisaistyti	užmegzti ryšį	370	bond	Susisaistyti means to tie oneself to something by commitments, not to form an affectionate bond with a person.
+yes	set_translation	V05_089	lt		apimti	būti apimtam	1350	overcome	Apimti takes the emotion as subject.
+yes	set_translation	A02_035	lt		gelsvokas	gelsvas	1180	yellowish	Gelsvokas is a possible derivation, but gelsvas is the ordinary word.
+yes	set_translation	A02_039	lt		ryškus	neoninis	1180	fluorescent	Ryškus only means bright or vivid and loses the glowing, artificial quality; such colors are called neoninis or fluorescencinis.
+yes	set_translation	N09_073	lt		iškilmingas apdaras	mantija	1305	robe	Iškilmingas apdaras is a loose description (ceremonial attire); the robe of a judge or academic is mantija, as used on N09_082.
+yes	set_translation	N09_097	lt		termoapatinis drabužis	termoapatiniai	1305	thermal underwear	Thermal underwear is normally called termoapatiniai or, in the plural, termoapatiniai drabužiai; the singular phrase is unnatural.
+yes	set_fact	V05_049	lt	verb_reflexivity	non_reflexive	inherently_reflexive	1350	swell	Prisipildyti contains the reflexive -si- after the prefix, like pasitikėti, which is marked inherently_reflexive.
+yes	set_fact	V05_069	lt	3s_present	išmuša	išmuša iš vėžių	1311	rattle	Inconsistent with the infinitive fact on the same row.
+yes	set_fact	V05_069	lt	3s_past	išmušė	išmušė iš vėžių	1311	rattle	Inconsistent with the infinitive fact on the same row.
+yes	set_translation	V05_121	lt		supykti ant ko nors	supykti	136	get angry	The dictionary form is supykti; ant ko nors (at someone) is a usage note that should not be part of the translation.
+yes	set_fact	A02_006	nl	superlative	gelst	geelst	3	yellow	The superlative keeps the long vowel in a closed syllable and is spelled geelst.
+yes	set_fact	A02_009	nl	superlative	het oranjerst	oranjest	27	orange	The superlative is formed from oranje, not from the comparative oranjer, and the article het should not be stored.
+yes	set_fact	V05_009	nl	past_participle	gezorgd	zorgen gemaakt	18	worry	The verb in zich zorgen maken is maken, so the participle is gemaakt (zich zorgen gemaakt); gezorgd belongs to zorgen.
+yes	set_fact	A02_011	nl	superlative	roost	rozest	27	pink	The stem is roze with a final schwa, so the regular superlative is rozest (often avoided with meest roze); roost looks like a form of another word.
+yes	set_translation	A02_043	nl		stoffig	vaal	355	dusty	Stoffig means covered with dust, which is the separate sense; a muted grayish colour is vaal or grauw.
+yes	set_translation	A02_056	nl		lichtgekleurd	met een lichte huid	383	fair-skinned	Lichtgekleurd means light-coloured in general and does not mention skin, unlike donkerhuidig for dark-skinned.
+yes	set_translation	A02_058	nl		olijfkleurig	met een olijfkleurige huid	383	olive-skinned	Olijfkleurig means olive-coloured in general; applied to a person it needs huid.
+yes	set_translation	N09_040	nl		hoge hak	hoge hakken	190	high heels	Singular hoge hak names the heel itself; the shoes are called hoge hakken.
+yes	set_translation	N09_066	nl		de bedel	bedel	190	charm	The article de is included in the translation, unlike the other nouns; the dictionary form is bedel.
+yes	set_translation	N09_085	nl		de pet	pet	190	cap	The article de is included in the translation, unlike the other nouns; the dictionary form is pet.
+yes	set_translation	V05_050	nl		beu worden van	beu worden	100	tire	Beu worden takes a direct object in standard Dutch (iets beu worden), without van; van goes with moe worden or genoeg krijgen.
+yes	set_fact	V05_085	nl	auxiliary_verb	zijn	hebben	100	relax	Ontspannen as a verb, both transitive and reflexive (zich ontspannen), takes hebben; 'is ontspannen' is the adjective 'relaxed'.
+yes	set_translation	V05_102	nl		bedroeven	van streek maken	435	upset	Bedroeven is a formal word meaning only to sadden; upsetting or distressing someone is van streek maken.
+yes	set_translation	V05_131	nl		verbazen	verbijsteren	303	stun	Verbazen only means to surprise or amaze; shocking someone very much is verbijsteren.
+yes	set_translation	V05_133	nl		bevallen	tevredenstellen	312	please	Bevallen means to be to someone's liking (het bevalt me), not to make a person happy or satisfied, and its other common meaning is to give birth.
+yes	set_fact	A02_005	nl	superlative	het groenst	groenst	3	green	The article het is stored in the form, unlike zwartst, witst and blauwst in the same field.
+yes	set_fact	A02_007	nl	superlative	het bruinst	bruinst	3	brown	The article het is stored in the form, unlike zwartst, witst and blauwst in the same field.
+yes	set_translation	V05_121	nl		boos worden op iemand	boos worden	136	get angry	The placeholder object op iemand is part of the stored translation, which is not a dictionary form.
+yes	set_translation	V05_128	nl		het kwalijk nemen	kwalijk nemen	303	resent	The placeholder object het is not part of the expression, which is (iemand iets) kwalijk nemen.
+yes	set_translation	N09_005	pt		jaqueta	casaco	1	jacket	Gender becomes masculine.
+yes	set_translation	N09_024	pt		terno	fato	190	business suit	'Terno' for a suit is Brazilian; in Portugal it is 'fato'.
+yes	set_translation	N09_032	pt		camiseta	T-shirt	27	T-shirt	'Camiseta' is the Brazilian everyday word; in Portugal people say 'T-shirt' (feminine, 'a T-shirt').
+yes	set_translation	N09_038	pt		camisa social	camisa clássica	190	dress shirt	'Camisa social' is Brazilian; Portugal uses 'camisa clássica', 'camisa de cerimónia' or just 'camisa'.
+yes	set_translation	N09_089	pt		maria-chiquinhas	totós	383	pigtail	'Maria-chiquinhas' is Brazilian; in Portugal this hairstyle is called 'totós'.
+yes	set_translation	N09_092	pt		corte à tigela	corte bob	383	bob	'Corte à tigela' is a bowl cut, a different haircut from a bob.
+	set_translation	N09_093	pt		black power	afro	383	afro	one reviewer only: cabelo afro can also mean natural Afro-textured hair in general.
+	set_translation	A02_043	pt		empoeirado	baço	355	dusty	one reviewer only: No exact equivalent; baço (dull, of a colour) is the closest single word.
+yes	set_translation	A02_058	pt		de pele morena-oliva	de pele azeitonada	383	olive-skinned	'Morena-oliva' is a calque; the established Portuguese expression is 'de pele (or tez) azeitonada'.
+yes	set_fact	N09_034	pt	number_type	regular	plurale_tantum	27	jewelry	Conflicts with 073 and 090, where the reviewer wants regular for the same case. Use one convention for plural headwords.
+yes	set_fact	N09_034	pt	plural_status	regular	not_applicable	27	jewelry	follows from number_type
+yes	set_translation	N09_043	pt		gravata-borboleta	laço	190	bow tie	Gender becomes masculine and the plural laços.
+yes	set_translation	N09_066	pt		o pendente	pendente	190	charm	The definite article is included in the dictionary form, unlike the other nouns.
+yes	set_translation	N09_085	pt		o boné	boné	190	cap	The definite article is included in the dictionary form, unlike the other nouns.
+yes	set_translation	V05_008	pt		sentir falta	ter saudades	230	miss	The stored participle must change too.
+yes	set_translation	V05_013	pt		aproveitar	desfrutar	260	enjoy	'Aproveitar' mainly means to make the most of or take advantage of something; taking pleasure in it is 'desfrutar de' or 'gostar de'.
+yes	set_translation	V05_025	pt		ferver em lume brando	fervilhar	370	simmer	This is the literal cooking expression, which is a separate sense of 'simmer'; it is not used for restrained anger.
+yes	set_translation	V05_077	pt		preocupar	perturbar	230	disturb	'Preocupar' only means to worry; to disturb or upset someone is 'perturbar'.
+yes	set_fact	A02_001	pt	superlative	pretíssimo	o mais preto	3	black	This is the absolute superlative ('extremely black'), while every other colour shown stores the relative superlative ('o mais ...').
+yes	set_translation	N09_021	pt		jeans	calças de ganga	27	jeans	Gender becomes feminine.
+yes	set_translation	V05_088	pt		sentir-se atraído por alguém	sentir-se atraído por	100	fancy	The object placeholder 'alguém' is part of the stored form and would be wrong in any real sentence with an object.
+yes	set_translation	V05_121	pt		zangar-se com alguém	zangar-se	136	get angry	The object placeholder 'alguém' is part of the stored form; the dictionary form is 'zangar-se'.
+yes	set_fact	A02_003	sv	superlative	rödaest	rödast	3	red	Misspelled: the superlative of röd is rödast.
+yes	set_translation	N09_066	sv		ett berlock	berlock	190	charm	The entry includes an article, and the wrong one: berlock is common gender (en berlock).
+	set_translation	A02_043	sv		dammig	dov	355	dusty	one reviewer only: Dammig means covered with dust, which is the other sense; a muted colour is normally dov or dämpad.
+yes	set_translation	A02_058	sv		olivfärgad	olivhyad	383	olive-skinned	Olivfärgad only means olive-coloured and does not mention skin; it needs hy, as in olivhyad or med olivfärgad hy.
+	set_translation	N09_082	sv		rock	kåpa	190	gown	one reviewer only: No single word covers every use; kåpa suits robes, patientrock and läkarrock hospital wear.
+yes	set_translation	N09_085	sv		en keps	keps	190	cap	The dictionary form should not include the indefinite article.
+yes	set_translation	V05_082	sv		imponera på	göra intryck på	230	impress	The stored supine must change too.
+yes	set_translation	V05_103	sv		svämma över av	spricka av	435	burst	For a person bursting with an emotion Swedish idiomatically says (nästan) spricka av; svämma över av means overflow with.
+yes	set_translation	V05_088	sv		vara förtjust i någon	vara förtjust i	100	fancy	The placeholder object någon is included in the headword, unlike the other verbs with prepositions (tycka om, lita på).
+yes	set_translation	A02_039	zh		荧亮的	荧光的	1180	fluorescent	荧亮 is not an established word; fluorescent colors are 荧光色 / 荧光的.
+yes	set_translation	A02_064	zh		暗淡的浅棕色（头发）	灰褐色的	1181	mousy	The entry is a description with a parenthetical note rather than a dictionary word.
+yes	set_fact	N09_023	zh	measure_words_alternates	個	个	27	raincoat	個 is the traditional character; mainland simplified is 个.
+yes	set_translation	N09_035	zh		扣环	皮带扣	190	buckle	扣环 is a generic ring or clasp fastener; the buckle of a belt is 皮带扣 or 带扣.
+yes	set_translation	N09_051	zh		一副	副	460	pair	No single classifier covers all the examples.
+yes	set_translation	N09_052	zh		服装	戏服	190	costume	服装 is clothing in general; a costume for playing a character is 戏服 or 演出服.
+yes	set_translation	N09_094	zh		贴头皮编发	玉米辫	1181	cornrows	贴头皮编发 is a description of the technique; the hairstyle is called 玉米辫 or 贴头辫.
+yes	set_translation	V05_055	zh		消遣	给人解闷	1320	amuse	消遣 means to pass the time oneself, and 消遣某人 means to make fun of someone, not to entertain them.
+yes	set_translation	V05_082	zh		使铭记	给人留下深刻印象	230	impress	使铭记 is not idiomatic and means to cause to remember; the normal expression is 给人留下深刻印象.
+	set_translation	V05_089	zh		使压倒	被压倒	1350	overcome	one reviewer only: 使压倒 is ungrammatical, but plain 压倒 would still reverse the roles in this definition.
+	set_translation	V05_092	zh		不屑拒绝	轻蔑地拒绝	1300	scorn	one reviewer only: 不屑一顾 means to disdain to notice, which is weaker on refusing.
+yes	set_translation	V05_121	zh		生某人的气	生气	136	get angry	The placeholder 某人 is embedded in the entry; the dictionary form is 生气.
+yes	set_translation	A02_028	zh		昏暗	暗沉的	1180	sombre	昏暗 describes dim lighting, not a dark or dull color, which is 暗沉 or 深暗.
+yes	set_translation	A02_047	zh		阴影标示的	加了阴影的	1004	shaded	阴影标示的 is a constructed description rather than a natural word.
+yes	set_translation	A02_068	zh		柔和的	浅淡柔和的	1004	pastel	柔和的 only means soft or gentle and drops the pale-color meaning.
+yes	set_fact	N09_006	zh	measure_words_portions	双	none	1	shoe	双 is a pair classifier already listed as an alternate, not a portion; the parallel sock, boot and sandal rows have none.
+yes	set_fact	N09_012	zh	countability	uncountable	countable	1	underwear	内衣 is counted directly with 件 or 套 like the other garment nouns, which are all marked countable.
+yes	set_fact	N09_025	zh	measure_words_alternates	件	none	27	shorts	短裤, like 裤子, is counted with 条; 件 is for upper-body garments.
+yes	set_translation	N09_034	zh		珠宝	首饰	27	jewelry	The definition is personal ornaments, which is 首饰; 珠宝 centres on gems and precious jewels.
+yes	set_fact	N09_037	zh	measure_words_portions	套	none	27	top	套 counts a whole set or outfit, not a portion of a single 上衣.
+yes	set_fact	N09_081	zh	measure_words	套	件	190	gown	Swap with the alternate, 套.
+yes	set_translation	V05_038	zh		软化	心软	1311	soften	软化 is used of materials, stances or attitudes; becoming tender in feeling is 心软 or 变得温柔.
+	set_translation	V05_040	zh		使焦虑	使精神紧张	481	strain	one reviewer only: 焦虑 is anxiety, whereas causing mental or emotional strain is 使紧张 or 使承受压力.
+yes	set_translation	V05_060	zh		悔改	忏悔	1311	repent	"悔改 stresses reforming, which fits the other ""repent"" sense; feeling remorse is 忏悔 or 悔恨."
+yes	set_translation	V05_078	zh		吓唬	使害怕	100	frighten	吓唬 implies deliberate scaring.
+yes	set_translation	V05_139	zh		尊敬	崇敬	312	revere	尊敬 is ordinary respect; revering someone is 崇敬.
+yes	set_fact	N09_081	zh	measure_words_alternates	件	none	190	gown	follows from measure_words
