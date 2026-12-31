@@ -22,6 +22,7 @@ and "TV" needs "TVs".  Each variant is identified by a (``variant_kind``,
     kind="abbreviation", key="TV"          -> TV / TVs
     kind="expanded",     key="television"  -> television / televisions
     kind="gender",       key="female"      -> actress / actresses
+    kind="inflection",   key="learnt"      -> learnt (past and past participle)
 
 Gender variants are the male and female words for one person concept
 (actor/actress, profesor/profesora, cousin's primo/prima). They exist only on
@@ -35,6 +36,13 @@ grammatical_gender is recorded independently. Whether a language has been
 checked is the gender_variant_status grammar fact: "pair" with these rows, or
 "none" when one word with one grammatical gender serves both. They are
 exported as gendered_forms, never unconditional accepted-answer alternatives.
+
+An inflection variant is a second way to inflect the same word: "learnt" beside
+"learned", "dove" beside "dived".  The headword does not change, so it has no
+base form, and only the slots that differ are stored -- "dove" is a past but not
+a participle.  A grammar fact cannot hold it, because a lemma has one ``past``.
+These rows are entered, never generated: form generation expands a variant from
+its base form, and "learnt" is not one ("learnting").
 
 ``variant_kind`` is deliberately free-form, and the kinds named in this module
 are what the table holds *today* rather than a closed definition.  The set of
@@ -130,6 +138,10 @@ VARIANT_KIND_EQUIVALENT: str = "equivalent"
 # stays the noun rather than a form of "be".
 VARIANT_KIND_ARCHAIC: str = "archaic"
 
+# A second inflection of the same headword, current rather than obsolete: "dove"
+# for "dived".  Only the differing slots are stored, with no base form.
+VARIANT_KIND_INFLECTION: str = "inflection"
+
 # Male/female words for one person concept, on person nouns only. The lemma's
 # ordinary translation is the unspecified default. Keys identify referents
 # rather than spellings, so male may repeat the default.
@@ -157,6 +169,7 @@ ACCEPTED_ANSWER_VARIANT_KINDS: frozenset[str] = frozenset(
         VARIANT_KIND_SCRIPT,
         VARIANT_KIND_ABBREVIATION,
         VARIANT_KIND_EXPANDED,
+        VARIANT_KIND_INFLECTION,
     }
 )
 

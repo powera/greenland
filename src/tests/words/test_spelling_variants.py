@@ -19,6 +19,7 @@ from storage.models.variant_form import (
     ACCEPTED_ANSWER_VARIANT_KINDS,
     VARIANT_KIND_ABBREVIATION,
     VARIANT_KIND_EXPANDED,
+    VARIANT_KIND_INFLECTION,
     VARIANT_KIND_SCRIPT,
     VARIANT_KIND_SPELLING,
     VariantForm,
@@ -204,4 +205,5 @@ def test_accepted_answer_kinds_cover_every_kind_defined_today() -> None:
         VARIANT_KIND_SCRIPT,
         VARIANT_KIND_ABBREVIATION,
         VARIANT_KIND_EXPANDED,
+        VARIANT_KIND_INFLECTION,
     }
