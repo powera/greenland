@@ -26,7 +26,9 @@ from storage.crud.operation_log import VARIANT_CREATE, VARIANT_DELETE, VARIANT_U
 from storage.crud.variant_form import add_variant_form, delete_variant
 from storage.models.operation_log import OperationLog
 from storage.models.schema import Base, Lemma
-from storage.models.variant_form import VARIANT_KIND_SPELLING, VariantForm
+from storage.models.variant_form import VARIANT_KIND_INFLECTION, VARIANT_KIND_SPELLING, VariantForm
+from storage.release.variant import release_variants_by_language
+from words.mechanical_forms import generate_variant_forms
 
 LEMMA_GUID = "A02_008"
 SOURCE = "test-suite/variants"
@@ -80,6 +82,38 @@ class VariantFormCrudLoggingTest(unittest.TestCase):
         variant = self._add()
         self.assertEqual(variant.variant_form_text, "grey")
         self.assertEqual(self.db.query(VariantForm).count(), 1)
+
+    def test_inflection_variant_cannot_be_a_base_form(self) -> None:
+        with self.assertRaises(ValueError):
+            self._add("dove", variant_kind=VARIANT_KIND_INFLECTION, variant_key="dove")
+        self.assertEqual(self.db.query(VariantForm).count(), 0)
+
+    def test_inflection_variant_is_never_expanded_and_is_kept_in_the_release(self) -> None:
+        verb = Lemma(
+            lemma_text="learn",
+            definition_text="To gain knowledge.",
+            pos_type="verb",
+            guid="V04_001",
+        )
+        self.db.add(verb)
+        self.db.flush()
+        for slot in ("verb/en_3s_past", "verb/en_past_participle"):
+            self._add(
+                "learnt",
+                lemma=verb,
+                variant_kind=VARIANT_KIND_INFLECTION,
+                variant_key="learnt",
+                grammatical_form=slot,
+                is_base_form=False,
+            )
+
+        generate_variant_forms(self.db, "en")
+
+        rows = self.db.query(VariantForm).all()
+        self.assertEqual({row.variant_form_text for row in rows}, {"learnt"})
+        self.assertEqual(len(rows), 2)
+        (record,) = release_variants_by_language(rows)["en"]
+        self.assertEqual((record["kind"], len(record["forms"])), ("inflection", 2))
 
     def test_add_logs_against_the_lemma_guid(self) -> None:
         """A variant has no GUID, so the entry names its lemma."""

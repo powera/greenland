@@ -26,6 +26,7 @@ from storage.variant_audio import invalidate_gender_variant_audio
 from storage.models.variant_form import (
     GENDER_VARIANT_KEYS,
     VARIANT_KIND_GENDER,
+    VARIANT_KIND_INFLECTION,
     VARIANT_KIND_SPELLING,
     VariantForm,
 )
@@ -110,6 +111,9 @@ def add_variant_form(
             raise ValueError("Gender variants require a person noun (a human subtype)")
         if variant_key not in GENDER_VARIANT_KEYS:
             raise ValueError("Gender variants require a male/female key")
+    if variant_kind == VARIANT_KIND_INFLECTION and is_base_form:
+        # Form generation would inflect it as a headword: learnt -> learnting.
+        raise ValueError("An inflection variant has no base form of its own")
 
     existing = (
         session.query(VariantForm)
