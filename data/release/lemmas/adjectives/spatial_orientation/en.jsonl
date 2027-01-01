@@ -28,7 +28,7 @@
 {"guid": "A21_028", "forms": [{"grammatical_form": "adjective/en_positive", "text": "free-standing", "is_base_form": true, "ipa": "/ˌfriː ˈstændɪŋ/", "phonetic": "FREE-STAN-ding"}]}
 {"guid": "A21_029", "forms": [{"grammatical_form": "adjective/en_positive", "text": "cross-sectional", "is_base_form": true, "ipa": "/ˌkrɔːsˈsɛkʃənəl/", "phonetic": "KROSS-SEK-shuh-nuhl"}]}
 {"guid": "A21_030", "forms": [{"grammatical_form": "adjective/en_positive", "text": "word-final", "is_base_form": true, "ipa": "/ˌwɝːdˈfaɪnəl/", "phonetic": "WORD-FY-nuhl"}]}
-{"guid": "A21_031", "forms": [{"grammatical_form": "adjective/en_positive", "text": "counter-clockwise", "is_base_form": true, "ipa": "/ˌkaʊntɚˈklaɪz/", "phonetic": "KOWN-ter-KLYZE"}]}
+{"guid": "A21_031", "forms": [{"grammatical_form": "adjective/en_positive", "text": "counter-clockwise", "is_base_form": true}]}
 {"guid": "A21_032", "forms": [{"grammatical_form": "adjective/en_positive", "text": "hierarchical", "is_base_form": true, "ipa": "/ˌhaɪəˈrɑrkɪkəl/", "phonetic": "hy-uh-RAHR-ki-kul"}]}
 {"guid": "A21_033", "forms": [{"grammatical_form": "adjective/en_positive", "text": "locative", "is_base_form": true, "ipa": "/ˈlɑkətɪv/", "phonetic": "LOK-uh-tiv"}]}
 {"guid": "A21_034", "forms": [{"grammatical_form": "adjective/en_positive", "text": "face down", "is_base_form": true, "ipa": "/ˌfeɪs ˈdaʊn/", "phonetic": "FAYS-DOWN"}]}
@@ -82,7 +82,7 @@
 {"guid": "A21_086", "forms": [{"grammatical_form": "adjective/en_positive", "text": "prominent", "is_base_form": true, "ipa": "/ˈprɑmənənt/", "phonetic": "PROM-uh-nent"}], "grammar_facts": [{"fact_type": "gradability", "fact_value": "periphrastic"}, {"fact_type": "comparative_status", "fact_value": "regular"}, {"fact_type": "superlative_status", "fact_value": "regular"}]}
 {"guid": "A21_087", "forms": [{"grammatical_form": "adjective/en_positive", "text": "downstream", "is_base_form": true, "ipa": "/ˌdaʊnˈstriːm/", "phonetic": "DOWN-streem"}]}
 {"guid": "A21_088", "forms": [{"grammatical_form": "adjective/en_positive", "text": "nomadic", "is_base_form": true, "ipa": "/noʊˈmædɪk/", "phonetic": "noh-MAD-ik"}]}
-{"guid": "A21_089", "forms": [{"grammatical_form": "adjective/en_positive", "text": "diffuse", "is_base_form": true, "ipa": "/dɪˈfjuz/", "phonetic": "dih-FYOOS"}]}
+{"guid": "A21_089", "forms": [{"grammatical_form": "adjective/en_positive", "text": "diffuse", "is_base_form": true}]}
 {"guid": "A21_090", "forms": [{"grammatical_form": "adjective/en_positive", "text": "focal", "is_base_form": true, "ipa": "/ˈfoʊkəl/", "phonetic": "FOH-kuhl"}]}
 {"guid": "A21_091", "forms": [{"grammatical_form": "adjective/en_positive", "text": "outermost", "is_base_form": true, "ipa": "/ˈaʊtərˌmoʊst/", "phonetic": "OW-ter-most"}]}
 {"guid": "A21_092", "forms": [{"grammatical_form": "adjective/en_positive", "text": "planetary", "is_base_form": true, "ipa": "/ˈplænəˌtɛri/", "phonetic": "PLAN-uh-ter-ee"}]}

@@ -1,7 +1,7 @@
-{"guid": "N15_001", "forms": [{"grammatical_form": "noun/en_singular", "text": "oxygen", "is_base_form": true, "ipa": "/ˈɑksɪdʒən/", "phonetic": "AKS-ih-juh-nən"}]}
-{"guid": "N15_002", "forms": [{"grammatical_form": "noun/en_singular", "text": "carbon dioxide", "is_base_form": true, "ipa": "/ˈkɑrbən ˌdaɪ ɑːkˌsaɪd/", "phonetic": "CAR-buhn DYE-ox-aid"}]}
-{"guid": "N15_003", "forms": [{"grammatical_form": "noun/en_singular", "text": "lithium", "is_base_form": true, "ipa": "/ˈlɪθ.i.əm/", "phonetic": "LITH-ee-əm"}]}
-{"guid": "N15_009", "forms": [{"grammatical_form": "noun/en_singular", "text": "acid", "is_base_form": true, "ipa": "/ˈæs.ɪd/", "phonetic": "AS-id"}, {"grammatical_form": "noun/en_plural", "text": "acids", "is_base_form": false, "ipa": "/ˈæsɪdz/", "phonetic": "AS-ids"}]}
+{"guid": "N15_001", "forms": [{"grammatical_form": "noun/en_singular", "text": "oxygen", "is_base_form": true, "ipa": "/ˈɑksɪdʒən/"}]}
+{"guid": "N15_002", "forms": [{"grammatical_form": "noun/en_singular", "text": "carbon dioxide", "is_base_form": true, "ipa": "/ˈkɑrbən ˌdaɪ ɑːkˌsaɪd/"}]}
+{"guid": "N15_003", "forms": [{"grammatical_form": "noun/en_singular", "text": "lithium", "is_base_form": true, "ipa": "/ˈlɪθ.i.əm/"}]}
+{"guid": "N15_009", "forms": [{"grammatical_form": "noun/en_singular", "text": "acid", "is_base_form": true, "ipa": "/ˈæs.ɪd/"}, {"grammatical_form": "noun/en_plural", "text": "acids", "is_base_form": false, "ipa": "/ˈæsɪdz/"}]}
 {"guid": "N15_013", "forms": [{"grammatical_form": "noun/en_singular", "text": "sodium", "is_base_form": true, "ipa": "/ˈsoʊdiəm/", "phonetic": "SO-dee-um"}]}
 {"guid": "N15_014", "forms": [{"grammatical_form": "noun/en_singular", "text": "carbonate", "is_base_form": true, "ipa": "/ˈkɑrbəˌneɪt/", "phonetic": "KAR-buh-nate"}]}
 {"guid": "N15_015", "forms": [{"grammatical_form": "noun/en_singular", "text": "chloride", "is_base_form": true, "ipa": "/ˈklɔrˌaɪd/", "phonetic": "KLOR-ide"}]}
@@ -86,8 +86,8 @@
 {"guid": "N15_096", "forms": [{"grammatical_form": "noun/en_singular", "text": "barium", "is_base_form": true, "ipa": "/ˈbɛriəm/", "phonetic": "BAIR-ee-um"}]}
 {"guid": "N15_097", "forms": [{"grammatical_form": "noun/en_singular", "text": "lanthanum", "is_base_form": true, "ipa": "/ˈlænθənəm/", "phonetic": "LAN-thuh-num"}]}
 {"guid": "N15_098", "forms": [{"grammatical_form": "noun/en_singular", "text": "cerium", "is_base_form": true, "ipa": "/ˈsɪriəm/", "phonetic": "SEER-ee-um"}]}
-{"guid": "N15_099", "forms": [{"grammatical_form": "noun/en_singular", "text": "praseodymium", "is_base_form": true, "ipa": "/ˌpreɪziˈoʊdɪmiəm/", "phonetic": "pray-zee-oh-DIM-ee-um"}]}
-{"guid": "N15_100", "forms": [{"grammatical_form": "noun/en_singular", "text": "neodymium", "is_base_form": true, "ipa": "/ˌni.oʊˈdɪmiəm/", "phonetic": "nee-oh-DIM-ee-um"}]}
+{"guid": "N15_099", "forms": [{"grammatical_form": "noun/en_singular", "text": "praseodymium", "is_base_form": true}]}
+{"guid": "N15_100", "forms": [{"grammatical_form": "noun/en_singular", "text": "neodymium", "is_base_form": true}]}
 {"guid": "N15_101", "forms": [{"grammatical_form": "noun/en_singular", "text": "promethium", "is_base_form": true, "ipa": "/proʊˈmiːθiəm/", "phonetic": "proh-MEE-thee-um"}]}
 {"guid": "N15_102", "forms": [{"grammatical_form": "noun/en_singular", "text": "samarium", "is_base_form": true, "ipa": "/səˈmɛriəm/", "phonetic": "suh-MAIR-ee-um"}]}
 {"guid": "N15_103", "forms": [{"grammatical_form": "noun/en_singular", "text": "europium", "is_base_form": true, "ipa": "/jʊˈroʊpiəm/", "phonetic": "yoo-ROH-pee-um"}]}

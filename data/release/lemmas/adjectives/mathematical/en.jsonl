@@ -21,21 +21,18 @@
 {"guid": "A26_021", "forms": [{"grammatical_form": "adjective/en_positive", "text": "multiplicative", "is_base_form": true, "ipa": "/ˈmʌltəˌplɪkətɪv/", "phonetic": "MUL-tuh-PLIK-uh-tiv"}]}
 {"guid": "A26_022", "forms": [{"grammatical_form": "adjective/en_positive", "text": "combinatorial", "is_base_form": true, "ipa": "/ˌkɑːmbɪnəˈtɔːriəl/", "phonetic": "kom-buh-nuh-TOR-ee-ul"}]}
 {"guid": "A26_023", "forms": [{"grammatical_form": "adjective/en_positive", "text": "countable", "is_base_form": true, "ipa": "/ˈkaʊntəbəl/", "phonetic": "KOWN-tuh-bul"}]}
-{"guid": "A26_024", "forms": [{"grammatical_form": "adjective/en_positive", "text": "integrable", "is_base_form": true, "ipa": "/ˈɪntəɡreɪtəbəl/", "phonetic": "IN-ti-gray-tuh-bul"}]}
 {"guid": "A26_025", "forms": [{"grammatical_form": "adjective/en_positive", "text": "distributive", "is_base_form": true, "ipa": "/dɪˈstrɪbjətɪv/", "phonetic": "dih-STRIB-yuh-tiv"}]}
 {"guid": "A26_026", "forms": [{"grammatical_form": "adjective/en_positive", "text": "asymptotic", "is_base_form": true, "ipa": "/ˌæsɪmˈtɑtɪk/", "phonetic": "AS-im-TOT-ik"}]}
 {"guid": "A26_027", "forms": [{"grammatical_form": "adjective/en_positive", "text": "irreducible", "is_base_form": true, "ipa": "/ˌɪrɪˈdusəbəl/", "phonetic": "ir-ri-DOO-suh-bul"}]}
 {"guid": "A26_028", "forms": [{"grammatical_form": "adjective/en_positive", "text": "parametric", "is_base_form": true, "ipa": "/ˌpærəˈmɛtrɪk/", "phonetic": "par-uh-MET-rik"}]}
 {"guid": "A26_029", "forms": [{"grammatical_form": "adjective/en_positive", "text": "invertible", "is_base_form": true, "ipa": "/ɪnˈvɝːtəbəl/", "phonetic": "in-VUR-tuh-bul"}]}
-{"guid": "A26_030", "forms": [{"grammatical_form": "adjective/en_positive", "text": "noncommutative", "is_base_form": true, "ipa": "/ˌnɑnˌkɑmjəˈtʌtɪv/", "phonetic": "NON-kuh-MYOO-tuh-tiv"}]}
 {"guid": "A26_031", "forms": [{"grammatical_form": "adjective/en_positive", "text": "simplicial", "is_base_form": true, "ipa": "/sɪmˈplɪʃiəl/", "phonetic": "sim-PLISH-ee-ul"}]}
 {"guid": "A26_032", "forms": [{"grammatical_form": "adjective/en_positive", "text": "unbiased", "is_base_form": true, "ipa": "/ʌnˈbaɪəst/", "phonetic": "un-BY-ust"}]}
 {"guid": "A26_033", "forms": [{"grammatical_form": "adjective/en_positive", "text": "deterministic", "is_base_form": true, "ipa": "/dɪˌtɝməˈnɪstɪk/", "phonetic": "duh-ter-muh-NIS-tik"}]}
 {"guid": "A26_034", "forms": [{"grammatical_form": "adjective/en_positive", "text": "transitive", "is_base_form": true, "ipa": "/ˈtrænzətɪv/", "phonetic": "TRAN-zuh-tiv"}]}
 {"guid": "A26_035", "forms": [{"grammatical_form": "adjective/en_positive", "text": "homeomorphic", "is_base_form": true, "ipa": "/ˌhoʊmi.oʊˈmɔrfɪk/", "phonetic": "HOH-mee-oh-MOR-fik"}]}
 {"guid": "A26_036", "forms": [{"grammatical_form": "adjective/en_positive", "text": "bijective", "is_base_form": true, "ipa": "/baɪˈdʒɛktɪv/", "phonetic": "bye-JEK-tiv"}]}
-{"guid": "A26_037", "forms": [{"grammatical_form": "adjective/en_positive", "text": "probabilistic", "is_base_form": true, "ipa": "/ˌprɑːbəˈlɪstɪk/", "phonetic": "prob-uh-buh-LIS-tik"}]}
-{"guid": "A26_038", "forms": [{"grammatical_form": "adjective/en_positive", "text": "disjoint", "is_base_form": true, "ipa": "/dɪˈdʒɔɪnt/", "phonetic": "dis-JOINT"}]}
+{"guid": "A26_038", "forms": [{"grammatical_form": "adjective/en_positive", "text": "disjoint", "is_base_form": true}]}
 {"guid": "A26_039", "forms": [{"grammatical_form": "adjective/en_positive", "text": "injective", "is_base_form": true, "ipa": "/ɪnˈdʒɛktɪv/", "phonetic": "in-JEK-tiv"}]}
 {"guid": "A26_040", "forms": [{"grammatical_form": "adjective/en_positive", "text": "multivariate", "is_base_form": true, "ipa": "/ˌmʌltiˈvɛriət/", "phonetic": "mul-tee-VAIR-ee-it"}]}
 {"guid": "A26_041", "forms": [{"grammatical_form": "adjective/en_positive", "text": "angular", "is_base_form": true, "ipa": "/ˈæŋɡjələr/", "phonetic": "ANG-gyuh-ler"}]}

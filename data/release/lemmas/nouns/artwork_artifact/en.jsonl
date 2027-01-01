@@ -92,7 +92,6 @@
 {"guid": "N10_126", "forms": [{"grammatical_form": "noun/en_singular", "text": "scenery", "is_base_form": true, "ipa": "/ˈsiːnəri/", "phonetic": "SEE-nuh-ree"}]}
 {"guid": "N10_127", "forms": [{"grammatical_form": "noun/en_singular", "text": "antiquity", "is_base_form": true, "ipa": "/ænˈtɪkwəti/", "phonetic": "an-TIK-wuh-tee"}]}
 {"guid": "N10_128", "forms": [{"grammatical_form": "noun/en_singular", "text": "illustration", "is_base_form": true, "ipa": "/ˌɪləˈstreɪʃən/", "phonetic": "il-uh-STRAY-shun"}]}
-{"guid": "N10_129", "forms": [{"grammatical_form": "noun/en_singular", "text": "exhibit", "is_base_form": true, "ipa": "/ˈɪɡzɪbɪt/", "phonetic": "IG-zib-it"}]}
 {"guid": "N10_130", "forms": [{"grammatical_form": "noun/en_singular", "text": "organ", "is_base_form": true, "ipa": "/ˈɔrɡən/", "phonetic": "OR-gun"}]}
 {"guid": "N10_131", "forms": [{"grammatical_form": "noun/en_singular", "text": "tattoo", "is_base_form": true, "ipa": "/tæˈtuː/", "phonetic": "ta-TOO"}], "grammar_facts": [{"fact_type": "countability", "fact_value": "countable"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N10_132", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
