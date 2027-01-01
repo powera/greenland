@@ -1,4 +1,3 @@
-{"guid": "N16_001", "forms": [{"grammatical_form": "noun/en_singular", "text": "aspirin", "is_base_form": true, "ipa": "/əˈspaɪ.ri.n̩/", "phonetic": "uh-SPYE-ree-nim"}]}
 {"guid": "N16_006", "grammar_facts": [{"fact_type": "countability", "fact_value": "both"}, {"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}]}
 {"guid": "N16_007", "grammar_facts": [{"fact_type": "number_type", "fact_value": "regular"}, {"fact_type": "animacy", "fact_value": "inanimate"}, {"fact_type": "plural_status", "fact_value": "regular"}, {"fact_type": "countability", "fact_value": "countable"}]}
 {"guid": "N16_012", "forms": [{"grammatical_form": "noun/en_singular", "text": "eye drops", "is_base_form": true}]}
@@ -521,7 +520,6 @@
 {"guid": "N16_531", "forms": [{"grammatical_form": "noun/en_singular", "text": "finasteride", "is_base_form": true, "ipa": "/fɪˈnæs.tə.raɪd/", "phonetic": "fih-NAS-tuh-ride"}]}
 {"guid": "N16_532", "forms": [{"grammatical_form": "noun/en_singular", "text": "oxybutynin", "is_base_form": true, "ipa": "/ˌɑːk.siˈbjuː.tə.nɪn/", "phonetic": "ok-see-BYOO-tuh-nin"}]}
 {"guid": "N16_533", "forms": [{"grammatical_form": "noun/en_singular", "text": "sildenafil", "is_base_form": true, "ipa": "/ˌsɪlˈdɛnəfɪl/", "phonetic": "sil-DEN-uh-fil"}]}
-{"guid": "N16_534", "forms": [{"grammatical_form": "noun/en_singular", "text": "tadalafil", "is_base_form": true, "ipa": "/təˈdæfəl/", "phonetic": "tuh-DAF-uh-l"}]}
 {"guid": "N16_535", "forms": [{"grammatical_form": "noun/en_singular", "text": "clobetasol", "is_base_form": true, "ipa": "/kloʊˈbeɪtəˌsɔl/", "phonetic": "kloh-BAY-tuh-sawl"}]}
 {"guid": "N16_536", "forms": [{"grammatical_form": "noun/en_singular", "text": "valacyclovir", "is_base_form": true, "ipa": "/ˌvæləˈsaɪkloʊvɪr/", "phonetic": "val-uh-SYE-kloh-veer"}]}
 {"guid": "N16_537", "forms": [{"grammatical_form": "noun/en_singular", "text": "prednisone", "is_base_form": true, "ipa": "/ˈprɛdnɪˌsoʊn/", "phonetic": "PRED-nuh-sohn"}]}
@@ -584,7 +582,6 @@
 {"guid": "N16_594", "forms": [{"grammatical_form": "noun/en_singular", "text": "tafamidis", "is_base_form": true, "ipa": "/ˌtæfəˈmɪdɪs/", "phonetic": "TA-fuh-MID-is"}]}
 {"guid": "N16_595", "forms": [{"grammatical_form": "noun/en_singular", "text": "valbenazine", "is_base_form": true, "ipa": "/vælˈbɛnəziːn/", "phonetic": "val-BEN-uh-zeen"}]}
 {"guid": "N16_596", "forms": [{"grammatical_form": "noun/en_singular", "text": "cariprazine", "is_base_form": true, "ipa": "/kəˈrɪprəziːn/", "phonetic": "kuh-RIP-ruh-zeen"}]}
-{"guid": "N16_597", "forms": [{"grammatical_form": "noun/en_singular", "text": "brexpiprazole", "is_base_form": true, "ipa": "/ˌbrɛkˈsɪprəˌzoʊl/", "phonetic": "brek-SIP-ruh-zole"}]}
 {"guid": "N16_598", "forms": [{"grammatical_form": "noun/en_singular", "text": "bictegravir", "is_base_form": true, "ipa": "/baɪˈtɛɡrəvɪr/", "phonetic": "byk-TEG-ruh-veer"}]}
 {"guid": "N16_599", "forms": [{"grammatical_form": "noun/en_singular", "text": "nirmatrelvir", "is_base_form": true, "ipa": "/ˌnɪrˈmætrəlvɪr/", "phonetic": "nir-MAT-rel-veer"}]}
 {"guid": "N16_600", "forms": [{"grammatical_form": "noun/en_singular", "text": "mirabegron", "is_base_form": true, "ipa": "/ˌmɪrəˈbɛɡrɑn/", "phonetic": "meer-uh-BEG-ron"}]}
@@ -780,7 +777,6 @@
 {"guid": "N16_792", "forms": [{"grammatical_form": "noun/en_singular", "text": "opioid", "is_base_form": true, "ipa": "/ˈoʊpiɔɪd/", "phonetic": "OH-pee-oyd"}]}
 {"guid": "N16_793", "forms": [{"grammatical_form": "noun/en_singular", "text": "crystal meth", "is_base_form": true, "ipa": "/ˈkrɪstəl mɛθ/", "phonetic": "KRIS-tuhl meth"}]}
 {"guid": "N16_794", "forms": [{"grammatical_form": "noun/en_singular", "text": "opiate", "is_base_form": true, "ipa": "/ˈoʊ.pi.ət/", "phonetic": "OH-pee-it"}]}
-{"guid": "N16_795", "forms": [{"grammatical_form": "noun/en_singular", "text": "hallucinogen", "is_base_form": true, "ipa": "/həˈluːsɪdʒən/", "phonetic": "huh-LOO-suh-jun"}]}
 {"guid": "N16_796", "forms": [{"grammatical_form": "noun/en_singular", "text": "mescaline", "is_base_form": true, "ipa": "/ˈmɛskəliːn/", "phonetic": "MES-kuh-leen"}]}
 {"guid": "N16_797", "forms": [{"grammatical_form": "noun/en_singular", "text": "MDMA", "is_base_form": true, "ipa": "/ˌɛm diː ɛm ˈeɪ/", "phonetic": "EM-dee-em-AY"}]}
 {"guid": "N16_798", "forms": [{"grammatical_form": "noun/en_singular", "text": "dope", "is_base_form": true, "ipa": "/doʊp/", "phonetic": "DOHP"}]}

@@ -1,6 +1,6 @@
 {"guid": "A17_001", "forms": [{"grammatical_form": "adjective/en_positive", "text": "null", "is_base_form": true, "ipa": "/nʌl/", "phonetic": "NUL"}]}
 {"guid": "A17_002", "forms": [{"grammatical_form": "adjective/en_positive", "text": "chaotic", "is_base_form": true, "ipa": "/keɪˈɑtɪk/", "phonetic": "kay-OT-ik"}]}
-{"guid": "A17_003", "forms": [{"grammatical_form": "adjective/en_positive", "text": "disjoint", "is_base_form": true, "ipa": "/dɪˈdʒɔɪnt/", "phonetic": "dis-JOINT"}]}
+{"guid": "A17_003", "forms": [{"grammatical_form": "adjective/en_positive", "text": "disjoint", "is_base_form": true}]}
 {"guid": "A17_004", "forms": [{"grammatical_form": "adjective/en_positive", "text": "stable", "is_base_form": true, "ipa": "/ˈsteɪbəl/", "phonetic": "STAY-bul"}]}
 {"guid": "A17_005", "forms": [{"grammatical_form": "adjective/en_positive", "text": "inert", "is_base_form": true, "ipa": "/ɪˈnɝt/", "phonetic": "in-ERT"}]}
 {"guid": "A17_006", "forms": [{"grammatical_form": "adjective/en_positive", "text": "populated", "is_base_form": true, "ipa": "/ˈpɑpjəˌleɪtɪd/", "phonetic": "POP-yuh-lay-tid"}]}

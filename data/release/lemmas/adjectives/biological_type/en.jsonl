@@ -22,7 +22,6 @@
 {"guid": "A23_022", "forms": [{"grammatical_form": "adjective/en_positive", "text": "parasitic", "is_base_form": true, "ipa": "/ˌpærəˈsɪtɪk/", "phonetic": "pair-uh-SIT-ik"}]}
 {"guid": "A23_023", "forms": [{"grammatical_form": "adjective/en_positive", "text": "fungal", "is_base_form": true, "ipa": "/ˈfʌŋɡəl/", "phonetic": "FUN-guhl"}]}
 {"guid": "A23_024", "forms": [{"grammatical_form": "adjective/en_positive", "text": "fleshy", "is_base_form": true, "ipa": "/ˈflɛʃi/", "phonetic": "FLESH-ee"}]}
-{"guid": "A23_025", "forms": [{"grammatical_form": "adjective/en_positive", "text": "perennial", "is_base_form": true, "ipa": "/pəˈɛniəl/", "phonetic": "puh-EN-ee-uhl"}]}
 {"guid": "A23_026", "forms": [{"grammatical_form": "adjective/en_positive", "text": "vertebrate", "is_base_form": true, "ipa": "/ˈvɝːtəbreɪt/", "phonetic": "VER-tuh-brayt"}]}
 {"guid": "A23_027", "forms": [{"grammatical_form": "adjective/en_positive", "text": "carnivorous", "is_base_form": true, "ipa": "/kɑrˈnɪvərəs/", "phonetic": "kar-NIV-uh-rus"}]}
 {"guid": "A23_028", "forms": [{"grammatical_form": "adjective/en_positive", "text": "pelvic", "is_base_form": true, "ipa": "/ˈpɛlvɪk/", "phonetic": "PEL-vik"}]}
@@ -91,8 +90,6 @@
 {"guid": "A23_092", "forms": [{"grammatical_form": "adjective/en_positive", "text": "bacterial", "is_base_form": true, "ipa": "/bækˈtɪriəl/", "phonetic": "bak-TEER-ee-uhl"}]}
 {"guid": "A23_093", "forms": [{"grammatical_form": "adjective/en_positive", "text": "capillary", "is_base_form": true, "ipa": "/ˈkæpəˌlɛri/", "phonetic": "KAP-uh-lair-ee"}]}
 {"guid": "A23_094", "forms": [{"grammatical_form": "adjective/en_positive", "text": "cardiac", "is_base_form": true, "ipa": "/ˈkɑrdiˌæk/", "phonetic": "KAR-dee-ak"}]}
-{"guid": "A23_095", "forms": [{"grammatical_form": "adjective/en_positive", "text": "developmental", "is_base_form": true, "ipa": "/ˌdɛvəˈlɑpˌmɛntəl/", "phonetic": "dee-vel-up-MEN-tul"}]}
-{"guid": "A23_096", "forms": [{"grammatical_form": "adjective/en_positive", "text": "developmental", "is_base_form": true, "ipa": "/ˌdɛvəˈlɑpˌmɛntəl/", "phonetic": "dee-vel-up-MEN-tul"}]}
 {"guid": "A23_097", "forms": [{"grammatical_form": "adjective/en_positive", "text": "digestive", "is_base_form": true, "ipa": "/daɪˈdʒɛstɪv/", "phonetic": "dye-JES-tiv"}]}
 {"guid": "A23_098", "forms": [{"grammatical_form": "adjective/en_positive", "text": "diploid", "is_base_form": true, "ipa": "/ˈdɪpˌlɔɪd/", "phonetic": "DIP-loyd"}]}
 {"guid": "A23_099", "forms": [{"grammatical_form": "adjective/en_positive", "text": "embryonic", "is_base_form": true, "ipa": "/ˌɛmˌbriˈɑnɪk/", "phonetic": "em-bree-ON-ik"}]}

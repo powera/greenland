@@ -4,7 +4,6 @@
 {"guid": "N66_005", "forms": [{"grammatical_form": "noun/en_singular", "text": "isomorphism", "is_base_form": true, "ipa": "/ˌaɪsəˈmɔrfɪzəm/", "phonetic": "eye-suh-MOR-fiz-um"}]}
 {"guid": "N66_006", "forms": [{"grammatical_form": "noun/en_singular", "text": "homomorphism", "is_base_form": true, "ipa": "/ˌhɑməˈmɔrfɪzəm/", "phonetic": "HAH-muh-MOR-fiz-um"}]}
 {"guid": "N66_007", "forms": [{"grammatical_form": "noun/en_singular", "text": "morphism", "is_base_form": true, "ipa": "/ˈmɔr.fɪz.əm/", "phonetic": "MOR-fiz-um"}]}
-{"guid": "N66_008", "forms": [{"grammatical_form": "noun/en_singular", "text": "automorphism", "is_base_form": true, "ipa": "/ˌɔːtəmɔrˈfɪzəm/", "phonetic": "aw-tuh-MOR-fiz-um"}]}
 {"guid": "N66_009", "forms": [{"grammatical_form": "noun/en_singular", "text": "functor", "is_base_form": true, "ipa": "/ˈfʌŋktər/", "phonetic": "FUNK-ter"}]}
 {"guid": "N66_010", "forms": [{"grammatical_form": "noun/en_singular", "text": "subspace", "is_base_form": true, "ipa": "/ˈsʌbˌspeɪs/", "phonetic": "SUB-space"}]}
 {"guid": "N66_011", "forms": [{"grammatical_form": "noun/en_singular", "text": "homotopy", "is_base_form": true, "ipa": "/hoʊˈmɑtəpi/", "phonetic": "hoh-MOT-uh-pee"}]}
